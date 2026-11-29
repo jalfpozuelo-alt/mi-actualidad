@@ -4,6 +4,62 @@
   "source": "Wikimedia",
   "items": [
     {
+      "text": "en España, se celebran elecciones generales.",
+      "pages": [
+        {
+          "type": "standard",
+          "title": "Elecciones_generales_de_España_de_2026",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Elecciones generales de España de 2026</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q120973028",
+          "titles": {
+            "canonical": "Elecciones_generales_de_España_de_2026",
+            "normalized": "Elecciones generales de España de 2026",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Elecciones generales de España de 2026</span></span>"
+          },
+          "pageid": 11613701,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/2026_Spanish_general_election_map.svg/langes-330px-2026_Spanish_general_election_map.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 239
+          },
+          "originalimage": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/2026_Spanish_general_election_map.svg/langes-960px-2026_Spanish_general_election_map.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 536,
+            "height": 389
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "176516630",
+          "tid": "4b21fd7d-ebfc-11f1-834f-592511f9fb60",
+          "timestamp": "2026-11-29T13:53:45Z",
+          "description": "elecciones generales en España",
+          "description_source": "central",
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Elecciones_generales_de_Espa%C3%B1a_de_2026",
+              "revisions": "https://es.wikipedia.org/wiki/Elecciones_generales_de_Espa%C3%B1a_de_2026?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Elecciones_generales_de_Espa%C3%B1a_de_2026?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Elecciones_generales_de_Espa%C3%B1a_de_2026"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Elecciones_generales_de_Espa%C3%B1a_de_2026",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Elecciones_generales_de_Espa%C3%B1a_de_2026",
+              "edit": "https://es.wikipedia.org/wiki/Elecciones_generales_de_Espa%C3%B1a_de_2026?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Elecciones_generales_de_Espa%C3%B1a_de_2026"
+            }
+          },
+          "extract": "El domingo 29 de noviembre de 2026 se celebrarán elecciones generales en España. Serán las decimoséptimas elecciones democráticas y las sextas con Felipe VI como rey de España. Son conocidas también por el numerónimo 29-N.",
+          "extract_html": "<p>El domingo 29 de noviembre de 2026 se celebrarán <b>elecciones generales en España</b>. Serán las decimoséptimas elecciones democráticas y las sextas con Felipe VI como rey de España. Son conocidas también por el numerónimo <b>29-N</b>.</p>",
+          "normalizedtitle": "Elecciones generales de España de 2026"
+        }
+      ],
+      "year": 2026
+    },
+    {
       "text": "En el Teatro del Châtelet, París, Lionel Messi gana el balón de oro 2021 en la edición masculina, premiado por la revista francesa France Football.",
       "pages": [
         {
@@ -34,7 +90,7 @@
           "lang": "es",
           "dir": "ltr",
           "revision": "173774521",
-          "tid": "129faff1-5f46-11f1-a225-522f0ea120e7",
+          "tid": "129faf29-5f46-11f1-9d58-bed9e3003dd0",
           "timestamp": "2026-06-03T12:16:39Z",
           "coordinates": {
             "lat": 48.85777778,
@@ -139,9 +195,9 @@
           },
           "lang": "es",
           "dir": "ltr",
-          "revision": "176510655",
-          "tid": "716084c4-eb95-11f1-af7b-27aca392bfdd",
-          "timestamp": "2026-11-29T01:37:31Z",
+          "revision": "176516397",
+          "tid": "08115a95-ebf7-11f1-8c97-28b0287d37e0",
+          "timestamp": "2026-11-29T13:16:05Z",
           "description": "futbolista argentino",
           "description_source": "central",
           "content_urls": {
@@ -441,9 +497,9 @@
           },
           "lang": "es",
           "dir": "ltr",
-          "revision": "176499586",
-          "tid": "7203053e-eb10-11f1-b1e5-952c384df831",
-          "timestamp": "2026-11-28T09:45:29Z",
+          "revision": "176515602",
+          "tid": "8f56d179-ebe7-11f1-9680-59c64f28cea8",
+          "timestamp": "2026-11-29T11:25:20Z",
           "description": "comunidad autónoma de España",
           "description_source": "central",
           "coordinates": {
@@ -823,116 +879,6 @@
           "extract": "Palestina, oficialmente Estado de Palestina, es un país de Asia ubicado en la región de Oriente Próximo, más concretamente en el Levante mediterráneo, que consta de las regiones de Cisjordania y la Franja de Gaza, con Jerusalén Este como capital. Con una superficie de 6520 km², se organiza como una república presidencialista y consta de un total de dieciséis gobernaciones. Cisjordania limita con Israel al oeste, sur y norte, y con Jordania al este, mientras que la Franja de Gaza limita con Egipto al sur, con la ribera sudoriental del mar Mediterráneo al norte y al oeste, y con Israel al norte y al este.",
           "extract_html": "<p><b>Palestina</b>, oficialmente <b>Estado de Palestina</b>, es un país de Asia ubicado en la región de Oriente Próximo, más concretamente en el Levante mediterráneo, que consta de las regiones de Cisjordania y la Franja de Gaza, con Jerusalén Este como capital. Con una superficie de 6520 km², se organiza como una república presidencialista y consta de un total de dieciséis gobernaciones. Cisjordania limita con Israel al oeste, sur y norte, y con Jordania al este, mientras que la Franja de Gaza limita con Egipto al sur, con la ribera sudoriental del mar Mediterráneo al norte y al oeste, y con Israel al norte y al este.</p>",
           "normalizedtitle": "Palestina"
-        }
-      ],
-      "year": 2012
-    },
-    {
-      "text": "en Paraguay, raudales paralizan las ciudades de Gran Asunción, causando arrastre de vehículos y personas desaparecidas.",
-      "pages": [
-        {
-          "type": "standard",
-          "title": "Paraguay",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Paraguay</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q733",
-          "titles": {
-            "canonical": "Paraguay",
-            "normalized": "Paraguay",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Paraguay</span></span>"
-          },
-          "pageid": 7804,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Flag_of_Paraguay.svg/langes-330px-Flag_of_Paraguay.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 182
-          },
-          "originalimage": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Flag_of_Paraguay.svg/langes-1280px-Flag_of_Paraguay.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 1200,
-            "height": 660
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "176479258",
-          "tid": "1d5f6bbc-e9de-11f1-814c-e0801a615f66",
-          "timestamp": "2026-11-26T21:12:41Z",
-          "description": "país de América del Sur",
-          "description_source": "central",
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Paraguay",
-              "revisions": "https://es.wikipedia.org/wiki/Paraguay?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Paraguay?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Paraguay"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Paraguay",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Paraguay",
-              "edit": "https://es.wikipedia.org/wiki/Paraguay?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Paraguay"
-            }
-          },
-          "extract": "Paraguay, oficialmente República del Paraguay, es un país soberano situado en el centro de Sudamérica con grandes extensiones de bosques, cataratas y humedales.Está organizado como un estado unitario, compuesto por una capital y diecisiete departamentos. Su capital es Asunción, una de las ciudades más antiguas de América. Su forma de gobierno es de república que se rige por el sistema presidencial y se organiza como un estado de derecho. Es miembro fundador de la ONU, la OEA, la OIM y el MERCOSUR.",
-          "extract_html": "<p><b>Paraguay</b>, oficialmente <b>República del Paraguay</b>, es un país soberano situado en el centro de Sudamérica con grandes extensiones de bosques, cataratas y humedales.Está organizado como un estado unitario, compuesto por una capital y diecisiete departamentos. Su capital es Asunción, una de las ciudades más antiguas de América. Su forma de gobierno es de república que se rige por el sistema presidencial y se organiza como un estado de derecho. Es miembro fundador de la ONU, la OEA, la OIM y el MERCOSUR.</p>",
-          "normalizedtitle": "Paraguay"
-        },
-        {
-          "type": "standard",
-          "title": "Gran_Asunción",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Gran Asunción</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q47005",
-          "titles": {
-            "canonical": "Gran_Asunción",
-            "normalized": "Gran Asunción",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Gran Asunción</span></span>"
-          },
-          "pageid": 1526242,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Asunci%C3%B3nFromTheISS.jpg/330px-Asunci%C3%B3nFromTheISS.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 219
-          },
-          "originalimage": {
-            "source": "https://upload.wikimedia.org/wikipedia/commons/4/45/Asunci%C3%B3nFromTheISS.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-            "width": 1024,
-            "height": 679
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "173750299",
-          "tid": "3e644fff-5dff-11f1-9b61-a40e840ff3de",
-          "timestamp": "2026-06-01T21:17:07Z",
-          "description": "urbanización en Paraguay que tiene como núcleo la ciudad de Asunción",
-          "description_source": "central",
-          "coordinates": {
-            "lat": -25.282414,
-            "lon": -57.636326
-          },
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Gran_Asunci%C3%B3n",
-              "revisions": "https://es.wikipedia.org/wiki/Gran_Asunci%C3%B3n?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Gran_Asunci%C3%B3n?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Gran_Asunci%C3%B3n"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Gran_Asunci%C3%B3n",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Gran_Asunci%C3%B3n",
-              "edit": "https://es.wikipedia.org/wiki/Gran_Asunci%C3%B3n?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Gran_Asunci%C3%B3n"
-            }
-          },
-          "extract": "Gran Asunción, o Área Metropolitana de Asunción, es el aglomerado urbano que comprende Asunción y su conurbación sobre los departamentos de Central y Presidente Hayes. Es la zona más densamente poblada y donde se da el mayor crecimiento demográfico de todo el país, ya que en la última década la población de los anillos metropolitanos creció hasta un 40%, no así en Asunción, donde se registra prácticamente un nulo crecimiento.",
-          "extract_html": "<p><b>Gran Asunción</b>, o <b>Área Metropolitana de Asunción</b>, es el aglomerado urbano que comprende Asunción y su conurbación sobre los departamentos de Central y Presidente Hayes. Es la zona más densamente poblada y donde se da el mayor crecimiento demográfico de todo el país, ya que en la última década la población de los anillos metropolitanos creció hasta un 40%, no así en Asunción, donde se registra prácticamente un nulo crecimiento.</p>",
-          "normalizedtitle": "Gran Asunción"
         }
       ],
       "year": 2012
