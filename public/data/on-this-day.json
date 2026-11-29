@@ -1,996 +1,941 @@
 {
   "schemaVersion": 1,
-  "date": "2026-11-28",
+  "date": "2026-11-29",
   "source": "Wikimedia",
   "items": [
     {
-      "text": "Fallece en la Ciudad de México, la actriz y reconocida figura de la cultura y espectáculo en México, Silvia Pinal a los 93 años de edad.",
+      "text": "En el Teatro del Châtelet, París, Lionel Messi gana el balón de oro 2021 en la edición masculina, premiado por la revista francesa France Football.",
       "pages": [
         {
           "type": "standard",
-          "title": "Ciudad_de_México",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Ciudad de México</span></span>",
+          "title": "Teatro_del_Châtelet",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Teatro del Châtelet</span></span>",
           "namespace": {
             "id": 0,
             "text": ""
           },
-          "wikibase_item": "Q1489",
+          "wikibase_item": "Q1469315",
           "titles": {
-            "canonical": "Ciudad_de_México",
-            "normalized": "Ciudad de México",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Ciudad de México</span></span>"
+            "canonical": "Teatro_del_Châtelet",
+            "normalized": "Teatro del Châtelet",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Teatro del Châtelet</span></span>"
           },
-          "pageid": 122118,
+          "pageid": 2304254,
           "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Catedral_Metropolitana_de_la_Ciudad_de_M%C3%A9xico_1.jpg/330px-Catedral_Metropolitana_de_la_Ciudad_de_M%C3%A9xico_1.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Th%C3%A9%C3%A2tre_du_Ch%C3%A2telet_Fa%C3%A7ade_%28cropped%29.jpg/330px-Th%C3%A9%C3%A2tre_du_Ch%C3%A2telet_Fa%C3%A7ade_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
             "width": 330,
-            "height": 186
+            "height": 202
           },
           "originalimage": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Catedral_Metropolitana_de_la_Ciudad_de_M%C3%A9xico_1.jpg/3840px-Catedral_Metropolitana_de_la_Ciudad_de_M%C3%A9xico_1.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 3921,
-            "height": 2206
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Th%C3%A9%C3%A2tre_du_Ch%C3%A2telet_Fa%C3%A7ade_%28cropped%29.jpg/3840px-Th%C3%A9%C3%A2tre_du_Ch%C3%A2telet_Fa%C3%A7ade_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 4361,
+            "height": 2665
           },
           "lang": "es",
           "dir": "ltr",
-          "revision": "176477348",
-          "tid": "fd717d68-e9c8-11f1-ac27-c92d5a269d85",
-          "timestamp": "2026-11-26T18:41:28Z",
-          "description": "capital de México",
+          "revision": "173774521",
+          "tid": "129faff1-5f46-11f1-a225-522f0ea120e7",
+          "timestamp": "2026-06-03T12:16:39Z",
+          "coordinates": {
+            "lat": 48.85777778,
+            "lon": 2.34638889
+          },
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Teatro_del_Ch%C3%A2telet",
+              "revisions": "https://es.wikipedia.org/wiki/Teatro_del_Ch%C3%A2telet?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Teatro_del_Ch%C3%A2telet?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Teatro_del_Ch%C3%A2telet"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Teatro_del_Ch%C3%A2telet",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Teatro_del_Ch%C3%A2telet",
+              "edit": "https://es.wikipedia.org/wiki/Teatro_del_Ch%C3%A2telet?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Teatro_del_Ch%C3%A2telet"
+            }
+          },
+          "extract": "El Teatro del Châtelet es un teatro de ópera parisiense situado en el primer distrito de la ciudad. Es uno de los dos teatros construidos sobre la antigua ubicación de una pequeña fortaleza (chatelet). Fue diseñado por Gabriel Davioud a petición del barón Haussmann entre 1860 y 1862. En su interior se entregan cada año los Premios César.",
+          "extract_html": "<p>El <b>Teatro del Châtelet</b> es un teatro de ópera parisiense situado en el primer distrito de la ciudad. Es uno de los dos teatros construidos sobre la antigua ubicación de una pequeña fortaleza (<i>chatelet</i>). Fue diseñado por Gabriel Davioud a petición del barón Haussmann entre 1860 y 1862. En su interior se entregan cada año los Premios César.</p>",
+          "normalizedtitle": "Teatro del Châtelet"
+        },
+        {
+          "type": "standard",
+          "title": "París",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">París</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q90",
+          "titles": {
+            "canonical": "París",
+            "normalized": "París",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">París</span></span>"
+          },
+          "pageid": 7634,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/La_Tour_Eiffel_vue_de_la_Tour_Saint-Jacques%2C_Paris_ao%C3%BBt_2014_%282%29.jpg/330px-La_Tour_Eiffel_vue_de_la_Tour_Saint-Jacques%2C_Paris_ao%C3%BBt_2014_%282%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 206
+          },
+          "originalimage": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/La_Tour_Eiffel_vue_de_la_Tour_Saint-Jacques%2C_Paris_ao%C3%BBt_2014_%282%29.jpg/3840px-La_Tour_Eiffel_vue_de_la_Tour_Saint-Jacques%2C_Paris_ao%C3%BBt_2014_%282%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 4592,
+            "height": 2870
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "176322931",
+          "tid": "a9d3899b-e1ad-11f1-9baf-246f168b4c27",
+          "timestamp": "2026-11-16T11:05:42Z",
+          "description": "capital y ciudad más poblada de Francia",
           "description_source": "central",
           "coordinates": {
-            "lat": 19.353773,
-            "lon": -99.13589
+            "lat": 48.85666667,
+            "lon": 2.35222222
           },
           "content_urls": {
             "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Ciudad_de_M%C3%A9xico",
-              "revisions": "https://es.wikipedia.org/wiki/Ciudad_de_M%C3%A9xico?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Ciudad_de_M%C3%A9xico?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Ciudad_de_M%C3%A9xico"
+              "page": "https://es.wikipedia.org/wiki/Par%C3%ADs",
+              "revisions": "https://es.wikipedia.org/wiki/Par%C3%ADs?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Par%C3%ADs?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Par%C3%ADs"
             },
             "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Ciudad_de_M%C3%A9xico",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Ciudad_de_M%C3%A9xico",
-              "edit": "https://es.wikipedia.org/wiki/Ciudad_de_M%C3%A9xico?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Ciudad_de_M%C3%A9xico"
+              "page": "https://es.wikipedia.org/wiki/Par%C3%ADs",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Par%C3%ADs",
+              "edit": "https://es.wikipedia.org/wiki/Par%C3%ADs?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Par%C3%ADs"
             }
           },
-          "extract": "La Ciudad de México, antes denominada también México, Distrito Federal, es la capital de los Estados Unidos Mexicanos, sede de los Poderes de la Unión y una de las entidades federativas que, junto con los treinta y un estados, conforman el país. Está dividida en dieciséis demarcaciones territoriales. Se localiza en el valle de México en la región centro sur del país; colinda al norte, oeste y este con el Estado de México y al sur con Morelos. Tiene una extensión territorial de 1495 km², lo que representa el 0.1 % del territorio nacional, siendo la entidad más pequeña del país.",
-          "extract_html": "<p>La <b>Ciudad de México</b>, antes denominada también <b>México, Distrito Federal</b>, es la capital de los Estados Unidos Mexicanos, sede de los Poderes de la Unión y una de las entidades federativas que, junto con los treinta y un estados, conforman el país. Está dividida en dieciséis demarcaciones territoriales. Se localiza en el valle de México en la región centro sur del país; colinda al norte, oeste y este con el Estado de México y al sur con Morelos. Tiene una extensión territorial de 1495 km², lo que representa el 0.1 % del territorio nacional, siendo la entidad más pequeña del país.</p>",
-          "normalizedtitle": "Ciudad de México"
+          "extract": "París es la capital de Francia y de la región de Isla de Francia. Es la ciudad más poblada del país y el único departamento unicomunal de Francia. Su área metropolitana es la más grande en población de toda la Unión Europea.",
+          "extract_html": "<p><b>París</b> es la capital de Francia y de la región de Isla de Francia. Es la ciudad más poblada del país y el único departamento unicomunal de Francia. Su área metropolitana es la más grande en población de toda la Unión Europea.</p>",
+          "normalizedtitle": "París"
         },
         {
           "type": "standard",
-          "title": "Silvia_Pinal",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Silvia Pinal</span></span>",
+          "title": "Lionel_Messi",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Lionel Messi</span></span>",
           "namespace": {
             "id": 0,
             "text": ""
           },
-          "wikibase_item": "Q332485",
+          "wikibase_item": "Q615",
           "titles": {
-            "canonical": "Silvia_Pinal",
-            "normalized": "Silvia Pinal",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Silvia Pinal</span></span>"
+            "canonical": "Lionel_Messi",
+            "normalized": "Lionel Messi",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Lionel Messi</span></span>"
           },
-          "pageid": 100200,
+          "pageid": 185205,
           "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Silvia_Pinal_in_Maribel_y_la_extra%C3%B1a_familia_%281960%29_%28cropped%29.jpg/330px-Silvia_Pinal_in_Maribel_y_la_extra%C3%B1a_familia_%281960%29_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Leo_Messi_Argentina_v_Egypt_7_July_2026-1.jpg/330px-Leo_Messi_Argentina_v_Egypt_7_July_2026-1.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
             "width": 330,
-            "height": 470
+            "height": 495
           },
           "originalimage": {
-            "source": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Silvia_Pinal_in_Maribel_y_la_extra%C3%B1a_familia_%281960%29_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-            "width": 893,
-            "height": 1273
+            "source": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Leo_Messi_Argentina_v_Egypt_7_July_2026-1.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "width": 3333,
+            "height": 5000
           },
           "lang": "es",
           "dir": "ltr",
-          "revision": "176003763",
-          "tid": "9706f091-d0e8-11f1-8a4e-684bd8da9172",
-          "timestamp": "2026-10-26T02:54:41Z",
-          "description": "actriz mexicana",
+          "revision": "176510655",
+          "tid": "716084c4-eb95-11f1-af7b-27aca392bfdd",
+          "timestamp": "2026-11-29T01:37:31Z",
+          "description": "futbolista argentino",
           "description_source": "central",
           "content_urls": {
             "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Silvia_Pinal",
-              "revisions": "https://es.wikipedia.org/wiki/Silvia_Pinal?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Silvia_Pinal?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Silvia_Pinal"
+              "page": "https://es.wikipedia.org/wiki/Lionel_Messi",
+              "revisions": "https://es.wikipedia.org/wiki/Lionel_Messi?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Lionel_Messi?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Lionel_Messi"
             },
             "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Silvia_Pinal",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Silvia_Pinal",
-              "edit": "https://es.wikipedia.org/wiki/Silvia_Pinal?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Silvia_Pinal"
+              "page": "https://es.wikipedia.org/wiki/Lionel_Messi",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Lionel_Messi",
+              "edit": "https://es.wikipedia.org/wiki/Lionel_Messi?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Lionel_Messi"
             }
           },
-          "extract": "Silvia Pinal Hidalgo fue una actriz mexicana. Su carrera abarcó medios como el radio, cine, teatro y televisión, con estos dos últimos llevándola a ser considerada una pionera de la comedia musical y de la televisión mexicana. Adicionalmente, incursionó como política y ocupó algunos cargos públicos, entre ellos dos para el Congreso de la Unión, uno como diputada de 1991 a 1994 y otro como senadora de 1998 a 2000.",
-          "extract_html": "<p><b>Silvia Pinal Hidalgo</b> fue una actriz mexicana. Su carrera abarcó medios como el radio, cine, teatro y televisión, con estos dos últimos llevándola a ser considerada una pionera de la comedia musical y de la televisión mexicana. Adicionalmente, incursionó como política y ocupó algunos cargos públicos, entre ellos dos para el Congreso de la Unión, uno como diputada de 1991 a 1994 y otro como senadora de 1998 a 2000.</p>",
-          "normalizedtitle": "Silvia Pinal"
-        }
-      ],
-      "year": 2024
-    },
-    {
-      "text": "Alianza Lima logra campeonar en la Primera División del Perú ante Sporting Cristal en el estadio nacional,consiguiendo así su estrella número 25",
-      "pages": [
-        {
-          "type": "standard",
-          "title": "Club_Alianza_Lima",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Club Alianza Lima</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q572957",
-          "titles": {
-            "canonical": "Club_Alianza_Lima",
-            "normalized": "Club Alianza Lima",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Club Alianza Lima</span></span>"
-          },
-          "pageid": 1588553,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Escudo_Alianza_Lima.svg/langes-330px-Escudo_Alianza_Lima.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 420
-          },
-          "originalimage": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Escudo_Alianza_Lima.svg/langes-960px-Escudo_Alianza_Lima.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 512,
-            "height": 651
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "176084152",
-          "tid": "9766177e-d53c-11f1-b64d-71d19d5e7f88",
-          "timestamp": "2026-10-31T15:06:04Z",
-          "description": "club deportivo de Perú",
-          "description_source": "central",
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Club_Alianza_Lima",
-              "revisions": "https://es.wikipedia.org/wiki/Club_Alianza_Lima?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Club_Alianza_Lima?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Club_Alianza_Lima"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Club_Alianza_Lima",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Club_Alianza_Lima",
-              "edit": "https://es.wikipedia.org/wiki/Club_Alianza_Lima?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Club_Alianza_Lima"
-            }
-          },
-          "extract": "El Club Alianza Lima, conocido como Alianza Lima o simplemente Alianza, es una institución deportiva y social con sede en el distrito de La Victoria, en la ciudad de Lima, capital del Perú. Fue fundado como un club de fútbol, el 15 de febrero de 1901, por un grupo de adolescentes de clase obrera del antiguo barrio de Las Chacaritas en Lima que deseaban practicar este deporte. Actualmente, es el club más longevo que disputa la Primera División del Perú.",
-          "extract_html": "<p>El <b>Club Alianza Lima</b>, conocido como <b>Alianza Lima</b> o simplemente <b>Alianza</b>, es una institución deportiva y social con sede en el distrito de La Victoria, en la ciudad de Lima, capital del Perú. Fue fundado como un club de fútbol, el 15 de febrero de 1901, por un grupo de adolescentes de clase obrera del antiguo barrio de Las Chacaritas en Lima que deseaban practicar este deporte. Actualmente, es el club más longevo que disputa la Primera División del Perú.</p>",
-          "normalizedtitle": "Club Alianza Lima"
+          "extract": "Lionel Andrés Messi Cuccittini, conocido como Leo Messi, es un futbolista argentino que juega como delantero o centrocampista. Desde 2023, integra el plantel del Inter Miami de la MLS canadoestadounidense. Entre 2005 y 2026, fue internacional con la selección de Argentina, de la que fue capitán desde 2011 hasta su retiro.",
+          "extract_html": "<p><b>Lionel Andrés Messi Cuccittini</b>, conocido como <b>Leo Messi</b>, es un futbolista argentino que juega como delantero o centrocampista. Desde 2023, integra el plantel del Inter Miami de la MLS canadoestadounidense. Entre 2005 y 2026, fue internacional con la selección de Argentina, de la que fue capitán desde 2011 hasta su retiro.</p>",
+          "normalizedtitle": "Lionel Messi"
         },
         {
           "type": "standard",
-          "title": "Primera_División_del_Perú",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Primera División del Perú</span></span>",
+          "title": "Balón_de_Oro_2021",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Balón de Oro 2021</span></span>",
           "namespace": {
             "id": 0,
             "text": ""
           },
-          "wikibase_item": "Q606652",
+          "wikibase_item": "Q108839629",
           "titles": {
-            "canonical": "Primera_División_del_Perú",
-            "normalized": "Primera División del Perú",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Primera División del Perú</span></span>"
+            "canonical": "Balón_de_Oro_2021",
+            "normalized": "Balón de Oro 2021",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Balón de Oro 2021</span></span>"
           },
-          "pageid": 261068,
+          "pageid": 10042488,
           "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Liga_1_%28Peru%29_logo.svg/langes-330px-Liga_1_%28Peru%29_logo.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Lionel_Messi_-_PSG_v_OM_-_24_October_2021.jpg/330px-Lionel_Messi_-_PSG_v_OM_-_24_October_2021.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
             "width": 330,
-            "height": 463
+            "height": 423
           },
           "originalimage": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Liga_1_%28Peru%29_logo.svg/langes-960px-Liga_1_%28Peru%29_logo.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 512,
-            "height": 719
+            "source": "https://upload.wikimedia.org/wikipedia/commons/1/15/Lionel_Messi_-_PSG_v_OM_-_24_October_2021.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "width": 876,
+            "height": 1122
           },
           "lang": "es",
           "dir": "ltr",
-          "revision": "176356462",
-          "tid": "24e69a30-e374-11f1-a813-4bcac67b6e1d",
-          "timestamp": "2026-11-18T17:19:00Z",
-          "description": "máxima categoría del fútbol masculino peruano",
+          "revision": "176014195",
+          "tid": "4d191d44-d177-11f1-92e3-829812f5c75a",
+          "timestamp": "2026-10-26T19:56:15Z",
+          "description": "65.º edición del premio Balón de Oro",
           "description_source": "central",
           "content_urls": {
             "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_del_Per%C3%BA",
-              "revisions": "https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_del_Per%C3%BA?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_del_Per%C3%BA?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Primera_Divisi%C3%B3n_del_Per%C3%BA"
+              "page": "https://es.wikipedia.org/wiki/Bal%C3%B3n_de_Oro_2021",
+              "revisions": "https://es.wikipedia.org/wiki/Bal%C3%B3n_de_Oro_2021?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Bal%C3%B3n_de_Oro_2021?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Bal%C3%B3n_de_Oro_2021"
             },
             "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_del_Per%C3%BA",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Primera_Divisi%C3%B3n_del_Per%C3%BA",
-              "edit": "https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_del_Per%C3%BA?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Primera_Divisi%C3%B3n_del_Per%C3%BA"
+              "page": "https://es.wikipedia.org/wiki/Bal%C3%B3n_de_Oro_2021",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Bal%C3%B3n_de_Oro_2021",
+              "edit": "https://es.wikipedia.org/wiki/Bal%C3%B3n_de_Oro_2021?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Bal%C3%B3n_de_Oro_2021"
             }
           },
-          "extract": "La Primera División del Perú, conocida como Liga1 de Fútbol Profesional, por razones de patrocinio como Liga1 Te Apuesto, o simplemente Liga1. Es el campeonato de la máxima categoría del fútbol profesional peruano y es organizada por la Federación Peruana de Fútbol.",
-          "extract_html": "<p>La <b>Primera División del Perú</b>, conocida como <b>Liga1 de Fútbol Profesional</b>, por razones de patrocinio como <b>Liga1 Te Apuesto</b>, o simplemente <b>Liga1</b>. Es el campeonato de la máxima categoría del fútbol profesional peruano y es organizada por la Federación Peruana de Fútbol.</p>",
-          "normalizedtitle": "Primera División del Perú"
+          "extract": "El Balón de Oro 2021 fue la 65.ª edición del galardón organizado por la revista francesa France Football, destinado a reconocer a los mejores futbolistas del mundo por su rendimiento durante el año 2021. La ceremonia se celebró el 29 de noviembre de 2021 en el Théâtre du Châtelet de París y fue presentada por el exfutbolista Didier Drogba y la periodista Sandy Heribert.",
+          "extract_html": "<p>El <b>Balón de Oro 2021</b> fue la 65.ª edición del galardón organizado por la revista francesa <i>France Football</i>, destinado a reconocer a los mejores futbolistas del mundo por su rendimiento durante el año 2021. La ceremonia se celebró el 29 de noviembre de 2021 en el Théâtre du Châtelet de París y fue presentada por el exfutbolista Didier Drogba y la periodista Sandy Heribert.</p>",
+          "normalizedtitle": "Balón de Oro 2021"
         },
         {
           "type": "standard",
-          "title": "Club_Sporting_Cristal",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Club Sporting Cristal</span></span>",
+          "title": "France_Football",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">France Football</span></span>",
           "namespace": {
             "id": 0,
             "text": ""
           },
-          "wikibase_item": "Q604581",
+          "wikibase_item": "Q308705",
           "titles": {
-            "canonical": "Club_Sporting_Cristal",
-            "normalized": "Club Sporting Cristal",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Club Sporting Cristal</span></span>"
+            "canonical": "France_Football",
+            "normalized": "France Football",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">France Football</span></span>"
           },
-          "pageid": 68057,
+          "pageid": 151018,
           "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Escudo_de_Sporting_Cristal_2025.svg/langes-330px-Escudo_de_Sporting_Cristal_2025.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/France_Football_magazine.png/330px-France_Football_magazine.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
             "width": 330,
-            "height": 559
+            "height": 146
           },
           "originalimage": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Escudo_de_Sporting_Cristal_2025.svg/langes-960px-Escudo_de_Sporting_Cristal_2025.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 512,
-            "height": 868
+            "source": "https://upload.wikimedia.org/wikipedia/commons/9/98/France_Football_magazine.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "width": 1200,
+            "height": 530
           },
           "lang": "es",
           "dir": "ltr",
-          "revision": "176433168",
-          "tid": "93f532a0-e76c-11f1-a139-658b08cd421a",
-          "timestamp": "2026-11-23T18:34:55Z",
-          "description": "club de fútbol de Lima, Perú",
+          "revision": "176049484",
+          "tid": "8b653558-d347-11f1-a94f-212519f23318",
+          "timestamp": "2026-10-29T03:19:26Z",
+          "description": "revista francesa sobre fútbol internacional",
           "description_source": "central",
           "content_urls": {
             "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Club_Sporting_Cristal",
-              "revisions": "https://es.wikipedia.org/wiki/Club_Sporting_Cristal?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Club_Sporting_Cristal?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Club_Sporting_Cristal"
+              "page": "https://es.wikipedia.org/wiki/France_Football",
+              "revisions": "https://es.wikipedia.org/wiki/France_Football?action=history",
+              "edit": "https://es.wikipedia.org/wiki/France_Football?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:France_Football"
             },
             "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Club_Sporting_Cristal",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Club_Sporting_Cristal",
-              "edit": "https://es.wikipedia.org/wiki/Club_Sporting_Cristal?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Club_Sporting_Cristal"
+              "page": "https://es.wikipedia.org/wiki/France_Football",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/France_Football",
+              "edit": "https://es.wikipedia.org/wiki/France_Football?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:France_Football"
             }
           },
-          "extract": "El Club Sporting Cristal S.A., conocido como Sporting Cristal o simplemente Cristal, es una institución deportiva peruana, ubicada en la ciudad de Lima y cuya principal actividad es el fútbol. Fue fundado el 13 de diciembre de 1955 en el distrito del Rímac por el ingeniero Ricardo Bentín Mujica y su esposa Esther Grande de Bentín, propietarios de la cervecería peruana Backus y Johnston. El club y la empresa cervecera han estado ligados estrechamente desde sus inicios, es por esta razón que es conocido popularmente como el «Conjunto Cervecero» o los «Cerveceros». El equipo compite en la Liga1 del fútbol nacional.",
-          "extract_html": "<p>El <b>Club Sporting Cristal S.A.</b>, conocido como <b>Sporting Cristal</b> o simplemente <b>Cristal</b>, es una institución deportiva peruana, ubicada en la ciudad de Lima y cuya principal actividad es el fútbol. Fue fundado el 13 de diciembre de 1955 en el distrito del Rímac por el ingeniero Ricardo Bentín Mujica y su esposa Esther Grande de Bentín, propietarios de la cervecería peruana Backus y Johnston. El club y la empresa cervecera han estado ligados estrechamente desde sus inicios, es por esta razón que es conocido popularmente como el «Conjunto Cervecero» o los «Cerveceros». El equipo compite en la Liga1 del fútbol nacional.</p>",
-          "normalizedtitle": "Club Sporting Cristal"
+          "extract": "France Football es una revista francesa fundada en 1946 de periodicidad mensual sobre fútbol mundial, con especial cobertura a las más importantes ligas europeas. Su oficina central se encuentra en París.\nDesde 1956 entrega el premio Balón de Oro al «mejor futbolista del año».",
+          "extract_html": "<p><i><b>France Football</b></i> es una revista francesa fundada en 1946 de periodicidad mensual sobre fútbol mundial, con especial cobertura a las más importantes ligas europeas. Su oficina central se encuentra en París.\nDesde 1956 entrega el premio Balón de Oro al «mejor futbolista del año».</p>",
+          "normalizedtitle": "France Football"
         }
       ],
       "year": 2021
     },
     {
-      "text": "un terremoto de magnitud 7.5 se registró en Datem del Marañón, departamento de Loreto en Perú; fue de 131 km de profundidad.",
+      "text": "se publica en Spotify la canción con más reproducciones de la plataforma, «Blinding Lights» de The Weeknd",
       "pages": [
         {
           "type": "standard",
-          "title": "Terremoto_de_Loreto_de_2021",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Terremoto de Loreto de 2021</span></span>",
+          "title": "Spotify",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Spotify</span></span>",
           "namespace": {
             "id": 0,
             "text": ""
           },
-          "wikibase_item": "Q109783491",
+          "wikibase_item": "Q689141",
           "titles": {
-            "canonical": "Terremoto_de_Loreto_de_2021",
-            "normalized": "Terremoto de Loreto de 2021",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Terremoto de Loreto de 2021</span></span>"
+            "canonical": "Spotify",
+            "normalized": "Spotify",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Spotify</span></span>"
           },
-          "pageid": 10091378,
+          "pageid": 2268367,
           "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/2021_Loreto.jpg/330px-2021_Loreto.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Spotify_HK_Stockholm.jpg/330px-Spotify_HK_Stockholm.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
             "width": 330,
-            "height": 418
+            "height": 440
           },
           "originalimage": {
-            "source": "https://upload.wikimedia.org/wikipedia/commons/b/bd/2021_Loreto.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-            "width": 785,
-            "height": 995
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Spotify_HK_Stockholm.jpg/1920px-Spotify_HK_Stockholm.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 3000,
+            "height": 4000
           },
           "lang": "es",
           "dir": "ltr",
-          "revision": "174342440",
-          "tid": "d1c96e79-7dfe-11f1-bdd2-974d986fb569",
-          "timestamp": "2026-07-12T14:34:42Z",
-          "description": "movimiento telúrico severo y mortífero, de 7.5 Mw, con epicentro en el norte de Perú, el 28 de noviembre",
+          "revision": "175869108",
+          "tid": "c0f84e3a-ca2e-11f1-b936-7e9c643c75f1",
+          "timestamp": "2026-10-17T13:29:18Z",
+          "description": "servicio sueco de música y pódcasts en línea",
           "description_source": "central",
-          "coordinates": {
-            "lat": -4.49,
-            "lon": -76.846
-          },
           "content_urls": {
             "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Terremoto_de_Loreto_de_2021",
-              "revisions": "https://es.wikipedia.org/wiki/Terremoto_de_Loreto_de_2021?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Terremoto_de_Loreto_de_2021?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Terremoto_de_Loreto_de_2021"
+              "page": "https://es.wikipedia.org/wiki/Spotify",
+              "revisions": "https://es.wikipedia.org/wiki/Spotify?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Spotify?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Spotify"
             },
             "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Terremoto_de_Loreto_de_2021",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Terremoto_de_Loreto_de_2021",
-              "edit": "https://es.wikipedia.org/wiki/Terremoto_de_Loreto_de_2021?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Terremoto_de_Loreto_de_2021"
+              "page": "https://es.wikipedia.org/wiki/Spotify",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Spotify",
+              "edit": "https://es.wikipedia.org/wiki/Spotify?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Spotify"
             }
           },
-          "extract": "El terremoto de Loreto, denominado por el Estado peruano como «terremoto en Amazonas», fue un movimiento sísmico ocurrido el 28 de noviembre de 2021, a las 05:52, hora local, de magnitud 7.5 Mw en Barranca en el departamento de Loreto (Perú), a una profundidad de 131 km, según datos del Instituto Geofísico del Perú. El movimiento telúrico se sintió en gran parte del país y en países vecinos como Ecuador, Colombia, Brasil y en algunas zonas de Venezuela, como en el Estado Lara y Aragua.",
-          "extract_html": "<p>El <b>terremoto de Loreto</b>, denominado por el Estado peruano como «<b>terremoto en Amazonas</b>», fue un movimiento sísmico ocurrido el 28 de noviembre de 2021, a las 05:52, hora local, de <b>magnitud 7.5 <span>M<sub>w</sub></span></b> en Barranca en el departamento de Loreto (Perú), a una profundidad de 131 km, según datos del Instituto Geofísico del Perú. El movimiento telúrico se sintió en gran parte del país y en países vecinos como Ecuador, Colombia, Brasil y en algunas zonas de Venezuela, como en el Estado Lara y Aragua.</p>",
-          "normalizedtitle": "Terremoto de Loreto de 2021"
+          "extract": "Spotify es una empresa sueca de servicios multimedia fundada en 2006, cuyo producto es la aplicación homónima empleada para la reproducción de música vía streaming. Su modelo de negocio es el denominado freemium.",
+          "extract_html": "<p><b>Spotify</b> es una empresa sueca de servicios multimedia fundada en 2006, cuyo producto es la aplicación homónima empleada para la reproducción de música vía <i>streaming</i>. Su modelo de negocio es el denominado <i>freemium</i>.</p>",
+          "normalizedtitle": "Spotify"
         },
         {
           "type": "standard",
-          "title": "Provincia_de_Datem_del_Marañón",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Provincia de Datem del Marañón</span></span>",
+          "title": "Blinding_Lights",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Blinding Lights</span></span>",
           "namespace": {
             "id": 0,
             "text": ""
           },
-          "wikibase_item": "Q2017690",
+          "wikibase_item": "Q76566134",
           "titles": {
-            "canonical": "Provincia_de_Datem_del_Marañón",
-            "normalized": "Provincia de Datem del Marañón",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Provincia de Datem del Marañón</span></span>"
+            "canonical": "Blinding_Lights",
+            "normalized": "Blinding Lights",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Blinding Lights</span></span>"
           },
-          "pageid": 169038,
+          "pageid": 9189318,
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "174925402",
+          "tid": "7099772e-9bca-11f1-a0cd-836be5c7500a",
+          "timestamp": "2026-08-19T12:35:20Z",
+          "description": "sencillo de The Weeknd de 2019",
+          "description_source": "central",
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Blinding_Lights",
+              "revisions": "https://es.wikipedia.org/wiki/Blinding_Lights?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Blinding_Lights?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Blinding_Lights"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Blinding_Lights",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Blinding_Lights",
+              "edit": "https://es.wikipedia.org/wiki/Blinding_Lights?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Blinding_Lights"
+            }
+          },
+          "extract": "«Blinding Lights»—en español: «Luces cegadoras»— es una canción del cantante canadiense The Weeknd siendo el segundo sencillo de su cuarto álbum de estudio After Hours. XO y Republic Records la lanzaron el 29 de noviembre de 2019. Escrita y producida por The Weeknd junto a Max Martin y Oscar Cibrian, con Belly y Jason Quenneville recibiendo créditos de escritura adicionales.",
+          "extract_html": "<p>«<b>Blinding Lights</b>»—en español: «<i>Luces cegadoras</i>»— es una canción del cantante canadiense The Weeknd siendo el segundo sencillo de su cuarto álbum de estudio <i>After Hours</i>. XO y Republic Records la lanzaron el 29 de noviembre de 2019. Escrita y producida por The Weeknd junto a Max Martin y Oscar Cibrian, con Belly y Jason Quenneville recibiendo créditos de escritura adicionales.</p>",
+          "normalizedtitle": "Blinding Lights"
+        },
+        {
+          "type": "standard",
+          "title": "The_Weeknd",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">The Weeknd</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q2121062",
+          "titles": {
+            "canonical": "The_Weeknd",
+            "normalized": "The Weeknd",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">The Weeknd</span></span>"
+          },
+          "pageid": 4942095,
           "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Estaci%C3%B3n_5_-_Sarameriza_-_panoramio_%283%29.jpg/330px-Estaci%C3%B3n_5_-_Sarameriza_-_panoramio_%283%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/The_Weeknd_Cannes_2023.png/330px-The_Weeknd_Cannes_2023.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
             "width": 330,
-            "height": 186
+            "height": 489
           },
           "originalimage": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Estaci%C3%B3n_5_-_Sarameriza_-_panoramio_%283%29.jpg/3840px-Estaci%C3%B3n_5_-_Sarameriza_-_panoramio_%283%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 5312,
-            "height": 2988
+            "source": "https://upload.wikimedia.org/wikipedia/commons/9/95/The_Weeknd_Cannes_2023.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "width": 523,
+            "height": 775
           },
           "lang": "es",
           "dir": "ltr",
-          "revision": "171064860",
-          "tid": "dc36e6ad-dcbd-11f0-8192-47a8d6a50558",
-          "timestamp": "2025-12-19T09:34:05Z",
-          "description": "provincia del departamento de Loreto, Perú",
+          "revision": "176237391",
+          "tid": "e10beb5d-dd12-11f1-87a5-f1c2048ec528",
+          "timestamp": "2026-11-10T14:27:38Z",
+          "description": "cantante y compositor canadiense",
           "description_source": "central",
-          "coordinates": {
-            "lat": -4.83,
-            "lon": -76.7
-          },
           "content_urls": {
             "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Provincia_de_Datem_del_Mara%C3%B1%C3%B3n",
-              "revisions": "https://es.wikipedia.org/wiki/Provincia_de_Datem_del_Mara%C3%B1%C3%B3n?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Provincia_de_Datem_del_Mara%C3%B1%C3%B3n?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Provincia_de_Datem_del_Mara%C3%B1%C3%B3n"
+              "page": "https://es.wikipedia.org/wiki/The_Weeknd",
+              "revisions": "https://es.wikipedia.org/wiki/The_Weeknd?action=history",
+              "edit": "https://es.wikipedia.org/wiki/The_Weeknd?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:The_Weeknd"
             },
             "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Provincia_de_Datem_del_Mara%C3%B1%C3%B3n",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Provincia_de_Datem_del_Mara%C3%B1%C3%B3n",
-              "edit": "https://es.wikipedia.org/wiki/Provincia_de_Datem_del_Mara%C3%B1%C3%B3n?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Provincia_de_Datem_del_Mara%C3%B1%C3%B3n"
+              "page": "https://es.wikipedia.org/wiki/The_Weeknd",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/The_Weeknd",
+              "edit": "https://es.wikipedia.org/wiki/The_Weeknd?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:The_Weeknd"
             }
           },
-          "extract": "La provincia de Datem del Marañón es una de las ocho que conforman el departamento de Loreto en el nororiente del Perú. Limita por el norte con Ecuador, por el este con las provincias de Loreto y Alto Amazonas, por el sur con el departamento de San Martín y por el oeste con el departamento de Amazonas.",
-          "extract_html": "<p>La <b>provincia de Datem del Marañón</b> es una de las ocho que conforman el departamento de Loreto en el nororiente del Perú. Limita por el norte con Ecuador, por el este con las provincias de Loreto y Alto Amazonas, por el sur con el departamento de San Martín y por el oeste con el departamento de Amazonas.</p>",
-          "normalizedtitle": "Provincia de Datem del Marañón"
-        },
+          "extract": "Abel Makkonen Tesfaye, conocido artísticamente como The Weeknd, es un cantante, compositor, productor discográfico y actor canadiense. Conocido por su versatilidad sónica y lirismo oscuro, su música explora el escapismo, el romance y la melancolía, y a menudo se inspira en experiencias personales. Ha recibido numerosos elogios, incluidos cuatro premios Grammy, 20 premios Billboard Music Awards, 17 premios Juno, seis American Music Awards, dos MTV Video Music Awards y nominaciones para un premio de la Academia y un premio Primetime Emmy.",
+          "extract_html": "<p><b>Abel Makkonen Tesfaye</b>, conocido artísticamente como <b>The Weeknd</b>, es un cantante, compositor, productor discográfico y actor canadiense. Conocido por su versatilidad sónica y lirismo oscuro, su música explora el escapismo, el romance y la melancolía, y a menudo se inspira en experiencias personales. Ha recibido numerosos elogios, incluidos cuatro premios Grammy, 20 premios Billboard Music Awards, 17 premios Juno, seis American Music Awards, dos MTV Video Music Awards y nominaciones para un premio de la Academia y un premio Primetime Emmy.</p>",
+          "normalizedtitle": "The Weeknd"
+        }
+      ],
+      "year": 2019
+    },
+    {
+      "text": "en Cataluña, se constituye la Joventut Socialista Unificada de Catalunya, referente juvenil del partido comunista PSUC Viu.",
+      "pages": [
         {
           "type": "standard",
-          "title": "Departamento_de_Loreto",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Departamento de Loreto</span></span>",
+          "title": "Cataluña",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Cataluña</span></span>",
           "namespace": {
             "id": 0,
             "text": ""
           },
-          "wikibase_item": "Q200938",
+          "wikibase_item": "Q5705",
           "titles": {
-            "canonical": "Departamento_de_Loreto",
-            "normalized": "Departamento de Loreto",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Departamento de Loreto</span></span>"
+            "canonical": "Cataluña",
+            "normalized": "Cataluña",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Cataluña</span></span>"
           },
-          "pageid": 53958,
+          "pageid": 3896,
           "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Cerros_Manashahuemana.jpg/330px-Cerros_Manashahuemana.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Cataluna_in_Spain_%28including_Canarias%29.svg/langes-330px-Cataluna_in_Spain_%28including_Canarias%29.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
             "width": 330,
-            "height": 248
+            "height": 283
           },
           "originalimage": {
-            "source": "https://upload.wikimedia.org/wikipedia/commons/9/97/Cerros_Manashahuemana.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-            "width": 1280,
-            "height": 960
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Cataluna_in_Spain_%28including_Canarias%29.svg/langes-1280px-Cataluna_in_Spain_%28including_Canarias%29.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 1184,
+            "height": 1016
           },
           "lang": "es",
           "dir": "ltr",
-          "revision": "176407299",
-          "tid": "e0bdf957-e604-11f1-8e42-833b385ceb0b",
-          "timestamp": "2026-11-21T23:40:05Z",
-          "description": "departamento del Perú",
+          "revision": "176499586",
+          "tid": "7203053e-eb10-11f1-b1e5-952c384df831",
+          "timestamp": "2026-11-28T09:45:29Z",
+          "description": "comunidad autónoma de España",
           "description_source": "central",
           "coordinates": {
-            "lat": -4,
-            "lon": -74.32
+            "lat": 41.85,
+            "lon": 1.56666667
           },
           "content_urls": {
             "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Departamento_de_Loreto",
-              "revisions": "https://es.wikipedia.org/wiki/Departamento_de_Loreto?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Departamento_de_Loreto?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Departamento_de_Loreto"
+              "page": "https://es.wikipedia.org/wiki/Catalu%C3%B1a",
+              "revisions": "https://es.wikipedia.org/wiki/Catalu%C3%B1a?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Catalu%C3%B1a?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Catalu%C3%B1a"
             },
             "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Departamento_de_Loreto",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Departamento_de_Loreto",
-              "edit": "https://es.wikipedia.org/wiki/Departamento_de_Loreto?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Departamento_de_Loreto"
+              "page": "https://es.wikipedia.org/wiki/Catalu%C3%B1a",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Catalu%C3%B1a",
+              "edit": "https://es.wikipedia.org/wiki/Catalu%C3%B1a?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Catalu%C3%B1a"
             }
           },
-          "extract": "Loreto es uno de los veinticuatro departamentos que conforman la República del Perú con capital en la ciudad de Iquitos, situado en el noreste del país, en plena Amazonía. Limita por el norte con Ecuador y Colombia, por el este con Brasil, por el sur con Ucayali y Huánuco, y por el oeste con San Martín y Amazonas. Con 368 852 km², es el departamento más extenso, la séptima mayor entidad subnacional de América Latina —por detrás de cinco estados de Brasil y del departamento de Santa Cruz de Bolivia— y, con 2,4 habs./km², el segundo menos densamente poblado, por delante de Madre de Dios. Se creó el 7 de febrero de 1866.",
-          "extract_html": "<p><b>Loreto</b> es uno de los veinticuatro departamentos que conforman la República del Perú con capital en la ciudad de Iquitos, situado en el noreste del país, en plena Amazonía. Limita por el norte con Ecuador y Colombia, por el este con Brasil, por el sur con Ucayali y Huánuco, y por el oeste con San Martín y Amazonas. Con 368 852 km², es el departamento más extenso, la séptima mayor entidad subnacional de América Latina —por detrás de cinco estados de Brasil y del departamento de Santa Cruz de Bolivia— y, con 2,4 habs./km², el segundo menos densamente poblado, por delante de Madre de Dios. Se creó el 7 de febrero de 1866.</p>",
-          "normalizedtitle": "Departamento de Loreto"
+          "extract": "Cataluña es una comunidad autónoma de España, que está considerada nacionalidad histórica en su Estatuto de Autonomía. Situada en el noreste de la península ibérica, ocupa un territorio de unos 32 000 km² que limita al norte con Andorra y la región francesa de Occitania, al oriente con el mar Mediterráneo a lo largo de una franja marítima de unos 580 kilómetros, al sur con la Comunidad Valenciana y al occidente con Aragón. Esta situación estratégica ha favorecido una relación muy intensa con los territorios de la cuenca mediterránea y con la Europa continental. Cataluña está formada por las provincias de Barcelona, Gerona, Lérida y Tarragona. Su capital es la ciudad de Barcelona. Su territorio se corresponde con la mayor parte del histórico Principado de Cataluña.",
+          "extract_html": "<p><b>Cataluña</b> es una comunidad autónoma de España, que está considerada nacionalidad histórica en su Estatuto de Autonomía. Situada en el noreste de la península ibérica, ocupa un territorio de unos <span>32 000 km²</span> que limita al norte con Andorra y la región francesa de Occitania, al oriente con el mar Mediterráneo a lo largo de una franja marítima de unos 580 kilómetros, al sur con la Comunidad Valenciana y al occidente con Aragón. Esta situación estratégica ha favorecido una relación muy intensa con los territorios de la cuenca mediterránea y con la Europa continental. Cataluña está formada por las provincias de Barcelona, Gerona, Lérida y Tarragona. Su capital es la ciudad de Barcelona. Su territorio se corresponde con la mayor parte del histórico Principado de Cataluña.</p>",
+          "normalizedtitle": "Cataluña"
         },
         {
           "type": "standard",
-          "title": "Perú",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Perú</span></span>",
+          "title": "Joventut_Socialista_Unificada_de_Catalunya",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Joventut Socialista Unificada de Catalunya</span></span>",
           "namespace": {
             "id": 0,
             "text": ""
           },
-          "wikibase_item": "Q419",
+          "wikibase_item": "Q66309204",
           "titles": {
-            "canonical": "Perú",
-            "normalized": "Perú",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Perú</span></span>"
+            "canonical": "Joventut_Socialista_Unificada_de_Catalunya",
+            "normalized": "Joventut Socialista Unificada de Catalunya",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Joventut Socialista Unificada de Catalunya</span></span>"
           },
-          "pageid": 2145,
+          "pageid": 8665041,
           "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Flag_of_Peru.svg/langes-330px-Flag_of_Peru.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Logo_transp_red_JSUC.png/330px-Logo_transp_red_JSUC.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 260
+          },
+          "originalimage": {
+            "source": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Logo_transp_red_JSUC.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "width": 1980,
+            "height": 1557
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "167938294",
+          "tid": "752e0912-4832-11f0-bce3-e6c6f150727d",
+          "timestamp": "2025-06-13T08:43:20Z",
+          "description": "organización política juvenil española de ámbito catalán",
+          "description_source": "central",
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Joventut_Socialista_Unificada_de_Catalunya",
+              "revisions": "https://es.wikipedia.org/wiki/Joventut_Socialista_Unificada_de_Catalunya?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Joventut_Socialista_Unificada_de_Catalunya?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Joventut_Socialista_Unificada_de_Catalunya"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Joventut_Socialista_Unificada_de_Catalunya",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Joventut_Socialista_Unificada_de_Catalunya",
+              "edit": "https://es.wikipedia.org/wiki/Joventut_Socialista_Unificada_de_Catalunya?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Joventut_Socialista_Unificada_de_Catalunya"
+            }
+          },
+          "extract": "La Joventut Socialista Unificada de Catalunya - Joventut Comunista, JSUC - Joventut Comunista, Joventut Comunista o simplemente JSUC, es una juventud política marxista-leninista, organización juvenil del Partit Socialista Unificat de Catalunya Viu y refundada tras la desvinculación de este de la Joventut Comunista de Catalunya (JCC). Es la organización hermana de la Juventud Comunista (UJCE).",
+          "extract_html": "<p>La <b>Joventut Socialista Unificada de Catalunya - Joventut Comunista</b>, JSUC - Joventut Comunista, Joventut Comunista o simplemente JSUC, es una juventud política marxista-leninista, organización juvenil del Partit Socialista Unificat de Catalunya Viu y refundada tras la desvinculación de este de la Joventut Comunista de Catalunya (JCC). Es la organización hermana de la Juventud Comunista (UJCE).</p>",
+          "normalizedtitle": "Joventut Socialista Unificada de Catalunya"
+        },
+        {
+          "type": "standard",
+          "title": "Partit_Socialista_Unificat_de_Catalunya_Viu",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Partit Socialista Unificat de Catalunya Viu</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q429078",
+          "titles": {
+            "canonical": "Partit_Socialista_Unificat_de_Catalunya_Viu",
+            "normalized": "Partit Socialista Unificat de Catalunya Viu",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Partit Socialista Unificat de Catalunya Viu</span></span>"
+          },
+          "pageid": 196071,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/PSUC_viu.png/330px-PSUC_viu.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 114
+          },
+          "originalimage": {
+            "source": "https://upload.wikimedia.org/wikipedia/commons/c/cf/PSUC_viu.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "width": 640,
+            "height": 222
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "170303061",
+          "tid": "fd986c1a-b8e9-11f0-99f6-12ce63ae2244",
+          "timestamp": "2025-11-03T19:19:17Z",
+          "description": "partido político español de ámbito catalán",
+          "description_source": "central",
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Partit_Socialista_Unificat_de_Catalunya_Viu",
+              "revisions": "https://es.wikipedia.org/wiki/Partit_Socialista_Unificat_de_Catalunya_Viu?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Partit_Socialista_Unificat_de_Catalunya_Viu?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Partit_Socialista_Unificat_de_Catalunya_Viu"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Partit_Socialista_Unificat_de_Catalunya_Viu",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Partit_Socialista_Unificat_de_Catalunya_Viu",
+              "edit": "https://es.wikipedia.org/wiki/Partit_Socialista_Unificat_de_Catalunya_Viu?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Partit_Socialista_Unificat_de_Catalunya_Viu"
+            }
+          },
+          "extract": "El Partit Socialista Unificat de Catalunya Viu es un partido político comunista refundado en el 1997 después de que Rafael Ribó y la dirección de Iniciativa per Catalunya «congelasen» el histórico PSUC.",
+          "extract_html": "<p>El <b>Partit Socialista Unificat de Catalunya Viu</b> es un partido político comunista refundado en el 1997 después de que Rafael Ribó y la dirección de Iniciativa per Catalunya «congelasen» el histórico PSUC.</p>",
+          "normalizedtitle": "Partit Socialista Unificat de Catalunya Viu"
+        }
+      ],
+      "year": 2015
+    },
+    {
+      "text": "en España, el canal de televisión Canal Nou deja de dar señal después de 24 años emitiendo.",
+      "pages": [
+        {
+          "type": "standard",
+          "title": "España",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">España</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q29",
+          "titles": {
+            "canonical": "España",
+            "normalized": "España",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">España</span></span>"
+          },
+          "pageid": 972,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Flag_of_the_Kingdom_of_Spain.svg/langes-330px-Flag_of_the_Kingdom_of_Spain.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
             "width": 330,
             "height": 220
           },
           "originalimage": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Flag_of_Peru.svg/langes-960px-Flag_of_Peru.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 900,
-            "height": 600
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Flag_of_the_Kingdom_of_Spain.svg/langes-960px-Flag_of_the_Kingdom_of_Spain.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 750,
+            "height": 500
           },
           "lang": "es",
           "dir": "ltr",
-          "revision": "176398242",
-          "tid": "ffd07392-e593-11f1-9dcb-28ca83c3326f",
-          "timestamp": "2026-11-21T10:12:04Z",
-          "description": "país de América del Sur",
+          "revision": "176494648",
+          "tid": "3dfcf46e-eaba-11f1-a5a9-2090ef468bab",
+          "timestamp": "2026-11-27T23:28:25Z",
+          "description": "país del suroeste de Europa",
           "description_source": "central",
           "content_urls": {
             "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Per%C3%BA",
-              "revisions": "https://es.wikipedia.org/wiki/Per%C3%BA?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Per%C3%BA?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Per%C3%BA"
+              "page": "https://es.wikipedia.org/wiki/Espa%C3%B1a",
+              "revisions": "https://es.wikipedia.org/wiki/Espa%C3%B1a?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Espa%C3%B1a?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Espa%C3%B1a"
             },
             "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Per%C3%BA",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Per%C3%BA",
-              "edit": "https://es.wikipedia.org/wiki/Per%C3%BA?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Per%C3%BA"
+              "page": "https://es.wikipedia.org/wiki/Espa%C3%B1a",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Espa%C3%B1a",
+              "edit": "https://es.wikipedia.org/wiki/Espa%C3%B1a?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Espa%C3%B1a"
             }
           },
-          "extract": "El Perú, oficialmente República del Perú, es un Estado soberano ubicado en el oeste de América del Sur. Limita al norte, con Ecuador y Colombia; al este, con Brasil y Bolivia; al sur, con Chile; y al oeste, con el océano Pacífico, que bordea sus 2250 km de costa. Su territorio se compone de diversos paisajes: los valles, las mesetas y las altas cumbres de los Andes se despliegan al oeste hacia la costa desértica y el este hacia la Amazonia. Es uno de los países con mayor diversidad biológica y mayores recursos minerales del mundo.",
-          "extract_html": "<p>El <b>Perú</b>, oficialmente <b>República del Perú</b>, es un Estado soberano ubicado en el oeste de América del Sur. Limita al norte, con Ecuador y Colombia; al este, con Brasil y Bolivia; al sur, con Chile; y al oeste, con el océano Pacífico, que bordea sus 2250 km de costa. Su territorio se compone de diversos paisajes: los valles, las mesetas y las altas cumbres de los Andes se despliegan al oeste hacia la costa desértica y el este hacia la Amazonia. Es uno de los países con mayor diversidad biológica y mayores recursos minerales del mundo.</p>",
-          "normalizedtitle": "Perú"
-        }
-      ],
-      "year": 2021
-    },
-    {
-      "text": "acontecimientos en torno al fallecimiento de Diego Armando Maradona:",
-      "pages": [],
-      "year": 2020
-    },
-    {
-      "text": "acontecimientos en torno al fallecimiento de Diego Armando Maradona:",
-      "pages": [
-        {
-          "type": "standard",
-          "title": "Newcastle_(Australia)",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Newcastle (Australia)</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q57278",
-          "titles": {
-            "canonical": "Newcastle_(Australia)",
-            "normalized": "Newcastle (Australia)",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Newcastle (Australia)</span></span>"
-          },
-          "pageid": 252440,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Newcastle_from_Nobbys_%282%29.jpg/330px-Newcastle_from_Nobbys_%282%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 167
-          },
-          "originalimage": {
-            "source": "https://upload.wikimedia.org/wikipedia/commons/3/33/Newcastle_from_Nobbys_%282%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-            "width": 1094,
-            "height": 553
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "172099504",
-          "tid": "fd4c8440-0bed-11f1-b6de-8eee00834e45",
-          "timestamp": "2026-02-17T10:47:01Z",
-          "description": "ciudad en el estado de Nueva Gales del Sur, Australia",
-          "description_source": "central",
-          "coordinates": {
-            "lat": -32.91666667,
-            "lon": 151.75
-          },
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Newcastle_(Australia)",
-              "revisions": "https://es.wikipedia.org/wiki/Newcastle_(Australia)?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Newcastle_(Australia)?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Newcastle_(Australia)"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Newcastle_(Australia)",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Newcastle_(Australia)",
-              "edit": "https://es.wikipedia.org/wiki/Newcastle_(Australia)?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Newcastle_(Australia)"
-            }
-          },
-          "extract": "Newcastle también conocida comúnmente como Gran Newcastle, es la sexta ciudad más poblada de Australia y la segunda del estado de Nueva Gales del Sur. Incluye las ciudades de Newcastle y Lake Macquarie y es el centro de la región de Lower Hunter, que abarca la mayor parte de las ciudades de Newcastle, ciudad de Lago Macquarie, Maitland, Cessnock y Port Stephens Council.",
-          "extract_html": "<p><b>Newcastle</b> también conocida comúnmente como <b>Gran Newcastle</b>, es la sexta ciudad más poblada de Australia y la segunda del estado de Nueva Gales del Sur. Incluye las ciudades de Newcastle y Lake Macquarie y es el centro de la región de Lower Hunter, que abarca la mayor parte de las ciudades de Newcastle, ciudad de Lago Macquarie, Maitland, Cessnock y Port Stephens Council.</p>",
-          "normalizedtitle": "Newcastle (Australia)"
+          "extract": "España, oficialmente Reino de España, es un país soberano transcontinental situado principalmente en el suroeste de Europa, con territorios en el norte de África. Constituido en un Estado social y Estado de Derecho, su forma de gobierno es la monarquía parlamentaria. Es uno de los veintisiete Estados de la Unión Europea y su capital y ciudad más poblada es Madrid.",
+          "extract_html": "<p><b>España</b>, oficialmente <b>Reino de España</b>, es un país soberano transcontinental situado principalmente en el suroeste de Europa, con territorios en el norte de África. Constituido en un Estado social y Estado de Derecho, su forma de gobierno es la monarquía parlamentaria. Es uno de los veintisiete Estados de la Unión Europea y su capital y ciudad más poblada es Madrid.</p>",
+          "normalizedtitle": "España"
         },
         {
           "type": "standard",
-          "title": "Australia",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Australia</span></span>",
+          "title": "Canal_Nou",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Canal Nou</span></span>",
           "namespace": {
             "id": 0,
             "text": ""
           },
-          "wikibase_item": "Q408",
+          "wikibase_item": "Q2935942",
           "titles": {
-            "canonical": "Australia",
-            "normalized": "Australia",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Australia</span></span>"
+            "canonical": "Canal_Nou",
+            "normalized": "Canal Nou",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Canal Nou</span></span>"
           },
-          "pageid": 2400700,
+          "pageid": 232893,
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "169821947",
+          "tid": "a099807a-a198-11f0-a541-9426efba1e5e",
+          "timestamp": "2025-10-05T03:08:55Z",
+          "description": "Canal autonómico de la Comunidad Valenciana (1989-2013)",
+          "description_source": "central",
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Canal_Nou",
+              "revisions": "https://es.wikipedia.org/wiki/Canal_Nou?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Canal_Nou?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Canal_Nou"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Canal_Nou",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Canal_Nou",
+              "edit": "https://es.wikipedia.org/wiki/Canal_Nou?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Canal_Nou"
+            }
+          },
+          "extract": "Canal Nou fue un canal de televisión abierta español, el primer canal de televisión pública de la Comunidad Valenciana, con sede en Burjasot. Las emisiones regulares empezaron el 9 de octubre de 1989 de la mano de Diego Braguinsky. Fue propiedad del ente público Radiotelevisión Valenciana.",
+          "extract_html": "<p><b>Canal Nou</b> fue un canal de televisión abierta español, el primer canal de televisión pública de la Comunidad Valenciana, con sede en Burjasot. Las emisiones regulares empezaron el 9 de octubre de 1989 de la mano de Diego Braguinsky. Fue propiedad del ente público Radiotelevisión Valenciana.</p>",
+          "normalizedtitle": "Canal Nou"
+        }
+      ],
+      "year": 2013
+    },
+    {
+      "text": "en Nueva York (Estados Unidos), la Asamblea General de las Naciones Unidas le concede al Palestina el estatus de estado observador no miembro de la entidad, lo que representa un reconocimiento de facto a la existencia de ese estado.",
+      "pages": [
+        {
+          "type": "standard",
+          "title": "Nueva_York",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Nueva York</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q60",
+          "titles": {
+            "canonical": "Nueva_York",
+            "normalized": "Nueva York",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Nueva York</span></span>"
+          },
+          "pageid": 830959,
           "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Flag_of_Australia_%28converted%29.svg/langes-330px-Flag_of_Australia_%28converted%29.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/View_of_Empire_State_Building_from_Rockefeller_Center_New_York_City_dllu_%28cropped%29.jpg/330px-View_of_Empire_State_Building_from_Rockefeller_Center_New_York_City_dllu_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 186
+          },
+          "originalimage": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/View_of_Empire_State_Building_from_Rockefeller_Center_New_York_City_dllu_%28cropped%29.jpg/3840px-View_of_Empire_State_Building_from_Rockefeller_Center_New_York_City_dllu_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 8207,
+            "height": 4616
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "176224904",
+          "tid": "cc294c44-dc6d-11f1-8675-2b002a6326eb",
+          "timestamp": "2026-11-09T18:45:56Z",
+          "description": "ciudad más poblada del estado de Nueva York, y de los Estados Unidos",
+          "description_source": "central",
+          "coordinates": {
+            "lat": 40.71277778,
+            "lon": -74.00611111
+          },
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Nueva_York",
+              "revisions": "https://es.wikipedia.org/wiki/Nueva_York?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Nueva_York?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Nueva_York"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Nueva_York",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Nueva_York",
+              "edit": "https://es.wikipedia.org/wiki/Nueva_York?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Nueva_York"
+            }
+          },
+          "extract": "Nueva York, a menudo llamada Ciudad de Nueva York, es la ciudad más poblada y visitada de los Estados Unidos y una de las más densamente pobladas a nivel mundial. Desde finales del siglo xix es uno de los centros de la política y la economía mundial, albergando la sede de la Organización de las Naciones Unidas y de numerosas empresas e instituciones financieras de importancia global, entre ellas Wall Street. Nueva York es considerada una ciudad global, debido a que ejerce influencia a escala mundial en los medios de comunicación, la política, la educación, la arquitectura, el entretenimiento, las artes y la moda. Por todo ello, se considera una de las ciudades más globalizadas del planeta, con una gran diversidad cultural.",
+          "extract_html": "<p><b>Nueva York</b>, a menudo llamada <b>Ciudad de Nueva York</b>, es la ciudad más poblada y visitada de los Estados Unidos y una de las más densamente pobladas a nivel mundial. Desde finales del siglo <span style=\"text-transform:lowercase\">xix</span> es uno de los centros de la política y la economía mundial, albergando la sede de la Organización de las Naciones Unidas y de numerosas empresas e instituciones financieras de importancia global, entre ellas Wall Street. Nueva York es considerada una ciudad global, debido a que ejerce influencia a escala mundial en los medios de comunicación, la política, la educación, la arquitectura, el entretenimiento, las artes y la moda. Por todo ello, se considera una de las ciudades más globalizadas del planeta, con una gran diversidad cultural.</p>",
+          "normalizedtitle": "Nueva York"
+        },
+        {
+          "type": "standard",
+          "title": "Asamblea_General_de_las_Naciones_Unidas",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Asamblea General de las Naciones Unidas</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q47423",
+          "titles": {
+            "canonical": "Asamblea_General_de_las_Naciones_Unidas",
+            "normalized": "Asamblea General de las Naciones Unidas",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Asamblea General de las Naciones Unidas</span></span>"
+          },
+          "pageid": 13039,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Deputy_Prime_Minister_Oliver_Dowden_visits_the_USA_and_UNGA._%2853207534110%29.jpg/330px-Deputy_Prime_Minister_Oliver_Dowden_visits_the_USA_and_UNGA._%2853207534110%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 220
+          },
+          "originalimage": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Deputy_Prime_Minister_Oliver_Dowden_visits_the_USA_and_UNGA._%2853207534110%29.jpg/3840px-Deputy_Prime_Minister_Oliver_Dowden_visits_the_USA_and_UNGA._%2853207534110%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 8192,
+            "height": 5464
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "175494729",
+          "tid": "89fe8568-b763-11f1-acf4-7e7f7bacca6a",
+          "timestamp": "2026-09-23T15:29:17Z",
+          "description": "uno de los seis principales órganos de gestión de las Naciones Unidas",
+          "description_source": "central",
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Asamblea_General_de_las_Naciones_Unidas",
+              "revisions": "https://es.wikipedia.org/wiki/Asamblea_General_de_las_Naciones_Unidas?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Asamblea_General_de_las_Naciones_Unidas?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Asamblea_General_de_las_Naciones_Unidas"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Asamblea_General_de_las_Naciones_Unidas",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Asamblea_General_de_las_Naciones_Unidas",
+              "edit": "https://es.wikipedia.org/wiki/Asamblea_General_de_las_Naciones_Unidas?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Asamblea_General_de_las_Naciones_Unidas"
+            }
+          },
+          "extract": "La Asamblea General de las Naciones Unidas (AGNU) es el órgano principal de la Organización de las Naciones Unidas (ONU). En ella están representados todos los Estados miembros, cada uno con votaciones sobre cuestiones importantes, tales como la de paz y seguridad, ingreso de nuevos miembros y cuestiones presupuestarias.",
+          "extract_html": "<p>La <b>Asamblea General de las Naciones Unidas</b> (<b>AGNU</b>) es el órgano principal de la Organización de las Naciones Unidas (ONU). En ella están representados todos los Estados miembros, cada uno con votaciones sobre cuestiones importantes, tales como la de paz y seguridad, ingreso de nuevos miembros y cuestiones presupuestarias.</p>",
+          "normalizedtitle": "Asamblea General de las Naciones Unidas"
+        },
+        {
+          "type": "standard",
+          "title": "Palestina",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Palestina</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q219060",
+          "titles": {
+            "canonical": "Palestina",
+            "normalized": "Palestina",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Palestina</span></span>"
+          },
+          "pageid": 299682,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Flag_of_Palestine.svg/langes-330px-Flag_of_Palestine.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
             "width": 330,
             "height": 165
           },
           "originalimage": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Flag_of_Australia_%28converted%29.svg/langes-1280px-Flag_of_Australia_%28converted%29.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 1280,
-            "height": 640
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Flag_of_Palestine.svg/langes-1280px-Flag_of_Palestine.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 1200,
+            "height": 600
           },
           "lang": "es",
           "dir": "ltr",
-          "revision": "176442635",
-          "tid": "8a69dac5-e801-11f1-88cc-e21880d6ee0f",
-          "timestamp": "2026-11-24T12:21:14Z",
-          "description": "país de Oceanía",
+          "revision": "176432584",
+          "tid": "b8014706-e765-11f1-9ec0-06a048fb634c",
+          "timestamp": "2026-11-23T17:45:49Z",
+          "description": "país de Asia Occidental",
           "description_source": "central",
           "content_urls": {
             "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Australia",
-              "revisions": "https://es.wikipedia.org/wiki/Australia?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Australia?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Australia"
+              "page": "https://es.wikipedia.org/wiki/Palestina",
+              "revisions": "https://es.wikipedia.org/wiki/Palestina?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Palestina?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Palestina"
             },
             "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Australia",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Australia",
-              "edit": "https://es.wikipedia.org/wiki/Australia?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Australia"
+              "page": "https://es.wikipedia.org/wiki/Palestina",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Palestina",
+              "edit": "https://es.wikipedia.org/wiki/Palestina?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Palestina"
             }
           },
-          "extract": "Australia, oficialmente la Mancomunidad de Australia, es un país soberano que abarca la Australia continental, la isla de Tasmania y numerosas islas menores. Con una superficie de 7 741 220 km², Australia es el país más grande de Oceanía y el sexto más grande del mundo. Asimismo, es el continente habitado más plano y más seco, con los suelos menos fértiles. Es un país megadiverso, y su tamaño le confiere una gran variedad de paisajes y climas, con desiertos en el centro, selvas tropicales en el noreste y cordilleras en el sureste.",
-          "extract_html": "<p><b>Australia</b>, oficialmente la <b>Mancomunidad de Australia</b>, es un país soberano que abarca la Australia continental, la isla de Tasmania y numerosas islas menores. Con una superficie de <span>7 741 220 km²</span>, Australia es el país más grande de Oceanía y el sexto más grande del mundo. Asimismo, es el continente habitado más plano y más seco, con los suelos menos fértiles. Es un país megadiverso, y su tamaño le confiere una gran variedad de paisajes y climas, con desiertos en el centro, selvas tropicales en el noreste y cordilleras en el sureste.</p>",
-          "normalizedtitle": "Australia"
-        },
-        {
-          "type": "standard",
-          "title": "Selección_de_rugby_de_Argentina",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Selección de rugby de Argentina</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q646070",
-          "titles": {
-            "canonical": "Selección_de_rugby_de_Argentina",
-            "normalized": "Selección de rugby de Argentina",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Selección de rugby de Argentina</span></span>"
-          },
-          "pageid": 378748,
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "176453033",
-          "tid": "ba07fa33-e878-11f1-9717-9f91077d2e9d",
-          "timestamp": "2026-11-25T02:34:24Z",
-          "description": "equipo nacional de rugby de Argentina",
-          "description_source": "central",
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Selecci%C3%B3n_de_rugby_de_Argentina",
-              "revisions": "https://es.wikipedia.org/wiki/Selecci%C3%B3n_de_rugby_de_Argentina?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Selecci%C3%B3n_de_rugby_de_Argentina?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Selecci%C3%B3n_de_rugby_de_Argentina"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Selecci%C3%B3n_de_rugby_de_Argentina",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Selecci%C3%B3n_de_rugby_de_Argentina",
-              "edit": "https://es.wikipedia.org/wiki/Selecci%C3%B3n_de_rugby_de_Argentina?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Selecci%C3%B3n_de_rugby_de_Argentina"
-            }
-          },
-          "extract": "La selección de rugby de Argentina representa al país sudamericano en las competiciones internacionales y se la apoda Los Pumas. Existe desde 1910 y es organizada por la Unión Argentina de Rugby (UAR).",
-          "extract_html": "<p>La <b>selección de rugby de Argentina</b> representa al país sudamericano en las competiciones internacionales y se la apoda Los <b>Pumas</b>. Existe desde 1910 y es organizada por la Unión Argentina de Rugby (UAR).</p>",
-          "normalizedtitle": "Selección de rugby de Argentina"
-        },
-        {
-          "type": "standard",
-          "title": "Selección_de_rugby_de_Nueva_Zelanda",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Selección de rugby de Nueva Zelanda</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q55801",
-          "titles": {
-            "canonical": "Selección_de_rugby_de_Nueva_Zelanda",
-            "normalized": "Selección de rugby de Nueva Zelanda",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Selección de rugby de Nueva Zelanda</span></span>"
-          },
-          "pageid": 378891,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/RWC_2011_final_FRA_-_NZL_McCaw_with_Ellis_Cup.jpg/330px-RWC_2011_final_FRA_-_NZL_McCaw_with_Ellis_Cup.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 208
-          },
-          "originalimage": {
-            "source": "https://upload.wikimedia.org/wikipedia/commons/0/00/RWC_2011_final_FRA_-_NZL_McCaw_with_Ellis_Cup.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-            "width": 600,
-            "height": 378
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "176406578",
-          "tid": "8325af02-e5fc-11f1-933e-fbbf8861ea32",
-          "timestamp": "2026-11-21T22:40:12Z",
-          "description": "selección oficial de rugby representativa de Nueva Zelanda",
-          "description_source": "central",
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Selecci%C3%B3n_de_rugby_de_Nueva_Zelanda",
-              "revisions": "https://es.wikipedia.org/wiki/Selecci%C3%B3n_de_rugby_de_Nueva_Zelanda?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Selecci%C3%B3n_de_rugby_de_Nueva_Zelanda?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Selecci%C3%B3n_de_rugby_de_Nueva_Zelanda"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Selecci%C3%B3n_de_rugby_de_Nueva_Zelanda",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Selecci%C3%B3n_de_rugby_de_Nueva_Zelanda",
-              "edit": "https://es.wikipedia.org/wiki/Selecci%C3%B3n_de_rugby_de_Nueva_Zelanda?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Selecci%C3%B3n_de_rugby_de_Nueva_Zelanda"
-            }
-          },
-          "extract": "La selección de rugby de Nueva Zelanda, oficialmente apodada All Blacks, es la selección oficial de rugby de varones representativa de Nueva Zelanda. Es una de las selecciones más exitosas de la historia de este deporte y ocupa un lugar destacado en la cultura deportiva neozelandesa, donde el rugby es considerado deporte nacional.",
-          "extract_html": "<p>La <b>selección de rugby de Nueva Zelanda</b>, oficialmente apodada <b>All Blacks</b>, es la selección oficial de rugby de varones representativa de Nueva Zelanda. Es una de las selecciones más exitosas de la historia de este deporte y ocupa un lugar destacado en la cultura deportiva neozelandesa, donde el rugby es considerado deporte nacional.</p>",
-          "normalizedtitle": "Selección de rugby de Nueva Zelanda"
-        },
-        {
-          "type": "standard",
-          "title": "Haka",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Haka</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q3595586",
-          "titles": {
-            "canonical": "Haka",
-            "normalized": "Haka",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Haka</span></span>"
-          },
-          "pageid": 64313,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/MaoriWardanceKahuroa.jpg/330px-MaoriWardanceKahuroa.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 210
-          },
-          "originalimage": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/MaoriWardanceKahuroa.jpg/3840px-MaoriWardanceKahuroa.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 4677,
-            "height": 2971
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "174943365",
-          "tid": "461de8c6-9ca8-11f1-9d0f-3c83c3fcfca8",
-          "timestamp": "2026-08-20T15:03:17Z",
-          "description": "danza y grito de guerra ritual maorí",
-          "description_source": "central",
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Haka",
-              "revisions": "https://es.wikipedia.org/wiki/Haka?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Haka?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Haka"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Haka",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Haka",
-              "edit": "https://es.wikipedia.org/wiki/Haka?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Haka"
-            }
-          },
-          "extract": "Haka es una palabra maorí para referirse a uno de los tipos especiales de kapa haka o artes escénicas folclóricas grupales características de la cultura maorí de Nueva Zelanda, en la que se combinan cantos, movimientos, voces y gestos vigorosos sincronizados. La característica distintiva del haka es la de ser una danza/canción de desafío, que suele usarse en las guerras o confrontaciones deportivas, aunque también sirve para honrar a los invitados y mostrar la importancia de un encuentro puntual, como sucede con los cumpleaños, casamientos y funerales. Expresan mensajes desafiantes y competitivos, pero también de hospitalidad y respeto. En español no tiene un género gramatical preciso y suele ser considerada tanto una palabra de género femenino, como masculino, utilizándose a veces el plural sin ese y en otros casos con ese.",
-          "extract_html": "<p><i><b>Haka</b></i> es una palabra maorí para referirse a uno de los tipos especiales de <i>kapa haka</i> o artes escénicas folclóricas grupales características de la cultura maorí de Nueva Zelanda, en la que se combinan cantos, movimientos, voces y gestos vigorosos sincronizados. La característica distintiva del <i>haka</i> es la de ser una danza/canción de desafío, que suele usarse en las guerras o confrontaciones deportivas, aunque también sirve para honrar a los invitados y mostrar la importancia de un encuentro puntual, como sucede con los cumpleaños, casamientos y funerales. Expresan mensajes desafiantes y competitivos, pero también de hospitalidad y respeto. En español no tiene un género gramatical preciso y suele ser considerada tanto una palabra de género femenino, como masculino, utilizándose a veces el plural sin ese y en otros casos con ese.</p>",
-          "normalizedtitle": "Haka"
+          "extract": "Palestina, oficialmente Estado de Palestina, es un país de Asia ubicado en la región de Oriente Próximo, más concretamente en el Levante mediterráneo, que consta de las regiones de Cisjordania y la Franja de Gaza, con Jerusalén Este como capital. Con una superficie de 6520 km², se organiza como una república presidencialista y consta de un total de dieciséis gobernaciones. Cisjordania limita con Israel al oeste, sur y norte, y con Jordania al este, mientras que la Franja de Gaza limita con Egipto al sur, con la ribera sudoriental del mar Mediterráneo al norte y al oeste, y con Israel al norte y al este.",
+          "extract_html": "<p><b>Palestina</b>, oficialmente <b>Estado de Palestina</b>, es un país de Asia ubicado en la región de Oriente Próximo, más concretamente en el Levante mediterráneo, que consta de las regiones de Cisjordania y la Franja de Gaza, con Jerusalén Este como capital. Con una superficie de 6520 km², se organiza como una república presidencialista y consta de un total de dieciséis gobernaciones. Cisjordania limita con Israel al oeste, sur y norte, y con Jordania al este, mientras que la Franja de Gaza limita con Egipto al sur, con la ribera sudoriental del mar Mediterráneo al norte y al oeste, y con Israel al norte y al este.</p>",
+          "normalizedtitle": "Palestina"
         }
       ],
-      "year": 2020
+      "year": 2012
     },
     {
-      "text": "acontecimientos en torno al fallecimiento de Diego Armando Maradona:",
+      "text": "en Paraguay, raudales paralizan las ciudades de Gran Asunción, causando arrastre de vehículos y personas desaparecidas.",
       "pages": [
         {
           "type": "standard",
-          "title": "Brasil",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Brasil</span></span>",
+          "title": "Paraguay",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Paraguay</span></span>",
           "namespace": {
             "id": 0,
             "text": ""
           },
-          "wikibase_item": "Q155",
+          "wikibase_item": "Q733",
           "titles": {
-            "canonical": "Brasil",
-            "normalized": "Brasil",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Brasil</span></span>"
+            "canonical": "Paraguay",
+            "normalized": "Paraguay",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Paraguay</span></span>"
           },
-          "pageid": 410,
+          "pageid": 7804,
           "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Flag_of_Brazil.svg/langes-330px-Flag_of_Brazil.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Flag_of_Paraguay.svg/langes-330px-Flag_of_Paraguay.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
             "width": 330,
-            "height": 231
+            "height": 182
           },
           "originalimage": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Flag_of_Brazil.svg/langes-1280px-Flag_of_Brazil.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 1000,
-            "height": 700
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Flag_of_Paraguay.svg/langes-1280px-Flag_of_Paraguay.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 1200,
+            "height": 660
           },
           "lang": "es",
           "dir": "ltr",
-          "revision": "176217980",
-          "tid": "542f3867-dc15-11f1-9b6c-c891c39601e4",
-          "timestamp": "2026-11-09T08:12:39Z",
+          "revision": "176479258",
+          "tid": "1d5f6bbc-e9de-11f1-814c-e0801a615f66",
+          "timestamp": "2026-11-26T21:12:41Z",
           "description": "país de América del Sur",
           "description_source": "central",
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Paraguay",
+              "revisions": "https://es.wikipedia.org/wiki/Paraguay?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Paraguay?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Paraguay"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Paraguay",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Paraguay",
+              "edit": "https://es.wikipedia.org/wiki/Paraguay?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Paraguay"
+            }
+          },
+          "extract": "Paraguay, oficialmente República del Paraguay, es un país soberano situado en el centro de Sudamérica con grandes extensiones de bosques, cataratas y humedales.Está organizado como un estado unitario, compuesto por una capital y diecisiete departamentos. Su capital es Asunción, una de las ciudades más antiguas de América. Su forma de gobierno es de república que se rige por el sistema presidencial y se organiza como un estado de derecho. Es miembro fundador de la ONU, la OEA, la OIM y el MERCOSUR.",
+          "extract_html": "<p><b>Paraguay</b>, oficialmente <b>República del Paraguay</b>, es un país soberano situado en el centro de Sudamérica con grandes extensiones de bosques, cataratas y humedales.Está organizado como un estado unitario, compuesto por una capital y diecisiete departamentos. Su capital es Asunción, una de las ciudades más antiguas de América. Su forma de gobierno es de república que se rige por el sistema presidencial y se organiza como un estado de derecho. Es miembro fundador de la ONU, la OEA, la OIM y el MERCOSUR.</p>",
+          "normalizedtitle": "Paraguay"
+        },
+        {
+          "type": "standard",
+          "title": "Gran_Asunción",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Gran Asunción</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q47005",
+          "titles": {
+            "canonical": "Gran_Asunción",
+            "normalized": "Gran Asunción",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Gran Asunción</span></span>"
+          },
+          "pageid": 1526242,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Asunci%C3%B3nFromTheISS.jpg/330px-Asunci%C3%B3nFromTheISS.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 219
+          },
+          "originalimage": {
+            "source": "https://upload.wikimedia.org/wikipedia/commons/4/45/Asunci%C3%B3nFromTheISS.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "width": 1024,
+            "height": 679
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "173750299",
+          "tid": "3e644fff-5dff-11f1-9b61-a40e840ff3de",
+          "timestamp": "2026-06-01T21:17:07Z",
+          "description": "urbanización en Paraguay que tiene como núcleo la ciudad de Asunción",
+          "description_source": "central",
           "coordinates": {
-            "lat": -23.55,
-            "lon": -46.63333333
+            "lat": -25.282414,
+            "lon": -57.636326
           },
           "content_urls": {
             "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Brasil",
-              "revisions": "https://es.wikipedia.org/wiki/Brasil?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Brasil?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Brasil"
+              "page": "https://es.wikipedia.org/wiki/Gran_Asunci%C3%B3n",
+              "revisions": "https://es.wikipedia.org/wiki/Gran_Asunci%C3%B3n?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Gran_Asunci%C3%B3n?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Gran_Asunci%C3%B3n"
             },
             "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Brasil",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Brasil",
-              "edit": "https://es.wikipedia.org/wiki/Brasil?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Brasil"
+              "page": "https://es.wikipedia.org/wiki/Gran_Asunci%C3%B3n",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Gran_Asunci%C3%B3n",
+              "edit": "https://es.wikipedia.org/wiki/Gran_Asunci%C3%B3n?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Gran_Asunci%C3%B3n"
             }
           },
-          "extract": "Brasil, oficialmente República Federativa de Brasil, es un país soberano de América del Sur que comprende la mitad oriental del subcontinente y algunos grupos de pequeñas islas en el océano Atlántico. Su capital es Brasilia y su ciudad más poblada, São Paulo. Con una superficie estimada en más de 8 500 000 km², es el tercer mayor país de América y el quinto mayor del mundo en área total.",
-          "extract_html": "<p><b>Brasil</b>, oficialmente <b>República Federativa de Brasil</b>, es un país soberano de América del Sur que comprende la mitad oriental del subcontinente y algunos grupos de pequeñas islas en el océano Atlántico. Su capital es Brasilia y su ciudad más poblada, São Paulo. Con una superficie estimada en más de 8 500 000 km², es el tercer mayor país de América y el quinto mayor del mundo en área total.</p>",
-          "normalizedtitle": "Brasil"
-        },
-        {
-          "type": "standard",
-          "title": "Santos_Futebol_Clube",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Santos Futebol Clube</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q80955",
-          "titles": {
-            "canonical": "Santos_Futebol_Clube",
-            "normalized": "Santos Futebol Clube",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Santos Futebol Clube</span></span>"
-          },
-          "pageid": 446569,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Santos_Logo.png/330px-Santos_Logo.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 330
-          },
-          "originalimage": {
-            "source": "https://upload.wikimedia.org/wikipedia/commons/1/15/Santos_Logo.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-            "width": 1080,
-            "height": 1080
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "176113060",
-          "tid": "6d475ce5-d6d4-11f1-bef0-10757c5175a3",
-          "timestamp": "2026-11-02T15:45:28Z",
-          "description": "club deportivo brasileño",
-          "description_source": "central",
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Santos_Futebol_Clube",
-              "revisions": "https://es.wikipedia.org/wiki/Santos_Futebol_Clube?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Santos_Futebol_Clube?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Santos_Futebol_Clube"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Santos_Futebol_Clube",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Santos_Futebol_Clube",
-              "edit": "https://es.wikipedia.org/wiki/Santos_Futebol_Clube?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Santos_Futebol_Clube"
-            }
-          },
-          "extract": "El Santos Futebol Clube, conocido popularmente como Santos, es un club polideportivo brasileño, con sede en la ciudad de Santos, Estado de São Paulo. También es el equipo con más goles en la historia del fútbol. Fue fundado el 14 de abril de 1912 y en la temporada 2025 disputará el Campeonato Brasileño de Serie A tras ascender y ser campeón desde el Campeonato Brasileño de Serie B 2024. Sus colores iniciales serían el blanco, azul y dorado, pero un año después de su fundación se decidió que los colores del club serían el blanco y el negro. Sus máximos rivales en el fútbol son el Palmeiras, con el que compiten en el Clássico da Saudade; Corinthians, con quien disputa el Alvinegro Clásico; y São Paulo, con quien compite en San-São.",
-          "extract_html": "<p>El <b>Santos Futebol Clube</b>, conocido popularmente como <b>Santos</b>, es un club polideportivo brasileño, con sede en la ciudad de Santos, Estado de São Paulo. También es el equipo con más goles en la historia del fútbol. Fue fundado el 14 de abril de 1912 y en la temporada 2025 disputará el Campeonato Brasileño de Serie A tras ascender y ser campeón desde el Campeonato Brasileño de Serie B 2024. Sus colores iniciales serían el blanco, azul y dorado, pero un año después de su fundación se decidió que los colores del club serían el blanco y el negro. Sus máximos rivales en el fútbol son el Palmeiras, con el que compiten en el <i>Clássico da Saudade</i>; Corinthians, con quien disputa el <i>Alvinegro Clásico</i>; y São Paulo, con quien compite en <i>San-São</i>.</p>",
-          "normalizedtitle": "Santos Futebol Clube"
-        },
-        {
-          "type": "standard",
-          "title": "Pelé",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Pelé</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q12897",
-          "titles": {
-            "canonical": "Pelé",
-            "normalized": "Pelé",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Pelé</span></span>"
-          },
-          "pageid": 18648,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Pele_con_brasil_%28cropped%29.jpg/330px-Pele_con_brasil_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 447
-          },
-          "originalimage": {
-            "source": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Pele_con_brasil_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-            "width": 388,
-            "height": 526
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "176437392",
-          "tid": "d171b357-e79c-11f1-b10c-6c2bda94c1c4",
-          "timestamp": "2026-11-24T00:20:14Z",
-          "description": "futbolista brasileño",
-          "description_source": "central",
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Pel%C3%A9",
-              "revisions": "https://es.wikipedia.org/wiki/Pel%C3%A9?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Pel%C3%A9?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Pel%C3%A9"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Pel%C3%A9",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Pel%C3%A9",
-              "edit": "https://es.wikipedia.org/wiki/Pel%C3%A9?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Pel%C3%A9"
-            }
-          },
-          "extract": "Edson Arantes do Nascimento, más conocido como Pelé, fue un futbolista brasileño que jugó como delantero, siendo el primer jugador más joven en debutar para la Copa Mundial de 1958 en Suecia con 17 años. O Rei, está reconocido por muchos especialistas, exfutbolistas y aficionados como uno de los mejores futbolistas de todos los tiempos,descrito por la FIFA como «el mejor de todos». En 1999 la Revista Olympic, órgano del Movimiento Olímpico, lo distinguió como uno de los cinco «mejores atletas del siglo XX», el único futbolista en alcanzar dicho reconocimiento. En 2000 fue elegido como el «mejor futbolista del siglo XX» con el 73 % en una votación realizada por la Comisión de Fútbol de la FIFA y los suscriptores de la Revista FIFA, luego de que el organismo abriera la votación al público, que optó por Diego Maradona. Fue reconocido con ese galardón por la Federación Internacional de Historia y Estadística de Fútbol, así como en una encuesta respondida por los ganadores del Balón de Oro. En 2014 recibió el FIFA Balón de Oro Honorífico. En 2016 el Comité Olímpico Internacional, en ocasión de los Juegos Olímpicos de Río de Janeiro, le otorgó la Orden Olímpica.",
-          "extract_html": "<p><b>Edson Arantes do Nascimento</b>, más conocido como <b>Pelé</b>, fue un futbolista brasileño que jugó como delantero, siendo el primer jugador más joven en debutar para la Copa Mundial de 1958 en Suecia con 17 años. <i>O Rei</i>, está reconocido por muchos especialistas, exfutbolistas y aficionados como uno de los mejores futbolistas de todos los tiempos,descrito por la FIFA como «el mejor de todos». En 1999 la <i>Revista Olympic</i>, órgano del Movimiento Olímpico, lo distinguió como uno de los cinco «mejores atletas del siglo <span style=\"text-transform:lowercase\">XX</span>», el único futbolista en alcanzar dicho reconocimiento. En 2000 fue elegido como el «<span>mejor futbolista del siglo <span style=\"text-transform:lowercase\">XX</span></span>» con el 73 % en una votación realizada por la Comisión de Fútbol de la FIFA y los suscriptores de la <i>Revista FIFA</i>, luego de que el organismo abriera la votación al público, que optó por Diego Maradona. Fue reconocido con ese galardón por la Federación Internacional de Historia y Estadística de Fútbol, así como en una encuesta respondida por los ganadores del Balón de Oro. En 2014 recibió el FIFA Balón de Oro Honorífico. En 2016 el Comité Olímpico Internacional, en ocasión de los Juegos Olímpicos de Río de Janeiro, le otorgó la Orden Olímpica.</p>",
-          "normalizedtitle": "Pelé"
-        },
-        {
-          "type": "standard",
-          "title": "Yeferson_Soteldo",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Yeferson Soteldo</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q20976280",
-          "titles": {
-            "canonical": "Yeferson_Soteldo",
-            "normalized": "Yeferson Soteldo",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Yeferson Soteldo</span></span>"
-          },
-          "pageid": 6977952,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Soteldo_2018_%28cropped%29.jpg/330px-Soteldo_2018_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 466
-          },
-          "originalimage": {
-            "source": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Soteldo_2018_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-            "width": 363,
-            "height": 513
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "176482248",
-          "tid": "7e4c6bd4-ea01-11f1-927d-d1d4d32d3611",
-          "timestamp": "2026-11-27T01:25:56Z",
-          "description": "futbolista venezolano",
-          "description_source": "central",
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Yeferson_Soteldo",
-              "revisions": "https://es.wikipedia.org/wiki/Yeferson_Soteldo?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Yeferson_Soteldo?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Yeferson_Soteldo"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Yeferson_Soteldo",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Yeferson_Soteldo",
-              "edit": "https://es.wikipedia.org/wiki/Yeferson_Soteldo?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Yeferson_Soteldo"
-            }
-          },
-          "extract": "Yeferson Julio Soteldo Martínez es un futbolista venezolano que juega como mediocampista ofensivo o extremo y su equipo actual es el Fluminense F. C. del Campeonato Brasileño de Serie A. Es internacional absoluto con la selección de fútbol de Venezuela.",
-          "extract_html": "<p><b>Yeferson Julio Soteldo Martínez</b> es un futbolista venezolano que juega como mediocampista ofensivo o extremo y su equipo actual es el Fluminense F. C. del Campeonato Brasileño de Serie A. Es internacional absoluto con la selección de fútbol de Venezuela.</p>",
-          "normalizedtitle": "Yeferson Soteldo"
-        },
-        {
-          "type": "standard",
-          "title": "Sport_Club_do_Recife",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Sport Club do Recife</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q219098",
-          "titles": {
-            "canonical": "Sport_Club_do_Recife",
-            "normalized": "Sport Club do Recife",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Sport Club do Recife</span></span>"
-          },
-          "pageid": 907204,
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "176017687",
-          "tid": "31276f26-d19b-11f1-a1d9-69296a44e5f5",
-          "timestamp": "2026-10-27T00:13:10Z",
-          "description": "club de fútbol de Brasil",
-          "description_source": "central",
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Sport_Club_do_Recife",
-              "revisions": "https://es.wikipedia.org/wiki/Sport_Club_do_Recife?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Sport_Club_do_Recife?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Sport_Club_do_Recife"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Sport_Club_do_Recife",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Sport_Club_do_Recife",
-              "edit": "https://es.wikipedia.org/wiki/Sport_Club_do_Recife?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Sport_Club_do_Recife"
-            }
-          },
-          "extract": "El Sport Club do Recife, también conocido como Sport Recife o simplemente Sport, es un club de fútbol brasileño, de la ciudad de Recife en el estado de Pernambuco. Fue fundado el 13 de mayo de 1905 por Guilherme de Aquino Fonseca, y desde el año 2026 juega en la Serie B del Campeonato Brasileiro.",
-          "extract_html": "<p>El <b>Sport Club do Recife</b>, también conocido como <b>Sport Recife</b> o simplemente <b>Sport</b>, es un club de fútbol brasileño, de la ciudad de Recife en el estado de Pernambuco. Fue fundado el 13 de mayo de 1905 por Guilherme de Aquino Fonseca, y desde el año 2026 juega en la Serie B del Campeonato Brasileiro.</p>",
-          "normalizedtitle": "Sport Club do Recife"
+          "extract": "Gran Asunción, o Área Metropolitana de Asunción, es el aglomerado urbano que comprende Asunción y su conurbación sobre los departamentos de Central y Presidente Hayes. Es la zona más densamente poblada y donde se da el mayor crecimiento demográfico de todo el país, ya que en la última década la población de los anillos metropolitanos creció hasta un 40%, no así en Asunción, donde se registra prácticamente un nulo crecimiento.",
+          "extract_html": "<p><b>Gran Asunción</b>, o <b>Área Metropolitana de Asunción</b>, es el aglomerado urbano que comprende Asunción y su conurbación sobre los departamentos de Central y Presidente Hayes. Es la zona más densamente poblada y donde se da el mayor crecimiento demográfico de todo el país, ya que en la última década la población de los anillos metropolitanos creció hasta un 40%, no así en Asunción, donde se registra prácticamente un nulo crecimiento.</p>",
+          "normalizedtitle": "Gran Asunción"
         }
       ],
-      "year": 2020
+      "year": 2012
     }
   ]
 }
