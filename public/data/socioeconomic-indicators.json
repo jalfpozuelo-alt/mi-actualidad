@@ -1,0 +1,14 @@
+{
+  "snapshotDate":"2026-11-30",
+  "referenceLabel":"Fotografía inicial · 30 de noviembre de 2026",
+  "indicators":[
+    {"id":"afiliacion","group":"Empleo","name":"Afiliación a la Seguridad Social","unit":"personas","frequency":"Mensual","value":null,"previousValue":null,"status":"pendiente_de_fuente","sourceName":"Seguridad Social","sourceUrl":"https://www.seg-social.es/"},
+    {"id":"paro-registrado","group":"Empleo","name":"Paro registrado","unit":"personas","frequency":"Mensual","value":null,"previousValue":null,"status":"pendiente_de_fuente","sourceName":"SEPE","sourceUrl":"https://www.sepe.es/"},
+    {"id":"tasa-paro-epa","group":"Empleo","name":"Tasa de paro EPA","unit":"%","frequency":"Trimestral","value":null,"previousValue":null,"status":"pendiente_de_fuente","sourceName":"INE · EPA","sourceUrl":"https://www.ine.es/"},
+    {"id":"pib-real","group":"Actividad económica","name":"PIB real · variación interanual","unit":"%","frequency":"Trimestral","value":null,"previousValue":null,"status":"pendiente_de_fuente","sourceName":"INE · Contabilidad Nacional","sourceUrl":"https://www.ine.es/"},
+    {"id":"ipc-general","group":"Precios y poder adquisitivo","name":"IPC general","unit":"índice / %","frequency":"Mensual","value":null,"previousValue":null,"status":"pendiente_de_fuente","sourceName":"INE · IPC","sourceUrl":"https://www.ine.es/"},
+    {"id":"coste-salarial-real","group":"Precios y poder adquisitivo","name":"Coste salarial real","unit":"% real","frequency":"Trimestral","value":null,"previousValue":null,"status":"pendiente_de_fuente","sourceName":"INE · ETCL","sourceUrl":"https://www.ine.es/"},
+    {"id":"vivienda","group":"Vivienda","name":"Precio de la vivienda","unit":"índice / %","frequency":"Trimestral","value":null,"previousValue":null,"status":"pendiente_de_fuente","sourceName":"INE · IPV","sourceUrl":"https://www.ine.es/"},
+    {"id":"deuda-publica","group":"Cuentas públicas","name":"Deuda pública","unit":"% del PIB","frequency":"Mensual / trimestral","value":null,"previousValue":null,"status":"pendiente_de_fuente","sourceName":"Banco de España","sourceUrl":"https://www.bde.es/"}
+  ]
+}
