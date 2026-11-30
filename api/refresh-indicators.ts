@@ -6,7 +6,7 @@ export default async function handler(req: VercelRequest, res: VercelResponse) {
   res.setHeader('Access-Control-Allow-Headers', 'Content-Type, X-Refresh-Key');
   if (req.method === 'OPTIONS') return res.status(204).end();
   if (req.method !== 'POST') return res.status(405).json({ error: 'Método no permitido' });
-  const expected = process.env.REFRESH_PASSWORD || process.env.ADMIN_PASSWORD;
+  const expected = process.env.INDICATORS_REFRESH_PASSWORD || process.env.REFRESH_PASSWORD || process.env.ADMIN_PASSWORD;
   if (!expected || req.headers['x-refresh-key'] !== expected) return res.status(401).json({ error: 'No autorizado' });
   const token = process.env.PRIVATE_DATA_TOKEN;
   if (!token) return res.status(503).json({ error: 'Falta configurar el token de actualización' });
