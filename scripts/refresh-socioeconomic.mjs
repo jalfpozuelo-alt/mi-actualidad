@@ -73,7 +73,7 @@ async function fetchIneSeries(indicator){
   const json=await response.json();
   const series=Array.isArray(json)?json[0]:json;
   const values=series?.Data||series?.data||[];
-  return values.map(item=>({period:String(item.Anyo??item.periodo??item.Periodo),value:parseLocalizedNumber(String(item.Valor??item.value)),publishedAt:new Date().toISOString().slice(0,10),provisional:false})).filter(item=>item.period&&Number.isFinite(item.value));
+  return values.map(item=>({period:String(item.Anyo??item.periodo??item.Periodo),value:Number(String(item.Valor??item.value).replace(',','.')),publishedAt:new Date().toISOString().slice(0,10),provisional:false})).filter(item=>item.period&&Number.isFinite(item.value));
 }
 
 const adapters={
