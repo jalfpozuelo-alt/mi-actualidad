@@ -291,6 +291,11 @@
         "endpoint": "https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736145519",
         "seriesId": null,
         "method": "ine-series"
+      },
+      "schedule": {
+        "nextReference": "Noviembre de 2026",
+        "nextWindow": "Diciembre de 2026, según calendario del INE",
+        "scheduleNote": "Difusión mensual; el dato puede ser provisional y revisarse"
       }
     },
     {
@@ -320,6 +325,11 @@
         "endpoint": "https://ine.es/dyngs/INEbase/es/operacion.htm?c=Estadistica_C&cid=1254736176900",
         "seriesId": null,
         "method": "ine-series"
+      },
+      "schedule": {
+        "nextReference": "Noviembre de 2026",
+        "nextWindow": "Diciembre de 2026, según calendario del INE",
+        "scheduleNote": "Difusión mensual; el dato puede ser provisional y revisarse"
       }
     }
   ],
