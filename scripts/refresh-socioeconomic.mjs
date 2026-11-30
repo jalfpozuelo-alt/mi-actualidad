@@ -56,7 +56,7 @@ async function fetchReleaseValue(indicator){
   const response=await fetch(indicator.sourceUrl,{headers:{'user-agent':'mi-actualidad-indicator-bot/1.0'}});
   if(!response.ok) throw new Error(`${rule.label}: fuente respondió ${response.status}`);
   const raw=await response.text();
-  const text=raw.replace(/<script[\\s\\S]*?<\\/script>/gi,' ').replace(/<style[\\s\\S]*?<\\/style>/gi,' ').replace(/<[^>]+>/g,' ').replace(/&nbsp;/gi,' ');
+  const text=raw.replace(new RegExp('<script[\\s\\S]*?</script>','gi'),' ').replace(new RegExp('<style[\\s\\S]*?</style>','gi'),' ').replace(/<[^>]+>/g,' ').replace(/&nbsp;/gi,' ');
   const match=text.match(rule.pattern);
   if(!match) throw new Error(`${rule.label}: no hay dato publicado identificable`);
   const value=parseLocalizedNumber(match[1]);
