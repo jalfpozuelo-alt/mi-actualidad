@@ -110,11 +110,11 @@
       "name": "PIB real · variación interanual",
       "unit": "%",
       "frequency": "Trimestral",
-      "value": null,
+      "value": 2.7,
       "previousValue": null,
-      "status": "pendiente_de_fuente",
+      "status": "verificado",
       "sourceName": "INE · Contabilidad Nacional",
-      "sourceUrl": "https://www.ine.es/",
+      "sourceUrl": "https://www.ine.es/dyngs/Prensa/avCNTR3T26.htm",
       "query": {
         "provider": "INE",
         "cadence": "quarterly",
@@ -126,7 +126,17 @@
         "nextReference": "Cuarto trimestre de 2026",
         "nextWindow": "Primer trimestre de 2027, según calendario del INE",
         "scheduleNote": "Avances y revisiones trimestrales"
-      }
+      },
+      "period": "2026 T3",
+      "publishedAt": "2026-10-30",
+      "observations": [
+        {
+          "period": "2026 T3",
+          "value": 2.7,
+          "publishedAt": "2026-10-30",
+          "provisional": true
+        }
+      ]
     },
     {
       "id": "ipc-general",
@@ -134,11 +144,11 @@
       "name": "IPC general",
       "unit": "índice / %",
       "frequency": "Mensual",
-      "value": null,
+      "value": 4.9,
       "previousValue": null,
-      "status": "pendiente_de_fuente",
+      "status": "verificado",
       "sourceName": "INE · IPC",
-      "sourceUrl": "https://www.ine.es/",
+      "sourceUrl": "https://www.ine.es/dyngs/Prensa/IPC1026.htm",
       "query": {
         "provider": "INE",
         "cadence": "monthly",
@@ -150,7 +160,17 @@
         "nextReference": "Diciembre de 2026",
         "nextWindow": "Indicador adelantado a finales de diciembre; definitivo en enero de 2027",
         "scheduleNote": "Publicación mensual del IPC"
-      }
+      },
+      "period": "Octubre de 2026",
+      "publishedAt": "2026-11-13",
+      "observations": [
+        {
+          "period": "Octubre de 2026",
+          "value": 4.9,
+          "publishedAt": "2026-11-13",
+          "provisional": false
+        }
+      ]
     },
     {
       "id": "coste-salarial-real",
@@ -182,11 +202,11 @@
       "name": "Precio de la vivienda",
       "unit": "índice / %",
       "frequency": "Trimestral",
-      "value": null,
+      "value": 12.2,
       "previousValue": null,
-      "status": "pendiente_de_fuente",
+      "status": "verificado",
       "sourceName": "INE · IPV",
-      "sourceUrl": "https://www.ine.es/",
+      "sourceUrl": "https://ine.es/dyngs/Prensa/IPV2T26.htm",
       "query": {
         "provider": "INE",
         "cadence": "quarterly",
@@ -198,7 +218,17 @@
         "nextReference": "Tercer trimestre de 2026",
         "nextWindow": "Siguiente publicación trimestral según calendario del INE",
         "scheduleNote": "Difusión trimestral del IPV"
-      }
+      },
+      "period": "2026 T2",
+      "publishedAt": "2026-09-07",
+      "observations": [
+        {
+          "period": "2026 T2",
+          "value": 12.2,
+          "publishedAt": "2026-09-07",
+          "provisional": false
+        }
+      ]
     },
     {
       "id": "deuda-publica",
@@ -206,11 +236,11 @@
       "name": "Deuda pública",
       "unit": "% del PIB",
       "frequency": "Mensual / trimestral",
-      "value": null,
+      "value": 100.3,
       "previousValue": null,
-      "status": "pendiente_de_fuente",
+      "status": "verificado",
       "sourceName": "Banco de España",
-      "sourceUrl": "https://www.bde.es/",
+      "sourceUrl": "https://www.bde.es/f/webbe/GAP/Secciones/SalaPrensa/NotasInformativas/26/presbe2026-106.pdf",
       "query": {
         "provider": "Banco de España",
         "cadence": "monthly",
@@ -222,6 +252,74 @@
         "nextReference": "Octubre de 2026",
         "nextWindow": "Siguiente avance mensual según calendario del Banco de España",
         "scheduleNote": "Avance mensual y conciliación trimestral"
+      },
+      "period": "Septiembre de 2026",
+      "publishedAt": "2026-11-17",
+      "observations": [
+        {
+          "period": "Septiembre de 2026",
+          "value": 100.3,
+          "publishedAt": "2026-11-17",
+          "provisional": true
+        }
+      ]
+    },
+    {
+      "id": "produccion-industrial",
+      "group": "Actividad económica",
+      "name": "Producción industrial · variación mensual",
+      "unit": "%",
+      "frequency": "Mensual",
+      "value": 0.8,
+      "previousValue": null,
+      "status": "verificado",
+      "period": "Octubre de 2026",
+      "publishedAt": "2026-11-06",
+      "observations": [
+        {
+          "period": "Octubre de 2026",
+          "value": 0.8,
+          "publishedAt": "2026-11-06",
+          "provisional": false
+        }
+      ],
+      "sourceName": "INE · IPI",
+      "sourceUrl": "https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736145519&idp=1254735576715&menu=ultiDatos",
+      "query": {
+        "provider": "INE",
+        "cadence": "monthly",
+        "endpoint": "https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736145519",
+        "seriesId": null,
+        "method": "ine-series"
+      }
+    },
+    {
+      "id": "comercio-minorista",
+      "group": "Actividad económica",
+      "name": "Comercio minorista · ventas reales interanuales",
+      "unit": "%",
+      "frequency": "Mensual",
+      "value": -1,
+      "previousValue": null,
+      "status": "verificado",
+      "period": "Octubre de 2026",
+      "publishedAt": "2026-11-27",
+      "observations": [
+        {
+          "period": "Octubre de 2026",
+          "value": -1,
+          "publishedAt": "2026-11-27",
+          "provisional": true
+        }
+      ],
+      "sourceName": "INE · ICM",
+      "sourceUrl": "https://ine.es/dyngs/Prensa/es/ICM1026.htm",
+      "query": {
+        "provider": "INE",
+        "cadence": "monthly",
+        "endpoint": "https://ine.es/dyngs/INEbase/es/operacion.htm?c=Estadistica_C&cid=1254736176900",
+        "seriesId": null,
+        "method": "ine-series"
       }
     }
   ],
