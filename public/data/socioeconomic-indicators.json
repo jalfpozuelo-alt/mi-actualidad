@@ -35,7 +35,8 @@
         "nextWindow": "Primeros días hábiles de enero de 2027",
         "scheduleNote": "Avance temprano y publicación mensual completa según calendario de Seguridad Social"
       },
-      "description": "Mide cuántas personas están de alta en la Seguridad Social y ayuda a seguir el volumen de empleo registrado."
+      "description": "Mide cuántas personas están de alta en la Seguridad Social y ayuda a seguir el volumen de empleo registrado.",
+      "interpretation": "Si sube, significa que hay más personas trabajando y cotizando. Si baja, hay menos empleo registrado. No equivale exactamente a puestos de trabajo porque una persona puede tener más de un alta."
     },
     {
       "id": "paro-registrado",
@@ -70,7 +71,8 @@
           "provisional": false
         }
       ],
-      "description": "Mide las personas inscritas como demandantes en situación de paro según la estadística administrativa del SEPE."
+      "description": "Mide las personas inscritas como demandantes en situación de paro según la estadística administrativa del SEPE.",
+      "interpretation": "Si baja, normalmente es una señal favorable porque hay menos personas inscritas como desempleadas. Si sube, indica más paro registrado. No mide a todas las personas sin empleo: solo a quienes constan administrativamente en el SEPE."
     },
     {
       "id": "tasa-paro-epa",
@@ -105,7 +107,8 @@
         "nextWindow": "Enero de 2027, según calendario del INE",
         "scheduleNote": "Publicación trimestral de la EPA"
       },
-      "description": "Mide el porcentaje de la población activa que está desempleada según la encuesta de hogares del INE."
+      "description": "Mide el porcentaje de la población activa que está desempleada según la encuesta de hogares del INE.",
+      "interpretation": "Es el porcentaje de personas activas que no tienen trabajo y lo buscan. Cuanto más baja, mejor. La EPA es una encuesta y no coincide exactamente con el paro registrado."
     },
     {
       "id": "pib-real",
@@ -140,7 +143,8 @@
           "provisional": true
         }
       ],
-      "description": "Mide la variación de la producción de bienes y servicios descontando el efecto de los precios."
+      "description": "Mide la variación de la producción de bienes y servicios descontando el efecto de los precios.",
+      "interpretation": "Un crecimiento positivo significa que la economía produce más bienes y servicios que un año antes. Un crecimiento negativo indica contracción. Es una variación interanual y no mide directamente si cada familia gana más."
     },
     {
       "id": "ipc-general",
@@ -175,7 +179,8 @@
           "provisional": false
         }
       ],
-      "description": "Mide la evolución media de los precios que pagan los hogares por una cesta de bienes y servicios."
+      "description": "Mide la evolución media de los precios que pagan los hogares por una cesta de bienes y servicios.",
+      "interpretation": "Un 4,9 % significa que los precios son, de media, un 4,9 % más altos que un año antes. No significa que todo haya subido exactamente eso. Una inflación más baja implica que los precios suben más despacio, no que bajen."
     },
     {
       "id": "coste-salarial-real",
@@ -200,7 +205,8 @@
         "nextWindow": "Primavera de 2027, según calendario del INE",
         "scheduleNote": "Difusión trimestral de la ETCL"
       },
-      "description": "Mide cómo evoluciona el coste salarial descontando la inflación, para aproximar su poder de compra."
+      "description": "Mide cómo evoluciona el coste salarial descontando la inflación, para aproximar su poder de compra.",
+      "interpretation": "Si sube en términos reales, los salarios ganan poder de compra después de descontar la inflación. Si baja, los salarios pierden capacidad de compra. Es un promedio y no representa a cada trabajador."
     },
     {
       "id": "vivienda",
@@ -235,7 +241,8 @@
           "provisional": false
         }
       ],
-      "description": "Mide la evolución de los precios de compraventa de vivienda libre, nueva y usada."
+      "description": "Mide la evolución de los precios de compraventa de vivienda libre, nueva y usada.",
+      "interpretation": "Un 12,2 % significa que el precio de compraventa de la vivienda libre fue, de media, un 12,2 % más alto que un año antes. Una subida facilita la revalorización de quien ya tiene vivienda, pero encarece el acceso para quien quiere comprar."
     },
     {
       "id": "deuda-publica",
@@ -270,7 +277,8 @@
           "provisional": true
         }
       ],
-      "description": "Mide la deuda de las Administraciones Públicas en relación con el PIB."
+      "description": "Mide la deuda de las Administraciones Públicas en relación con el PIB.",
+      "interpretation": "Indica cuánto debe el conjunto de las Administraciones en relación con el tamaño de la economía. Una bajada suele mejorar la sostenibilidad de las cuentas públicas; una subida aumenta la carga financiera futura."
     },
     {
       "id": "produccion-industrial",
@@ -305,7 +313,8 @@
         "nextWindow": "Diciembre de 2026, según calendario del INE",
         "scheduleNote": "Difusión mensual; el dato puede ser provisional y revisarse"
       },
-      "description": "Mide la evolución mensual del volumen de producción de las ramas industriales."
+      "description": "Mide la evolución mensual del volumen de producción de las ramas industriales.",
+      "interpretation": "Un 0,8 % mensual significa que la producción industrial fue un 0,8 % mayor que el mes anterior, según la serie publicada. Una subida apunta a más actividad industrial; una bajada, a menos producción. Conviene mirar también la tasa anual para evitar interpretar un solo mes."
     },
     {
       "id": "comercio-minorista",
@@ -340,7 +349,8 @@
         "nextWindow": "Diciembre de 2026, según calendario del INE",
         "scheduleNote": "Difusión mensual; el dato puede ser provisional y revisarse"
       },
-      "description": "Mide la evolución de las ventas minoristas a precios constantes, descontando el efecto de la inflación."
+      "description": "Mide la evolución de las ventas minoristas a precios constantes, descontando el efecto de la inflación.",
+      "interpretation": "Un -1,0 % interanual significa que las ventas minoristas reales fueron un 1,0 % inferiores a las de octubre del año anterior. Al estar medido a precios constantes, intenta descontar la inflación. Una cifra positiva indica más compras reales."
     }
   ],
   "updatePlan": {
