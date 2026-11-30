@@ -15,6 +15,6 @@ export default async function handler(req: VercelRequest, res: VercelResponse) {
     headers: { Authorization: `Bearer ${token}`, Accept: 'application/vnd.github+json', 'X-GitHub-Api-Version': '2022-11-28', 'Content-Type': 'application/json' },
     body: JSON.stringify({ ref: 'main' })
   });
-  if (!response.ok) return res.status(502).json({ error: 'No se pudo iniciar la actualización oficial' });
+  if (!response.ok) return res.status(502).json({ error: 'GitHub rechazó el lanzamiento', githubStatus: response.status });
   return res.status(202).json({ started: true });
 }
