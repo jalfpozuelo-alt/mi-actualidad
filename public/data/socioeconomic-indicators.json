@@ -505,6 +505,114 @@
       },
       "description": "Mide cuánto produce, de media, la economía por cada hora de trabajo realizada.",
       "interpretation": "Un 0,4 % significa que se produjo algo más por hora trabajada que un año antes. Una productividad mayor puede facilitar mejores salarios y crecimiento, aunque por sí sola no garantiza que se reparta igual entre todos."
+    },
+    {
+      "id": "deficit-publico",
+      "group": "Cuentas públicas",
+      "name": "Déficit público",
+      "unit": "% del PIB",
+      "frequency": "Anual",
+      "value": -2.4,
+      "previousValue": null,
+      "status": "verificado",
+      "sourceName": "Eurostat",
+      "sourceUrl": "https://ec.europa.eu/eurostat/en/web/products-euro-indicators/w/2-21102026-ap",
+      "period": "2025",
+      "publishedAt": "2026-10-21",
+      "observations": [
+        {
+          "period": "2025",
+          "value": -2.4,
+          "publishedAt": "2026-10-21",
+          "provisional": false
+        }
+      ],
+      "query": {
+        "provider": "Eurostat",
+        "cadence": "annual",
+        "endpoint": "https://ec.europa.eu/eurostat/databrowser/view/gov_10dd_edpt1/default/table?lang=es",
+        "seriesId": "gov_10dd_edpt1",
+        "method": "eurostat"
+      },
+      "schedule": {
+        "nextReference": "2026",
+        "nextWindow": "Octubre de 2027 para el dato anual consolidado",
+        "scheduleNote": "Publicación anual de notificación fiscal; puede haber revisiones"
+      },
+      "description": "Mide cuánto gastan de más las Administraciones respecto a sus ingresos, en relación con el tamaño de la economía.",
+      "interpretation": "Un -2,4 % significa que las Administraciones tuvieron un déficit equivalente al 2,4 % del PIB. Cuanto más cerca de cero, menor necesidad de endeudarse; no debe confundirse con la deuda acumulada."
+    },
+    {
+      "id": "salario-medio",
+      "group": "Empleo y salarios",
+      "name": "Salario medio bruto",
+      "unit": "euros al mes",
+      "frequency": "Anual",
+      "value": 2497.2,
+      "previousValue": null,
+      "status": "verificado",
+      "sourceName": "INE · EPA",
+      "sourceUrl": "https://www.ine.es/dyngs/Prensa/dsEPA2025.htm",
+      "period": "2025",
+      "publishedAt": "2026-11-25",
+      "observations": [
+        {
+          "period": "2025",
+          "value": 2497.2,
+          "publishedAt": "2026-11-25",
+          "provisional": false
+        }
+      ],
+      "query": {
+        "provider": "INE",
+        "cadence": "annual",
+        "endpoint": "https://www.ine.es/dyngs/Prensa/dsEPA2025.htm",
+        "seriesId": null,
+        "method": "ine-release"
+      },
+      "schedule": {
+        "nextReference": "2026",
+        "nextWindow": "Finales de 2027, según calendario del INE",
+        "scheduleNote": "Publicación anual de salarios de la EPA"
+      },
+      "description": "Mide el salario bruto mensual medio del empleo principal, antes de impuestos y cotizaciones.",
+      "interpretation": "2.497,20 euros es una media: no significa que todo el mundo cobre eso. Para saber si el salario gana poder de compra hay que compararlo con la inflación del mismo periodo."
+    },
+    {
+      "id": "gini",
+      "group": "Bienestar social",
+      "name": "Desigualdad de renta · índice de Gini",
+      "unit": "puntos",
+      "frequency": "Anual",
+      "value": 30.8,
+      "previousValue": null,
+      "status": "verificado",
+      "sourceName": "INE · Encuesta de Condiciones de Vida",
+      "sourceUrl": "https://www.ine.es/dyngs/ODS/indicador.htm?id=7741",
+      "period": "2025",
+      "publishedAt": "2026-02-05",
+      "observations": [
+        {
+          "period": "2025",
+          "value": 30.8,
+          "publishedAt": "2026-02-05",
+          "provisional": false
+        }
+      ],
+      "query": {
+        "provider": "INE",
+        "cadence": "annual",
+        "endpoint": "https://www.ine.es/dyngs/ODS/indicador.htm?id=7741",
+        "seriesId": null,
+        "method": "ine-series"
+      },
+      "schedule": {
+        "nextReference": "2026",
+        "nextWindow": "Primer trimestre de 2027, según calendario del INE",
+        "scheduleNote": "Publicación anual"
+      },
+      "description": "Resume cómo se reparte la renta disponible entre los hogares.",
+      "interpretation": "El índice va de 0, igualdad total, a 100, desigualdad máxima. Un valor de 30,8 permite seguir si la distribución mejora o empeora con el tiempo; por sí solo no dice cuánto gana una familia concreta."
     }
   ],
   "updatePlan": {
@@ -521,7 +629,10 @@
       "pension-media",
       "smi",
       "arope",
-      "productividad-hora"
+      "productividad-hora",
+      "deficit-publico",
+      "salario-medio",
+      "gini"
     ],
     "rules": {
       "preserveHistory": true,
