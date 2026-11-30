@@ -34,7 +34,8 @@
         "nextReference": "Diciembre de 2026",
         "nextWindow": "Primeros días hábiles de enero de 2027",
         "scheduleNote": "Avance temprano y publicación mensual completa según calendario de Seguridad Social"
-      }
+      },
+      "description": "Mide cuántas personas están de alta en la Seguridad Social y ayuda a seguir el volumen de empleo registrado."
     },
     {
       "id": "paro-registrado",
@@ -68,7 +69,8 @@
           "publishedAt": "2026-09-01",
           "provisional": false
         }
-      ]
+      ],
+      "description": "Mide las personas inscritas como demandantes en situación de paro según la estadística administrativa del SEPE."
     },
     {
       "id": "tasa-paro-epa",
@@ -102,7 +104,8 @@
         "nextReference": "Cuarto trimestre de 2026",
         "nextWindow": "Enero de 2027, según calendario del INE",
         "scheduleNote": "Publicación trimestral de la EPA"
-      }
+      },
+      "description": "Mide el porcentaje de la población activa que está desempleada según la encuesta de hogares del INE."
     },
     {
       "id": "pib-real",
@@ -136,7 +139,8 @@
           "publishedAt": "2026-10-30",
           "provisional": true
         }
-      ]
+      ],
+      "description": "Mide la variación de la producción de bienes y servicios descontando el efecto de los precios."
     },
     {
       "id": "ipc-general",
@@ -170,7 +174,8 @@
           "publishedAt": "2026-11-13",
           "provisional": false
         }
-      ]
+      ],
+      "description": "Mide la evolución media de los precios que pagan los hogares por una cesta de bienes y servicios."
     },
     {
       "id": "coste-salarial-real",
@@ -194,7 +199,8 @@
         "nextReference": "Cuarto trimestre de 2026",
         "nextWindow": "Primavera de 2027, según calendario del INE",
         "scheduleNote": "Difusión trimestral de la ETCL"
-      }
+      },
+      "description": "Mide cómo evoluciona el coste salarial descontando la inflación, para aproximar su poder de compra."
     },
     {
       "id": "vivienda",
@@ -228,7 +234,8 @@
           "publishedAt": "2026-09-07",
           "provisional": false
         }
-      ]
+      ],
+      "description": "Mide la evolución de los precios de compraventa de vivienda libre, nueva y usada."
     },
     {
       "id": "deuda-publica",
@@ -262,7 +269,8 @@
           "publishedAt": "2026-11-17",
           "provisional": true
         }
-      ]
+      ],
+      "description": "Mide la deuda de las Administraciones Públicas en relación con el PIB."
     },
     {
       "id": "produccion-industrial",
@@ -296,7 +304,8 @@
         "nextReference": "Noviembre de 2026",
         "nextWindow": "Diciembre de 2026, según calendario del INE",
         "scheduleNote": "Difusión mensual; el dato puede ser provisional y revisarse"
-      }
+      },
+      "description": "Mide la evolución mensual del volumen de producción de las ramas industriales."
     },
     {
       "id": "comercio-minorista",
@@ -330,7 +339,8 @@
         "nextReference": "Noviembre de 2026",
         "nextWindow": "Diciembre de 2026, según calendario del INE",
         "scheduleNote": "Difusión mensual; el dato puede ser provisional y revisarse"
-      }
+      },
+      "description": "Mide la evolución de las ventas minoristas a precios constantes, descontando el efecto de la inflación."
     }
   ],
   "updatePlan": {
