@@ -24,27 +24,27 @@ async function fetchOfficialPageValue(indicator, pattern, label){
   if(!Number.isFinite(value)) throw new Error(`${label}: valor no numérico`);
   return [{period:indicator.period||new Date().toISOString().slice(0,7),value,publishedAt:new Date().toISOString().slice(0,10),provisional:false}];
 }
-async function fetchSepe(indicator){return fetchOfficialPageValue(indicator,/([\\d.]+)\\s+personas[^.]{0,80}(?:paro|desemple)/i,'SEPE');}
-async function fetchSeguridadSocial(indicator){return fetchOfficialPageValue(indicator,/([\\d.]+)\\s+(?:afiliad|personas)/i,'Seguridad Social');}
+async function fetchSepe(indicator){return fetchOfficialPageValue(indicator,/([\d.]+)\s+personas[^.]{0,80}(?:paro|desemple)/i,'SEPE');}
+async function fetchSeguridadSocial(indicator){return fetchOfficialPageValue(indicator,/([\d.]+)\s+(?:afiliad|personas)/i,'Seguridad Social');}
 
 const PAGE_RULES = {
-  'pib-real': { label: 'PIB real', pattern: /PIB[\\s\\S]{0,500}?([+-]?\\d+(?:[.,]\\d+)?)\\s*%/i },
-  'ipc-general': { label: 'IPC', pattern: /(?:IPC|inflaci[oó]n)[\\s\\S]{0,500}?([+-]?\\d+(?:[.,]\\d+)?)\\s*%/i },
-  'coste-salarial-real': { label: 'ETCL', pattern: /coste salarial[\\s\\S]{0,500}?([+-]?\\d+(?:[.,]\\d+)?)\\s*%/i },
-  'vivienda': { label: 'IPV', pattern: /(?:precio de la vivienda|IPV)[\\s\\S]{0,500}?([+-]?\\d+(?:[.,]\\d+)?)\\s*%/i },
-  'deuda-publica': { label: 'deuda pública', pattern: /deuda[^%]{0,120}?([+-]?\\d+(?:[.,]\\d+)?)\\s*%\\s*(?:del )?PIB/i },
-  'produccion-industrial': { label: 'IPI', pattern: /producci[oó]n industrial[\\s\\S]{0,500}?([+-]?\\d+(?:[.,]\\d+)?)\\s*%/i },
-  'comercio-minorista': { label: 'ICM', pattern: /comercio minorista[\\s\\S]{0,500}?([+-]?\\d+(?:[.,]\\d+)?)\\s*%/i },
-  'pension-media': { label: 'pensión media', pattern: /pensi[oó]n media[\\s\\S]{0,500}?([\\d.]+(?:,\\d+)?)/i },
-  'smi': { label: 'SMI', pattern: /salario m[ií]nimo[\\s\\S]{0,500}?([\\d.]+(?:,\\d+)?)/i },
-  'arope': { label: 'AROPE', pattern: /(?:AROPE|riesgo de pobreza)[\\s\\S]{0,500}?([+-]?\\d+(?:[.,]\\d+)?)\\s*%/i },
-  'productividad-hora': { label: 'productividad', pattern: /productividad[\\s\\S]{0,500}?([+-]?\\d+(?:[.,]\\d+)?)\\s*%/i },
-  'salario-medio': { label: 'salario medio', pattern: /salario medio[\\s\\S]{0,500}?([\\d.]+(?:,\\d+)?)/i },
-  'gini': { label: 'Gini', pattern: /(?:Gini|desigualdad)[\\s\\S]{0,500}?([+-]?\\d+(?:[.,]\\d+)?)/i }
+  'pib-real': { label: 'PIB real', pattern: /PIB[\s\S]{0,500}?([+-]?\d+(?:[.,]\d+)?)\s*%/i },
+  'ipc-general': { label: 'IPC', pattern: /(?:IPC|inflaci[oó]n)[\s\S]{0,500}?([+-]?\d+(?:[.,]\d+)?)\s*%/i },
+  'coste-salarial-real': { label: 'ETCL', pattern: /coste salarial[\s\S]{0,500}?([+-]?\d+(?:[.,]\d+)?)\s*%/i },
+  'vivienda': { label: 'IPV', pattern: /(?:precio de la vivienda|IPV)[\s\S]{0,500}?([+-]?\d+(?:[.,]\d+)?)\s*%/i },
+  'deuda-publica': { label: 'deuda pública', pattern: /deuda[^%]{0,120}?([+-]?\d+(?:[.,]\d+)?)\s*%\s*(?:del )?PIB/i },
+  'produccion-industrial': { label: 'IPI', pattern: /producci[oó]n industrial[\s\S]{0,500}?([+-]?\d+(?:[.,]\d+)?)\s*%/i },
+  'comercio-minorista': { label: 'ICM', pattern: /comercio minorista[\s\S]{0,500}?([+-]?\d+(?:[.,]\d+)?)\s*%/i },
+  'pension-media': { label: 'pensión media', pattern: /pensi[oó]n media[\s\S]{0,500}?([\d.]+(?:,\d+)?)/i },
+  'smi': { label: 'SMI', pattern: /salario m[ií]nimo[\s\S]{0,500}?([\d.]+(?:,\d+)?)/i },
+  'arope': { label: 'AROPE', pattern: /(?:AROPE|riesgo de pobreza)[\s\S]{0,500}?([+-]?\d+(?:[.,]\d+)?)\s*%/i },
+  'productividad-hora': { label: 'productividad', pattern: /productividad[\s\S]{0,500}?([+-]?\d+(?:[.,]\d+)?)\s*%/i },
+  'salario-medio': { label: 'salario medio', pattern: /salario medio[\s\S]{0,500}?([\d.]+(?:,\d+)?)/i },
+  'gini': { label: 'Gini', pattern: /(?:Gini|desigualdad)[\s\S]{0,500}?([+-]?\d+(?:[.,]\d+)?)/i }
 };
 
 function parseLocalizedNumber(value){
-  const normalized=String(value).replace(/\\./g,'').replace(',','.');
+  const normalized=String(value).replace(/\./g,'').replace(',','.');
   const result=Number(normalized);
   if(!Number.isFinite(result)) throw new Error('valor no numérico');
   return result;
@@ -56,7 +56,7 @@ async function fetchReleaseValue(indicator){
   const response=await fetch(indicator.sourceUrl,{headers:{'user-agent':'mi-actualidad-indicator-bot/1.0'}});
   if(!response.ok) throw new Error(`${rule.label}: fuente respondió ${response.status}`);
   const raw=await response.text();
-  const text=raw.replace(new RegExp('<script[\\s\\S]*?</script>','gi'),' ').replace(new RegExp('<style[\\s\\S]*?</style>','gi'),' ').replace(/<[^>]+>/g,' ').replace(/&nbsp;/gi,' ');
+  const text=raw.replace(new RegExp('<script[\s\S]*?</script>','gi'),' ').replace(new RegExp('<style[\s\S]*?</style>','gi'),' ').replace(/<[^>]+>/g,' ').replace(/&nbsp;/gi,' ');
   const match=text.match(rule.pattern);
   if(!match) throw new Error(`${rule.label}: no hay dato publicado identificable`);
   const value=parseLocalizedNumber(match[1]);
