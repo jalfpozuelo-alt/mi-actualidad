@@ -29,6 +29,11 @@
         "endpoint": "https://www.seg-social.es/wps/portal/wss/internet/EstadisticasPresupuestosEstudios/Estadisticas",
         "seriesId": null,
         "method": "official-table"
+      },
+      "schedule": {
+        "nextReference": "Diciembre de 2026",
+        "nextWindow": "Primeros días hábiles de enero de 2027",
+        "scheduleNote": "Avance temprano y publicación mensual completa según calendario de Seguridad Social"
       }
     },
     {
@@ -48,6 +53,11 @@
         "endpoint": "https://www.sepe.es/HomeSepe/es/que-es-el-sepe/estadisticas/datos-avance/paro",
         "seriesId": null,
         "method": "official-table"
+      },
+      "schedule": {
+        "nextReference": "Diciembre de 2026",
+        "nextWindow": "Primeros días de enero de 2027",
+        "scheduleNote": "Publicación mensual del SEPE"
       }
     },
     {
@@ -77,6 +87,11 @@
         "endpoint": "https://www.ine.es/consul/serie.do?d=true&nult=15&s=EPA423474",
         "seriesId": "EPA423474",
         "method": "ine-series"
+      },
+      "schedule": {
+        "nextReference": "Cuarto trimestre de 2026",
+        "nextWindow": "Enero de 2027, según calendario del INE",
+        "scheduleNote": "Publicación trimestral de la EPA"
       }
     },
     {
@@ -96,6 +111,11 @@
         "endpoint": "https://www.ine.es/consul/serie.do",
         "seriesId": null,
         "method": "ine-series-pending-verification"
+      },
+      "schedule": {
+        "nextReference": "Cuarto trimestre de 2026",
+        "nextWindow": "Primer trimestre de 2027, según calendario del INE",
+        "scheduleNote": "Avances y revisiones trimestrales"
       }
     },
     {
@@ -115,6 +135,11 @@
         "endpoint": "https://www.ine.es/consul/serie.do",
         "seriesId": null,
         "method": "ine-series-pending-verification"
+      },
+      "schedule": {
+        "nextReference": "Diciembre de 2026",
+        "nextWindow": "Indicador adelantado a finales de diciembre; definitivo en enero de 2027",
+        "scheduleNote": "Publicación mensual del IPC"
       }
     },
     {
@@ -134,6 +159,11 @@
         "endpoint": "https://www.ine.es/consul/serie.do",
         "seriesId": null,
         "method": "ine-series-pending-verification"
+      },
+      "schedule": {
+        "nextReference": "Cuarto trimestre de 2026",
+        "nextWindow": "Primavera de 2027, según calendario del INE",
+        "scheduleNote": "Difusión trimestral de la ETCL"
       }
     },
     {
@@ -153,6 +183,11 @@
         "endpoint": "https://www.ine.es/consul/serie.do",
         "seriesId": null,
         "method": "ine-series-pending-verification"
+      },
+      "schedule": {
+        "nextReference": "Tercer trimestre de 2026",
+        "nextWindow": "Siguiente publicación trimestral según calendario del INE",
+        "scheduleNote": "Difusión trimestral del IPV"
       }
     },
     {
@@ -172,6 +207,11 @@
         "endpoint": "https://www.bde.es/webbe/es/estadis/infoest/temas/estadistica-sector-publico.html",
         "seriesId": null,
         "method": "official-table"
+      },
+      "schedule": {
+        "nextReference": "Octubre de 2026",
+        "nextWindow": "Siguiente avance mensual según calendario del Banco de España",
+        "scheduleNote": "Avance mensual y conciliación trimestral"
       }
     }
   ],
