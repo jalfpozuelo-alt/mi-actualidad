@@ -1,0 +1,32 @@
+import fs from 'node:fs/promises';
+import { mergeIndicatorDataset } from './indicator-history.mjs';
+
+const DATA='public/data/socioeconomic-indicators.json';
+
+async function fetchEurostatDeficit(indicator){
+  const url='https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10dd_edpt1?geo=ES&unit=PC_GDP&na_item=B9&sector=S13&time=2025';
+  const response=await fetch(url);
+  if(!response.ok) throw new Error('Eurostat no disponible');
+  const json=await response.json();
+  const value=Number(json.value?.[0]);
+  if(!Number.isFinite(value)) throw new Error('Eurostat devolvió un valor no numérico');
+  return [{period:'2025',value,publishedAt:new Date().toISOString().slice(0,10),provisional:false}];
+}
+
+const adapters={
+  'deficit-publico': fetchEurostatDeficit
+};
+
+const dataset=JSON.parse(await fs.readFile(DATA,'utf8'));
+const incoming={};
+const errors=[];
+for(const indicator of dataset.indicators){
+  const adapter=adapters[indicator.id];
+  if(!adapter) continue;
+  try { incoming[indicator.id]=await adapter(indicator); }
+  catch(error) { errors.push({id:indicator.id,message:error instanceof Error?error.message:String(error)}); }
+}
+const merged=mergeIndicatorDataset(dataset,incoming);
+await fs.writeFile(DATA,JSON.stringify(merged,null,2)+'\n');
+if(errors.length){console.error(JSON.stringify({errors},null,2));process.exitCode=1;}
+else console.log(JSON.stringify({updated:Object.keys(incoming),message:'Datos oficiales incorporados sin duplicar periodos'},null,2));
