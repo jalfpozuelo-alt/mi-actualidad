@@ -27,23 +27,50 @@ async function fetchOfficialPageValue(indicator, pattern, label){
 async function fetchSepe(indicator){return fetchOfficialPageValue(indicator,/([\\d.]+)\\s+personas[^.]{0,80}(?:paro|desemple)/i,'SEPE');}
 async function fetchSeguridadSocial(indicator){return fetchOfficialPageValue(indicator,/([\\d.]+)\\s+(?:afiliad|personas)/i,'Seguridad Social');}
 
+const PAGE_RULES = {
+  'pib-real': { label: 'PIB real', pattern: /PIB[\\s\\S]{0,500}?([+-]?\\d+(?:[.,]\\d+)?)\\s*%/i },
+  'ipc-general': { label: 'IPC', pattern: /(?:IPC|inflaci[oó]n)[\\s\\S]{0,500}?([+-]?\\d+(?:[.,]\\d+)?)\\s*%/i },
+  'coste-salarial-real': { label: 'ETCL', pattern: /coste salarial[\\s\\S]{0,500}?([+-]?\\d+(?:[.,]\\d+)?)\\s*%/i },
+  'vivienda': { label: 'IPV', pattern: /(?:precio de la vivienda|IPV)[\\s\\S]{0,500}?([+-]?\\d+(?:[.,]\\d+)?)\\s*%/i },
+  'deuda-publica': { label: 'deuda pública', pattern: /deuda[^%]{0,120}?([+-]?\\d+(?:[.,]\\d+)?)\\s*%\\s*(?:del )?PIB/i },
+  'produccion-industrial': { label: 'IPI', pattern: /producci[oó]n industrial[\\s\\S]{0,500}?([+-]?\\d+(?:[.,]\\d+)?)\\s*%/i },
+  'comercio-minorista': { label: 'ICM', pattern: /comercio minorista[\\s\\S]{0,500}?([+-]?\\d+(?:[.,]\\d+)?)\\s*%/i },
+  'pension-media': { label: 'pensión media', pattern: /pensi[oó]n media[\\s\\S]{0,500}?([\\d.]+(?:,\\d+)?)/i },
+  'smi': { label: 'SMI', pattern: /salario m[ií]nimo[\\s\\S]{0,500}?([\\d.]+(?:,\\d+)?)/i },
+  'arope': { label: 'AROPE', pattern: /(?:AROPE|riesgo de pobreza)[\\s\\S]{0,500}?([+-]?\\d+(?:[.,]\\d+)?)\\s*%/i },
+  'productividad-hora': { label: 'productividad', pattern: /productividad[\\s\\S]{0,500}?([+-]?\\d+(?:[.,]\\d+)?)\\s*%/i },
+  'salario-medio': { label: 'salario medio', pattern: /salario medio[\\s\\S]{0,500}?([\\d.]+(?:,\\d+)?)/i },
+  'gini': { label: 'Gini', pattern: /(?:Gini|desigualdad)[\\s\\S]{0,500}?([+-]?\\d+(?:[.,]\\d+)?)/i }
+};
+
+function parseLocalizedNumber(value){
+  const normalized=String(value).replace(/\\./g,'').replace(',','.');
+  const result=Number(normalized);
+  if(!Number.isFinite(result)) throw new Error('valor no numérico');
+  return result;
+}
+
+async function fetchReleaseValue(indicator){
+  const rule=PAGE_RULES[indicator.id];
+  if(!rule) throw new Error(`${indicator.id}: falta regla de extracción`);
+  const response=await fetch(indicator.sourceUrl,{headers:{'user-agent':'mi-actualidad-indicator-bot/1.0'}});
+  if(!response.ok) throw new Error(`${rule.label}: fuente respondió ${response.status}`);
+  const raw=await response.text();
+  const text=raw.replace(/<script[\\s\\S]*?<\\/script>/gi,' ').replace(/<style[\\s\\S]*?<\\/style>/gi,' ').replace(/<[^>]+>/g,' ').replace(/&nbsp;/gi,' ');
+  const match=text.match(rule.pattern);
+  if(!match) throw new Error(`${rule.label}: no hay dato publicado identificable`);
+  const value=parseLocalizedNumber(match[1]);
+  const period=indicator.period || new Date().toISOString().slice(0,10);
+  return [{period,value,publishedAt:new Date().toISOString().slice(0,10),provisional:true}];
+}
+
 const adapters={
   'deficit-publico': fetchEurostatDeficit,
   'tasa-paro-epa': fetchIneSeries,
   'paro-registrado': fetchSepe,
-  'afiliacion': fetchSeguridadSocial
+  'afiliacion': fetchSeguridadSocial,
+  ...Object.fromEntries(Object.keys(PAGE_RULES).map(id=>[id,fetchReleaseValue]))
 };
-async function fetchIneSeries(indicator){
-  const seriesId=indicator.query?.seriesId;
-  if(!seriesId) throw new Error('INE: falta seriesId configurado');
-  const url=`https://servicios.ine.es/wstempus/js/ES/DATOS_SERIE/${seriesId}?nult=120`;
-  const response=await fetch(url);
-  if(!response.ok) throw new Error(`INE no disponible para ${seriesId}`);
-  const json=await response.json();
-  const series=Array.isArray(json)?json[0]:json;
-  const values=series?.Data||series?.data||[];
-  return values.map(item=>({period:String(item.Anyo??item.periodo??item.Periodo),value:Number(String(item.Valor??item.value).replace(',','.')),publishedAt:new Date().toISOString().slice(0,10),provisional:false})).filter(item=>item.period&&Number.isFinite(item.value));
-}
 
 
 const dataset=JSON.parse(await fs.readFile(DATA,'utf8'));
