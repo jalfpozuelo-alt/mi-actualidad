@@ -8,11 +8,21 @@
       "name": "Afiliación a la Seguridad Social",
       "unit": "personas",
       "frequency": "Mensual",
-      "value": null,
+      "value": 22596757,
       "previousValue": null,
-      "status": "pendiente_de_fuente",
+      "status": "verificado",
       "sourceName": "Seguridad Social",
-      "sourceUrl": "https://www.seg-social.es/"
+      "sourceUrl": "https://revista.seg-social.es/estadisticas",
+      "period": "Mitad de noviembre de 2026",
+      "publishedAt": "2026-11-30",
+      "observations": [
+        {
+          "period": "Mitad de noviembre de 2026",
+          "value": 22596757,
+          "publishedAt": "2026-11-30",
+          "provisional": true
+        }
+      ]
     },
     {
       "id": "paro-registrado",
