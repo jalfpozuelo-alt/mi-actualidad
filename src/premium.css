@@ -39,4 +39,4 @@
 .savePopup{position:fixed;inset:1.5rem 1rem auto;z-index:50;display:flex;align-items:center;justify-content:space-between;gap:1rem;max-width:32rem;margin:auto;padding:.9rem 1.1rem;border:1px solid rgba(32,112,82,.25);border-radius:14px;background:#f0fbf5;color:#174b37;box-shadow:0 14px 40px rgba(15,35,25,.18);font-weight:600}.savePopup button{border:0;background:transparent;color:inherit;font-size:1.25rem;cursor:pointer}
 .programmeSearch{display:flex;flex-wrap:wrap;align-items:center;gap:.65rem;margin:1rem 0 1.35rem}.programmeSearch label{margin-right:.35rem}.programmeSearch input{min-width:18rem;padding:.7rem .85rem;border:1px solid var(--line,#d8d8d8);border-radius:10px}.programmeSearch small{flex-basis:100%;color:#68706d}
 .tracking + .settings{display:none!important}
-@media (max-width:700px){.programmeSearch input{font-size:16px;line-height:1.2}.programmeSearch button{font-size:16px;min-height:44px}}
+@media (max-width:700px){.programmeSearch input,.measureAdmin input,.measureAdmin select{font-size:16px;line-height:1.2}.programmeSearch button,.measureAdmin button{font-size:16px;min-height:44px}}
