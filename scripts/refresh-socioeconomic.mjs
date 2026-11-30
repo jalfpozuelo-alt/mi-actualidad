@@ -24,8 +24,8 @@ async function fetchOfficialPageValue(indicator, pattern, label){
   if(!Number.isFinite(value)) throw new Error(`${label}: valor no numérico`);
   return [{period:indicator.period||new Date().toISOString().slice(0,7),value,publishedAt:new Date().toISOString().slice(0,10),provisional:false}];
 }
-async function fetchSepe(indicator){return fetchOfficialPageValue(indicator,/([\d.]+)\s+personas[^.]{0,80}(?:paro|desemple)/i,'SEPE');}
-async function fetchSeguridadSocial(indicator){return fetchOfficialPageValue(indicator,/([\d.]+)\s+(?:afiliad|personas)/i,'Seguridad Social');}
+async function fetchSepe(indicator){return fetchOfficialPageValue(indicator,/(?:se sit[uú]a en|paro registrado[^\d]{0,80})([\d.]+)/i,'SEPE');}
+async function fetchSeguridadSocial(indicator){return fetchOfficialPageValue(indicator,/([\d.]+)\s+(?:afiliad|personas|ocupados)/i,'Seguridad Social');}
 
 const PAGE_RULES = {
   'pib-real': { label: 'PIB real', pattern: /PIB[\s\S]{0,500}?([+-]?\d+(?:[.,]\d+)?)\s*%/i },
