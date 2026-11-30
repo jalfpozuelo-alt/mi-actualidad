@@ -15,7 +15,7 @@ async function fetchEurostatDeficit(indicator){
 
 
 async function fetchOfficialPageValue(indicator, pattern, label){
-  const response=await fetch(indicator.sourceUrl, {headers:{'user-agent':'mi-actualidad-indicator-bot/1.0'}});
+  const response=await fetch(indicator.sourceUrl, {headers:{'user-agent':'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131 Safari/537.36'}});
   if(!response.ok) throw new Error(`${label}: fuente no disponible`);
   const text=(await response.text()).replace(/<[^>]+>/g,' ').replace(/&nbsp;/g,' ');
   const match=text.match(pattern);
@@ -53,7 +53,7 @@ function parseLocalizedNumber(value){
 async function fetchReleaseValue(indicator){
   const rule=PAGE_RULES[indicator.id];
   if(!rule) throw new Error(`${indicator.id}: falta regla de extracción`);
-  const response=await fetch(indicator.sourceUrl,{headers:{'user-agent':'mi-actualidad-indicator-bot/1.0'}});
+  const response=await fetch(indicator.sourceUrl,{headers:{'user-agent':'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131 Safari/537.36'}});
   if(!response.ok) throw new Error(`${rule.label}: fuente respondió ${response.status}`);
   const raw=await response.text();
   const text=raw.replace(new RegExp('<script[\s\S]*?</script>','gi'),' ').replace(new RegExp('<style[\s\S]*?</style>','gi'),' ').replace(/<[^>]+>/g,' ').replace(/&nbsp;/gi,' ');
@@ -91,7 +91,7 @@ const checked=[];
 const errors=[];
 async function checkSource(indicator){
   if(!indicator.sourceUrl) throw new Error('falta fuente oficial');
-  const response=await fetch(indicator.sourceUrl,{headers:{'user-agent':'mi-actualidad-indicator-bot/1.0'}});
+  const response=await fetch(indicator.sourceUrl,{headers:{'user-agent':'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131 Safari/537.36'}});
   if(!response.ok) throw new Error(`fuente oficial respondió ${response.status}`);
   return [];
 }
