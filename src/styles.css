@@ -55,3 +55,5 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #b15f
 .countryMenu{max-height:min(60vh,520px);overflow-y:auto;overscroll-behavior:auto}
 
 .indicatorValue{display:block;font-size:1.55rem}.indicatorValue--positive{color:#16803c}.indicatorValue--negative{color:#b42318}.indicatorValue--neutral{color:#1d2926}
+
+.indicatorChart{padding:12px 0}.chartPlot{display:grid;grid-template-columns:58px 1fr;align-items:stretch}.chartPlot svg{width:100%;height:180px;overflow:visible}.chartGrid line{stroke:currentColor;stroke-opacity:.16;stroke-width:.7}.chartScale{display:flex;flex-direction:column;justify-content:space-between;font-size:.72rem;color:#68736f;padding:2px 6px 6px 0}.chartLabels{display:flex;justify-content:space-between;font-size:.72rem;color:#68736f;margin-left:58px;padding-top:6px;gap:8px}.indicatorChart circle{cursor:pointer}
