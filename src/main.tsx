@@ -8,6 +8,7 @@ import EuropaPolitica from './EuropaPolitica';
 import ParlamentoEuropeo from './ParlamentoEuropeo';
 import TalDia from './TalDia';
 import SeguimientoGobierno from './SeguimientoGobierno';
+import IndicadoresSocioeconomicos from './IndicadoresSocioeconomicos';
 import './europa-politica.css';
 import './tal-dia.css';
 
