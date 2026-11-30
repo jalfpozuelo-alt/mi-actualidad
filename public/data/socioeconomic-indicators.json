@@ -42,11 +42,11 @@
       "name": "Paro registrado",
       "unit": "personas",
       "frequency": "Mensual",
-      "value": null,
+      "value": 2355918,
       "previousValue": null,
-      "status": "pendiente_de_fuente",
+      "status": "verificado",
       "sourceName": "SEPE",
-      "sourceUrl": "https://www.sepe.es/",
+      "sourceUrl": "https://www.sepe.es/noticia/SEPE/2026/Septiembre/paro-registrado-sube-agosto-44419-personas",
       "query": {
         "provider": "SEPE",
         "cadence": "monthly",
@@ -58,7 +58,17 @@
         "nextReference": "Diciembre de 2026",
         "nextWindow": "Primeros días de enero de 2027",
         "scheduleNote": "Publicación mensual del SEPE"
-      }
+      },
+      "period": "Agosto de 2026",
+      "publishedAt": "2026-09-01",
+      "observations": [
+        {
+          "period": "Agosto de 2026",
+          "value": 2355918,
+          "publishedAt": "2026-09-01",
+          "provisional": false
+        }
+      ]
     },
     {
       "id": "tasa-paro-epa",
