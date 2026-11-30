@@ -13,9 +13,25 @@ async function fetchEurostatDeficit(indicator){
   return [{period:'2025',value,publishedAt:new Date().toISOString().slice(0,10),provisional:false}];
 }
 
+
+async function fetchOfficialPageValue(indicator, pattern, label){
+  const response=await fetch(indicator.sourceUrl, {headers:{'user-agent':'mi-actualidad-indicator-bot/1.0'}});
+  if(!response.ok) throw new Error(`${label}: fuente no disponible`);
+  const text=(await response.text()).replace(/<[^>]+>/g,' ').replace(/&nbsp;/g,' ');
+  const match=text.match(pattern);
+  if(!match) throw new Error(`${label}: no se encontró un valor verificable`);
+  const value=Number(match[1].replace(/\./g,'').replace(',','.'));
+  if(!Number.isFinite(value)) throw new Error(`${label}: valor no numérico`);
+  return [{period:indicator.period||new Date().toISOString().slice(0,7),value,publishedAt:new Date().toISOString().slice(0,10),provisional:false}];
+}
+async function fetchSepe(indicator){return fetchOfficialPageValue(indicator,/([\\d.]+)\\s+personas[^.]{0,80}(?:paro|desemple)/i,'SEPE');}
+async function fetchSeguridadSocial(indicator){return fetchOfficialPageValue(indicator,/([\\d.]+)\\s+(?:afiliad|personas)/i,'Seguridad Social');}
+
 const adapters={
   'deficit-publico': fetchEurostatDeficit,
-  'tasa-paro-epa': fetchIneSeries
+  'tasa-paro-epa': fetchIneSeries,
+  'paro-registrado': fetchSepe,
+  'afiliacion': fetchSeguridadSocial
 };
 async function fetchIneSeries(indicator){
   const seriesId=indicator.query?.seriesId;
