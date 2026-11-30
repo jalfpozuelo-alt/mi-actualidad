@@ -22,7 +22,14 @@
           "publishedAt": "2026-11-30",
           "provisional": true
         }
-      ]
+      ],
+      "query": {
+        "provider": "Seguridad Social",
+        "cadence": "monthly",
+        "endpoint": "https://www.seg-social.es/wps/portal/wss/internet/EstadisticasPresupuestosEstudios/Estadisticas",
+        "seriesId": null,
+        "method": "official-table"
+      }
     },
     {
       "id": "paro-registrado",
@@ -34,7 +41,14 @@
       "previousValue": null,
       "status": "pendiente_de_fuente",
       "sourceName": "SEPE",
-      "sourceUrl": "https://www.sepe.es/"
+      "sourceUrl": "https://www.sepe.es/",
+      "query": {
+        "provider": "SEPE",
+        "cadence": "monthly",
+        "endpoint": "https://www.sepe.es/HomeSepe/es/que-es-el-sepe/estadisticas/datos-avance/paro",
+        "seriesId": null,
+        "method": "official-table"
+      }
     },
     {
       "id": "tasa-paro-epa",
@@ -56,7 +70,14 @@
           "publishedAt": "2026-10-27",
           "provisional": false
         }
-      ]
+      ],
+      "query": {
+        "provider": "INE",
+        "cadence": "quarterly",
+        "endpoint": "https://www.ine.es/consul/serie.do?d=true&nult=15&s=EPA423474",
+        "seriesId": "EPA423474",
+        "method": "ine-series"
+      }
     },
     {
       "id": "pib-real",
@@ -68,7 +89,14 @@
       "previousValue": null,
       "status": "pendiente_de_fuente",
       "sourceName": "INE · Contabilidad Nacional",
-      "sourceUrl": "https://www.ine.es/"
+      "sourceUrl": "https://www.ine.es/",
+      "query": {
+        "provider": "INE",
+        "cadence": "quarterly",
+        "endpoint": "https://www.ine.es/consul/serie.do",
+        "seriesId": null,
+        "method": "ine-series-pending-verification"
+      }
     },
     {
       "id": "ipc-general",
@@ -80,7 +108,14 @@
       "previousValue": null,
       "status": "pendiente_de_fuente",
       "sourceName": "INE · IPC",
-      "sourceUrl": "https://www.ine.es/"
+      "sourceUrl": "https://www.ine.es/",
+      "query": {
+        "provider": "INE",
+        "cadence": "monthly",
+        "endpoint": "https://www.ine.es/consul/serie.do",
+        "seriesId": null,
+        "method": "ine-series-pending-verification"
+      }
     },
     {
       "id": "coste-salarial-real",
@@ -92,7 +127,14 @@
       "previousValue": null,
       "status": "pendiente_de_fuente",
       "sourceName": "INE · ETCL",
-      "sourceUrl": "https://www.ine.es/"
+      "sourceUrl": "https://www.ine.es/",
+      "query": {
+        "provider": "INE",
+        "cadence": "quarterly",
+        "endpoint": "https://www.ine.es/consul/serie.do",
+        "seriesId": null,
+        "method": "ine-series-pending-verification"
+      }
     },
     {
       "id": "vivienda",
@@ -104,7 +146,14 @@
       "previousValue": null,
       "status": "pendiente_de_fuente",
       "sourceName": "INE · IPV",
-      "sourceUrl": "https://www.ine.es/"
+      "sourceUrl": "https://www.ine.es/",
+      "query": {
+        "provider": "INE",
+        "cadence": "quarterly",
+        "endpoint": "https://www.ine.es/consul/serie.do",
+        "seriesId": null,
+        "method": "ine-series-pending-verification"
+      }
     },
     {
       "id": "deuda-publica",
@@ -116,7 +165,35 @@
       "previousValue": null,
       "status": "pendiente_de_fuente",
       "sourceName": "Banco de España",
-      "sourceUrl": "https://www.bde.es/"
+      "sourceUrl": "https://www.bde.es/",
+      "query": {
+        "provider": "Banco de España",
+        "cadence": "monthly",
+        "endpoint": "https://www.bde.es/webbe/es/estadis/infoest/temas/estadistica-sector-publico.html",
+        "seriesId": null,
+        "method": "official-table"
+      }
     }
-  ]
+  ],
+  "updatePlan": {
+    "version": 1,
+    "runOrder": [
+      "afiliacion",
+      "paro-registrado",
+      "tasa-paro-epa",
+      "pib-real",
+      "ipc-general",
+      "coste-salarial-real",
+      "vivienda",
+      "deuda-publica"
+    ],
+    "rules": {
+      "preserveHistory": true,
+      "recordPublicationDate": true,
+      "markProvisional": true,
+      "skipUnchanged": true,
+      "keepLastValidOnError": true
+    },
+    "lastCatalogReview": "2026-11-30"
+  }
 }
