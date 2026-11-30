@@ -1,119 +1,677 @@
 {
   "schemaVersion": 1,
-  "date": "2026-11-29",
+  "date": "2026-11-30",
   "source": "Wikimedia",
   "items": [
     {
-      "text": "en España, se celebran elecciones generales.",
+      "text": "en el Estadio Monumental, Argentina, disputándose la final de la Copa Libertadores entre Mineiro y Botafogo, Gregore es expulsado a los 30 segundos de partido. Siendo la expulsión más rápida de la historia de la final continental y la tercera más rápida la historia de todo el torneo de CONMEBOL. No obstante a este incidencia, Botafogo se coronó campeón de América, ganando 3 a 1.",
       "pages": [
         {
           "type": "standard",
-          "title": "Elecciones_generales_de_España_de_2026",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Elecciones generales de España de 2026</span></span>",
+          "title": "Estadio_Monumental_(River_Plate)",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Estadio Monumental (River Plate)</span></span>",
           "namespace": {
             "id": 0,
             "text": ""
           },
-          "wikibase_item": "Q120973028",
+          "wikibase_item": "Q276354",
           "titles": {
-            "canonical": "Elecciones_generales_de_España_de_2026",
-            "normalized": "Elecciones generales de España de 2026",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Elecciones generales de España de 2026</span></span>"
+            "canonical": "Estadio_Monumental_(River_Plate)",
+            "normalized": "Estadio Monumental (River Plate)",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Estadio Monumental (River Plate)</span></span>"
           },
-          "pageid": 11613701,
+          "pageid": 108913,
           "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/2026_Spanish_general_election_map.svg/langes-330px-2026_Spanish_general_election_map.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Estadio_mas_monumental.jpg/330px-Estadio_mas_monumental.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
             "width": 330,
-            "height": 239
+            "height": 186
           },
           "originalimage": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/2026_Spanish_general_election_map.svg/langes-960px-2026_Spanish_general_election_map.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 536,
-            "height": 389
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Estadio_mas_monumental.jpg/3840px-Estadio_mas_monumental.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 4000,
+            "height": 2250
           },
           "lang": "es",
           "dir": "ltr",
-          "revision": "176516630",
-          "tid": "4b21fd7d-ebfc-11f1-834f-592511f9fb60",
-          "timestamp": "2026-11-29T13:53:45Z",
-          "description": "elecciones generales en España",
+          "revision": "176452094",
+          "tid": "02211e71-e86d-11f1-a85a-376a402f1285",
+          "timestamp": "2026-11-25T01:10:31Z",
+          "description": "estadio de fútbol en Buenos Aires, Argentina",
+          "description_source": "central",
+          "coordinates": {
+            "lat": -34.54527778,
+            "lon": -58.44972222
+          },
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Estadio_Monumental_(River_Plate)",
+              "revisions": "https://es.wikipedia.org/wiki/Estadio_Monumental_(River_Plate)?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Estadio_Monumental_(River_Plate)?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Estadio_Monumental_(River_Plate)"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Estadio_Monumental_(River_Plate)",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Estadio_Monumental_(River_Plate)",
+              "edit": "https://es.wikipedia.org/wiki/Estadio_Monumental_(River_Plate)?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Estadio_Monumental_(River_Plate)"
+            }
+          },
+          "extract": "El Estadio Monumental es un recinto deportivo mundialista propiedad del Club Atlético River Plate, ubicado en la ciudad de Buenos Aires, Argentina. Situado en la avenida Figueroa Alcorta 7597, en el barrio de Belgrano, Fue inaugurado el 25 de mayo de 1938 con el partido amistoso entre River Plate y Peñarol de Uruguay, que finalizó 3–1 a favor del equipo local.",
+          "extract_html": "<p>El <b>Estadio Monumental</b> es un recinto deportivo mundialista propiedad del Club Atlético River Plate, ubicado en la ciudad de Buenos Aires, Argentina. Situado en la avenida Figueroa Alcorta 7597, en el barrio de Belgrano, Fue inaugurado el 25 de mayo de 1938 con el partido amistoso entre River Plate y Peñarol de Uruguay, que finalizó 3–1 a favor del equipo local.</p>",
+          "normalizedtitle": "Estadio Monumental (River Plate)"
+        },
+        {
+          "type": "standard",
+          "title": "Argentina",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Argentina</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q414",
+          "titles": {
+            "canonical": "Argentina",
+            "normalized": "Argentina",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Argentina</span></span>"
+          },
+          "pageid": 10,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Flag_of_Argentina.svg/langes-330px-Flag_of_Argentina.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 206
+          },
+          "originalimage": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Flag_of_Argentina.svg/langes-960px-Flag_of_Argentina.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 800,
+            "height": 500
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "176457225",
+          "tid": "afc11ae5-e8c7-11f1-b823-7dc84f1a4b3d",
+          "timestamp": "2026-11-25T11:59:37Z",
+          "description": "país de América del Sur",
           "description_source": "central",
           "content_urls": {
             "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Elecciones_generales_de_Espa%C3%B1a_de_2026",
-              "revisions": "https://es.wikipedia.org/wiki/Elecciones_generales_de_Espa%C3%B1a_de_2026?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Elecciones_generales_de_Espa%C3%B1a_de_2026?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Elecciones_generales_de_Espa%C3%B1a_de_2026"
+              "page": "https://es.wikipedia.org/wiki/Argentina",
+              "revisions": "https://es.wikipedia.org/wiki/Argentina?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Argentina?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Argentina"
             },
             "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Elecciones_generales_de_Espa%C3%B1a_de_2026",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Elecciones_generales_de_Espa%C3%B1a_de_2026",
-              "edit": "https://es.wikipedia.org/wiki/Elecciones_generales_de_Espa%C3%B1a_de_2026?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Elecciones_generales_de_Espa%C3%B1a_de_2026"
+              "page": "https://es.wikipedia.org/wiki/Argentina",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Argentina",
+              "edit": "https://es.wikipedia.org/wiki/Argentina?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Argentina"
             }
           },
-          "extract": "El domingo 29 de noviembre de 2026 se celebrarán elecciones generales en España. Serán las decimoséptimas elecciones democráticas y las sextas con Felipe VI como rey de España. Son conocidas también por el numerónimo 29-N.",
-          "extract_html": "<p>El domingo 29 de noviembre de 2026 se celebrarán <b>elecciones generales en España</b>. Serán las decimoséptimas elecciones democráticas y las sextas con Felipe VI como rey de España. Son conocidas también por el numerónimo <b>29-N</b>.</p>",
-          "normalizedtitle": "Elecciones generales de España de 2026"
-        }
-      ],
-      "year": 2026
-    },
-    {
-      "text": "En el Teatro del Châtelet, París, Lionel Messi gana el balón de oro 2021 en la edición masculina, premiado por la revista francesa France Football.",
-      "pages": [
+          "extract": "Argentina, oficialmente República Argentina, es un país soberano ubicado en el extremo sur y sudeste de América del Sur. Adopta la forma de gobierno democrática, federal, representativa y republicana. Se constituye como un país federal descentralizado, compuesto por veintitrés provincias más la Ciudad Autónoma de Buenos Aires, designada como capital federal.",
+          "extract_html": "<p><b>Argentina</b>, oficialmente <b>República Argentina</b>, es un país soberano ubicado en el extremo sur y sudeste de América del Sur. Adopta la forma de gobierno democrática, federal, representativa y republicana. Se constituye como un país federal descentralizado, compuesto por veintitrés provincias más la Ciudad Autónoma de Buenos Aires, designada como capital federal.</p>",
+          "normalizedtitle": "Argentina"
+        },
         {
           "type": "standard",
-          "title": "Teatro_del_Châtelet",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Teatro del Châtelet</span></span>",
+          "title": "Copa_Libertadores_2024",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Copa Libertadores 2024</span></span>",
           "namespace": {
             "id": 0,
             "text": ""
           },
-          "wikibase_item": "Q1469315",
+          "wikibase_item": "Q122199497",
           "titles": {
-            "canonical": "Teatro_del_Châtelet",
-            "normalized": "Teatro del Châtelet",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Teatro del Châtelet</span></span>"
+            "canonical": "Copa_Libertadores_2024",
+            "normalized": "Copa Libertadores 2024",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Copa Libertadores 2024</span></span>"
           },
-          "pageid": 2304254,
+          "pageid": 10653756,
           "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Th%C3%A9%C3%A2tre_du_Ch%C3%A2telet_Fa%C3%A7ade_%28cropped%29.jpg/330px-Th%C3%A9%C3%A2tre_du_Ch%C3%A2telet_Fa%C3%A7ade_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Torcedores_do_Botafogo_no_Monumental_de_N%C3%BA%C3%B1ez.jpg/330px-Torcedores_do_Botafogo_no_Monumental_de_N%C3%BA%C3%B1ez.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
             "width": 330,
-            "height": 202
+            "height": 186
           },
           "originalimage": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Th%C3%A9%C3%A2tre_du_Ch%C3%A2telet_Fa%C3%A7ade_%28cropped%29.jpg/3840px-Th%C3%A9%C3%A2tre_du_Ch%C3%A2telet_Fa%C3%A7ade_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 4361,
-            "height": 2665
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Torcedores_do_Botafogo_no_Monumental_de_N%C3%BA%C3%B1ez.jpg/3840px-Torcedores_do_Botafogo_no_Monumental_de_N%C3%BA%C3%B1ez.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 4000,
+            "height": 2252
           },
           "lang": "es",
           "dir": "ltr",
-          "revision": "173774521",
-          "tid": "129faf29-5f46-11f1-9d58-bed9e3003dd0",
-          "timestamp": "2026-06-03T12:16:39Z",
+          "revision": "175468835",
+          "tid": "b51697dd-b5f4-11f1-a28e-75b253bbdce1",
+          "timestamp": "2026-09-21T19:43:24Z",
+          "description": "65.ª edición de la Copa Conmebol Libertadores",
+          "description_source": "central",
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Copa_Libertadores_2024",
+              "revisions": "https://es.wikipedia.org/wiki/Copa_Libertadores_2024?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Copa_Libertadores_2024?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Copa_Libertadores_2024"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Copa_Libertadores_2024",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Copa_Libertadores_2024",
+              "edit": "https://es.wikipedia.org/wiki/Copa_Libertadores_2024?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Copa_Libertadores_2024"
+            }
+          },
+          "extract": "La Copa Libertadores 2024, denominada oficialmente Copa Conmebol Libertadores 2024, fue la sexagésima quinta edición del torneo de clubes más importante de América del Sur, organizado por la Conmebol. Participaron equipos de diez países sudamericanos: Argentina, Bolivia, Brasil, Chile, Colombia, Ecuador, Paraguay, Perú, Uruguay y Venezuela.",
+          "extract_html": "<p>La <b>Copa Libertadores 2024</b>, denominada oficialmente <b>Copa Conmebol Libertadores 2024</b>, fue la sexagésima quinta edición del torneo de clubes más importante de América del Sur, organizado por la Conmebol. Participaron equipos de diez países sudamericanos: Argentina, Bolivia, Brasil, Chile, Colombia, Ecuador, Paraguay, Perú, Uruguay y Venezuela.</p>",
+          "normalizedtitle": "Copa Libertadores 2024"
+        },
+        {
+          "type": "standard",
+          "title": "Clube_Atlético_Mineiro",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Clube Atlético Mineiro</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q270995",
+          "titles": {
+            "canonical": "Clube_Atlético_Mineiro",
+            "normalized": "Clube Atlético Mineiro",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Clube Atlético Mineiro</span></span>"
+          },
+          "pageid": 552001,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Clube_Atl%C3%A9tico_Mineiro_logo.svg/langes-330px-Clube_Atl%C3%A9tico_Mineiro_logo.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 491
+          },
+          "originalimage": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Clube_Atl%C3%A9tico_Mineiro_logo.svg/langes-960px-Clube_Atl%C3%A9tico_Mineiro_logo.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 512,
+            "height": 762
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "176408160",
+          "tid": "a5c0c4aa-e60e-11f1-840a-eec207a288f8",
+          "timestamp": "2026-11-22T00:50:01Z",
+          "description": "club de fútbol brasileño",
+          "description_source": "central",
           "coordinates": {
-            "lat": 48.85777778,
-            "lon": 2.34638889
+            "lat": -19.92733611,
+            "lon": -43.94670833
           },
           "content_urls": {
             "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Teatro_del_Ch%C3%A2telet",
-              "revisions": "https://es.wikipedia.org/wiki/Teatro_del_Ch%C3%A2telet?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Teatro_del_Ch%C3%A2telet?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Teatro_del_Ch%C3%A2telet"
+              "page": "https://es.wikipedia.org/wiki/Clube_Atl%C3%A9tico_Mineiro",
+              "revisions": "https://es.wikipedia.org/wiki/Clube_Atl%C3%A9tico_Mineiro?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Clube_Atl%C3%A9tico_Mineiro?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Clube_Atl%C3%A9tico_Mineiro"
             },
             "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Teatro_del_Ch%C3%A2telet",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Teatro_del_Ch%C3%A2telet",
-              "edit": "https://es.wikipedia.org/wiki/Teatro_del_Ch%C3%A2telet?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Teatro_del_Ch%C3%A2telet"
+              "page": "https://es.wikipedia.org/wiki/Clube_Atl%C3%A9tico_Mineiro",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Clube_Atl%C3%A9tico_Mineiro",
+              "edit": "https://es.wikipedia.org/wiki/Clube_Atl%C3%A9tico_Mineiro?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Clube_Atl%C3%A9tico_Mineiro"
             }
           },
-          "extract": "El Teatro del Châtelet es un teatro de ópera parisiense situado en el primer distrito de la ciudad. Es uno de los dos teatros construidos sobre la antigua ubicación de una pequeña fortaleza (chatelet). Fue diseñado por Gabriel Davioud a petición del barón Haussmann entre 1860 y 1862. En su interior se entregan cada año los Premios César.",
-          "extract_html": "<p>El <b>Teatro del Châtelet</b> es un teatro de ópera parisiense situado en el primer distrito de la ciudad. Es uno de los dos teatros construidos sobre la antigua ubicación de una pequeña fortaleza (<i>chatelet</i>). Fue diseñado por Gabriel Davioud a petición del barón Haussmann entre 1860 y 1862. En su interior se entregan cada año los Premios César.</p>",
-          "normalizedtitle": "Teatro del Châtelet"
+          "extract": "El Clube Atlético Mineiro, conocido popularmente como Atlético Mineiro y cuyo acrónimo es CAM, es un club deportivo de Belo Horizonte, capital del Estado de Minas Gerais, Brasil. Fundado en 25 de marzo de 1908 por un grupo de estudiantes, y tiene como sus tradicionales colores el blanco y negro. Su símbolo y más popular apodo es el Gallo (galo), mascota oficial a finales del 1930. De acuerdo con BDO RCS Auditores Independientes, la marca de Atlético es el noveno valor más alto entre los clubes de Brasil y el segundo de Minas Gerais, superando los 357 millones de reales. El Atlético Mineiro tiene su propio estadio el Arena MRV, con una capacidad de 47.465 espectadores, siendo este uno de los estadios más modernos de Brasil.",
+          "extract_html": "<p>El <b>Clube Atlético Mineiro</b>, conocido popularmente como <b>Atlético Mineiro</b> y cuyo acrónimo es <b>CAM</b>, es un club deportivo de Belo Horizonte, capital del Estado de Minas Gerais, Brasil. Fundado en 25 de marzo de 1908 por un grupo de estudiantes, y tiene como sus tradicionales colores el blanco y negro. Su símbolo y más popular apodo es el <i>Gallo</i> (galo), mascota oficial a finales del 1930. De acuerdo con BDO RCS Auditores Independientes, la marca de Atlético es el noveno valor más alto entre los clubes de Brasil y el segundo de Minas Gerais, superando los 357 millones de reales. El Atlético Mineiro tiene su propio estadio el Arena MRV, con una capacidad de 47.465 espectadores, siendo este uno de los estadios más modernos de Brasil.</p>",
+          "normalizedtitle": "Clube Atlético Mineiro"
         },
+        {
+          "type": "standard",
+          "title": "Botafogo_de_Futebol_e_Regatas",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Botafogo de Futebol e Regatas</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q80958",
+          "titles": {
+            "canonical": "Botafogo_de_Futebol_e_Regatas",
+            "normalized": "Botafogo de Futebol e Regatas",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Botafogo de Futebol e Regatas</span></span>"
+          },
+          "pageid": 455794,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Botafogo_de_Futebol_e_Regatas_logo.svg/langes-330px-Botafogo_de_Futebol_e_Regatas_logo.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 372
+          },
+          "originalimage": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Botafogo_de_Futebol_e_Regatas_logo.svg/langes-330px-Botafogo_de_Futebol_e_Regatas_logo.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 266,
+            "height": 300
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "176526248",
+          "tid": "e1880819-ec60-11f1-8e89-efd9ed0e92d1",
+          "timestamp": "2026-11-30T01:53:47Z",
+          "description": "club deportivo de Río de Janeiro, Brasil",
+          "description_source": "central",
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Botafogo_de_Futebol_e_Regatas",
+              "revisions": "https://es.wikipedia.org/wiki/Botafogo_de_Futebol_e_Regatas?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Botafogo_de_Futebol_e_Regatas?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Botafogo_de_Futebol_e_Regatas"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Botafogo_de_Futebol_e_Regatas",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Botafogo_de_Futebol_e_Regatas",
+              "edit": "https://es.wikipedia.org/wiki/Botafogo_de_Futebol_e_Regatas?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Botafogo_de_Futebol_e_Regatas"
+            }
+          },
+          "extract": "El Botafogo de Futebol e Regatas, conocido simplemente como Botafogo, es un club deportivo brasileño con sede en el barrio homónimo, en Río de Janeiro, juega en la primera división del fútbol brasileño. Sus mayores glorias deportivas se han dado en el fútbol, pero también se destaca en el remo, voleibol, baloncesto, deportes acuáticos y otros más. Fundado como club de remo el 1 de julio de 1894 con el nombre de «Club de Regatas Botafogo», se fusionó con el Botafogo Football Club el 8 de diciembre de 1942, otro club del mismo barrio, fundado oficialmente el 12 de agosto de 1904. Botafogo es un equipo muy conocido porque tiene el mayor número de jugadores llamados a la selección brasileña en los mundiales: son 97 en general y 47 en Copas del Mundo. Sus colores son negro y blanco, y es conocido como «Estrella solitaria», en alusión a la estrella que decora su escudo.",
+          "extract_html": "<p>El <b>Botafogo de Futebol e Regatas</b>, conocido simplemente como <b>Botafogo</b>, es un club deportivo brasileño con sede en el barrio homónimo, en Río de Janeiro, juega en la primera división del fútbol brasileño. Sus mayores glorias deportivas se han dado en el fútbol, pero también se destaca en el remo, voleibol, baloncesto, deportes acuáticos y otros más. Fundado como club de remo el 1 de julio de 1894 con el nombre de «Club de Regatas Botafogo», se fusionó con el Botafogo Football Club el 8 de diciembre de 1942, otro club del mismo barrio, fundado oficialmente el 12 de agosto de 1904. Botafogo es un equipo muy conocido porque tiene el mayor número de jugadores llamados a la selección brasileña en los mundiales: son 97 en general y 47 en Copas del Mundo. Sus colores son negro y blanco, y es conocido como «Estrella solitaria», en alusión a la estrella que decora su escudo.</p>",
+          "normalizedtitle": "Botafogo de Futebol e Regatas"
+        },
+        {
+          "type": "standard",
+          "title": "Gregore_de_Magalhães_da_Silva",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Gregore de Magalhães da Silva</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q24084736",
+          "titles": {
+            "canonical": "Gregore_de_Magalhães_da_Silva",
+            "normalized": "Gregore de Magalhães da Silva",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Gregore de Magalhães da Silva</span></span>"
+          },
+          "pageid": 11060447,
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "176463862",
+          "tid": "d78ba193-e916-11f1-8a96-4911dd6f18ba",
+          "timestamp": "2026-11-25T21:26:14Z",
+          "description": "futbolista brasileño",
+          "description_source": "central",
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Gregore_de_Magalh%C3%A3es_da_Silva",
+              "revisions": "https://es.wikipedia.org/wiki/Gregore_de_Magalh%C3%A3es_da_Silva?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Gregore_de_Magalh%C3%A3es_da_Silva?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Gregore_de_Magalh%C3%A3es_da_Silva"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Gregore_de_Magalh%C3%A3es_da_Silva",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Gregore_de_Magalh%C3%A3es_da_Silva",
+              "edit": "https://es.wikipedia.org/wiki/Gregore_de_Magalh%C3%A3es_da_Silva?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Gregore_de_Magalh%C3%A3es_da_Silva"
+            }
+          },
+          "extract": "Gregore de Magalhães Silva Favero, conocido simplemente como Gregore, es un futbolista brasileño que juega de centrocampista defensivo en Al-Rayyan S. C. de la Liga de fútbol de Catar.",
+          "extract_html": "<p><b>Gregore de Magalhães Silva Favero</b>, conocido simplemente como <b>Gregore</b>, es un futbolista brasileño que juega de centrocampista defensivo en Al-Rayyan S. C. de la Liga de fútbol de Catar.</p>",
+          "normalizedtitle": "Gregore de Magalhães da Silva"
+        },
+        {
+          "type": "standard",
+          "title": "Confederación_Sudamericana_de_Fútbol",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Confederación Sudamericana de Fútbol</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q58733",
+          "titles": {
+            "canonical": "Confederación_Sudamericana_de_Fútbol",
+            "normalized": "Confederación Sudamericana de Fútbol",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Confederación Sudamericana de Fútbol</span></span>"
+          },
+          "pageid": 52718,
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "176517392",
+          "tid": "1f0b7845-ec06-11f1-a5cf-d2b7d621f52e",
+          "timestamp": "2026-11-29T15:04:06Z",
+          "description": "confederación de asociaciones de fútbol nacionales de Sudamérica",
+          "description_source": "central",
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Confederaci%C3%B3n_Sudamericana_de_F%C3%BAtbol",
+              "revisions": "https://es.wikipedia.org/wiki/Confederaci%C3%B3n_Sudamericana_de_F%C3%BAtbol?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Confederaci%C3%B3n_Sudamericana_de_F%C3%BAtbol?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Confederaci%C3%B3n_Sudamericana_de_F%C3%BAtbol"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Confederaci%C3%B3n_Sudamericana_de_F%C3%BAtbol",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Confederaci%C3%B3n_Sudamericana_de_F%C3%BAtbol",
+              "edit": "https://es.wikipedia.org/wiki/Confederaci%C3%B3n_Sudamericana_de_F%C3%BAtbol?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Confederaci%C3%B3n_Sudamericana_de_F%C3%BAtbol"
+            }
+          },
+          "extract": "La Confederación Sudamericana de Fútbol o Conmebol, es la confederación de asociaciones (federaciones) de fútbol nacionales de América del Sur. Con diez miembros, es la confederación de la FIFA con menor cantidad de asociados. Fundada el 9 de julio de 1916 en Buenos Aires, Argentina, fue la primera confederación creada, casi 40 años antes que las siguientes.",
+          "extract_html": "<p>La <b>Confederación Sudamericana de Fútbol</b> o <b>Conmebol</b>, es la confederación de asociaciones (federaciones) de fútbol nacionales de América del Sur. Con diez miembros, es la confederación de la FIFA con menor cantidad de asociados. Fundada el 9 de julio de 1916 en Buenos Aires, Argentina, fue la primera confederación creada, casi 40 años antes que las siguientes.</p>",
+          "normalizedtitle": "Confederación Sudamericana de Fútbol"
+        }
+      ],
+      "year": 2024
+    },
+    {
+      "text": "Barbados se independiza del Imperio británico.",
+      "pages": [
+        {
+          "type": "standard",
+          "title": "Barbados",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Barbados</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q244",
+          "titles": {
+            "canonical": "Barbados",
+            "normalized": "Barbados",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Barbados</span></span>"
+          },
+          "pageid": 7824,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Flag_of_Barbados.svg/langes-330px-Flag_of_Barbados.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 220
+          },
+          "originalimage": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Flag_of_Barbados.svg/langes-1920px-Flag_of_Barbados.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 1500,
+            "height": 1000
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "176047884",
+          "tid": "877ae777-d332-11f1-ae18-c5ab275c7393",
+          "timestamp": "2026-10-29T00:49:00Z",
+          "description": "país insular del Caribe",
+          "description_source": "central",
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Barbados",
+              "revisions": "https://es.wikipedia.org/wiki/Barbados?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Barbados?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Barbados"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Barbados",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Barbados",
+              "edit": "https://es.wikipedia.org/wiki/Barbados?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Barbados"
+            }
+          },
+          "extract": "Barbados es un país insular de las Antillas cuya forma de gobierno es una república parlamentaria compuesta por once parroquias. Está ubicado en las Antillas Menores, al noreste del territorio continental de Venezuela, justo al este de Santa Lucía y San Vicente y las Granadinas. Su capital y ciudad más poblada es Bridgetown. Fue colonizado por los británicos y forma parte de la Mancomunidad de Naciones.",
+          "extract_html": "<p><b>Barbados</b> es un país insular de las Antillas cuya forma de gobierno es una república parlamentaria compuesta por once parroquias. Está ubicado en las Antillas Menores, al noreste del territorio continental de Venezuela, justo al este de Santa Lucía y San Vicente y las Granadinas. Su capital y ciudad más poblada es Bridgetown. Fue colonizado por los británicos y forma parte de la Mancomunidad de Naciones.</p>",
+          "normalizedtitle": "Barbados"
+        },
+        {
+          "type": "standard",
+          "title": "Reino_Unido",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Reino Unido</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q145",
+          "titles": {
+            "canonical": "Reino_Unido",
+            "normalized": "Reino Unido",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Reino Unido</span></span>"
+          },
+          "pageid": 5343,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Flag_of_the_United_Kingdom_%283-5%29.svg/langes-330px-Flag_of_the_United_Kingdom_%283-5%29.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 198
+          },
+          "originalimage": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Flag_of_the_United_Kingdom_%283-5%29.svg/langes-1280px-Flag_of_the_United_Kingdom_%283-5%29.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 1000,
+            "height": 600
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "176361263",
+          "tid": "9e937ef8-e39e-11f1-bbaf-d0f03b783dd4",
+          "timestamp": "2026-11-18T22:23:03Z",
+          "description": "país insular de Europa del Norte con territorios de ultramar en Europa, América, África, Asia y Oceanía",
+          "description_source": "central",
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Reino_Unido",
+              "revisions": "https://es.wikipedia.org/wiki/Reino_Unido?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Reino_Unido?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Reino_Unido"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Reino_Unido",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Reino_Unido",
+              "edit": "https://es.wikipedia.org/wiki/Reino_Unido?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Reino_Unido"
+            }
+          },
+          "extract": "El Reino Unido, oficialmente el Reino Unido de Gran Bretaña e Irlanda del Norte, es un país soberano e insular ubicado al noroeste de la Europa continental. Su territorio está formado geográficamente por la isla de Gran Bretaña, el noreste de la isla de Irlanda y pequeñas islas adyacentes. Su capital y ciudad más poblada es Londres. Desde la independencia de la República de Irlanda, Irlanda del Norte ha sido la única parte del país con una frontera terrestre, hasta la inauguración del Eurotúnel, que es conocido por unir por tierra a la isla de Gran Bretaña con Francia y las tierras continentales europeas. Gran Bretaña limita al norte y al oeste con el océano Atlántico, al este con el mar del Norte, al sur con el canal de la Mancha y al oeste con el mar de Irlanda. El inglés es el idioma de facto y como tal comprende una de las naciones centrales de la angloesfera.",
+          "extract_html": "<p>El <b>Reino Unido</b>, oficialmente el <b>Reino Unido de Gran Bretaña e Irlanda del Norte</b>, es un país soberano e insular ubicado al noroeste de la Europa continental. Su territorio está formado geográficamente por la isla de Gran Bretaña, el noreste de la isla de Irlanda y pequeñas islas adyacentes. Su capital y ciudad más poblada es Londres. Desde la independencia de la República de Irlanda, Irlanda del Norte ha sido la única parte del país con una frontera terrestre, hasta la inauguración del Eurotúnel, que es conocido por unir por tierra a la isla de Gran Bretaña con Francia y las tierras continentales europeas. Gran Bretaña limita al norte y al oeste con el océano Atlántico, al este con el mar del Norte, al sur con el canal de la Mancha y al oeste con el mar de Irlanda. El inglés es el idioma <i>de facto</i> y como tal comprende una de las naciones centrales de la angloesfera.</p>",
+          "normalizedtitle": "Reino Unido"
+        }
+      ],
+      "year": 1966
+    },
+    {
+      "text": "en Argentina, apertura del Teatro del Pueblo, primer teatro independiente de Latinoamérica.",
+      "pages": [
+        {
+          "type": "standard",
+          "title": "Argentina",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Argentina</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q414",
+          "titles": {
+            "canonical": "Argentina",
+            "normalized": "Argentina",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Argentina</span></span>"
+          },
+          "pageid": 10,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Flag_of_Argentina.svg/langes-330px-Flag_of_Argentina.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 206
+          },
+          "originalimage": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Flag_of_Argentina.svg/langes-960px-Flag_of_Argentina.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 800,
+            "height": 500
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "176457225",
+          "tid": "afc11ae5-e8c7-11f1-b823-7dc84f1a4b3d",
+          "timestamp": "2026-11-25T11:59:37Z",
+          "description": "país de América del Sur",
+          "description_source": "central",
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Argentina",
+              "revisions": "https://es.wikipedia.org/wiki/Argentina?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Argentina?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Argentina"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Argentina",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Argentina",
+              "edit": "https://es.wikipedia.org/wiki/Argentina?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Argentina"
+            }
+          },
+          "extract": "Argentina, oficialmente República Argentina, es un país soberano ubicado en el extremo sur y sudeste de América del Sur. Adopta la forma de gobierno democrática, federal, representativa y republicana. Se constituye como un país federal descentralizado, compuesto por veintitrés provincias más la Ciudad Autónoma de Buenos Aires, designada como capital federal.",
+          "extract_html": "<p><b>Argentina</b>, oficialmente <b>República Argentina</b>, es un país soberano ubicado en el extremo sur y sudeste de América del Sur. Adopta la forma de gobierno democrática, federal, representativa y republicana. Se constituye como un país federal descentralizado, compuesto por veintitrés provincias más la Ciudad Autónoma de Buenos Aires, designada como capital federal.</p>",
+          "normalizedtitle": "Argentina"
+        },
+        {
+          "type": "standard",
+          "title": "Teatro_del_Pueblo_(Buenos_Aires)",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Teatro del Pueblo (Buenos Aires)</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q5680943",
+          "titles": {
+            "canonical": "Teatro_del_Pueblo_(Buenos_Aires)",
+            "normalized": "Teatro del Pueblo (Buenos Aires)",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Teatro del Pueblo (Buenos Aires)</span></span>"
+          },
+          "pageid": 5119580,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Teatrodelpuebloentrada.jpg/330px-Teatrodelpuebloentrada.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 386
+          },
+          "originalimage": {
+            "source": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Teatrodelpuebloentrada.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "width": 467,
+            "height": 546
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "173286728",
+          "tid": "c8a68b50-4741-11f1-9c35-a8233d925fcc",
+          "timestamp": "2026-05-03T22:45:29Z",
+          "description": "teatro en Argentina",
+          "description_source": "central",
+          "coordinates": {
+            "lat": -34.604338,
+            "lon": -58.380412
+          },
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Teatro_del_Pueblo_(Buenos_Aires)",
+              "revisions": "https://es.wikipedia.org/wiki/Teatro_del_Pueblo_(Buenos_Aires)?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Teatro_del_Pueblo_(Buenos_Aires)?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Teatro_del_Pueblo_(Buenos_Aires)"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Teatro_del_Pueblo_(Buenos_Aires)",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Teatro_del_Pueblo_(Buenos_Aires)",
+              "edit": "https://es.wikipedia.org/wiki/Teatro_del_Pueblo_(Buenos_Aires)?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Teatro_del_Pueblo_(Buenos_Aires)"
+            }
+          },
+          "extract": "El Teatro del Pueblo es el primer teatro independiente de Argentina.",
+          "extract_html": "<p>El <b>Teatro del Pueblo</b> es el primer teatro independiente de Argentina.</p>",
+          "normalizedtitle": "Teatro del Pueblo (Buenos Aires)"
+        }
+      ],
+      "year": 1930
+    },
+    {
+      "text": "la cantante estadounidense Ariana Grande estrena el video musical Thank U, Next, considerado un referente que marcó la cultura pop actual.",
+      "pages": [
+        {
+          "type": "standard",
+          "title": "Ariana_Grande",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Ariana Grande</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q151892",
+          "titles": {
+            "canonical": "Ariana_Grande",
+            "normalized": "Ariana Grande",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Ariana Grande</span></span>"
+          },
+          "pageid": 4225612,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/ArianaGrande-byPhilipRomano.jpg/330px-ArianaGrande-byPhilipRomano.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 496
+          },
+          "originalimage": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/ArianaGrande-byPhilipRomano.jpg/3840px-ArianaGrande-byPhilipRomano.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 4024,
+            "height": 6048
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "176514935",
+          "tid": "8c55e335-ebdb-11f1-97c4-f0bba94a635e",
+          "timestamp": "2026-11-29T09:59:21Z",
+          "description": "cantautora y actriz estadounidense",
+          "description_source": "central",
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Ariana_Grande",
+              "revisions": "https://es.wikipedia.org/wiki/Ariana_Grande?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Ariana_Grande?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Ariana_Grande"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Ariana_Grande",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Ariana_Grande",
+              "edit": "https://es.wikipedia.org/wiki/Ariana_Grande?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Ariana_Grande"
+            }
+          },
+          "extract": "Ariana Grande-Butera es una cantante, compositora, productora, empresaria y actriz estadounidense. Inició su carrera artística en Broadway a los 15 años, al participar en el musical 13 (2008). Alcanzó notoriedad al interpretar a Cat Valentine en las series de televisión de Nickelodeon Victorious (2010-2013) y Sam & Cat (2013-2014). En 2011, firmó con Republic Records, luego de que ejecutivos del sello descubrieran vídeos suyos interpretando versiones de canciones en YouTube. Su álbum debut, Yours Truly (2013), un trabajo de pop y R&B influenciado por el doo wop de la década de 1950, encabezó el Billboard 200 de Estados Unidos, mientras que su sencillo principal, «The Way», alcanzó el top 10 del Billboard Hot 100.",
+          "extract_html": "<p><b>Ariana Grande-Butera</b> es una cantante, compositora, productora, empresaria y actriz estadounidense. Inició su carrera artística en Broadway a los 15 años, al participar en el musical <i>13</i> (2008). Alcanzó notoriedad al interpretar a Cat Valentine en las series de televisión de Nickelodeon <i>Victorious</i> (2010-2013) y <i>Sam &amp; Cat</i> (2013-2014). En 2011, firmó con Republic Records, luego de que ejecutivos del sello descubrieran vídeos suyos interpretando versiones de canciones en YouTube. Su álbum debut, <i>Yours Truly</i> (2013), un trabajo de pop y R&amp;B influenciado por el <i>doo wop</i> de la década de 1950, encabezó el <span><i>Billboard</i> 200</span> de Estados Unidos, mientras que su sencillo principal, «The Way», alcanzó el <i>top</i> 10 del <span><i>Billboard</i> Hot 100</span>.</p>",
+          "normalizedtitle": "Ariana Grande"
+        },
+        {
+          "type": "standard",
+          "title": "Thank_U,_Next",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Thank U, Next</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q58192616",
+          "titles": {
+            "canonical": "Thank_U,_Next",
+            "normalized": "Thank U, Next",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Thank U, Next</span></span>"
+          },
+          "pageid": 8711056,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Thankunextlogo.png/330px-Thankunextlogo.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 230
+          },
+          "originalimage": {
+            "source": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Thankunextlogo.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "width": 459,
+            "height": 320
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "174185638",
+          "tid": "a9c33cf2-74db-11f1-809b-1fb157caf942",
+          "timestamp": "2026-06-30T23:30:22Z",
+          "description": "álbum de Ariana Grande en 2019",
+          "description_source": "central",
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Thank_U%2C_Next",
+              "revisions": "https://es.wikipedia.org/wiki/Thank_U%2C_Next?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Thank_U%2C_Next?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Thank_U%2C_Next"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Thank_U%2C_Next",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Thank_U%2C_Next",
+              "edit": "https://es.wikipedia.org/wiki/Thank_U%2C_Next?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Thank_U%2C_Next"
+            }
+          },
+          "extract": "Thank U, Next es el quinto álbum de estudio de la cantante y compositora estadounidense Ariana Grande, lanzado el 8 de febrero de 2019 a través de Republic Records. Tras el lanzamiento de su anterior álbum de estudio, Sweetener (2018), Grande comenzó a trabajar en un nuevo álbum en octubre del mismo año, el álbum fue escrito y producido Grande, con ayuda de Max Martin y demás productores e compositores.",
+          "extract_html": "<p><i><b>Thank U, Next</b></i> es el quinto álbum de estudio de la cantante y compositora estadounidense Ariana Grande, lanzado el 8 de febrero de 2019 a través de Republic Records. Tras el lanzamiento de su anterior álbum de estudio, <i>Sweetener</i> (2018), Grande comenzó a trabajar en un nuevo álbum en octubre del mismo año, el álbum fue escrito y producido Grande, con ayuda de Max Martin y demás productores e compositores.</p>",
+          "normalizedtitle": "Thank U, Next"
+        }
+      ],
+      "year": 2018
+    },
+    {
+      "text": "en París (Francia), representantes de Estados Unidos y el Reino de Gran Bretaña firman algunos artículos preliminares de paz (que más tarde se formalizarían en el Tratado de París).",
+      "pages": [
         {
           "type": "standard",
           "title": "París",
@@ -142,7 +700,7 @@
           "lang": "es",
           "dir": "ltr",
           "revision": "176322931",
-          "tid": "a9d3899b-e1ad-11f1-9baf-246f168b4c27",
+          "tid": "a9d38834-e1ad-11f1-9037-bf01d88b27ef",
           "timestamp": "2026-11-16T11:05:42Z",
           "description": "capital y ciudad más poblada de Francia",
           "description_source": "central",
@@ -170,718 +728,206 @@
         },
         {
           "type": "standard",
-          "title": "Lionel_Messi",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Lionel Messi</span></span>",
+          "title": "Estados_Unidos",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Estados Unidos</span></span>",
           "namespace": {
             "id": 0,
             "text": ""
           },
-          "wikibase_item": "Q615",
+          "wikibase_item": "Q30",
           "titles": {
-            "canonical": "Lionel_Messi",
-            "normalized": "Lionel Messi",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Lionel Messi</span></span>"
+            "canonical": "Estados_Unidos",
+            "normalized": "Estados Unidos",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Estados Unidos</span></span>"
           },
-          "pageid": 185205,
+          "pageid": 2400722,
           "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Leo_Messi_Argentina_v_Egypt_7_July_2026-1.jpg/330px-Leo_Messi_Argentina_v_Egypt_7_July_2026-1.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Flag_of_the_United_States_%28Pantone%29.svg/langes-330px-Flag_of_the_United_States_%28Pantone%29.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
             "width": 330,
-            "height": 495
+            "height": 174
           },
           "originalimage": {
-            "source": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Leo_Messi_Argentina_v_Egypt_7_July_2026-1.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-            "width": 3333,
-            "height": 5000
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Flag_of_the_United_States_%28Pantone%29.svg/langes-1280px-Flag_of_the_United_States_%28Pantone%29.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 1235,
+            "height": 650
           },
           "lang": "es",
           "dir": "ltr",
-          "revision": "176516397",
-          "tid": "08115a95-ebf7-11f1-8c97-28b0287d37e0",
-          "timestamp": "2026-11-29T13:16:05Z",
-          "description": "futbolista argentino",
+          "revision": "176250033",
+          "tid": "8da5a447-ddc3-11f1-a954-36e23cf2ccc4",
+          "timestamp": "2026-11-11T11:32:19Z",
+          "description": "país ubicado principalmente en América del Norte",
           "description_source": "central",
           "content_urls": {
             "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Lionel_Messi",
-              "revisions": "https://es.wikipedia.org/wiki/Lionel_Messi?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Lionel_Messi?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Lionel_Messi"
+              "page": "https://es.wikipedia.org/wiki/Estados_Unidos",
+              "revisions": "https://es.wikipedia.org/wiki/Estados_Unidos?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Estados_Unidos?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Estados_Unidos"
             },
             "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Lionel_Messi",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Lionel_Messi",
-              "edit": "https://es.wikipedia.org/wiki/Lionel_Messi?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Lionel_Messi"
+              "page": "https://es.wikipedia.org/wiki/Estados_Unidos",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Estados_Unidos",
+              "edit": "https://es.wikipedia.org/wiki/Estados_Unidos?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Estados_Unidos"
             }
           },
-          "extract": "Lionel Andrés Messi Cuccittini, conocido como Leo Messi, es un futbolista argentino que juega como delantero o centrocampista. Desde 2023, integra el plantel del Inter Miami de la MLS canadoestadounidense. Entre 2005 y 2026, fue internacional con la selección de Argentina, de la que fue capitán desde 2011 hasta su retiro.",
-          "extract_html": "<p><b>Lionel Andrés Messi Cuccittini</b>, conocido como <b>Leo Messi</b>, es un futbolista argentino que juega como delantero o centrocampista. Desde 2023, integra el plantel del Inter Miami de la MLS canadoestadounidense. Entre 2005 y 2026, fue internacional con la selección de Argentina, de la que fue capitán desde 2011 hasta su retiro.</p>",
-          "normalizedtitle": "Lionel Messi"
+          "extract": "Estados Unidos, oficialmente Estados Unidos de América, es una federación constituida en una república constitucional compuesta por cincuenta estados y un distrito federal. Su capital es Washington D. C. y su ciudad más poblada es Nueva York. La mayor parte del país se ubica en el medio de América del Norte ―donde se encuentran sus cuarenta y ocho estados contiguos y Washington D. C.―, entre los océanos Pacífico y Atlántico. Este territorio limita al norte con Canadá y al sur con México.",
+          "extract_html": "<p><b>Estados Unidos</b>, oficialmente <b>Estados Unidos de América</b>, es una federación constituida en una república constitucional compuesta por cincuenta estados y un distrito federal. Su capital es <span>Washington D. C.</span> y su ciudad más poblada es Nueva York. La mayor parte del país se ubica en el medio de América del Norte ―donde se encuentran sus cuarenta y ocho estados contiguos y <span>Washington D. C.</span>―, entre los océanos Pacífico y Atlántico. Este territorio limita al norte con Canadá y al sur con México.</p>",
+          "normalizedtitle": "Estados Unidos"
         },
         {
           "type": "standard",
-          "title": "Balón_de_Oro_2021",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Balón de Oro 2021</span></span>",
+          "title": "Reino_de_Gran_Bretaña",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Reino de Gran Bretaña</span></span>",
           "namespace": {
             "id": 0,
             "text": ""
           },
-          "wikibase_item": "Q108839629",
+          "wikibase_item": "Q161885",
           "titles": {
-            "canonical": "Balón_de_Oro_2021",
-            "normalized": "Balón de Oro 2021",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Balón de Oro 2021</span></span>"
+            "canonical": "Reino_de_Gran_Bretaña",
+            "normalized": "Reino de Gran Bretaña",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Reino de Gran Bretaña</span></span>"
           },
-          "pageid": 10042488,
+          "pageid": 239934,
           "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Lionel_Messi_-_PSG_v_OM_-_24_October_2021.jpg/330px-Lionel_Messi_-_PSG_v_OM_-_24_October_2021.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Flag_of_Great_Britain_%281707%E2%80%931800%29.svg/langes-330px-Flag_of_Great_Britain_%281707%E2%80%931800%29.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
             "width": 330,
-            "height": 423
+            "height": 198
           },
           "originalimage": {
-            "source": "https://upload.wikimedia.org/wikipedia/commons/1/15/Lionel_Messi_-_PSG_v_OM_-_24_October_2021.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-            "width": 876,
-            "height": 1122
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "176014195",
-          "tid": "4d191d44-d177-11f1-92e3-829812f5c75a",
-          "timestamp": "2026-10-26T19:56:15Z",
-          "description": "65.º edición del premio Balón de Oro",
-          "description_source": "central",
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Bal%C3%B3n_de_Oro_2021",
-              "revisions": "https://es.wikipedia.org/wiki/Bal%C3%B3n_de_Oro_2021?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Bal%C3%B3n_de_Oro_2021?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Bal%C3%B3n_de_Oro_2021"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Bal%C3%B3n_de_Oro_2021",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Bal%C3%B3n_de_Oro_2021",
-              "edit": "https://es.wikipedia.org/wiki/Bal%C3%B3n_de_Oro_2021?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Bal%C3%B3n_de_Oro_2021"
-            }
-          },
-          "extract": "El Balón de Oro 2021 fue la 65.ª edición del galardón organizado por la revista francesa France Football, destinado a reconocer a los mejores futbolistas del mundo por su rendimiento durante el año 2021. La ceremonia se celebró el 29 de noviembre de 2021 en el Théâtre du Châtelet de París y fue presentada por el exfutbolista Didier Drogba y la periodista Sandy Heribert.",
-          "extract_html": "<p>El <b>Balón de Oro 2021</b> fue la 65.ª edición del galardón organizado por la revista francesa <i>France Football</i>, destinado a reconocer a los mejores futbolistas del mundo por su rendimiento durante el año 2021. La ceremonia se celebró el 29 de noviembre de 2021 en el Théâtre du Châtelet de París y fue presentada por el exfutbolista Didier Drogba y la periodista Sandy Heribert.</p>",
-          "normalizedtitle": "Balón de Oro 2021"
-        },
-        {
-          "type": "standard",
-          "title": "France_Football",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">France Football</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q308705",
-          "titles": {
-            "canonical": "France_Football",
-            "normalized": "France Football",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">France Football</span></span>"
-          },
-          "pageid": 151018,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/France_Football_magazine.png/330px-France_Football_magazine.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 146
-          },
-          "originalimage": {
-            "source": "https://upload.wikimedia.org/wikipedia/commons/9/98/France_Football_magazine.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-            "width": 1200,
-            "height": 530
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "176049484",
-          "tid": "8b653558-d347-11f1-a94f-212519f23318",
-          "timestamp": "2026-10-29T03:19:26Z",
-          "description": "revista francesa sobre fútbol internacional",
-          "description_source": "central",
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/France_Football",
-              "revisions": "https://es.wikipedia.org/wiki/France_Football?action=history",
-              "edit": "https://es.wikipedia.org/wiki/France_Football?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:France_Football"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/France_Football",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/France_Football",
-              "edit": "https://es.wikipedia.org/wiki/France_Football?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:France_Football"
-            }
-          },
-          "extract": "France Football es una revista francesa fundada en 1946 de periodicidad mensual sobre fútbol mundial, con especial cobertura a las más importantes ligas europeas. Su oficina central se encuentra en París.\nDesde 1956 entrega el premio Balón de Oro al «mejor futbolista del año».",
-          "extract_html": "<p><i><b>France Football</b></i> es una revista francesa fundada en 1946 de periodicidad mensual sobre fútbol mundial, con especial cobertura a las más importantes ligas europeas. Su oficina central se encuentra en París.\nDesde 1956 entrega el premio Balón de Oro al «mejor futbolista del año».</p>",
-          "normalizedtitle": "France Football"
-        }
-      ],
-      "year": 2021
-    },
-    {
-      "text": "se publica en Spotify la canción con más reproducciones de la plataforma, «Blinding Lights» de The Weeknd",
-      "pages": [
-        {
-          "type": "standard",
-          "title": "Spotify",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Spotify</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q689141",
-          "titles": {
-            "canonical": "Spotify",
-            "normalized": "Spotify",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Spotify</span></span>"
-          },
-          "pageid": 2268367,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Spotify_HK_Stockholm.jpg/330px-Spotify_HK_Stockholm.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 440
-          },
-          "originalimage": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Spotify_HK_Stockholm.jpg/1920px-Spotify_HK_Stockholm.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 3000,
-            "height": 4000
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "175869108",
-          "tid": "c0f84e3a-ca2e-11f1-b936-7e9c643c75f1",
-          "timestamp": "2026-10-17T13:29:18Z",
-          "description": "servicio sueco de música y pódcasts en línea",
-          "description_source": "central",
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Spotify",
-              "revisions": "https://es.wikipedia.org/wiki/Spotify?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Spotify?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Spotify"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Spotify",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Spotify",
-              "edit": "https://es.wikipedia.org/wiki/Spotify?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Spotify"
-            }
-          },
-          "extract": "Spotify es una empresa sueca de servicios multimedia fundada en 2006, cuyo producto es la aplicación homónima empleada para la reproducción de música vía streaming. Su modelo de negocio es el denominado freemium.",
-          "extract_html": "<p><b>Spotify</b> es una empresa sueca de servicios multimedia fundada en 2006, cuyo producto es la aplicación homónima empleada para la reproducción de música vía <i>streaming</i>. Su modelo de negocio es el denominado <i>freemium</i>.</p>",
-          "normalizedtitle": "Spotify"
-        },
-        {
-          "type": "standard",
-          "title": "Blinding_Lights",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Blinding Lights</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q76566134",
-          "titles": {
-            "canonical": "Blinding_Lights",
-            "normalized": "Blinding Lights",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Blinding Lights</span></span>"
-          },
-          "pageid": 9189318,
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "174925402",
-          "tid": "7099772e-9bca-11f1-a0cd-836be5c7500a",
-          "timestamp": "2026-08-19T12:35:20Z",
-          "description": "sencillo de The Weeknd de 2019",
-          "description_source": "central",
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Blinding_Lights",
-              "revisions": "https://es.wikipedia.org/wiki/Blinding_Lights?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Blinding_Lights?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Blinding_Lights"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Blinding_Lights",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Blinding_Lights",
-              "edit": "https://es.wikipedia.org/wiki/Blinding_Lights?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Blinding_Lights"
-            }
-          },
-          "extract": "«Blinding Lights»—en español: «Luces cegadoras»— es una canción del cantante canadiense The Weeknd siendo el segundo sencillo de su cuarto álbum de estudio After Hours. XO y Republic Records la lanzaron el 29 de noviembre de 2019. Escrita y producida por The Weeknd junto a Max Martin y Oscar Cibrian, con Belly y Jason Quenneville recibiendo créditos de escritura adicionales.",
-          "extract_html": "<p>«<b>Blinding Lights</b>»—en español: «<i>Luces cegadoras</i>»— es una canción del cantante canadiense The Weeknd siendo el segundo sencillo de su cuarto álbum de estudio <i>After Hours</i>. XO y Republic Records la lanzaron el 29 de noviembre de 2019. Escrita y producida por The Weeknd junto a Max Martin y Oscar Cibrian, con Belly y Jason Quenneville recibiendo créditos de escritura adicionales.</p>",
-          "normalizedtitle": "Blinding Lights"
-        },
-        {
-          "type": "standard",
-          "title": "The_Weeknd",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">The Weeknd</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q2121062",
-          "titles": {
-            "canonical": "The_Weeknd",
-            "normalized": "The Weeknd",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">The Weeknd</span></span>"
-          },
-          "pageid": 4942095,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/The_Weeknd_Cannes_2023.png/330px-The_Weeknd_Cannes_2023.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 489
-          },
-          "originalimage": {
-            "source": "https://upload.wikimedia.org/wikipedia/commons/9/95/The_Weeknd_Cannes_2023.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-            "width": 523,
-            "height": 775
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "176237391",
-          "tid": "e10beb5d-dd12-11f1-87a5-f1c2048ec528",
-          "timestamp": "2026-11-10T14:27:38Z",
-          "description": "cantante y compositor canadiense",
-          "description_source": "central",
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/The_Weeknd",
-              "revisions": "https://es.wikipedia.org/wiki/The_Weeknd?action=history",
-              "edit": "https://es.wikipedia.org/wiki/The_Weeknd?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:The_Weeknd"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/The_Weeknd",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/The_Weeknd",
-              "edit": "https://es.wikipedia.org/wiki/The_Weeknd?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:The_Weeknd"
-            }
-          },
-          "extract": "Abel Makkonen Tesfaye, conocido artísticamente como The Weeknd, es un cantante, compositor, productor discográfico y actor canadiense. Conocido por su versatilidad sónica y lirismo oscuro, su música explora el escapismo, el romance y la melancolía, y a menudo se inspira en experiencias personales. Ha recibido numerosos elogios, incluidos cuatro premios Grammy, 20 premios Billboard Music Awards, 17 premios Juno, seis American Music Awards, dos MTV Video Music Awards y nominaciones para un premio de la Academia y un premio Primetime Emmy.",
-          "extract_html": "<p><b>Abel Makkonen Tesfaye</b>, conocido artísticamente como <b>The Weeknd</b>, es un cantante, compositor, productor discográfico y actor canadiense. Conocido por su versatilidad sónica y lirismo oscuro, su música explora el escapismo, el romance y la melancolía, y a menudo se inspira en experiencias personales. Ha recibido numerosos elogios, incluidos cuatro premios Grammy, 20 premios Billboard Music Awards, 17 premios Juno, seis American Music Awards, dos MTV Video Music Awards y nominaciones para un premio de la Academia y un premio Primetime Emmy.</p>",
-          "normalizedtitle": "The Weeknd"
-        }
-      ],
-      "year": 2019
-    },
-    {
-      "text": "en Cataluña, se constituye la Joventut Socialista Unificada de Catalunya, referente juvenil del partido comunista PSUC Viu.",
-      "pages": [
-        {
-          "type": "standard",
-          "title": "Cataluña",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Cataluña</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q5705",
-          "titles": {
-            "canonical": "Cataluña",
-            "normalized": "Cataluña",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Cataluña</span></span>"
-          },
-          "pageid": 3896,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Cataluna_in_Spain_%28including_Canarias%29.svg/langes-330px-Cataluna_in_Spain_%28including_Canarias%29.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 283
-          },
-          "originalimage": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Cataluna_in_Spain_%28including_Canarias%29.svg/langes-1280px-Cataluna_in_Spain_%28including_Canarias%29.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 1184,
-            "height": 1016
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "176515602",
-          "tid": "8f56d179-ebe7-11f1-9680-59c64f28cea8",
-          "timestamp": "2026-11-29T11:25:20Z",
-          "description": "comunidad autónoma de España",
-          "description_source": "central",
-          "coordinates": {
-            "lat": 41.85,
-            "lon": 1.56666667
-          },
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Catalu%C3%B1a",
-              "revisions": "https://es.wikipedia.org/wiki/Catalu%C3%B1a?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Catalu%C3%B1a?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Catalu%C3%B1a"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Catalu%C3%B1a",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Catalu%C3%B1a",
-              "edit": "https://es.wikipedia.org/wiki/Catalu%C3%B1a?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Catalu%C3%B1a"
-            }
-          },
-          "extract": "Cataluña es una comunidad autónoma de España, que está considerada nacionalidad histórica en su Estatuto de Autonomía. Situada en el noreste de la península ibérica, ocupa un territorio de unos 32 000 km² que limita al norte con Andorra y la región francesa de Occitania, al oriente con el mar Mediterráneo a lo largo de una franja marítima de unos 580 kilómetros, al sur con la Comunidad Valenciana y al occidente con Aragón. Esta situación estratégica ha favorecido una relación muy intensa con los territorios de la cuenca mediterránea y con la Europa continental. Cataluña está formada por las provincias de Barcelona, Gerona, Lérida y Tarragona. Su capital es la ciudad de Barcelona. Su territorio se corresponde con la mayor parte del histórico Principado de Cataluña.",
-          "extract_html": "<p><b>Cataluña</b> es una comunidad autónoma de España, que está considerada nacionalidad histórica en su Estatuto de Autonomía. Situada en el noreste de la península ibérica, ocupa un territorio de unos <span>32 000 km²</span> que limita al norte con Andorra y la región francesa de Occitania, al oriente con el mar Mediterráneo a lo largo de una franja marítima de unos 580 kilómetros, al sur con la Comunidad Valenciana y al occidente con Aragón. Esta situación estratégica ha favorecido una relación muy intensa con los territorios de la cuenca mediterránea y con la Europa continental. Cataluña está formada por las provincias de Barcelona, Gerona, Lérida y Tarragona. Su capital es la ciudad de Barcelona. Su territorio se corresponde con la mayor parte del histórico Principado de Cataluña.</p>",
-          "normalizedtitle": "Cataluña"
-        },
-        {
-          "type": "standard",
-          "title": "Joventut_Socialista_Unificada_de_Catalunya",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Joventut Socialista Unificada de Catalunya</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q66309204",
-          "titles": {
-            "canonical": "Joventut_Socialista_Unificada_de_Catalunya",
-            "normalized": "Joventut Socialista Unificada de Catalunya",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Joventut Socialista Unificada de Catalunya</span></span>"
-          },
-          "pageid": 8665041,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Logo_transp_red_JSUC.png/330px-Logo_transp_red_JSUC.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 260
-          },
-          "originalimage": {
-            "source": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Logo_transp_red_JSUC.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-            "width": 1980,
-            "height": 1557
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "167938294",
-          "tid": "752e0912-4832-11f0-bce3-e6c6f150727d",
-          "timestamp": "2025-06-13T08:43:20Z",
-          "description": "organización política juvenil española de ámbito catalán",
-          "description_source": "central",
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Joventut_Socialista_Unificada_de_Catalunya",
-              "revisions": "https://es.wikipedia.org/wiki/Joventut_Socialista_Unificada_de_Catalunya?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Joventut_Socialista_Unificada_de_Catalunya?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Joventut_Socialista_Unificada_de_Catalunya"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Joventut_Socialista_Unificada_de_Catalunya",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Joventut_Socialista_Unificada_de_Catalunya",
-              "edit": "https://es.wikipedia.org/wiki/Joventut_Socialista_Unificada_de_Catalunya?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Joventut_Socialista_Unificada_de_Catalunya"
-            }
-          },
-          "extract": "La Joventut Socialista Unificada de Catalunya - Joventut Comunista, JSUC - Joventut Comunista, Joventut Comunista o simplemente JSUC, es una juventud política marxista-leninista, organización juvenil del Partit Socialista Unificat de Catalunya Viu y refundada tras la desvinculación de este de la Joventut Comunista de Catalunya (JCC). Es la organización hermana de la Juventud Comunista (UJCE).",
-          "extract_html": "<p>La <b>Joventut Socialista Unificada de Catalunya - Joventut Comunista</b>, JSUC - Joventut Comunista, Joventut Comunista o simplemente JSUC, es una juventud política marxista-leninista, organización juvenil del Partit Socialista Unificat de Catalunya Viu y refundada tras la desvinculación de este de la Joventut Comunista de Catalunya (JCC). Es la organización hermana de la Juventud Comunista (UJCE).</p>",
-          "normalizedtitle": "Joventut Socialista Unificada de Catalunya"
-        },
-        {
-          "type": "standard",
-          "title": "Partit_Socialista_Unificat_de_Catalunya_Viu",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Partit Socialista Unificat de Catalunya Viu</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q429078",
-          "titles": {
-            "canonical": "Partit_Socialista_Unificat_de_Catalunya_Viu",
-            "normalized": "Partit Socialista Unificat de Catalunya Viu",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Partit Socialista Unificat de Catalunya Viu</span></span>"
-          },
-          "pageid": 196071,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/PSUC_viu.png/330px-PSUC_viu.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 114
-          },
-          "originalimage": {
-            "source": "https://upload.wikimedia.org/wikipedia/commons/c/cf/PSUC_viu.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-            "width": 640,
-            "height": 222
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "170303061",
-          "tid": "fd986c1a-b8e9-11f0-99f6-12ce63ae2244",
-          "timestamp": "2025-11-03T19:19:17Z",
-          "description": "partido político español de ámbito catalán",
-          "description_source": "central",
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Partit_Socialista_Unificat_de_Catalunya_Viu",
-              "revisions": "https://es.wikipedia.org/wiki/Partit_Socialista_Unificat_de_Catalunya_Viu?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Partit_Socialista_Unificat_de_Catalunya_Viu?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Partit_Socialista_Unificat_de_Catalunya_Viu"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Partit_Socialista_Unificat_de_Catalunya_Viu",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Partit_Socialista_Unificat_de_Catalunya_Viu",
-              "edit": "https://es.wikipedia.org/wiki/Partit_Socialista_Unificat_de_Catalunya_Viu?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Partit_Socialista_Unificat_de_Catalunya_Viu"
-            }
-          },
-          "extract": "El Partit Socialista Unificat de Catalunya Viu es un partido político comunista refundado en el 1997 después de que Rafael Ribó y la dirección de Iniciativa per Catalunya «congelasen» el histórico PSUC.",
-          "extract_html": "<p>El <b>Partit Socialista Unificat de Catalunya Viu</b> es un partido político comunista refundado en el 1997 después de que Rafael Ribó y la dirección de Iniciativa per Catalunya «congelasen» el histórico PSUC.</p>",
-          "normalizedtitle": "Partit Socialista Unificat de Catalunya Viu"
-        }
-      ],
-      "year": 2015
-    },
-    {
-      "text": "en España, el canal de televisión Canal Nou deja de dar señal después de 24 años emitiendo.",
-      "pages": [
-        {
-          "type": "standard",
-          "title": "España",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">España</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q29",
-          "titles": {
-            "canonical": "España",
-            "normalized": "España",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">España</span></span>"
-          },
-          "pageid": 972,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Flag_of_the_Kingdom_of_Spain.svg/langes-330px-Flag_of_the_Kingdom_of_Spain.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 220
-          },
-          "originalimage": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Flag_of_the_Kingdom_of_Spain.svg/langes-960px-Flag_of_the_Kingdom_of_Spain.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 750,
-            "height": 500
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "176494648",
-          "tid": "3dfcf46e-eaba-11f1-a5a9-2090ef468bab",
-          "timestamp": "2026-11-27T23:28:25Z",
-          "description": "país del suroeste de Europa",
-          "description_source": "central",
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Espa%C3%B1a",
-              "revisions": "https://es.wikipedia.org/wiki/Espa%C3%B1a?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Espa%C3%B1a?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Espa%C3%B1a"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Espa%C3%B1a",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Espa%C3%B1a",
-              "edit": "https://es.wikipedia.org/wiki/Espa%C3%B1a?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Espa%C3%B1a"
-            }
-          },
-          "extract": "España, oficialmente Reino de España, es un país soberano transcontinental situado principalmente en el suroeste de Europa, con territorios en el norte de África. Constituido en un Estado social y Estado de Derecho, su forma de gobierno es la monarquía parlamentaria. Es uno de los veintisiete Estados de la Unión Europea y su capital y ciudad más poblada es Madrid.",
-          "extract_html": "<p><b>España</b>, oficialmente <b>Reino de España</b>, es un país soberano transcontinental situado principalmente en el suroeste de Europa, con territorios en el norte de África. Constituido en un Estado social y Estado de Derecho, su forma de gobierno es la monarquía parlamentaria. Es uno de los veintisiete Estados de la Unión Europea y su capital y ciudad más poblada es Madrid.</p>",
-          "normalizedtitle": "España"
-        },
-        {
-          "type": "standard",
-          "title": "Canal_Nou",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Canal Nou</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q2935942",
-          "titles": {
-            "canonical": "Canal_Nou",
-            "normalized": "Canal Nou",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Canal Nou</span></span>"
-          },
-          "pageid": 232893,
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "169821947",
-          "tid": "a099807a-a198-11f0-a541-9426efba1e5e",
-          "timestamp": "2025-10-05T03:08:55Z",
-          "description": "Canal autonómico de la Comunidad Valenciana (1989-2013)",
-          "description_source": "central",
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Canal_Nou",
-              "revisions": "https://es.wikipedia.org/wiki/Canal_Nou?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Canal_Nou?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Canal_Nou"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Canal_Nou",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Canal_Nou",
-              "edit": "https://es.wikipedia.org/wiki/Canal_Nou?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Canal_Nou"
-            }
-          },
-          "extract": "Canal Nou fue un canal de televisión abierta español, el primer canal de televisión pública de la Comunidad Valenciana, con sede en Burjasot. Las emisiones regulares empezaron el 9 de octubre de 1989 de la mano de Diego Braguinsky. Fue propiedad del ente público Radiotelevisión Valenciana.",
-          "extract_html": "<p><b>Canal Nou</b> fue un canal de televisión abierta español, el primer canal de televisión pública de la Comunidad Valenciana, con sede en Burjasot. Las emisiones regulares empezaron el 9 de octubre de 1989 de la mano de Diego Braguinsky. Fue propiedad del ente público Radiotelevisión Valenciana.</p>",
-          "normalizedtitle": "Canal Nou"
-        }
-      ],
-      "year": 2013
-    },
-    {
-      "text": "en Nueva York (Estados Unidos), la Asamblea General de las Naciones Unidas le concede al Palestina el estatus de estado observador no miembro de la entidad, lo que representa un reconocimiento de facto a la existencia de ese estado.",
-      "pages": [
-        {
-          "type": "standard",
-          "title": "Nueva_York",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Nueva York</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q60",
-          "titles": {
-            "canonical": "Nueva_York",
-            "normalized": "Nueva York",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Nueva York</span></span>"
-          },
-          "pageid": 830959,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/View_of_Empire_State_Building_from_Rockefeller_Center_New_York_City_dllu_%28cropped%29.jpg/330px-View_of_Empire_State_Building_from_Rockefeller_Center_New_York_City_dllu_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 186
-          },
-          "originalimage": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/View_of_Empire_State_Building_from_Rockefeller_Center_New_York_City_dllu_%28cropped%29.jpg/3840px-View_of_Empire_State_Building_from_Rockefeller_Center_New_York_City_dllu_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 8207,
-            "height": 4616
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "176224904",
-          "tid": "cc294c44-dc6d-11f1-8675-2b002a6326eb",
-          "timestamp": "2026-11-09T18:45:56Z",
-          "description": "ciudad más poblada del estado de Nueva York, y de los Estados Unidos",
-          "description_source": "central",
-          "coordinates": {
-            "lat": 40.71277778,
-            "lon": -74.00611111
-          },
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Nueva_York",
-              "revisions": "https://es.wikipedia.org/wiki/Nueva_York?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Nueva_York?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Nueva_York"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Nueva_York",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Nueva_York",
-              "edit": "https://es.wikipedia.org/wiki/Nueva_York?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Nueva_York"
-            }
-          },
-          "extract": "Nueva York, a menudo llamada Ciudad de Nueva York, es la ciudad más poblada y visitada de los Estados Unidos y una de las más densamente pobladas a nivel mundial. Desde finales del siglo xix es uno de los centros de la política y la economía mundial, albergando la sede de la Organización de las Naciones Unidas y de numerosas empresas e instituciones financieras de importancia global, entre ellas Wall Street. Nueva York es considerada una ciudad global, debido a que ejerce influencia a escala mundial en los medios de comunicación, la política, la educación, la arquitectura, el entretenimiento, las artes y la moda. Por todo ello, se considera una de las ciudades más globalizadas del planeta, con una gran diversidad cultural.",
-          "extract_html": "<p><b>Nueva York</b>, a menudo llamada <b>Ciudad de Nueva York</b>, es la ciudad más poblada y visitada de los Estados Unidos y una de las más densamente pobladas a nivel mundial. Desde finales del siglo <span style=\"text-transform:lowercase\">xix</span> es uno de los centros de la política y la economía mundial, albergando la sede de la Organización de las Naciones Unidas y de numerosas empresas e instituciones financieras de importancia global, entre ellas Wall Street. Nueva York es considerada una ciudad global, debido a que ejerce influencia a escala mundial en los medios de comunicación, la política, la educación, la arquitectura, el entretenimiento, las artes y la moda. Por todo ello, se considera una de las ciudades más globalizadas del planeta, con una gran diversidad cultural.</p>",
-          "normalizedtitle": "Nueva York"
-        },
-        {
-          "type": "standard",
-          "title": "Asamblea_General_de_las_Naciones_Unidas",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Asamblea General de las Naciones Unidas</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q47423",
-          "titles": {
-            "canonical": "Asamblea_General_de_las_Naciones_Unidas",
-            "normalized": "Asamblea General de las Naciones Unidas",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Asamblea General de las Naciones Unidas</span></span>"
-          },
-          "pageid": 13039,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Deputy_Prime_Minister_Oliver_Dowden_visits_the_USA_and_UNGA._%2853207534110%29.jpg/330px-Deputy_Prime_Minister_Oliver_Dowden_visits_the_USA_and_UNGA._%2853207534110%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 220
-          },
-          "originalimage": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Deputy_Prime_Minister_Oliver_Dowden_visits_the_USA_and_UNGA._%2853207534110%29.jpg/3840px-Deputy_Prime_Minister_Oliver_Dowden_visits_the_USA_and_UNGA._%2853207534110%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 8192,
-            "height": 5464
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "175494729",
-          "tid": "89fe8568-b763-11f1-acf4-7e7f7bacca6a",
-          "timestamp": "2026-09-23T15:29:17Z",
-          "description": "uno de los seis principales órganos de gestión de las Naciones Unidas",
-          "description_source": "central",
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Asamblea_General_de_las_Naciones_Unidas",
-              "revisions": "https://es.wikipedia.org/wiki/Asamblea_General_de_las_Naciones_Unidas?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Asamblea_General_de_las_Naciones_Unidas?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Asamblea_General_de_las_Naciones_Unidas"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Asamblea_General_de_las_Naciones_Unidas",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Asamblea_General_de_las_Naciones_Unidas",
-              "edit": "https://es.wikipedia.org/wiki/Asamblea_General_de_las_Naciones_Unidas?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Asamblea_General_de_las_Naciones_Unidas"
-            }
-          },
-          "extract": "La Asamblea General de las Naciones Unidas (AGNU) es el órgano principal de la Organización de las Naciones Unidas (ONU). En ella están representados todos los Estados miembros, cada uno con votaciones sobre cuestiones importantes, tales como la de paz y seguridad, ingreso de nuevos miembros y cuestiones presupuestarias.",
-          "extract_html": "<p>La <b>Asamblea General de las Naciones Unidas</b> (<b>AGNU</b>) es el órgano principal de la Organización de las Naciones Unidas (ONU). En ella están representados todos los Estados miembros, cada uno con votaciones sobre cuestiones importantes, tales como la de paz y seguridad, ingreso de nuevos miembros y cuestiones presupuestarias.</p>",
-          "normalizedtitle": "Asamblea General de las Naciones Unidas"
-        },
-        {
-          "type": "standard",
-          "title": "Palestina",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Palestina</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q219060",
-          "titles": {
-            "canonical": "Palestina",
-            "normalized": "Palestina",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Palestina</span></span>"
-          },
-          "pageid": 299682,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Flag_of_Palestine.svg/langes-330px-Flag_of_Palestine.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 165
-          },
-          "originalimage": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Flag_of_Palestine.svg/langes-1280px-Flag_of_Palestine.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 1200,
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Flag_of_Great_Britain_%281707%E2%80%931800%29.svg/langes-1280px-Flag_of_Great_Britain_%281707%E2%80%931800%29.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 1000,
             "height": 600
           },
           "lang": "es",
           "dir": "ltr",
-          "revision": "176432584",
-          "tid": "b8014706-e765-11f1-9ec0-06a048fb634c",
-          "timestamp": "2026-11-23T17:45:49Z",
-          "description": "país de Asia Occidental",
+          "revision": "176159472",
+          "tid": "a32b51a3-d91d-11f1-ba78-793c68525fe5",
+          "timestamp": "2026-11-05T13:34:34Z",
+          "description": "país de Europa (1707–1801)",
+          "description_source": "central",
+          "coordinates": {
+            "lat": 51.5,
+            "lon": -0.13333333
+          },
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Reino_de_Gran_Breta%C3%B1a",
+              "revisions": "https://es.wikipedia.org/wiki/Reino_de_Gran_Breta%C3%B1a?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Reino_de_Gran_Breta%C3%B1a?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Reino_de_Gran_Breta%C3%B1a"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Reino_de_Gran_Breta%C3%B1a",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Reino_de_Gran_Breta%C3%B1a",
+              "edit": "https://es.wikipedia.org/wiki/Reino_de_Gran_Breta%C3%B1a?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Reino_de_Gran_Breta%C3%B1a"
+            }
+          },
+          "extract": "El Reino de Gran Bretaña, oficialmente Reino Unido de Gran Bretaña, Gran Bretaña, o Reino Unido, fue un Estado ubicado en la Europa Occidental que existió entre 1707 y 1800. Surgió de la unión de los reinos de Escocia e Inglaterra bajo el Acta de Unión de 1707, que había sido concebido con fin de fundar un Estado unitario en la isla de Gran Bretaña. El nuevo parlamento y gobierno del reino tuvieron su sede en Westminster, Londres. Los dos antiguos reinos compartían su soberano desde la Unión de las Coronas en 1603.",
+          "extract_html": "<p>El <b>Reino de Gran Bretaña</b>, oficialmente <b>Reino Unido de Gran Bretaña</b>, <b>Gran Bretaña</b>, o <b>Reino Unido</b>, fue un Estado ubicado en la Europa Occidental que existió entre 1707 y 1800. Surgió de la unión de los reinos de <span>Escocia</span> e <span>Inglaterra</span> bajo el Acta de Unión de 1707, que había sido concebido con fin de fundar un Estado unitario en la isla de Gran Bretaña. El nuevo parlamento y gobierno del reino tuvieron su sede en Westminster, Londres. Los dos antiguos reinos compartían su soberano desde la Unión de las Coronas en 1603.</p>",
+          "normalizedtitle": "Reino de Gran Bretaña"
+        },
+        {
+          "type": "standard",
+          "title": "Tratado_de_París_(1783)",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Tratado de París (1783)</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q217450",
+          "titles": {
+            "canonical": "Tratado_de_París_(1783)",
+            "normalized": "Tratado de París (1783)",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Tratado de París (1783)</span></span>"
+          },
+          "pageid": 90947,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Treaty_of_Paris_1783_-_last_page_%28hi-res%29.jpg/330px-Treaty_of_Paris_1783_-_last_page_%28hi-res%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 503
+          },
+          "originalimage": {
+            "source": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Treaty_of_Paris_1783_-_last_page_%28hi-res%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "width": 2058,
+            "height": 3139
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "169221307",
+          "tid": "33ccee56-844a-11f0-a333-149552c6bdfc",
+          "timestamp": "2025-08-28T20:04:28Z",
+          "description": "tratado de 1783, garante de la independencia de los Estados Unidos de Gran Bretaña",
           "description_source": "central",
           "content_urls": {
             "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Palestina",
-              "revisions": "https://es.wikipedia.org/wiki/Palestina?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Palestina?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Palestina"
+              "page": "https://es.wikipedia.org/wiki/Tratado_de_Par%C3%ADs_(1783)",
+              "revisions": "https://es.wikipedia.org/wiki/Tratado_de_Par%C3%ADs_(1783)?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Tratado_de_Par%C3%ADs_(1783)?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Tratado_de_Par%C3%ADs_(1783)"
             },
             "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Palestina",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Palestina",
-              "edit": "https://es.wikipedia.org/wiki/Palestina?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Palestina"
+              "page": "https://es.wikipedia.org/wiki/Tratado_de_Par%C3%ADs_(1783)",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Tratado_de_Par%C3%ADs_(1783)",
+              "edit": "https://es.wikipedia.org/wiki/Tratado_de_Par%C3%ADs_(1783)?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Tratado_de_Par%C3%ADs_(1783)"
             }
           },
-          "extract": "Palestina, oficialmente Estado de Palestina, es un país de Asia ubicado en la región de Oriente Próximo, más concretamente en el Levante mediterráneo, que consta de las regiones de Cisjordania y la Franja de Gaza, con Jerusalén Este como capital. Con una superficie de 6520 km², se organiza como una república presidencialista y consta de un total de dieciséis gobernaciones. Cisjordania limita con Israel al oeste, sur y norte, y con Jordania al este, mientras que la Franja de Gaza limita con Egipto al sur, con la ribera sudoriental del mar Mediterráneo al norte y al oeste, y con Israel al norte y al este.",
-          "extract_html": "<p><b>Palestina</b>, oficialmente <b>Estado de Palestina</b>, es un país de Asia ubicado en la región de Oriente Próximo, más concretamente en el Levante mediterráneo, que consta de las regiones de Cisjordania y la Franja de Gaza, con Jerusalén Este como capital. Con una superficie de 6520 km², se organiza como una república presidencialista y consta de un total de dieciséis gobernaciones. Cisjordania limita con Israel al oeste, sur y norte, y con Jordania al este, mientras que la Franja de Gaza limita con Egipto al sur, con la ribera sudoriental del mar Mediterráneo al norte y al oeste, y con Israel al norte y al este.</p>",
-          "normalizedtitle": "Palestina"
+          "extract": "El Tratado de París se firmó el 3 de septiembre de 1783 entre el Reino de Gran Bretaña y los Estados Unidos de América y puso fin a la guerra de Independencia de los Estados Unidos. El cansancio de los participantes y la evidencia de que la distribución de fuerzas, con el predominio inglés en el mar, hacía imposible un desenlace militar, condujo al cese de las hostilidades.",
+          "extract_html": "<p>El <b>Tratado de París</b> se firmó el 3 de septiembre de 1783 entre el Reino de Gran Bretaña y los Estados Unidos de América y puso fin a la guerra de Independencia de los Estados Unidos. El cansancio de los participantes y la evidencia de que la distribución de fuerzas, con el predominio inglés en el mar, hacía imposible un desenlace militar, condujo al cese de las hostilidades.</p>",
+          "normalizedtitle": "Tratado de París (1783)"
         }
       ],
-      "year": 2012
+      "year": 1782
+    },
+    {
+      "text": "en Madrid (España), las Cortes aprueban definitivamente la reforma del Estatuto de Autonomía de Castilla y León.",
+      "pages": [
+        {
+          "type": "standard",
+          "title": "Estatuto_de_Autonomía_de_Castilla_y_León",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Estatuto de Autonomía de Castilla y León</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q3300611",
+          "titles": {
+            "canonical": "Estatuto_de_Autonomía_de_Castilla_y_León",
+            "normalized": "Estatuto de Autonomía de Castilla y León",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Estatuto de Autonomía de Castilla y León</span></span>"
+          },
+          "pageid": 253965,
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "174861436",
+          "tid": "c7453f3d-98b2-11f1-acac-ee4bc37cc500",
+          "timestamp": "2026-08-15T14:08:24Z",
+          "description": "norma institucional básica de Castilla y León, España",
+          "description_source": "central",
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Estatuto_de_Autonom%C3%ADa_de_Castilla_y_Le%C3%B3n",
+              "revisions": "https://es.wikipedia.org/wiki/Estatuto_de_Autonom%C3%ADa_de_Castilla_y_Le%C3%B3n?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Estatuto_de_Autonom%C3%ADa_de_Castilla_y_Le%C3%B3n?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Estatuto_de_Autonom%C3%ADa_de_Castilla_y_Le%C3%B3n"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Estatuto_de_Autonom%C3%ADa_de_Castilla_y_Le%C3%B3n",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Estatuto_de_Autonom%C3%ADa_de_Castilla_y_Le%C3%B3n",
+              "edit": "https://es.wikipedia.org/wiki/Estatuto_de_Autonom%C3%ADa_de_Castilla_y_Le%C3%B3n?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Estatuto_de_Autonom%C3%ADa_de_Castilla_y_Le%C3%B3n"
+            }
+          },
+          "extract": "El Estatuto de Autonomía de Castilla y León es la norma institucional básica de la comunidad autónoma de Castilla y León, España.",
+          "extract_html": "<p>El <b>Estatuto de Autonomía de Castilla y León</b> es la norma institucional básica de la comunidad autónoma de Castilla y León, España.</p>",
+          "normalizedtitle": "Estatuto de Autonomía de Castilla y León"
+        }
+      ],
+      "year": 2007
     }
   ]
 }
