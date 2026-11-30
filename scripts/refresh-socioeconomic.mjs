@@ -64,6 +64,18 @@ async function fetchReleaseValue(indicator){
   return [{period,value,publishedAt:new Date().toISOString().slice(0,10),provisional:true}];
 }
 
+async function fetchIneSeries(indicator){
+  const seriesId=indicator.query?.seriesId;
+  if(!seriesId) throw new Error('INE: falta seriesId configurado');
+  const url=`https://servicios.ine.es/wstempus/js/ES/DATOS_SERIE/${seriesId}?nult=120`;
+  const response=await fetch(url);
+  if(!response.ok) throw new Error(`INE no disponible para ${seriesId}`);
+  const json=await response.json();
+  const series=Array.isArray(json)?json[0]:json;
+  const values=series?.Data||series?.data||[];
+  return values.map(item=>({period:String(item.Anyo??item.periodo??item.Periodo),value:parseLocalizedNumber(String(item.Valor??item.value)),publishedAt:new Date().toISOString().slice(0,10),provisional:false})).filter(item=>item.period&&Number.isFinite(item.value));
+}
+
 const adapters={
   'deficit-publico': fetchEurostatDeficit,
   'tasa-paro-epa': fetchIneSeries,
