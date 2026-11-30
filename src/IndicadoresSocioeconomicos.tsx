@@ -12,7 +12,6 @@ export default function IndicadoresSocioeconomicos(){
  const [error,setError]=useState('');
  const [notice,setNotice]=useState('');
  const [historyOpen,setHistoryOpen]=useState<Record<string,boolean>>({});
- const [infoOpen,setInfoOpen]=useState<Record<string,boolean>>({});
  useEffect(()=>{fetch('./data/socioeconomic-indicators.json?'+Date.now(),{cache:'no-store'}).then(r=>{if(!r.ok)throw Error();return r.json()}).then(setData).catch(()=>setError('No se pudo cargar la fotografía inicial de indicadores.'))},[]);
  const groups=useMemo(()=>data?[...new Set(data.indicators.map(i=>i.group))]:[],[data]);
  if(error)return <section className="indicatorsPanel"><p className="trackingNotice">{error}</p></section>;
