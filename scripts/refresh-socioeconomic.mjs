@@ -25,7 +25,7 @@ async function fetchOfficialPageValue(indicator, pattern, label){
   return [{period:indicator.period||new Date().toISOString().slice(0,7),value,publishedAt:new Date().toISOString().slice(0,10),provisional:false}];
 }
 async function fetchSepe(indicator){return fetchOfficialPageValue(indicator,/se sit[uú]a en\s*([\d.]+)/i,'SEPE');}
-async function fetchSeguridadSocial(indicator){return fetchOfficialPageValue(indicator,/([\d.]+)\s+(?:afiliad|personas|ocupados)/i,'Seguridad Social');}
+async function fetchSeguridadSocial(indicator){return fetchOfficialPageValue(indicator,/(?:alcanza|registra)\s+los\s+([\d.]+)\s+(?:ocupados|afiliados)/i,'Seguridad Social');}
 
 const PAGE_RULES = {
   'pib-real': { label: 'PIB real', pattern: /PIB[\s\S]{0,500}?([+-]?\d+(?:[.,]\d+)?)\s*%/i },
