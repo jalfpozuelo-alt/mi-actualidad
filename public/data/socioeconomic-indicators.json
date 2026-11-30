@@ -185,14 +185,14 @@
     {
       "id": "coste-salarial-real",
       "group": "Precios y poder adquisitivo",
-      "name": "Coste salarial real",
-      "unit": "% real",
+      "name": "Coste salarial (ETCL)",
+      "unit": "% interanual",
       "frequency": "Trimestral",
-      "value": null,
+      "value": 4,
       "previousValue": null,
-      "status": "pendiente_de_fuente",
+      "status": "verificado",
       "sourceName": "INE · ETCL",
-      "sourceUrl": "https://www.ine.es/",
+      "sourceUrl": "https://www.ine.es/dyngs/Prensa/ETCL2T26.htm",
       "query": {
         "provider": "INE",
         "cadence": "quarterly",
@@ -201,12 +201,22 @@
         "method": "ine-series-pending-verification"
       },
       "schedule": {
-        "nextReference": "Cuarto trimestre de 2026",
-        "nextWindow": "Primavera de 2027, según calendario del INE",
-        "scheduleNote": "Difusión trimestral de la ETCL"
+        "nextReference": "Tercer trimestre de 2026",
+        "nextWindow": "Diciembre de 2026, según calendario del INE",
+        "scheduleNote": "La ETCL se publica trimestralmente; si aún no aparece el tercer trimestre, se conserva este último dato oficial sin borrar el histórico."
       },
-      "description": "Mide cómo evoluciona el coste salarial descontando la inflación, para aproximar su poder de compra.",
-      "interpretation": "Si sube en términos reales, los salarios ganan poder de compra después de descontar la inflación. Si baja, los salarios pierden capacidad de compra. Es un promedio y no representa a cada trabajador."
+      "description": "Mide cuánto cambia, de media, el salario bruto que pagan las empresas por trabajador y mes respecto al mismo trimestre del año anterior.",
+      "interpretation": "Un 4,0 % significa que el coste salarial medio fue un 4,0 % mayor que un año antes. Es un dato nominal: para saber si los salarios ganan poder de compra hay que compararlo con la inflación. No representa exactamente la situación de cada trabajador.",
+      "period": "Segundo trimestre de 2026",
+      "publishedAt": "2026-09-17",
+      "observations": [
+        {
+          "period": "Segundo trimestre de 2026",
+          "value": 4,
+          "publishedAt": "2026-09-17",
+          "provisional": false
+        }
+      ]
     },
     {
       "id": "vivienda",
