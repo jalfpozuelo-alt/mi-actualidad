@@ -206,7 +206,7 @@
         "scheduleNote": "La ETCL se publica trimestralmente; si aún no aparece el tercer trimestre, se conserva este último dato oficial sin borrar el histórico."
       },
       "description": "Mide cuánto cambia, de media, el salario bruto que pagan las empresas por trabajador y mes respecto al mismo trimestre del año anterior.",
-      "interpretation": "Un 4,0 % significa que el coste salarial medio fue un 4,0 % mayor que un año antes. Es un dato nominal: para saber si los salarios ganan poder de compra hay que compararlo con la inflación. No representa exactamente la situación de cada trabajador.",
+      "interpretation": "Un 4,0 % significa que el coste salarial medio fue un 4,0 % mayor que un año antes. Es un dato nominal. Como referencia, el IPC general de octubre fue del 4,9 %: la diferencia aproximada es de -0,9 puntos, lo que sugiere una pérdida de poder de compra si se comparan ambas tasas, aunque no son exactamente el mismo periodo ni miden lo mismo. No representa la situación de cada trabajador.",
       "period": "Segundo trimestre de 2026",
       "publishedAt": "2026-09-17",
       "observations": [
