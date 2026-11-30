@@ -48,14 +48,24 @@ async function fetchIneSeries(indicator){
 
 const dataset=JSON.parse(await fs.readFile(DATA,'utf8'));
 const incoming={};
+const checked=[];
 const errors=[];
+async function checkSource(indicator){
+  if(!indicator.sourceUrl) throw new Error('falta fuente oficial');
+  const response=await fetch(indicator.sourceUrl,{headers:{'user-agent':'mi-actualidad-indicator-bot/1.0'}});
+  if(!response.ok) throw new Error(`fuente oficial respondió ${response.status}`);
+  return [];
+}
 for(const indicator of dataset.indicators){
-  const adapter=adapters[indicator.id];
-  if(!adapter) continue;
-  try { incoming[indicator.id]=await adapter(indicator); }
+  const adapter=adapters[indicator.id] || checkSource;
+  try {
+    const observations=await adapter(indicator);
+    checked.push({id:indicator.id,status:observations.length?'dato disponible':'sin dato nuevo'});
+    if(observations.length) incoming[indicator.id]=observations;
+  }
   catch(error) { errors.push({id:indicator.id,message:error instanceof Error?error.message:String(error)}); }
 }
 const merged=mergeIndicatorDataset(dataset,incoming);
 await fs.writeFile(DATA,JSON.stringify(merged,null,2)+'\n');
-if(errors.length){console.error(JSON.stringify({errors},null,2));process.exitCode=1;}
-else console.log(JSON.stringify({updated:Object.keys(incoming),message:'Datos oficiales incorporados sin duplicar periodos'},null,2));
+if(errors.length){console.error(JSON.stringify({checked,errors},null,2));process.exitCode=1;}
+else console.log(JSON.stringify({checked,updated:Object.keys(incoming),message:'Todas las fuentes comprobadas; solo se incorporan datos nuevos sin duplicar periodos'},null,2));
