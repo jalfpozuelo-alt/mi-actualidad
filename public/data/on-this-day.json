@@ -1,933 +1,1006 @@
 {
   "schemaVersion": 1,
-  "date": "2026-11-30",
+  "date": "2026-12-01",
   "source": "Wikimedia",
   "items": [
     {
-      "text": "en el Estadio Monumental, Argentina, disputándose la final de la Copa Libertadores entre Mineiro y Botafogo, Gregore es expulsado a los 30 segundos de partido. Siendo la expulsión más rápida de la historia de la final continental y la tercera más rápida la historia de todo el torneo de CONMEBOL. Pese a esta incidencia, Botafogo se coronó campeón de América, ganando 3 a 1.",
-      "pages": [
-        {
-          "type": "standard",
-          "title": "Estadio_Monumental_(River_Plate)",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Estadio Monumental (River Plate)</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q276354",
-          "titles": {
-            "canonical": "Estadio_Monumental_(River_Plate)",
-            "normalized": "Estadio Monumental (River Plate)",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Estadio Monumental (River Plate)</span></span>"
-          },
-          "pageid": 108913,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Estadio_mas_monumental.jpg/330px-Estadio_mas_monumental.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 186
-          },
-          "originalimage": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Estadio_mas_monumental.jpg/3840px-Estadio_mas_monumental.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 4000,
-            "height": 2250
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "176452094",
-          "tid": "02211e71-e86d-11f1-a85a-376a402f1285",
-          "timestamp": "2026-11-25T01:10:31Z",
-          "description": "estadio de fútbol en Buenos Aires, Argentina",
-          "description_source": "central",
-          "coordinates": {
-            "lat": -34.54527778,
-            "lon": -58.44972222
-          },
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Estadio_Monumental_(River_Plate)",
-              "revisions": "https://es.wikipedia.org/wiki/Estadio_Monumental_(River_Plate)?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Estadio_Monumental_(River_Plate)?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Estadio_Monumental_(River_Plate)"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Estadio_Monumental_(River_Plate)",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Estadio_Monumental_(River_Plate)",
-              "edit": "https://es.wikipedia.org/wiki/Estadio_Monumental_(River_Plate)?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Estadio_Monumental_(River_Plate)"
-            }
-          },
-          "extract": "El Estadio Monumental es un recinto deportivo mundialista propiedad del Club Atlético River Plate, ubicado en la ciudad de Buenos Aires, Argentina. Situado en la avenida Figueroa Alcorta 7597, en el barrio de Belgrano, Fue inaugurado el 25 de mayo de 1938 con el partido amistoso entre River Plate y Peñarol de Uruguay, que finalizó 3–1 a favor del equipo local.",
-          "extract_html": "<p>El <b>Estadio Monumental</b> es un recinto deportivo mundialista propiedad del Club Atlético River Plate, ubicado en la ciudad de Buenos Aires, Argentina. Situado en la avenida Figueroa Alcorta 7597, en el barrio de Belgrano, Fue inaugurado el 25 de mayo de 1938 con el partido amistoso entre River Plate y Peñarol de Uruguay, que finalizó 3–1 a favor del equipo local.</p>",
-          "normalizedtitle": "Estadio Monumental (River Plate)"
-        },
-        {
-          "type": "standard",
-          "title": "Argentina",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Argentina</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q414",
-          "titles": {
-            "canonical": "Argentina",
-            "normalized": "Argentina",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Argentina</span></span>"
-          },
-          "pageid": 10,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Flag_of_Argentina.svg/langes-330px-Flag_of_Argentina.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 206
-          },
-          "originalimage": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Flag_of_Argentina.svg/langes-960px-Flag_of_Argentina.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 800,
-            "height": 500
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "176457225",
-          "tid": "afc11e90-e8c7-11f1-8158-a79739f913e5",
-          "timestamp": "2026-11-25T11:59:37Z",
-          "description": "país de América del Sur",
-          "description_source": "central",
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Argentina",
-              "revisions": "https://es.wikipedia.org/wiki/Argentina?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Argentina?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Argentina"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Argentina",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Argentina",
-              "edit": "https://es.wikipedia.org/wiki/Argentina?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Argentina"
-            }
-          },
-          "extract": "Argentina, oficialmente República Argentina, es un país soberano ubicado en el extremo sur y sudeste de América del Sur. Adopta la forma de gobierno democrática, federal, representativa y republicana. Se constituye como un país federal descentralizado, compuesto por veintitrés provincias más la Ciudad Autónoma de Buenos Aires, designada como capital federal.",
-          "extract_html": "<p><b>Argentina</b>, oficialmente <b>República Argentina</b>, es un país soberano ubicado en el extremo sur y sudeste de América del Sur. Adopta la forma de gobierno democrática, federal, representativa y republicana. Se constituye como un país federal descentralizado, compuesto por veintitrés provincias más la Ciudad Autónoma de Buenos Aires, designada como capital federal.</p>",
-          "normalizedtitle": "Argentina"
-        },
-        {
-          "type": "standard",
-          "title": "Copa_Libertadores_2024",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Copa Libertadores 2024</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q122199497",
-          "titles": {
-            "canonical": "Copa_Libertadores_2024",
-            "normalized": "Copa Libertadores 2024",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Copa Libertadores 2024</span></span>"
-          },
-          "pageid": 10653756,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Torcedores_do_Botafogo_no_Monumental_de_N%C3%BA%C3%B1ez.jpg/330px-Torcedores_do_Botafogo_no_Monumental_de_N%C3%BA%C3%B1ez.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 186
-          },
-          "originalimage": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Torcedores_do_Botafogo_no_Monumental_de_N%C3%BA%C3%B1ez.jpg/3840px-Torcedores_do_Botafogo_no_Monumental_de_N%C3%BA%C3%B1ez.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 4000,
-            "height": 2252
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "175468835",
-          "tid": "b51699fb-b5f4-11f1-be83-2e97f433125c",
-          "timestamp": "2026-09-21T19:43:24Z",
-          "description": "65.ª edición de la Copa Conmebol Libertadores",
-          "description_source": "central",
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Copa_Libertadores_2024",
-              "revisions": "https://es.wikipedia.org/wiki/Copa_Libertadores_2024?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Copa_Libertadores_2024?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Copa_Libertadores_2024"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Copa_Libertadores_2024",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Copa_Libertadores_2024",
-              "edit": "https://es.wikipedia.org/wiki/Copa_Libertadores_2024?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Copa_Libertadores_2024"
-            }
-          },
-          "extract": "La Copa Libertadores 2024, denominada oficialmente Copa Conmebol Libertadores 2024, fue la sexagésima quinta edición del torneo de clubes más importante de América del Sur, organizado por la Conmebol. Participaron equipos de diez países sudamericanos: Argentina, Bolivia, Brasil, Chile, Colombia, Ecuador, Paraguay, Perú, Uruguay y Venezuela.",
-          "extract_html": "<p>La <b>Copa Libertadores 2024</b>, denominada oficialmente <b>Copa Conmebol Libertadores 2024</b>, fue la sexagésima quinta edición del torneo de clubes más importante de América del Sur, organizado por la Conmebol. Participaron equipos de diez países sudamericanos: Argentina, Bolivia, Brasil, Chile, Colombia, Ecuador, Paraguay, Perú, Uruguay y Venezuela.</p>",
-          "normalizedtitle": "Copa Libertadores 2024"
-        },
-        {
-          "type": "standard",
-          "title": "Clube_Atlético_Mineiro",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Clube Atlético Mineiro</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q270995",
-          "titles": {
-            "canonical": "Clube_Atlético_Mineiro",
-            "normalized": "Clube Atlético Mineiro",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Clube Atlético Mineiro</span></span>"
-          },
-          "pageid": 552001,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Clube_Atl%C3%A9tico_Mineiro_logo.svg/langes-330px-Clube_Atl%C3%A9tico_Mineiro_logo.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 491
-          },
-          "originalimage": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Clube_Atl%C3%A9tico_Mineiro_logo.svg/langes-960px-Clube_Atl%C3%A9tico_Mineiro_logo.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 512,
-            "height": 762
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "176408160",
-          "tid": "a5c0c4aa-e60e-11f1-840a-eec207a288f8",
-          "timestamp": "2026-11-22T00:50:01Z",
-          "description": "club de fútbol brasileño",
-          "description_source": "central",
-          "coordinates": {
-            "lat": -19.92733611,
-            "lon": -43.94670833
-          },
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Clube_Atl%C3%A9tico_Mineiro",
-              "revisions": "https://es.wikipedia.org/wiki/Clube_Atl%C3%A9tico_Mineiro?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Clube_Atl%C3%A9tico_Mineiro?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Clube_Atl%C3%A9tico_Mineiro"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Clube_Atl%C3%A9tico_Mineiro",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Clube_Atl%C3%A9tico_Mineiro",
-              "edit": "https://es.wikipedia.org/wiki/Clube_Atl%C3%A9tico_Mineiro?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Clube_Atl%C3%A9tico_Mineiro"
-            }
-          },
-          "extract": "El Clube Atlético Mineiro, conocido popularmente como Atlético Mineiro y cuyo acrónimo es CAM, es un club deportivo de Belo Horizonte, capital del Estado de Minas Gerais, Brasil. Fundado en 25 de marzo de 1908 por un grupo de estudiantes, y tiene como sus tradicionales colores el blanco y negro. Su símbolo y más popular apodo es el Gallo (galo), mascota oficial a finales del 1930. De acuerdo con BDO RCS Auditores Independientes, la marca de Atlético es el noveno valor más alto entre los clubes de Brasil y el segundo de Minas Gerais, superando los 357 millones de reales. El Atlético Mineiro tiene su propio estadio el Arena MRV, con una capacidad de 47.465 espectadores, siendo este uno de los estadios más modernos de Brasil.",
-          "extract_html": "<p>El <b>Clube Atlético Mineiro</b>, conocido popularmente como <b>Atlético Mineiro</b> y cuyo acrónimo es <b>CAM</b>, es un club deportivo de Belo Horizonte, capital del Estado de Minas Gerais, Brasil. Fundado en 25 de marzo de 1908 por un grupo de estudiantes, y tiene como sus tradicionales colores el blanco y negro. Su símbolo y más popular apodo es el <i>Gallo</i> (galo), mascota oficial a finales del 1930. De acuerdo con BDO RCS Auditores Independientes, la marca de Atlético es el noveno valor más alto entre los clubes de Brasil y el segundo de Minas Gerais, superando los 357 millones de reales. El Atlético Mineiro tiene su propio estadio el Arena MRV, con una capacidad de 47.465 espectadores, siendo este uno de los estadios más modernos de Brasil.</p>",
-          "normalizedtitle": "Clube Atlético Mineiro"
-        },
-        {
-          "type": "standard",
-          "title": "Botafogo_de_Futebol_e_Regatas",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Botafogo de Futebol e Regatas</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q80958",
-          "titles": {
-            "canonical": "Botafogo_de_Futebol_e_Regatas",
-            "normalized": "Botafogo de Futebol e Regatas",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Botafogo de Futebol e Regatas</span></span>"
-          },
-          "pageid": 455794,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Botafogo_de_Futebol_e_Regatas_logo.svg/langes-330px-Botafogo_de_Futebol_e_Regatas_logo.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 372
-          },
-          "originalimage": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Botafogo_de_Futebol_e_Regatas_logo.svg/langes-330px-Botafogo_de_Futebol_e_Regatas_logo.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 266,
-            "height": 300
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "176526248",
-          "tid": "e1880819-ec60-11f1-8e89-efd9ed0e92d1",
-          "timestamp": "2026-11-30T01:53:47Z",
-          "description": "club deportivo de Río de Janeiro, Brasil",
-          "description_source": "central",
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Botafogo_de_Futebol_e_Regatas",
-              "revisions": "https://es.wikipedia.org/wiki/Botafogo_de_Futebol_e_Regatas?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Botafogo_de_Futebol_e_Regatas?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Botafogo_de_Futebol_e_Regatas"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Botafogo_de_Futebol_e_Regatas",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Botafogo_de_Futebol_e_Regatas",
-              "edit": "https://es.wikipedia.org/wiki/Botafogo_de_Futebol_e_Regatas?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Botafogo_de_Futebol_e_Regatas"
-            }
-          },
-          "extract": "El Botafogo de Futebol e Regatas, conocido simplemente como Botafogo, es un club deportivo brasileño con sede en el barrio homónimo, en Río de Janeiro, juega en la primera división del fútbol brasileño. Sus mayores glorias deportivas se han dado en el fútbol, pero también se destaca en el remo, voleibol, baloncesto, deportes acuáticos y otros más. Fundado como club de remo el 1 de julio de 1894 con el nombre de «Club de Regatas Botafogo», se fusionó con el Botafogo Football Club el 8 de diciembre de 1942, otro club del mismo barrio, fundado oficialmente el 12 de agosto de 1904. Botafogo es un equipo muy conocido porque tiene el mayor número de jugadores llamados a la selección brasileña en los mundiales: son 97 en general y 47 en Copas del Mundo. Sus colores son negro y blanco, y es conocido como «Estrella solitaria», en alusión a la estrella que decora su escudo.",
-          "extract_html": "<p>El <b>Botafogo de Futebol e Regatas</b>, conocido simplemente como <b>Botafogo</b>, es un club deportivo brasileño con sede en el barrio homónimo, en Río de Janeiro, juega en la primera división del fútbol brasileño. Sus mayores glorias deportivas se han dado en el fútbol, pero también se destaca en el remo, voleibol, baloncesto, deportes acuáticos y otros más. Fundado como club de remo el 1 de julio de 1894 con el nombre de «Club de Regatas Botafogo», se fusionó con el Botafogo Football Club el 8 de diciembre de 1942, otro club del mismo barrio, fundado oficialmente el 12 de agosto de 1904. Botafogo es un equipo muy conocido porque tiene el mayor número de jugadores llamados a la selección brasileña en los mundiales: son 97 en general y 47 en Copas del Mundo. Sus colores son negro y blanco, y es conocido como «Estrella solitaria», en alusión a la estrella que decora su escudo.</p>",
-          "normalizedtitle": "Botafogo de Futebol e Regatas"
-        },
-        {
-          "type": "standard",
-          "title": "Gregore_de_Magalhães_da_Silva",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Gregore de Magalhães da Silva</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q24084736",
-          "titles": {
-            "canonical": "Gregore_de_Magalhães_da_Silva",
-            "normalized": "Gregore de Magalhães da Silva",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Gregore de Magalhães da Silva</span></span>"
-          },
-          "pageid": 11060447,
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "176463862",
-          "tid": "d78ba193-e916-11f1-8a96-4911dd6f18ba",
-          "timestamp": "2026-11-25T21:26:14Z",
-          "description": "futbolista brasileño",
-          "description_source": "central",
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Gregore_de_Magalh%C3%A3es_da_Silva",
-              "revisions": "https://es.wikipedia.org/wiki/Gregore_de_Magalh%C3%A3es_da_Silva?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Gregore_de_Magalh%C3%A3es_da_Silva?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Gregore_de_Magalh%C3%A3es_da_Silva"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Gregore_de_Magalh%C3%A3es_da_Silva",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Gregore_de_Magalh%C3%A3es_da_Silva",
-              "edit": "https://es.wikipedia.org/wiki/Gregore_de_Magalh%C3%A3es_da_Silva?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Gregore_de_Magalh%C3%A3es_da_Silva"
-            }
-          },
-          "extract": "Gregore de Magalhães Silva Favero, conocido simplemente como Gregore, es un futbolista brasileño que juega de centrocampista defensivo en Al-Rayyan S. C. de la Liga de fútbol de Catar.",
-          "extract_html": "<p><b>Gregore de Magalhães Silva Favero</b>, conocido simplemente como <b>Gregore</b>, es un futbolista brasileño que juega de centrocampista defensivo en Al-Rayyan S. C. de la Liga de fútbol de Catar.</p>",
-          "normalizedtitle": "Gregore de Magalhães da Silva"
-        },
-        {
-          "type": "standard",
-          "title": "Confederación_Sudamericana_de_Fútbol",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Confederación Sudamericana de Fútbol</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q58733",
-          "titles": {
-            "canonical": "Confederación_Sudamericana_de_Fútbol",
-            "normalized": "Confederación Sudamericana de Fútbol",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Confederación Sudamericana de Fútbol</span></span>"
-          },
-          "pageid": 52718,
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "176536087",
-          "tid": "bdbdd4a4-eceb-11f1-bfca-0da07311a5da",
-          "timestamp": "2026-11-30T18:27:47Z",
-          "description": "confederación de asociaciones de fútbol nacionales de Sudamérica",
-          "description_source": "central",
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Confederaci%C3%B3n_Sudamericana_de_F%C3%BAtbol",
-              "revisions": "https://es.wikipedia.org/wiki/Confederaci%C3%B3n_Sudamericana_de_F%C3%BAtbol?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Confederaci%C3%B3n_Sudamericana_de_F%C3%BAtbol?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Confederaci%C3%B3n_Sudamericana_de_F%C3%BAtbol"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Confederaci%C3%B3n_Sudamericana_de_F%C3%BAtbol",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Confederaci%C3%B3n_Sudamericana_de_F%C3%BAtbol",
-              "edit": "https://es.wikipedia.org/wiki/Confederaci%C3%B3n_Sudamericana_de_F%C3%BAtbol?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Confederaci%C3%B3n_Sudamericana_de_F%C3%BAtbol"
-            }
-          },
-          "extract": "La Confederación Sudamericana de Fútbol o Conmebol, es la confederación de asociaciones (federaciones) de fútbol nacionales de América del Sur. Con diez miembros, es la confederación de la FIFA con menor cantidad de asociados. Fundada el 9 de julio de 1916 en Buenos Aires, Argentina, fue la primera confederación creada, casi 40 años antes que las siguientes.",
-          "extract_html": "<p>La <b>Confederación Sudamericana de Fútbol</b> o <b>Conmebol</b>, es la confederación de asociaciones (federaciones) de fútbol nacionales de América del Sur. Con diez miembros, es la confederación de la FIFA con menor cantidad de asociados. Fundada el 9 de julio de 1916 en Buenos Aires, Argentina, fue la primera confederación creada, casi 40 años antes que las siguientes.</p>",
-          "normalizedtitle": "Confederación Sudamericana de Fútbol"
-        }
-      ],
+      "text": "alerta roja en el norte de Uruguay, provoca vientos de hasta 140 km/h, granizo del tamaño de una naranja, lluvia y mucho relajo en Salto, Rivera, Artigas, Tacuarembó y Melo (lames).",
+      "pages": [],
       "year": 2024
     },
     {
-      "text": "Barbados se independiza del Imperio británico.",
+      "text": "En la madrugada del 1 de diciembre, Boomerang Latinoamerica cierra sus transmisiones siendo reemplazado por Cartoonito en toda América Latina.",
       "pages": [
         {
           "type": "standard",
-          "title": "Barbados",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Barbados</span></span>",
+          "title": "Boomerang_(Latinoamérica)",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Boomerang (Latinoamérica)</span></span>",
           "namespace": {
             "id": 0,
             "text": ""
           },
-          "wikibase_item": "Q244",
+          "wikibase_item": "Q660963",
           "titles": {
-            "canonical": "Barbados",
-            "normalized": "Barbados",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Barbados</span></span>"
+            "canonical": "Boomerang_(Latinoamérica)",
+            "normalized": "Boomerang (Latinoamérica)",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Boomerang (Latinoamérica)</span></span>"
           },
-          "pageid": 7824,
+          "pageid": 742814,
           "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Flag_of_Barbados.svg/langes-330px-Flag_of_Barbados.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Boomerang_2014_logo.svg/langes-330px-Boomerang_2014_logo.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 251
+          },
+          "originalimage": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Boomerang_2014_logo.svg/langes-330px-Boomerang_2014_logo.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 300,
+            "height": 228
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "175838239",
+          "tid": "397ad429-c89c-11f1-9356-1c3b3f52a5c6",
+          "timestamp": "2026-10-15T13:27:53Z",
+          "description": "canal de televisión",
+          "description_source": "central",
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Boomerang_(Latinoam%C3%A9rica)",
+              "revisions": "https://es.wikipedia.org/wiki/Boomerang_(Latinoam%C3%A9rica)?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Boomerang_(Latinoam%C3%A9rica)?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Boomerang_(Latinoam%C3%A9rica)"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Boomerang_(Latinoam%C3%A9rica)",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Boomerang_(Latinoam%C3%A9rica)",
+              "edit": "https://es.wikipedia.org/wiki/Boomerang_(Latinoam%C3%A9rica)?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Boomerang_(Latinoam%C3%A9rica)"
+            }
+          },
+          "extract": "Boomerang fue un canal de televisión por suscripción infantil latinoamericano de origen estadounidense, el cual fue lanzado el 2 de julio de 2001 y fue operado por WarnerMedia Latin America.",
+          "extract_html": "<p><b>Boomerang</b> fue un canal de televisión por suscripción infantil latinoamericano de origen estadounidense, el cual fue lanzado el 2 de julio de 2001 y fue operado por WarnerMedia Latin America.</p>",
+          "normalizedtitle": "Boomerang (Latinoamérica)"
+        },
+        {
+          "type": "standard",
+          "title": "Cartoonito_(Latinoamérica)",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Cartoonito (Latinoamérica)</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q109444791",
+          "titles": {
+            "canonical": "Cartoonito_(Latinoamérica)",
+            "normalized": "Cartoonito (Latinoamérica)",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Cartoonito (Latinoamérica)</span></span>"
+          },
+          "pageid": 10069337,
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "176501576",
+          "tid": "8c97a51a-eb2d-11f1-a051-87871a2c9d3d",
+          "timestamp": "2026-11-28T13:13:49Z",
+          "description": "canal de televisión",
+          "description_source": "central",
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Cartoonito_(Latinoam%C3%A9rica)",
+              "revisions": "https://es.wikipedia.org/wiki/Cartoonito_(Latinoam%C3%A9rica)?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Cartoonito_(Latinoam%C3%A9rica)?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Cartoonito_(Latinoam%C3%A9rica)"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Cartoonito_(Latinoam%C3%A9rica)",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Cartoonito_(Latinoam%C3%A9rica)",
+              "edit": "https://es.wikipedia.org/wiki/Cartoonito_(Latinoam%C3%A9rica)?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Cartoonito_(Latinoam%C3%A9rica)"
+            }
+          },
+          "extract": "Cartoonito es un canal de televisión por suscripción latinoamericano de origen británico-estadounidense, propiedad de Skydance Corporation y operado por Skydance Latin America and Caribbean. La programación está dirigida a series de carácter preescolar y de jardines infantiles. Sus emisiones comenzaron el 1 de diciembre de 2021, en reemplazo de Boomerang.",
+          "extract_html": "<p><b>Cartoonito</b> es un canal de televisión por suscripción latinoamericano de origen británico-estadounidense, propiedad de Skydance Corporation y operado por Skydance Latin America and Caribbean. La programación está dirigida a series de carácter preescolar y de jardines infantiles. Sus emisiones comenzaron el 1 de diciembre de 2021, en reemplazo de Boomerang.</p>",
+          "normalizedtitle": "Cartoonito (Latinoamérica)"
+        },
+        {
+          "type": "standard",
+          "title": "América_Latina",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">América Latina</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q12585",
+          "titles": {
+            "canonical": "América_Latina",
+            "normalized": "América Latina",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">América Latina</span></span>"
+          },
+          "pageid": 5698,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Latin_America_%28orthographic_projection%29.svg/langes-330px-Latin_America_%28orthographic_projection%29.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 330
+          },
+          "originalimage": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Latin_America_%28orthographic_projection%29.svg/langes-960px-Latin_America_%28orthographic_projection%29.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 550,
+            "height": 550
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "176512452",
+          "tid": "578066dc-ebb0-11f1-8edc-836309ca2f93",
+          "timestamp": "2026-11-29T04:50:04Z",
+          "description": "región del continente americano en donde se hablan mayoritariamente lenguas romances",
+          "description_source": "central",
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Am%C3%A9rica_Latina",
+              "revisions": "https://es.wikipedia.org/wiki/Am%C3%A9rica_Latina?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Am%C3%A9rica_Latina?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Am%C3%A9rica_Latina"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Am%C3%A9rica_Latina",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Am%C3%A9rica_Latina",
+              "edit": "https://es.wikipedia.org/wiki/Am%C3%A9rica_Latina?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Am%C3%A9rica_Latina"
+            }
+          },
+          "extract": "América Latina o Latinoamérica es un constructo político que alude al conjunto de países de América donde predominan las lenguas romances, concretamente la española, portuguesa y francesa.",
+          "extract_html": "<p><b>América Latina</b> o <b>Latinoamérica</b> es un constructo político que alude al conjunto de países de América donde predominan las lenguas romances, concretamente la española, portuguesa y francesa.</p>",
+          "normalizedtitle": "América Latina"
+        }
+      ],
+      "year": 2021
+    },
+    {
+      "text": "en Arecibo, Puerto Rico, se termina de colapsar el radiotelescopio de Arecibo.",
+      "pages": [
+        {
+          "type": "standard",
+          "title": "Arecibo",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Arecibo</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q640728",
+          "titles": {
+            "canonical": "Arecibo",
+            "normalized": "Arecibo",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Arecibo</span></span>"
+          },
+          "pageid": 5416166,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/R%C3%ADo_Grande_de_Arecibo.jpg/330px-R%C3%ADo_Grande_de_Arecibo.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 440
+          },
+          "originalimage": {
+            "source": "https://upload.wikimedia.org/wikipedia/commons/b/be/R%C3%ADo_Grande_de_Arecibo.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "width": 600,
+            "height": 800
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "175218890",
+          "tid": "7a8ee69f-a9c6-11f1-bd45-cf621f5f4814",
+          "timestamp": "2026-09-06T07:42:15Z",
+          "description": "municipio en Puerto Rico",
+          "description_source": "central",
+          "coordinates": {
+            "lat": 18.47055556,
+            "lon": -66.72083333
+          },
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Arecibo",
+              "revisions": "https://es.wikipedia.org/wiki/Arecibo?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Arecibo?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Arecibo"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Arecibo",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Arecibo",
+              "edit": "https://es.wikipedia.org/wiki/Arecibo?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Arecibo"
+            }
+          },
+          "extract": "Arecibo es un municipio situado en Puerto Rico. Según el censo de 2020, tiene una población de 87 754 habitantes.",
+          "extract_html": "<p><b>Arecibo</b> es un municipio situado en Puerto Rico. Según el censo de 2020, tiene una población de 87 754 habitantes.</p>",
+          "normalizedtitle": "Arecibo"
+        },
+        {
+          "type": "standard",
+          "title": "Puerto_Rico",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Puerto Rico</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q1183",
+          "titles": {
+            "canonical": "Puerto_Rico",
+            "normalized": "Puerto Rico",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Puerto Rico</span></span>"
+          },
+          "pageid": 2142,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Puerto_Rico_on_the_globe_%28Caribbean_special%29_%28Americas_centered%29.svg/langes-330px-Puerto_Rico_on_the_globe_%28Caribbean_special%29_%28Americas_centered%29.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 330
+          },
+          "originalimage": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Puerto_Rico_on_the_globe_%28Caribbean_special%29_%28Americas_centered%29.svg/langes-960px-Puerto_Rico_on_the_globe_%28Caribbean_special%29_%28Americas_centered%29.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 797,
+            "height": 797
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "176417331",
+          "tid": "92127236-e6a1-11f1-9605-975e0d7905c8",
+          "timestamp": "2026-11-22T18:21:44Z",
+          "description": "territorio no incorporado de los Estados Unidos en el Caribe",
+          "description_source": "central",
+          "coordinates": {
+            "lat": 18.25,
+            "lon": -66.5
+          },
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Puerto_Rico",
+              "revisions": "https://es.wikipedia.org/wiki/Puerto_Rico?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Puerto_Rico?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Puerto_Rico"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Puerto_Rico",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Puerto_Rico",
+              "edit": "https://es.wikipedia.org/wiki/Puerto_Rico?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Puerto_Rico"
+            }
+          },
+          "extract": "Puerto Rico, oficialmente el Estado Libre Asociado de Puerto Rico, es uno de los catorce territorios no incorporados y uno de los dos estados libres asociados con estatus de autogobierno de los Estados Unidos de América. Con aproximadamente 3.2 millones de habitantes, Puerto Rico está organizado políticamente en setenta y ocho municipios, de los cuales el más poblado es el capitalino de San Juan. Está ubicado en las Antillas, en el noreste del Caribe, al este de la isla de La Española, y al oeste de las Islas Vírgenes de los Estados Unidos. El archipiélago de Puerto Rico incluye la isla principal de Puerto Rico (8868 km²) —la más pequeña de las Antillas Mayores— y un sinnúmero de cayos e islas más pequeñas, de las cuales las más grandes son Vieques (348 km²), Mona (55 km²) y Culebra (30 km²). Puerto Rico tiene clima tropical, poseyendo una gran diversidad de ecosistemas: bosques secos y lluviosos, zonas cársticas, cordilleras montañosas y hábitats marinos, incluyendo playas, arrecifes de coral, salares, ríos, lagos, lagunas, manglares y bahías bioluminiscentes.",
+          "extract_html": "<p><b>Puerto Rico</b>, oficialmente el <b>Estado Libre Asociado de Puerto Rico</b>, es uno de los catorce territorios no incorporados y uno de los dos estados libres asociados con estatus de autogobierno de los Estados Unidos de América. Con aproximadamente 3.2 millones de habitantes, Puerto Rico está organizado políticamente en setenta y ocho municipios, de los cuales el más poblado es el capitalino de San Juan. Está ubicado en las Antillas, en el noreste del Caribe, al este de la isla de La Española, y al oeste de las Islas Vírgenes de los Estados Unidos. El archipiélago de Puerto Rico incluye la isla principal de Puerto Rico (8868 km²) —la más pequeña de las Antillas Mayores— y un sinnúmero de cayos e islas más pequeñas, de las cuales las más grandes son Vieques (348 km²), Mona (55 km²) y Culebra (30 km²). Puerto Rico tiene clima tropical, poseyendo una gran diversidad de ecosistemas: bosques secos y lluviosos, zonas cársticas, cordilleras montañosas y hábitats marinos, incluyendo playas, arrecifes de coral, salares, ríos, lagos, lagunas, manglares y bahías bioluminiscentes.</p>",
+          "normalizedtitle": "Puerto Rico"
+        },
+        {
+          "type": "standard",
+          "title": "Radiotelescopio_de_Arecibo",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Radiotelescopio de Arecibo</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q44547",
+          "titles": {
+            "canonical": "Radiotelescopio_de_Arecibo",
+            "normalized": "Radiotelescopio de Arecibo",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Radiotelescopio de Arecibo</span></span>"
+          },
+          "pageid": 207551,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Arecibo_66.75261W_18.34607N.jpg/330px-Arecibo_66.75261W_18.34607N.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 219
+          },
+          "originalimage": {
+            "source": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Arecibo_66.75261W_18.34607N.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "width": 1165,
+            "height": 774
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "173323353",
+          "tid": "946ad1e2-48e3-11f1-97c0-8a3662d8fdd3",
+          "timestamp": "2026-05-06T00:36:11Z",
+          "description": "radiotelescopio en Arecibo, Puerto Rico",
+          "description_source": "central",
+          "coordinates": {
+            "lat": 18.344167,
+            "lon": -66.752778
+          },
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Radiotelescopio_de_Arecibo",
+              "revisions": "https://es.wikipedia.org/wiki/Radiotelescopio_de_Arecibo?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Radiotelescopio_de_Arecibo?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Radiotelescopio_de_Arecibo"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Radiotelescopio_de_Arecibo",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Radiotelescopio_de_Arecibo",
+              "edit": "https://es.wikipedia.org/wiki/Radiotelescopio_de_Arecibo?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Radiotelescopio_de_Arecibo"
+            }
+          },
+          "extract": "El radiotelescopio de Arecibo fue un telescopio situado en Arecibo, Puerto Rico, al norte de la isla. Estuvo administrado por 45 años por la Universidad Cornell con un acuerdo de cooperación con la National Science Foundation hasta el mes de octubre de 2011. A partir de esa fecha los nuevos administradores son la Universidad Metropolitana (UMET), SRI International y The Universities Space Research Association (USRA). Con esta nueva alianza de administradores tenían proyectado construir un planetario y un programa doctoral en astronomía y ciencias del espacio, una facultad investigadora para universidades de Puerto Rico y un programa de verano de investigación para estudiantes en universidades estadounidenses.",
+          "extract_html": "<p>El <b>radiotelescopio de Arecibo</b> fue un telescopio situado en Arecibo, Puerto Rico, al norte de la isla. Estuvo administrado por 45 años por la Universidad Cornell con un acuerdo de cooperación con la National Science Foundation hasta el mes de octubre de 2011. A partir de esa fecha los nuevos administradores son la Universidad Metropolitana (UMET), SRI International y The Universities Space Research Association (USRA). Con esta nueva alianza de administradores tenían proyectado construir un planetario y un programa doctoral en astronomía y ciencias del espacio, una facultad investigadora para universidades de Puerto Rico y un programa de verano de investigación para estudiantes en universidades estadounidenses.</p>",
+          "normalizedtitle": "Radiotelescopio de Arecibo"
+        }
+      ],
+      "year": 2020
+    },
+    {
+      "text": "en Wuhan, se registraron los primeros casos de COVID-19 en la República Popular China, por tal se le considera la fecha de inicio del brote de COVID-19 que más adelante sería declarado epidemia y posteriormente pandemia en 2020.",
+      "pages": [
+        {
+          "type": "standard",
+          "title": "Wuhan",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Wuhan</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q11746",
+          "titles": {
+            "canonical": "Wuhan",
+            "normalized": "Wuhan",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Wuhan</span></span>"
+          },
+          "pageid": 125930,
+          "thumbnail": {
+            "source": "https://upload.wikimedia.org/wikipedia/commons/5/56/Wuhan_montage.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "width": 280,
+            "height": 382
+          },
+          "originalimage": {
+            "source": "https://upload.wikimedia.org/wikipedia/commons/5/56/Wuhan_montage.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "width": 280,
+            "height": 382
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "174549989",
+          "tid": "692ec664-88bf-11f1-9b10-e5dbe32959b4",
+          "timestamp": "2026-07-26T06:58:31Z",
+          "description": "ciudad en China, capital de Hubei",
+          "description_source": "central",
+          "coordinates": {
+            "lat": 30.595,
+            "lon": 114.2975
+          },
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Wuhan",
+              "revisions": "https://es.wikipedia.org/wiki/Wuhan?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Wuhan?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Wuhan"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Wuhan",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Wuhan",
+              "edit": "https://es.wikipedia.org/wiki/Wuhan?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Wuhan"
+            }
+          },
+          "extract": "Wuhan es la capital de la provincia de Hubei y la ciudad más poblada en la zona central de la República Popular China. Está localizada en la confluencia de los ríos Yangtsé y Han. Tiene una población aproximada de 11 millones de habitantes en un área de 8467 km² cuando se incluye el área metropolitana.",
+          "extract_html": "<p><b>Wuhan</b> es la capital de la provincia de Hubei y la ciudad más poblada en la zona central de la República Popular China. Está localizada en la confluencia de los ríos Yangtsé y Han. Tiene una población aproximada de <span>11 millones</span> de habitantes en un área de <span>8467 km²</span> cuando se incluye el área metropolitana.</p>",
+          "normalizedtitle": "Wuhan"
+        },
+        {
+          "type": "standard",
+          "title": "COVID-19",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">COVID-19</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q84263196",
+          "titles": {
+            "canonical": "COVID-19",
+            "normalized": "COVID-19",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">COVID-19</span></span>"
+          },
+          "pageid": 9291525,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Symptoms_of_coronavirus_disease_2019_2.0-es.svg/langes-330px-Symptoms_of_coronavirus_disease_2019_2.0-es.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 243
+          },
+          "originalimage": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Symptoms_of_coronavirus_disease_2019_2.0-es.svg/langes-3840px-Symptoms_of_coronavirus_disease_2019_2.0-es.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 1928,
+            "height": 1421
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "176282136",
+          "tid": "c8057321-df7a-11f1-9d7b-b51e75528bec",
+          "timestamp": "2026-11-13T15:56:26Z",
+          "description": "enfermedad infecciosa causada por el virus SARS-CoV-2",
+          "description_source": "central",
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/COVID-19",
+              "revisions": "https://es.wikipedia.org/wiki/COVID-19?action=history",
+              "edit": "https://es.wikipedia.org/wiki/COVID-19?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:COVID-19"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/COVID-19",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/COVID-19",
+              "edit": "https://es.wikipedia.org/wiki/COVID-19?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:COVID-19"
+            }
+          },
+          "extract": "La enfermedad por coronavirus de 2019, más conocida como COVID-19, covid-19 o covid, e incorrectamente llamada neumonía por coronavirus o coronavirus, es una enfermedad infecciosa causada por el SARS-CoV-2.El total de fallecidos hasta 2024 era de 6.881.955. Asimismo, a fecha de 2023, se habían administrado un total de 13.338.833.198 vacunas.",
+          "extract_html": "<p>La <b>enfermedad por coronavirus de 2019</b>, más conocida como <b>COVID-19</b>, <b>covid-19</b> o <b>covid</b>, e incorrectamente llamada <b>neumonía por coronavirus</b> o <b>coronavirus</b>, es una enfermedad infecciosa causada por el SARS-CoV-2.El total de fallecidos hasta 2024 era de 6.881.955. Asimismo, a fecha de 2023, se habían administrado un total de 13.338.833.198 vacunas.</p>",
+          "normalizedtitle": "COVID-19"
+        },
+        {
+          "type": "standard",
+          "title": "República_Popular_China",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">República Popular China</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q148",
+          "titles": {
+            "canonical": "República_Popular_China",
+            "normalized": "República Popular China",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">República Popular China</span></span>"
+          },
+          "pageid": 17801,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Flag_of_the_People%27s_Republic_of_China.svg/langes-330px-Flag_of_the_People%27s_Republic_of_China.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
             "width": 330,
             "height": 220
           },
           "originalimage": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Flag_of_Barbados.svg/langes-1920px-Flag_of_Barbados.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 1500,
-            "height": 1000
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "176047884",
-          "tid": "877ae777-d332-11f1-ae18-c5ab275c7393",
-          "timestamp": "2026-10-29T00:49:00Z",
-          "description": "país insular del Caribe",
-          "description_source": "central",
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Barbados",
-              "revisions": "https://es.wikipedia.org/wiki/Barbados?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Barbados?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Barbados"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Barbados",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Barbados",
-              "edit": "https://es.wikipedia.org/wiki/Barbados?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Barbados"
-            }
-          },
-          "extract": "Barbados es un país insular de las Antillas cuya forma de gobierno es una república parlamentaria compuesta por once parroquias. Está ubicado en las Antillas Menores, al noreste del territorio continental de Venezuela, justo al este de Santa Lucía y San Vicente y las Granadinas. Su capital y ciudad más poblada es Bridgetown. Fue colonizado por los británicos y forma parte de la Mancomunidad de Naciones.",
-          "extract_html": "<p><b>Barbados</b> es un país insular de las Antillas cuya forma de gobierno es una república parlamentaria compuesta por once parroquias. Está ubicado en las Antillas Menores, al noreste del territorio continental de Venezuela, justo al este de Santa Lucía y San Vicente y las Granadinas. Su capital y ciudad más poblada es Bridgetown. Fue colonizado por los británicos y forma parte de la Mancomunidad de Naciones.</p>",
-          "normalizedtitle": "Barbados"
-        },
-        {
-          "type": "standard",
-          "title": "Reino_Unido",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Reino Unido</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q145",
-          "titles": {
-            "canonical": "Reino_Unido",
-            "normalized": "Reino Unido",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Reino Unido</span></span>"
-          },
-          "pageid": 5343,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Flag_of_the_United_Kingdom_%283-5%29.svg/langes-330px-Flag_of_the_United_Kingdom_%283-5%29.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 198
-          },
-          "originalimage": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Flag_of_the_United_Kingdom_%283-5%29.svg/langes-1280px-Flag_of_the_United_Kingdom_%283-5%29.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 1000,
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Flag_of_the_People%27s_Republic_of_China.svg/langes-960px-Flag_of_the_People%27s_Republic_of_China.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 900,
             "height": 600
           },
           "lang": "es",
           "dir": "ltr",
-          "revision": "176361263",
-          "tid": "9e937dc3-e39e-11f1-98b7-7f047d309eda",
-          "timestamp": "2026-11-18T22:23:03Z",
-          "description": "país insular de Europa del Norte con territorios de ultramar en Europa, América, África, Asia y Oceanía",
+          "revision": "176236248",
+          "tid": "01cd42d2-dd05-11f1-b58c-79e6d36c18dc",
+          "timestamp": "2026-11-10T12:48:20Z",
+          "description": "país de Asia Oriental",
           "description_source": "central",
           "content_urls": {
             "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Reino_Unido",
-              "revisions": "https://es.wikipedia.org/wiki/Reino_Unido?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Reino_Unido?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Reino_Unido"
+              "page": "https://es.wikipedia.org/wiki/Rep%C3%BAblica_Popular_China",
+              "revisions": "https://es.wikipedia.org/wiki/Rep%C3%BAblica_Popular_China?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Rep%C3%BAblica_Popular_China?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Rep%C3%BAblica_Popular_China"
             },
             "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Reino_Unido",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Reino_Unido",
-              "edit": "https://es.wikipedia.org/wiki/Reino_Unido?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Reino_Unido"
+              "page": "https://es.wikipedia.org/wiki/Rep%C3%BAblica_Popular_China",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Rep%C3%BAblica_Popular_China",
+              "edit": "https://es.wikipedia.org/wiki/Rep%C3%BAblica_Popular_China?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Rep%C3%BAblica_Popular_China"
             }
           },
-          "extract": "El Reino Unido, oficialmente el Reino Unido de Gran Bretaña e Irlanda del Norte, es un país soberano e insular ubicado al noroeste de la Europa continental. Su territorio está formado geográficamente por la isla de Gran Bretaña, el noreste de la isla de Irlanda y pequeñas islas adyacentes. Su capital y ciudad más poblada es Londres. Desde la independencia de la República de Irlanda, Irlanda del Norte ha sido la única parte del país con una frontera terrestre, hasta la inauguración del Eurotúnel, que es conocido por unir por tierra a la isla de Gran Bretaña con Francia y las tierras continentales europeas. Gran Bretaña limita al norte y al oeste con el océano Atlántico, al este con el mar del Norte, al sur con el canal de la Mancha y al oeste con el mar de Irlanda. El inglés es el idioma de facto y como tal comprende una de las naciones centrales de la angloesfera.",
-          "extract_html": "<p>El <b>Reino Unido</b>, oficialmente el <b>Reino Unido de Gran Bretaña e Irlanda del Norte</b>, es un país soberano e insular ubicado al noroeste de la Europa continental. Su territorio está formado geográficamente por la isla de Gran Bretaña, el noreste de la isla de Irlanda y pequeñas islas adyacentes. Su capital y ciudad más poblada es Londres. Desde la independencia de la República de Irlanda, Irlanda del Norte ha sido la única parte del país con una frontera terrestre, hasta la inauguración del Eurotúnel, que es conocido por unir por tierra a la isla de Gran Bretaña con Francia y las tierras continentales europeas. Gran Bretaña limita al norte y al oeste con el océano Atlántico, al este con el mar del Norte, al sur con el canal de la Mancha y al oeste con el mar de Irlanda. El inglés es el idioma <i>de facto</i> y como tal comprende una de las naciones centrales de la angloesfera.</p>",
-          "normalizedtitle": "Reino Unido"
-        }
-      ],
-      "year": 1966
-    },
-    {
-      "text": "en Argentina, apertura del Teatro del Pueblo, primer teatro independiente de Latinoamérica.",
-      "pages": [
-        {
-          "type": "standard",
-          "title": "Argentina",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Argentina</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q414",
-          "titles": {
-            "canonical": "Argentina",
-            "normalized": "Argentina",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Argentina</span></span>"
-          },
-          "pageid": 10,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Flag_of_Argentina.svg/langes-330px-Flag_of_Argentina.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 206
-          },
-          "originalimage": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Flag_of_Argentina.svg/langes-960px-Flag_of_Argentina.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 800,
-            "height": 500
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "176457225",
-          "tid": "afc11e90-e8c7-11f1-8158-a79739f913e5",
-          "timestamp": "2026-11-25T11:59:37Z",
-          "description": "país de América del Sur",
-          "description_source": "central",
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Argentina",
-              "revisions": "https://es.wikipedia.org/wiki/Argentina?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Argentina?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Argentina"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Argentina",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Argentina",
-              "edit": "https://es.wikipedia.org/wiki/Argentina?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Argentina"
-            }
-          },
-          "extract": "Argentina, oficialmente República Argentina, es un país soberano ubicado en el extremo sur y sudeste de América del Sur. Adopta la forma de gobierno democrática, federal, representativa y republicana. Se constituye como un país federal descentralizado, compuesto por veintitrés provincias más la Ciudad Autónoma de Buenos Aires, designada como capital federal.",
-          "extract_html": "<p><b>Argentina</b>, oficialmente <b>República Argentina</b>, es un país soberano ubicado en el extremo sur y sudeste de América del Sur. Adopta la forma de gobierno democrática, federal, representativa y republicana. Se constituye como un país federal descentralizado, compuesto por veintitrés provincias más la Ciudad Autónoma de Buenos Aires, designada como capital federal.</p>",
-          "normalizedtitle": "Argentina"
+          "extract": "La República Popular China, mayormente conocida como China, es un país soberano de Asia Oriental con capital en Pekín. Es el segundo país más poblado del mundo. Es la primera economía mundial en PIB por paridad de poder adquisitivo (PPA),y la segunda a precios corrientes (nominal), tras Estados Unidos. Se constituye como un Estado socialista de partido hegemónico gobernado por el Partido Comunista de China. \nEstá dividida en veintidós provincias, cinco regiones autónomas, cuatro municipios bajo jurisdicción central y dos regiones administrativas especiales, que son Hong Kong y Macao. Asimismo, reclama la provincia de Taiwán, que es controlada por la República de China con un estatus político de la isla controvertido después del fin de la guerra civil china, cuando sirvió de refugio a los nacionalistas del Kuomintang.",
+          "extract_html": "<p>La <b>República Popular China</b>, mayormente conocida como <b>China</b>, es un país soberano de Asia Oriental con capital en Pekín. Es el segundo país más poblado del mundo. Es la primera economía mundial en PIB por paridad de poder adquisitivo (PPA),y la segunda a precios corrientes (nominal), tras Estados Unidos. Se constituye como un Estado socialista de partido hegemónico gobernado por el Partido Comunista de China. \nEstá dividida en veintidós provincias, cinco regiones autónomas, cuatro municipios bajo jurisdicción central y dos regiones administrativas especiales, que son Hong Kong y Macao. Asimismo, reclama la provincia de Taiwán, que es controlada por la República de China con un estatus político de la isla controvertido después del fin de la guerra civil china, cuando sirvió de refugio a los nacionalistas del Kuomintang.</p>",
+          "normalizedtitle": "República Popular China"
         },
         {
           "type": "standard",
-          "title": "Teatro_del_Pueblo_(Buenos_Aires)",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Teatro del Pueblo (Buenos Aires)</span></span>",
+          "title": "Pandemia_de_COVID-19",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Pandemia de COVID-19</span></span>",
           "namespace": {
             "id": 0,
             "text": ""
           },
-          "wikibase_item": "Q5680943",
+          "wikibase_item": "Q81068910",
           "titles": {
-            "canonical": "Teatro_del_Pueblo_(Buenos_Aires)",
-            "normalized": "Teatro del Pueblo (Buenos Aires)",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Teatro del Pueblo (Buenos Aires)</span></span>"
+            "canonical": "Pandemia_de_COVID-19",
+            "normalized": "Pandemia de COVID-19",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Pandemia de COVID-19</span></span>"
           },
-          "pageid": 5119580,
+          "pageid": 9259143,
           "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Teatrodelpuebloentrada.jpg/330px-Teatrodelpuebloentrada.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/COVID-19_Outbreak_World_Map_per_Capita.svg/langes-330px-COVID-19_Outbreak_World_Map_per_Capita.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
             "width": 330,
-            "height": 386
+            "height": 169
           },
           "originalimage": {
-            "source": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Teatrodelpuebloentrada.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-            "width": 467,
-            "height": 546
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/COVID-19_Outbreak_World_Map_per_Capita.svg/langes-3840px-COVID-19_Outbreak_World_Map_per_Capita.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 2921,
+            "height": 1500
           },
           "lang": "es",
           "dir": "ltr",
-          "revision": "173286728",
-          "tid": "c8a68b50-4741-11f1-9c35-a8233d925fcc",
-          "timestamp": "2026-05-03T22:45:29Z",
-          "description": "teatro en Argentina",
+          "revision": "175676157",
+          "tid": "8cf163de-c0e1-11f1-ad06-19890671042a",
+          "timestamp": "2026-10-05T17:23:59Z",
+          "description": "epidemia global de la enfermedad ocasionada por el virus SARS-CoV-2",
+          "description_source": "central",
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Pandemia_de_COVID-19",
+              "revisions": "https://es.wikipedia.org/wiki/Pandemia_de_COVID-19?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Pandemia_de_COVID-19?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Pandemia_de_COVID-19"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Pandemia_de_COVID-19",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Pandemia_de_COVID-19",
+              "edit": "https://es.wikipedia.org/wiki/Pandemia_de_COVID-19?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Pandemia_de_COVID-19"
+            }
+          },
+          "extract": "La pandemia de COVID-19, conocida también como pandemia de coronavirus, fue una pandemia derivada de la enfermedad causada por el virus SARS-CoV-2. Inicialmente fue llamada «neumonía de Wuhan», puesto que los primeros casos fueron identificados en diciembre de 2019 en la ciudad china de Wuhan, al reportarse casos de un grupo de personas enfermas con un tipo de neumonía desconocida. La mayoría de los afectados tenía vinculación con trabajadores del Mercado mayorista de mariscos de Huanan. La Organización Mundial de la Salud (OMS) la declaró una emergencia de salud pública de importancia internacional el 30 de enero de 2020, condición que mantuvo hasta el 5 de mayo de 2023, cuando la OMS decretó el fin de la emergencia sanitaria. El curso de la enfermedad se encuentra en endémico, debido a que ya no se reportan casos con tanta frecuencia como en sus primeros años.",
+          "extract_html": "<p>La <b>pandemia de COVID-19</b>, conocida también como <b>pandemia de coronavirus</b>, fue una pandemia derivada de la enfermedad causada por el virus SARS-CoV-2. Inicialmente fue llamada «neumonía de Wuhan», puesto que los primeros casos fueron identificados en diciembre de 2019 en la ciudad china de Wuhan, al reportarse casos de un grupo de personas enfermas con un tipo de neumonía desconocida. La mayoría de los afectados tenía vinculación con trabajadores del Mercado mayorista de mariscos de Huanan. La Organización Mundial de la Salud (OMS) la declaró una emergencia de salud pública de importancia internacional el 30 de enero de 2020, condición que mantuvo hasta el 5 de mayo de 2023, cuando la OMS decretó el fin de la emergencia sanitaria. El curso de la enfermedad se encuentra en endémico, debido a que ya no se reportan casos con tanta frecuencia como en sus primeros años.</p>",
+          "normalizedtitle": "Pandemia de COVID-19"
+        }
+      ],
+      "year": 2019
+    },
+    {
+      "text": "en México, Plutarco Elías Calles asume el cargo de presidente.",
+      "pages": [
+        {
+          "type": "standard",
+          "title": "México",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">México</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q96",
+          "titles": {
+            "canonical": "México",
+            "normalized": "México",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">México</span></span>"
+          },
+          "pageid": 1830,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Flag_of_Mexico.svg/langes-330px-Flag_of_Mexico.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 189
+          },
+          "originalimage": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Flag_of_Mexico.svg/langes-1280px-Flag_of_Mexico.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 980,
+            "height": 560
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "176390856",
+          "tid": "a2eca36d-e52a-11f1-954f-85fe877b44ec",
+          "timestamp": "2026-11-20T21:37:51Z",
+          "description": "país de América del Norte",
+          "description_source": "central",
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/M%C3%A9xico",
+              "revisions": "https://es.wikipedia.org/wiki/M%C3%A9xico?action=history",
+              "edit": "https://es.wikipedia.org/wiki/M%C3%A9xico?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:M%C3%A9xico"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/M%C3%A9xico",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/M%C3%A9xico",
+              "edit": "https://es.wikipedia.org/wiki/M%C3%A9xico?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:M%C3%A9xico"
+            }
+          },
+          "extract": "México, oficialmente Estados Unidos Mexicanos, es un país soberano ubicado en la parte meridional de América del Norte; su capital y ciudad más poblada es la Ciudad de México. De acuerdo con la constitución vigente, su forma de gobierno consiste en una república representativa, democrática, laica y federal, compuesta por 32 entidades federativas.",
+          "extract_html": "<p><b>México</b>, oficialmente <b>Estados Unidos Mexicanos</b>, es un país soberano ubicado en la parte meridional de América del Norte; su capital y ciudad más poblada es la Ciudad de México. De acuerdo con la constitución vigente, su forma de gobierno consiste en una república representativa, democrática, laica y federal, compuesta por 32 entidades federativas.</p>",
+          "normalizedtitle": "México"
+        },
+        {
+          "type": "standard",
+          "title": "Plutarco_Elías_Calles",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Plutarco Elías Calles</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q315066",
+          "titles": {
+            "canonical": "Plutarco_Elías_Calles",
+            "normalized": "Plutarco Elías Calles",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Plutarco Elías Calles</span></span>"
+          },
+          "pageid": 15153,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/General_PE_Calles_%28cropped%29.jpg/330px-General_PE_Calles_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 438
+          },
+          "originalimage": {
+            "source": "https://upload.wikimedia.org/wikipedia/commons/c/cb/General_PE_Calles_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "width": 441,
+            "height": 585
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "176439705",
+          "tid": "06433310-e7c0-11f1-8042-73498d85f957",
+          "timestamp": "2026-11-24T04:32:15Z",
+          "description": "político y militar mexicano; 47.º presidente de México",
+          "description_source": "central",
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Plutarco_El%C3%ADas_Calles",
+              "revisions": "https://es.wikipedia.org/wiki/Plutarco_El%C3%ADas_Calles?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Plutarco_El%C3%ADas_Calles?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Plutarco_El%C3%ADas_Calles"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Plutarco_El%C3%ADas_Calles",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Plutarco_El%C3%ADas_Calles",
+              "edit": "https://es.wikipedia.org/wiki/Plutarco_El%C3%ADas_Calles?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Plutarco_El%C3%ADas_Calles"
+            }
+          },
+          "extract": "Francisco Plutarco Elías Campuzano, conocido como Plutarco Elías Calles, fue un político y militar mexicano que se desempeñó como presidente de México entre el 1 de diciembre de 1924 y el 30 de noviembre de 1928. Fue una destacada figura en el México Posrevolucionario, pues después de concluir su presidencia fue apodado el Jefe Máximo de la Revolución controlando a los presidentes entre 1928 y 1934, periodo conocido como el Maximato debido a su apodo.",
+          "extract_html": "<p><b>Francisco Plutarco Elías Campuzano</b>, conocido como <b>Plutarco Elías Calles</b>, fue un político y militar mexicano que se desempeñó como presidente de México entre el 1 de diciembre de 1924 y el 30 de noviembre de 1928. Fue una destacada figura en el México Posrevolucionario, pues después de concluir su presidencia fue apodado el <i>Jefe Máximo</i> de la Revolución controlando a los presidentes entre 1928 y 1934, periodo conocido como el Maximato debido a su apodo.</p>",
+          "normalizedtitle": "Plutarco Elías Calles"
+        }
+      ],
+      "year": 1924
+    },
+    {
+      "text": "en el contexto de la toma de protesta del presidente de México Andrés Manuel López Obrador, en la Ciudad de México, se abre al público El Complejo Cultural Los Pinos, tras 84 años de ser la residencial oficial para los presidentes de México, siendo el último en habitar dicha residencia el presidente de México de 2012 al 2018, Enrique Peña Nieto.",
+      "pages": [
+        {
+          "type": "standard",
+          "title": "Presidente_de_México",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Presidente de México</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q628004",
+          "titles": {
+            "canonical": "Presidente_de_México",
+            "normalized": "Presidente de México",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Presidente de México</span></span>"
+          },
+          "pageid": 58532,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Claudia_Sheinbaum_durante_la_ceremonia_del_Grito_de_Independencia_2026_%28cropped%29.jpg/330px-Claudia_Sheinbaum_durante_la_ceremonia_del_Grito_de_Independencia_2026_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 436
+          },
+          "originalimage": {
+            "source": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Claudia_Sheinbaum_durante_la_ceremonia_del_Grito_de_Independencia_2026_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "width": 2030,
+            "height": 2682
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "176215851",
+          "tid": "00f4be13-dbec-11f1-94c8-c0acc07cb965",
+          "timestamp": "2026-11-09T03:16:50Z",
+          "description": "jefe de Estado y Gobierno de México",
+          "description_source": "central",
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Presidente_de_M%C3%A9xico",
+              "revisions": "https://es.wikipedia.org/wiki/Presidente_de_M%C3%A9xico?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Presidente_de_M%C3%A9xico?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Presidente_de_M%C3%A9xico"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Presidente_de_M%C3%A9xico",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Presidente_de_M%C3%A9xico",
+              "edit": "https://es.wikipedia.org/wiki/Presidente_de_M%C3%A9xico?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Presidente_de_M%C3%A9xico"
+            }
+          },
+          "extract": "El presidente o presidenta de México es la persona titular del poder ejecutivo en ese país. A la vez es jefe o jefa de Estado y de Gobierno. Además, es quien ostenta la comandancia suprema de las Fuerzas Armadas.",
+          "extract_html": "<p>El <b>presidente o presidenta de México</b> es la persona titular del poder ejecutivo en ese país. A la vez es jefe o jefa de Estado y de Gobierno. Además, es quien ostenta la comandancia suprema de las Fuerzas Armadas.</p>",
+          "normalizedtitle": "Presidente de México"
+        },
+        {
+          "type": "standard",
+          "title": "Andrés_Manuel_López_Obrador",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Andrés Manuel López Obrador</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q318508",
+          "titles": {
+            "canonical": "Andrés_Manuel_López_Obrador",
+            "normalized": "Andrés Manuel López Obrador",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Andrés Manuel López Obrador</span></span>"
+          },
+          "pageid": 29299,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/01.10.2024_-_Cerim%C3%B4nia_de_transmiss%C3%A3o_do_Poder_Executivo_Federal_%2854036093388%29_%28cropped%29.jpg/330px-01.10.2024_-_Cerim%C3%B4nia_de_transmiss%C3%A3o_do_Poder_Executivo_Federal_%2854036093388%29_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 443
+          },
+          "originalimage": {
+            "source": "https://upload.wikimedia.org/wikipedia/commons/1/13/01.10.2024_-_Cerim%C3%B4nia_de_transmiss%C3%A3o_do_Poder_Executivo_Federal_%2854036093388%29_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "width": 2135,
+            "height": 2866
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "176491033",
+          "tid": "a339f097-ea8c-11f1-89b1-bab61d0c6784",
+          "timestamp": "2026-11-27T18:01:58Z",
+          "description": "político y escritor mexicano; 65.º presidente de México",
+          "description_source": "central",
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Andr%C3%A9s_Manuel_L%C3%B3pez_Obrador",
+              "revisions": "https://es.wikipedia.org/wiki/Andr%C3%A9s_Manuel_L%C3%B3pez_Obrador?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Andr%C3%A9s_Manuel_L%C3%B3pez_Obrador?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Andr%C3%A9s_Manuel_L%C3%B3pez_Obrador"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Andr%C3%A9s_Manuel_L%C3%B3pez_Obrador",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Andr%C3%A9s_Manuel_L%C3%B3pez_Obrador",
+              "edit": "https://es.wikipedia.org/wiki/Andr%C3%A9s_Manuel_L%C3%B3pez_Obrador?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Andr%C3%A9s_Manuel_L%C3%B3pez_Obrador"
+            }
+          },
+          "extract": "Andrés Manuel López Obrador —referido habitualmente por sus siglas AMLO—, es un expolítico, politólogo, administrador público y escritor mexicano que se desempeñó como presidente de México desde el 1 de diciembre de 2018 hasta el 30 de septiembre de 2024.",
+          "extract_html": "<p><b>Andrés Manuel López Obrador</b> —referido habitualmente por sus siglas <b>AMLO</b>—, es un expolítico, politólogo, administrador público y escritor mexicano que se desempeñó como presidente de México desde el 1 de diciembre de 2018 hasta el 30 de septiembre de 2024.</p>",
+          "normalizedtitle": "Andrés Manuel López Obrador"
+        },
+        {
+          "type": "standard",
+          "title": "Ciudad_de_México",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Ciudad de México</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q1489",
+          "titles": {
+            "canonical": "Ciudad_de_México",
+            "normalized": "Ciudad de México",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Ciudad de México</span></span>"
+          },
+          "pageid": 122118,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Catedral_Metropolitana_de_la_Ciudad_de_M%C3%A9xico_1.jpg/330px-Catedral_Metropolitana_de_la_Ciudad_de_M%C3%A9xico_1.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 186
+          },
+          "originalimage": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Catedral_Metropolitana_de_la_Ciudad_de_M%C3%A9xico_1.jpg/3840px-Catedral_Metropolitana_de_la_Ciudad_de_M%C3%A9xico_1.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 3921,
+            "height": 2206
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "176477348",
+          "tid": "fd717c3d-e9c8-11f1-b12a-f9f7e0a1b872",
+          "timestamp": "2026-11-26T18:41:28Z",
+          "description": "capital de México",
           "description_source": "central",
           "coordinates": {
-            "lat": -34.604338,
-            "lon": -58.380412
+            "lat": 19.353773,
+            "lon": -99.13589
           },
           "content_urls": {
             "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Teatro_del_Pueblo_(Buenos_Aires)",
-              "revisions": "https://es.wikipedia.org/wiki/Teatro_del_Pueblo_(Buenos_Aires)?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Teatro_del_Pueblo_(Buenos_Aires)?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Teatro_del_Pueblo_(Buenos_Aires)"
+              "page": "https://es.wikipedia.org/wiki/Ciudad_de_M%C3%A9xico",
+              "revisions": "https://es.wikipedia.org/wiki/Ciudad_de_M%C3%A9xico?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Ciudad_de_M%C3%A9xico?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Ciudad_de_M%C3%A9xico"
             },
             "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Teatro_del_Pueblo_(Buenos_Aires)",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Teatro_del_Pueblo_(Buenos_Aires)",
-              "edit": "https://es.wikipedia.org/wiki/Teatro_del_Pueblo_(Buenos_Aires)?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Teatro_del_Pueblo_(Buenos_Aires)"
+              "page": "https://es.wikipedia.org/wiki/Ciudad_de_M%C3%A9xico",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Ciudad_de_M%C3%A9xico",
+              "edit": "https://es.wikipedia.org/wiki/Ciudad_de_M%C3%A9xico?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Ciudad_de_M%C3%A9xico"
             }
           },
-          "extract": "El Teatro del Pueblo es el primer teatro independiente de Argentina.",
-          "extract_html": "<p>El <b>Teatro del Pueblo</b> es el primer teatro independiente de Argentina.</p>",
-          "normalizedtitle": "Teatro del Pueblo (Buenos Aires)"
-        }
-      ],
-      "year": 1930
-    },
-    {
-      "text": "la cantante estadounidense Ariana Grande estrena el video musical Thank U, Next, considerado un referente que marcó la cultura pop actual.",
-      "pages": [
-        {
-          "type": "standard",
-          "title": "Ariana_Grande",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Ariana Grande</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q151892",
-          "titles": {
-            "canonical": "Ariana_Grande",
-            "normalized": "Ariana Grande",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Ariana Grande</span></span>"
-          },
-          "pageid": 4225612,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/ArianaGrande-byPhilipRomano.jpg/330px-ArianaGrande-byPhilipRomano.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 496
-          },
-          "originalimage": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/ArianaGrande-byPhilipRomano.jpg/3840px-ArianaGrande-byPhilipRomano.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 4024,
-            "height": 6048
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "176536140",
-          "tid": "2b6a0214-ecec-11f1-b3cc-860795c4576b",
-          "timestamp": "2026-11-30T18:30:51Z",
-          "description": "cantautora y actriz estadounidense",
-          "description_source": "central",
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Ariana_Grande",
-              "revisions": "https://es.wikipedia.org/wiki/Ariana_Grande?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Ariana_Grande?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Ariana_Grande"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Ariana_Grande",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Ariana_Grande",
-              "edit": "https://es.wikipedia.org/wiki/Ariana_Grande?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Ariana_Grande"
-            }
-          },
-          "extract": "Ariana Grande-Butera es una cantante, compositora, productora, empresaria y actriz estadounidense. Inició su carrera artística en Broadway a los 15 años, al participar en el musical 13 (2008). Alcanzó notoriedad al interpretar a Cat Valentine en las series de televisión de Nickelodeon Victorious (2010-2013) y Sam & Cat (2013-2014). En 2011, firmó con Republic Records, luego de que ejecutivos del sello descubrieran vídeos suyos interpretando versiones de canciones en YouTube. Su álbum debut, Yours Truly (2013), un trabajo de pop y R&B influenciado por el doo wop de la década de 1950, encabezó el Billboard 200 de Estados Unidos, mientras que su sencillo principal, «The Way», alcanzó el top 10 del Billboard Hot 100.",
-          "extract_html": "<p><b>Ariana Grande-Butera</b> es una cantante, compositora, productora, empresaria y actriz estadounidense. Inició su carrera artística en Broadway a los 15 años, al participar en el musical <i>13</i> (2008). Alcanzó notoriedad al interpretar a Cat Valentine en las series de televisión de Nickelodeon <i>Victorious</i> (2010-2013) y <i>Sam &amp; Cat</i> (2013-2014). En 2011, firmó con Republic Records, luego de que ejecutivos del sello descubrieran vídeos suyos interpretando versiones de canciones en YouTube. Su álbum debut, <i>Yours Truly</i> (2013), un trabajo de pop y R&amp;B influenciado por el <i>doo wop</i> de la década de 1950, encabezó el <span><i>Billboard</i> 200</span> de Estados Unidos, mientras que su sencillo principal, «The Way», alcanzó el <i>top</i> 10 del <span><i>Billboard</i> Hot 100</span>.</p>",
-          "normalizedtitle": "Ariana Grande"
+          "extract": "La Ciudad de México, antes denominada también México, Distrito Federal, es la capital de los Estados Unidos Mexicanos, sede de los Poderes de la Unión y una de las entidades federativas que, junto con los treinta y un estados, conforman el país. Está dividida en dieciséis demarcaciones territoriales. Se localiza en el valle de México en la región centro sur del país; colinda al norte, oeste y este con el Estado de México y al sur con Morelos. Tiene una extensión territorial de 1495 km², lo que representa el 0.1 % del territorio nacional, siendo la entidad más pequeña del país.",
+          "extract_html": "<p>La <b>Ciudad de México</b>, antes denominada también <b>México, Distrito Federal</b>, es la capital de los Estados Unidos Mexicanos, sede de los Poderes de la Unión y una de las entidades federativas que, junto con los treinta y un estados, conforman el país. Está dividida en dieciséis demarcaciones territoriales. Se localiza en el valle de México en la región centro sur del país; colinda al norte, oeste y este con el Estado de México y al sur con Morelos. Tiene una extensión territorial de 1495 km², lo que representa el 0.1 % del territorio nacional, siendo la entidad más pequeña del país.</p>",
+          "normalizedtitle": "Ciudad de México"
         },
         {
           "type": "standard",
-          "title": "Thank_U,_Next",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Thank U, Next</span></span>",
+          "title": "Los_Pinos_(México)",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Los Pinos (México)</span></span>",
           "namespace": {
             "id": 0,
             "text": ""
           },
-          "wikibase_item": "Q58192616",
+          "wikibase_item": "Q2418266",
           "titles": {
-            "canonical": "Thank_U,_Next",
-            "normalized": "Thank U, Next",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Thank U, Next</span></span>"
+            "canonical": "Los_Pinos_(México)",
+            "normalized": "Los Pinos (México)",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Los Pinos (México)</span></span>"
           },
-          "pageid": 8711056,
+          "pageid": 5518263,
           "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Thankunextlogo.png/330px-Thankunextlogo.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Los_Pinos%2C_Mexico_2018.jpg/330px-Los_Pinos%2C_Mexico_2018.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
             "width": 330,
-            "height": 230
+            "height": 248
           },
           "originalimage": {
-            "source": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Thankunextlogo.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-            "width": 459,
-            "height": 320
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Los_Pinos%2C_Mexico_2018.jpg/3840px-Los_Pinos%2C_Mexico_2018.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 4032,
+            "height": 3024
           },
           "lang": "es",
           "dir": "ltr",
-          "revision": "174185638",
-          "tid": "a9c33cf2-74db-11f1-809b-1fb157caf942",
-          "timestamp": "2026-06-30T23:30:22Z",
-          "description": "álbum de Ariana Grande en 2019",
+          "revision": "173508611",
+          "tid": "d385160e-5249-11f1-b7b8-1f46a75b5dd0",
+          "timestamp": "2026-05-17T23:40:46Z",
+          "description": "complejo cultural de la Ciudad de México",
+          "description_source": "central",
+          "coordinates": {
+            "lat": 19.41555556,
+            "lon": -99.19138889
+          },
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Los_Pinos_(M%C3%A9xico)",
+              "revisions": "https://es.wikipedia.org/wiki/Los_Pinos_(M%C3%A9xico)?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Los_Pinos_(M%C3%A9xico)?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Los_Pinos_(M%C3%A9xico)"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Los_Pinos_(M%C3%A9xico)",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Los_Pinos_(M%C3%A9xico)",
+              "edit": "https://es.wikipedia.org/wiki/Los_Pinos_(M%C3%A9xico)?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Los_Pinos_(M%C3%A9xico)"
+            }
+          },
+          "extract": "El Complejo Cultural Los Pinos, anteriormente Residencia Oficial de Los Pinos y referido coloquialmente como Los Pinos, fue la residencia del Presidente de los Estados Unidos Mexicanos desde 1934 hasta el 30 de noviembre de 2018. Desde el 1 de diciembre de 2018, es un espacio cultural abierto al público dentro del Bosque de Chapultepec.",
+          "extract_html": "<p>El <b>Complejo Cultural Los Pinos</b>, anteriormente <b>Residencia Oficial de Los Pinos</b> y referido coloquialmente como <b>Los Pinos</b>, fue la residencia del Presidente de los Estados Unidos Mexicanos desde 1934 hasta el 30 de noviembre de 2018. Desde el 1 de diciembre de 2018, es un espacio cultural abierto al público dentro del Bosque de Chapultepec.</p>",
+          "normalizedtitle": "Los Pinos (México)"
+        },
+        {
+          "type": "standard",
+          "title": "México",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">México</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q96",
+          "titles": {
+            "canonical": "México",
+            "normalized": "México",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">México</span></span>"
+          },
+          "pageid": 1830,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Flag_of_Mexico.svg/langes-330px-Flag_of_Mexico.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 189
+          },
+          "originalimage": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Flag_of_Mexico.svg/langes-1280px-Flag_of_Mexico.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 980,
+            "height": 560
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "176390856",
+          "tid": "a2eca36d-e52a-11f1-954f-85fe877b44ec",
+          "timestamp": "2026-11-20T21:37:51Z",
+          "description": "país de América del Norte",
           "description_source": "central",
           "content_urls": {
             "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Thank_U%2C_Next",
-              "revisions": "https://es.wikipedia.org/wiki/Thank_U%2C_Next?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Thank_U%2C_Next?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Thank_U%2C_Next"
+              "page": "https://es.wikipedia.org/wiki/M%C3%A9xico",
+              "revisions": "https://es.wikipedia.org/wiki/M%C3%A9xico?action=history",
+              "edit": "https://es.wikipedia.org/wiki/M%C3%A9xico?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:M%C3%A9xico"
             },
             "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Thank_U%2C_Next",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Thank_U%2C_Next",
-              "edit": "https://es.wikipedia.org/wiki/Thank_U%2C_Next?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Thank_U%2C_Next"
+              "page": "https://es.wikipedia.org/wiki/M%C3%A9xico",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/M%C3%A9xico",
+              "edit": "https://es.wikipedia.org/wiki/M%C3%A9xico?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:M%C3%A9xico"
             }
           },
-          "extract": "Thank U, Next es el quinto álbum de estudio de la cantante y compositora estadounidense Ariana Grande, lanzado el 8 de febrero de 2019 a través de Republic Records. Tras el lanzamiento de su anterior álbum de estudio, Sweetener (2018), Grande comenzó a trabajar en un nuevo álbum en octubre del mismo año, el álbum fue escrito y producido Grande, con ayuda de Max Martin y demás productores e compositores.",
-          "extract_html": "<p><i><b>Thank U, Next</b></i> es el quinto álbum de estudio de la cantante y compositora estadounidense Ariana Grande, lanzado el 8 de febrero de 2019 a través de Republic Records. Tras el lanzamiento de su anterior álbum de estudio, <i>Sweetener</i> (2018), Grande comenzó a trabajar en un nuevo álbum en octubre del mismo año, el álbum fue escrito y producido Grande, con ayuda de Max Martin y demás productores e compositores.</p>",
-          "normalizedtitle": "Thank U, Next"
+          "extract": "México, oficialmente Estados Unidos Mexicanos, es un país soberano ubicado en la parte meridional de América del Norte; su capital y ciudad más poblada es la Ciudad de México. De acuerdo con la constitución vigente, su forma de gobierno consiste en una república representativa, democrática, laica y federal, compuesta por 32 entidades federativas.",
+          "extract_html": "<p><b>México</b>, oficialmente <b>Estados Unidos Mexicanos</b>, es un país soberano ubicado en la parte meridional de América del Norte; su capital y ciudad más poblada es la Ciudad de México. De acuerdo con la constitución vigente, su forma de gobierno consiste en una república representativa, democrática, laica y federal, compuesta por 32 entidades federativas.</p>",
+          "normalizedtitle": "México"
+        },
+        {
+          "type": "standard",
+          "title": "2012",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">2012</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q1990",
+          "titles": {
+            "canonical": "2012",
+            "normalized": "2012",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">2012</span></span>"
+          },
+          "pageid": 866572,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/2012_Events_Collage_V3.png/330px-2012_Events_Collage_V3.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 298
+          },
+          "originalimage": {
+            "source": "https://upload.wikimedia.org/wikipedia/commons/8/8c/2012_Events_Collage_V3.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "width": 930,
+            "height": 840
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "176459132",
+          "tid": "fd954f14-e8de-11f1-a9e3-083daea121c8",
+          "timestamp": "2026-11-25T14:46:26Z",
+          "description": "año",
+          "description_source": "central",
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/2012",
+              "revisions": "https://es.wikipedia.org/wiki/2012?action=history",
+              "edit": "https://es.wikipedia.org/wiki/2012?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:2012"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/2012",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/2012",
+              "edit": "https://es.wikipedia.org/wiki/2012?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:2012"
+            }
+          },
+          "extract": "2012 fue un año bisiesto que comenzó en domingo en el calendario gregoriano. Fue también el número 2012 anno Dómini o de la designación de Era Cristiana, además del decimosegundo del Siglo XXI y tercer milenio y el tercero de los años 2010.",
+          "extract_html": "<p><b>2012</b> fue un año bisiesto que comenzó en domingo en el calendario gregoriano. Fue también el número 2012 anno Dómini o de la designación de Era Cristiana, además del decimosegundo del Siglo <span style=\"text-transform:lowercase\">XXI</span> y tercer milenio y el tercero de los años 2010.</p>",
+          "normalizedtitle": "2012"
+        },
+        {
+          "type": "standard",
+          "title": "Enrique_Peña_Nieto",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Enrique Peña Nieto</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q296741",
+          "titles": {
+            "canonical": "Enrique_Peña_Nieto",
+            "normalized": "Enrique Peña Nieto",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Enrique Peña Nieto</span></span>"
+          },
+          "pageid": 227172,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Enrique_Pena_Nieto.jpg/330px-Enrique_Pena_Nieto.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 439
+          },
+          "originalimage": {
+            "source": "https://upload.wikimedia.org/wikipedia/commons/9/98/Enrique_Pena_Nieto.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "width": 3028,
+            "height": 4029
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "176334169",
+          "tid": "11311f12-e22e-11f1-95d3-023de7ee8655",
+          "timestamp": "2026-11-17T02:24:51Z",
+          "description": "político y abogado mexicano; 64.º presidente de México",
+          "description_source": "central",
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Enrique_Pe%C3%B1a_Nieto",
+              "revisions": "https://es.wikipedia.org/wiki/Enrique_Pe%C3%B1a_Nieto?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Enrique_Pe%C3%B1a_Nieto?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Enrique_Pe%C3%B1a_Nieto"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Enrique_Pe%C3%B1a_Nieto",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Enrique_Pe%C3%B1a_Nieto",
+              "edit": "https://es.wikipedia.org/wiki/Enrique_Pe%C3%B1a_Nieto?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Enrique_Pe%C3%B1a_Nieto"
+            }
+          },
+          "extract": "Enrique Peña Nieto es un expolítico y abogado mexicano que se desempeñó como presidente de México desde el 1 de diciembre de 2012 hasta el 30 de noviembre de 2018.",
+          "extract_html": "<p><b>Enrique Peña Nieto</b> es un expolítico y abogado mexicano que se desempeñó como presidente de México desde el 1 de diciembre de 2012 hasta el 30 de noviembre de 2018.</p>",
+          "normalizedtitle": "Enrique Peña Nieto"
         }
       ],
       "year": 2018
-    },
-    {
-      "text": "en París (Francia), representantes de Estados Unidos y el Reino de Gran Bretaña firman algunos artículos preliminares de paz (que más tarde se formalizarían en el Tratado de París).",
-      "pages": [
-        {
-          "type": "standard",
-          "title": "París",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">París</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q90",
-          "titles": {
-            "canonical": "París",
-            "normalized": "París",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">París</span></span>"
-          },
-          "pageid": 7634,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/La_Tour_Eiffel_vue_de_la_Tour_Saint-Jacques%2C_Paris_ao%C3%BBt_2014_%282%29.jpg/330px-La_Tour_Eiffel_vue_de_la_Tour_Saint-Jacques%2C_Paris_ao%C3%BBt_2014_%282%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 206
-          },
-          "originalimage": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/La_Tour_Eiffel_vue_de_la_Tour_Saint-Jacques%2C_Paris_ao%C3%BBt_2014_%282%29.jpg/3840px-La_Tour_Eiffel_vue_de_la_Tour_Saint-Jacques%2C_Paris_ao%C3%BBt_2014_%282%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 4592,
-            "height": 2870
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "176322931",
-          "tid": "a9d38834-e1ad-11f1-9037-bf01d88b27ef",
-          "timestamp": "2026-11-16T11:05:42Z",
-          "description": "capital y ciudad más poblada de Francia",
-          "description_source": "central",
-          "coordinates": {
-            "lat": 48.85666667,
-            "lon": 2.35222222
-          },
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Par%C3%ADs",
-              "revisions": "https://es.wikipedia.org/wiki/Par%C3%ADs?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Par%C3%ADs?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Par%C3%ADs"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Par%C3%ADs",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Par%C3%ADs",
-              "edit": "https://es.wikipedia.org/wiki/Par%C3%ADs?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Par%C3%ADs"
-            }
-          },
-          "extract": "París es la capital de Francia y de la región de Isla de Francia. Es la ciudad más poblada del país y el único departamento unicomunal de Francia. Su área metropolitana es la más grande en población de toda la Unión Europea.",
-          "extract_html": "<p><b>París</b> es la capital de Francia y de la región de Isla de Francia. Es la ciudad más poblada del país y el único departamento unicomunal de Francia. Su área metropolitana es la más grande en población de toda la Unión Europea.</p>",
-          "normalizedtitle": "París"
-        },
-        {
-          "type": "standard",
-          "title": "Estados_Unidos",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Estados Unidos</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q30",
-          "titles": {
-            "canonical": "Estados_Unidos",
-            "normalized": "Estados Unidos",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Estados Unidos</span></span>"
-          },
-          "pageid": 2400722,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Flag_of_the_United_States_%28Pantone%29.svg/langes-330px-Flag_of_the_United_States_%28Pantone%29.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 174
-          },
-          "originalimage": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Flag_of_the_United_States_%28Pantone%29.svg/langes-1280px-Flag_of_the_United_States_%28Pantone%29.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 1235,
-            "height": 650
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "176250033",
-          "tid": "8da5a47e-ddc3-11f1-9260-7240ac61675b",
-          "timestamp": "2026-11-11T11:32:19Z",
-          "description": "país ubicado principalmente en América del Norte",
-          "description_source": "central",
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Estados_Unidos",
-              "revisions": "https://es.wikipedia.org/wiki/Estados_Unidos?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Estados_Unidos?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Estados_Unidos"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Estados_Unidos",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Estados_Unidos",
-              "edit": "https://es.wikipedia.org/wiki/Estados_Unidos?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Estados_Unidos"
-            }
-          },
-          "extract": "Estados Unidos, oficialmente Estados Unidos de América, es una federación constituida en una república constitucional compuesta por cincuenta estados y un distrito federal. Su capital es Washington D. C. y su ciudad más poblada es Nueva York. La mayor parte del país se ubica en el medio de América del Norte ―donde se encuentran sus cuarenta y ocho estados contiguos y Washington D. C.―, entre los océanos Pacífico y Atlántico. Este territorio limita al norte con Canadá y al sur con México.",
-          "extract_html": "<p><b>Estados Unidos</b>, oficialmente <b>Estados Unidos de América</b>, es una federación constituida en una república constitucional compuesta por cincuenta estados y un distrito federal. Su capital es <span>Washington D. C.</span> y su ciudad más poblada es Nueva York. La mayor parte del país se ubica en el medio de América del Norte ―donde se encuentran sus cuarenta y ocho estados contiguos y <span>Washington D. C.</span>―, entre los océanos Pacífico y Atlántico. Este territorio limita al norte con Canadá y al sur con México.</p>",
-          "normalizedtitle": "Estados Unidos"
-        },
-        {
-          "type": "standard",
-          "title": "Reino_de_Gran_Bretaña",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Reino de Gran Bretaña</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q161885",
-          "titles": {
-            "canonical": "Reino_de_Gran_Bretaña",
-            "normalized": "Reino de Gran Bretaña",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Reino de Gran Bretaña</span></span>"
-          },
-          "pageid": 239934,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Flag_of_Great_Britain_%281707%E2%80%931800%29.svg/langes-330px-Flag_of_Great_Britain_%281707%E2%80%931800%29.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 198
-          },
-          "originalimage": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Flag_of_Great_Britain_%281707%E2%80%931800%29.svg/langes-1280px-Flag_of_Great_Britain_%281707%E2%80%931800%29.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 1000,
-            "height": 600
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "176159472",
-          "tid": "a32b51a3-d91d-11f1-ba78-793c68525fe5",
-          "timestamp": "2026-11-05T13:34:34Z",
-          "description": "país de Europa (1707–1801)",
-          "description_source": "central",
-          "coordinates": {
-            "lat": 51.5,
-            "lon": -0.13333333
-          },
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Reino_de_Gran_Breta%C3%B1a",
-              "revisions": "https://es.wikipedia.org/wiki/Reino_de_Gran_Breta%C3%B1a?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Reino_de_Gran_Breta%C3%B1a?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Reino_de_Gran_Breta%C3%B1a"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Reino_de_Gran_Breta%C3%B1a",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Reino_de_Gran_Breta%C3%B1a",
-              "edit": "https://es.wikipedia.org/wiki/Reino_de_Gran_Breta%C3%B1a?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Reino_de_Gran_Breta%C3%B1a"
-            }
-          },
-          "extract": "El Reino de Gran Bretaña, oficialmente Reino Unido de Gran Bretaña, Gran Bretaña, o Reino Unido, fue un Estado ubicado en la Europa Occidental que existió entre 1707 y 1800. Surgió de la unión de los reinos de Escocia e Inglaterra bajo el Acta de Unión de 1707, que había sido concebido con fin de fundar un Estado unitario en la isla de Gran Bretaña. El nuevo parlamento y gobierno del reino tuvieron su sede en Westminster, Londres. Los dos antiguos reinos compartían su soberano desde la Unión de las Coronas en 1603.",
-          "extract_html": "<p>El <b>Reino de Gran Bretaña</b>, oficialmente <b>Reino Unido de Gran Bretaña</b>, <b>Gran Bretaña</b>, o <b>Reino Unido</b>, fue un Estado ubicado en la Europa Occidental que existió entre 1707 y 1800. Surgió de la unión de los reinos de <span>Escocia</span> e <span>Inglaterra</span> bajo el Acta de Unión de 1707, que había sido concebido con fin de fundar un Estado unitario en la isla de Gran Bretaña. El nuevo parlamento y gobierno del reino tuvieron su sede en Westminster, Londres. Los dos antiguos reinos compartían su soberano desde la Unión de las Coronas en 1603.</p>",
-          "normalizedtitle": "Reino de Gran Bretaña"
-        },
-        {
-          "type": "standard",
-          "title": "Tratado_de_París_(1783)",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Tratado de París (1783)</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q217450",
-          "titles": {
-            "canonical": "Tratado_de_París_(1783)",
-            "normalized": "Tratado de París (1783)",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Tratado de París (1783)</span></span>"
-          },
-          "pageid": 90947,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Treaty_of_Paris_1783_-_last_page_%28hi-res%29.jpg/330px-Treaty_of_Paris_1783_-_last_page_%28hi-res%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 503
-          },
-          "originalimage": {
-            "source": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Treaty_of_Paris_1783_-_last_page_%28hi-res%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-            "width": 2058,
-            "height": 3139
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "169221307",
-          "tid": "33ccee56-844a-11f0-a333-149552c6bdfc",
-          "timestamp": "2025-08-28T20:04:28Z",
-          "description": "tratado de 1783, garante de la independencia de los Estados Unidos de Gran Bretaña",
-          "description_source": "central",
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Tratado_de_Par%C3%ADs_(1783)",
-              "revisions": "https://es.wikipedia.org/wiki/Tratado_de_Par%C3%ADs_(1783)?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Tratado_de_Par%C3%ADs_(1783)?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Tratado_de_Par%C3%ADs_(1783)"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Tratado_de_Par%C3%ADs_(1783)",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Tratado_de_Par%C3%ADs_(1783)",
-              "edit": "https://es.wikipedia.org/wiki/Tratado_de_Par%C3%ADs_(1783)?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Tratado_de_Par%C3%ADs_(1783)"
-            }
-          },
-          "extract": "El Tratado de París se firmó el 3 de septiembre de 1783 entre el Reino de Gran Bretaña y los Estados Unidos de América y puso fin a la guerra de Independencia de los Estados Unidos. El cansancio de los participantes y la evidencia de que la distribución de fuerzas, con el predominio inglés en el mar, hacía imposible un desenlace militar, condujo al cese de las hostilidades.",
-          "extract_html": "<p>El <b>Tratado de París</b> se firmó el 3 de septiembre de 1783 entre el Reino de Gran Bretaña y los Estados Unidos de América y puso fin a la guerra de Independencia de los Estados Unidos. El cansancio de los participantes y la evidencia de que la distribución de fuerzas, con el predominio inglés en el mar, hacía imposible un desenlace militar, condujo al cese de las hostilidades.</p>",
-          "normalizedtitle": "Tratado de París (1783)"
-        }
-      ],
-      "year": 1782
-    },
-    {
-      "text": "en Madrid (España), las Cortes aprueban definitivamente la reforma del Estatuto de Autonomía de Castilla y León.",
-      "pages": [
-        {
-          "type": "standard",
-          "title": "Estatuto_de_Autonomía_de_Castilla_y_León",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Estatuto de Autonomía de Castilla y León</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q3300611",
-          "titles": {
-            "canonical": "Estatuto_de_Autonomía_de_Castilla_y_León",
-            "normalized": "Estatuto de Autonomía de Castilla y León",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Estatuto de Autonomía de Castilla y León</span></span>"
-          },
-          "pageid": 253965,
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "174861436",
-          "tid": "c7453f3d-98b2-11f1-acac-ee4bc37cc500",
-          "timestamp": "2026-08-15T14:08:24Z",
-          "description": "norma institucional básica de Castilla y León, España",
-          "description_source": "central",
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Estatuto_de_Autonom%C3%ADa_de_Castilla_y_Le%C3%B3n",
-              "revisions": "https://es.wikipedia.org/wiki/Estatuto_de_Autonom%C3%ADa_de_Castilla_y_Le%C3%B3n?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Estatuto_de_Autonom%C3%ADa_de_Castilla_y_Le%C3%B3n?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Estatuto_de_Autonom%C3%ADa_de_Castilla_y_Le%C3%B3n"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Estatuto_de_Autonom%C3%ADa_de_Castilla_y_Le%C3%B3n",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Estatuto_de_Autonom%C3%ADa_de_Castilla_y_Le%C3%B3n",
-              "edit": "https://es.wikipedia.org/wiki/Estatuto_de_Autonom%C3%ADa_de_Castilla_y_Le%C3%B3n?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Estatuto_de_Autonom%C3%ADa_de_Castilla_y_Le%C3%B3n"
-            }
-          },
-          "extract": "El Estatuto de Autonomía de Castilla y León es la norma institucional básica de la comunidad autónoma de Castilla y León, España.",
-          "extract_html": "<p>El <b>Estatuto de Autonomía de Castilla y León</b> es la norma institucional básica de la comunidad autónoma de Castilla y León, España.</p>",
-          "normalizedtitle": "Estatuto de Autonomía de Castilla y León"
-        }
-      ],
-      "year": 2007
     }
   ]
 }
