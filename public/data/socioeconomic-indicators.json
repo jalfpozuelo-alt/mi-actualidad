@@ -359,6 +359,40 @@
       "interpretation": "La cifra indica el valor de la producción del trimestre. Para saber si la economía crece o cae hay que compararla con otros trimestres; la variación interanual y trimestral se muestran en la ficha de crecimiento."
     },
     {
+      "id": "pib-tasa-interanual",
+      "group": "Actividad económica",
+      "name": "PIB · tasa interanual",
+      "unit": "%",
+      "frequency": "Trimestral",
+      "value": 2.7,
+      "previousValue": 2.6,
+      "status": "verificado",
+      "sourceName": "INE · Contabilidad Nacional",
+      "sourceUrl": "https://www.ine.es/dyngs/Prensa/avCNTR3T26.htm",
+      "query": {
+        "provider": "INE",
+        "cadence": "quarterly",
+        "method": "official-growth"
+      },
+      "schedule": {
+        "nextReference": "Cuarto trimestre de 2026",
+        "nextWindow": "Primer trimestre de 2027, según calendario del INE",
+        "scheduleNote": "Avances y revisiones trimestrales"
+      },
+      "period": "2026 T3",
+      "publishedAt": "2026-11-30",
+      "observations": [
+        {
+          "period": "2026 T3",
+          "value": 2.7,
+          "publishedAt": "2026-11-30",
+          "provisional": true
+        }
+      ],
+      "description": "Mide cuánto ha crecido o disminuido el PIB respecto al mismo trimestre del año anterior.",
+      "interpretation": "Un 2,7 % significa que la economía produjo un 2,7 % más que en el tercer trimestre del año anterior. Es una tasa interanual trimestral; no es el PIB total en euros ni el crecimiento acumulado de todo el año."
+    },
+    {
       "id": "ipc-general",
       "group": "Precios y poder adquisitivo",
       "name": "IPC general · Inflación",
