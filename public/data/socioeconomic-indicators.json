@@ -325,6 +325,40 @@
       "interpretation": "Para interpretarlo: el nivel en millones indica cuánto produce la economía en ese trimestre; el 2,7 % indica crecimiento interanual; y el 0,6 % indica el avance frente al trimestre anterior. Un porcentaje positivo significa crecimiento, no que el PIB total sea ese porcentaje."
     },
     {
+      "id": "pib-real-nivel",
+      "group": "Actividad económica",
+      "name": "PIB real · nivel",
+      "unit": "millones de euros",
+      "frequency": "Trimestral",
+      "value": 356756,
+      "previousValue": 360266,
+      "status": "verificado",
+      "sourceName": "INE · Contabilidad Nacional",
+      "sourceUrl": "https://www.ine.es/dyngs/Prensa/avCNTR3T26.htm",
+      "query": {
+        "provider": "INE",
+        "cadence": "quarterly",
+        "method": "official-level"
+      },
+      "schedule": {
+        "nextReference": "Cuarto trimestre de 2026",
+        "nextWindow": "Primer trimestre de 2027, según calendario del INE",
+        "scheduleNote": "Dato trimestral revisable"
+      },
+      "period": "2026 T3",
+      "publishedAt": "2026-11-30",
+      "observations": [
+        {
+          "period": "2026 T3",
+          "value": 356756,
+          "publishedAt": "2026-11-30",
+          "provisional": true
+        }
+      ],
+      "description": "Mide el tamaño de la economía española en términos reales, descontando el efecto de los precios.",
+      "interpretation": "La cifra indica el valor de la producción del trimestre. Para saber si la economía crece o cae hay que compararla con otros trimestres; la variación interanual y trimestral se muestran en la ficha de crecimiento."
+    },
+    {
       "id": "ipc-general",
       "group": "Precios y poder adquisitivo",
       "name": "IPC general · Inflación",
