@@ -57,3 +57,6 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #b15f
 .indicatorValue{display:block;font-size:1.55rem}.indicatorValue--positive{color:#16803c}.indicatorValue--negative{color:#b42318}.indicatorValue--neutral{color:#1d2926}
 
 .indicatorChart{padding:12px 0}.chartPlot{position:relative}.chartPlot svg{display:block;width:100%;height:200px;overflow:visible}.chartGrid line{stroke:currentColor;stroke-opacity:.16;stroke-width:.7}.chartScale{position:absolute;inset:4px auto 8px 6px;display:flex;flex-direction:column;justify-content:space-between;font-size:.72rem;color:#68736f;pointer-events:none;background:color-mix(in srgb,var(--paper,#f4f1ea) 72%,transparent);padding:0 4px}.chartLabels{display:flex;justify-content:space-between;font-size:.72rem;color:#68736f;margin-left:0;padding-top:6px;gap:8px}.indicatorChart circle{cursor:pointer}
+
+
+@media(max-width:700px){.mobileNav{position:fixed!important;z-index:2147483647;transform:translateZ(0);-webkit-transform:translateZ(0);will-change:transform}}
