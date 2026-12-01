@@ -880,6 +880,80 @@
       "initialValue": 104,
       "initialPeriod": "2025",
       "initialPublishedAt": "2026-11-30"
+    },
+    {
+      "id": "pensionistas-total",
+      "group": "Pensiones y protección social",
+      "name": "Personas pensionistas",
+      "unit": "personas",
+      "frequency": "Mensual",
+      "value": 9600000,
+      "previousValue": null,
+      "status": "verificado",
+      "sourceName": "Seguridad Social",
+      "sourceUrl": "https://revista.seg-social.es/-/nomina-pensiones-noviembre-2026",
+      "period": "Noviembre de 2026",
+      "publishedAt": "2026-11-27",
+      "observations": [
+        {
+          "period": "Noviembre de 2026",
+          "value": 9600000,
+          "publishedAt": "2026-11-27",
+          "provisional": true
+        }
+      ],
+      "query": {
+        "provider": "Seguridad Social",
+        "cadence": "monthly",
+        "method": "official-release"
+      },
+      "schedule": {
+        "nextReference": "Diciembre de 2026",
+        "nextWindow": "Finales de diciembre de 2026",
+        "scheduleNote": "Publicación mensual"
+      },
+      "description": "Cuenta las personas que reciben al menos una pensión del sistema.",
+      "interpretation": "Es el número total de personas pensionistas, no el número de pensiones: una persona puede cobrar más de una prestación.",
+      "initialValue": 9600000,
+      "initialPeriod": "Noviembre de 2026",
+      "initialPublishedAt": "2026-11-30"
+    },
+    {
+      "id": "coste-pensiones-mensual",
+      "group": "Pensiones y protección social",
+      "name": "Coste mensual de las pensiones",
+      "unit": "millones de euros",
+      "frequency": "Mensual",
+      "value": 14573.9,
+      "previousValue": null,
+      "status": "verificado",
+      "sourceName": "Seguridad Social",
+      "sourceUrl": "https://revista.seg-social.es/-/nomina-pensiones-noviembre-2026",
+      "period": "Noviembre de 2026",
+      "publishedAt": "2026-11-27",
+      "observations": [
+        {
+          "period": "Noviembre de 2026",
+          "value": 14573.9,
+          "publishedAt": "2026-11-27",
+          "provisional": true
+        }
+      ],
+      "query": {
+        "provider": "Seguridad Social",
+        "cadence": "monthly",
+        "method": "official-release"
+      },
+      "schedule": {
+        "nextReference": "Diciembre de 2026",
+        "nextWindow": "Finales de diciembre de 2026",
+        "scheduleNote": "Nómina mensual"
+      },
+      "description": "Mide cuánto paga cada mes la Seguridad Social por las pensiones.",
+      "interpretation": "Es el gasto bruto mensual de la nómina de pensiones, expresado en millones de euros. La variación interanual podrá calcularse cuando exista el mes comparable del año anterior.",
+      "initialValue": 14573.9,
+      "initialPeriod": "Noviembre de 2026",
+      "initialPublishedAt": "2026-11-30"
     }
   ],
   "updatePlan": {
