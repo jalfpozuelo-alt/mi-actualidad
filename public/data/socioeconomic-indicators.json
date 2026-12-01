@@ -600,7 +600,7 @@
         "scheduleNote": "Publicación mensual de la nómina de pensiones"
       },
       "description": "Mide cuánto cobra de media una persona cuya pensión es específicamente de jubilación. No es la media de todas las pensiones del sistema.",
-      "interpretation": "La pensión media de jubilación incluye solo jubilaciones. La pensión media del sistema incluye también viudedad, incapacidad, orfandad y favor de familiares, por eso las cifras son distintas.",
+      "interpretation": "Es un importe medio mensual bruto de las pensiones de jubilación, antes de retenciones de IRPF u otras deducciones. No equivale necesariamente a la cantidad neta que recibe cada jubilado, porque depende de su situación fiscal.",
       "initialValue": 1580.6,
       "initialPeriod": "Noviembre de 2026",
       "initialPublishedAt": "2026-11-30"
@@ -639,7 +639,7 @@
         "scheduleNote": "Publicación mensual de la nómina de pensiones"
       },
       "description": "Mide la cuantía media mensual de las pensiones contributivas y no contributivas del sistema.",
-      "interpretation": "Una pensión media de 1.379,10 euros es una media: algunas personas cobran menos y otras más. Para saber si mantiene poder de compra hay que compararla con la inflación.",
+      "interpretation": "Es un importe medio mensual bruto del conjunto de pensiones del sistema, antes de retenciones de IRPF u otras deducciones. Incluye jubilación, viudedad, incapacidad, orfandad y favor de familiares; no es lo que necesariamente recibe cada persona en neto.",
       "initialValue": 1379.1,
       "initialPeriod": "Noviembre de 2026",
       "initialPublishedAt": "2026-11-30"
