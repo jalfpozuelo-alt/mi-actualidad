@@ -290,7 +290,7 @@
     {
       "id": "pib-real",
       "group": "Actividad económica",
-      "name": "PIB real · variación interanual",
+      "name": "PIB real · crecimiento y nivel",
       "unit": "%",
       "frequency": "Trimestral",
       "value": 0.6,
@@ -321,8 +321,8 @@
           "revised": true
         }
       ],
-      "description": "Mide la variación de la producción de bienes y servicios descontando el efecto de los precios.",
-      "interpretation": "Un crecimiento positivo significa que la economía produce más bienes y servicios que un año antes. Un crecimiento negativo indica contracción. Es una variación interanual y no mide directamente si cada familia gana más."
+      "description": "Mide el tamaño de la economía y cómo cambia. En el tercer trimestre de 2026, el PIB real o en volumen fue de 356.756 millones de euros. El PIB a precios corrientes fue de 441.029 millones. Además, la economía creció un 2,7 % respecto al mismo trimestre del año anterior y un 0,6 % respecto al trimestre anterior.",
+      "interpretation": "Para interpretarlo: el nivel en millones indica cuánto produce la economía en ese trimestre; el 2,7 % indica crecimiento interanual; y el 0,6 % indica el avance frente al trimestre anterior. Un porcentaje positivo significa crecimiento, no que el PIB total sea ese porcentaje."
     },
     {
       "id": "ipc-general",
@@ -685,7 +685,7 @@
         "scheduleNote": "Publicación trimestral y revisable"
       },
       "description": "Mide cuánto produce, de media, la economía por cada hora de trabajo realizada.",
-      "interpretation": "Un 0,4 % significa que se produjo algo más por hora trabajada que un año antes. Una productividad mayor puede facilitar mejores salarios y crecimiento, aunque por sí sola no garantiza que se reparta igual entre todos."
+      "interpretation": "El dato actual es 2,2 %. Significa que la producción por hora trabajada aumentó un 2,2 % respecto al periodo de comparación. Si sube, se produce más por cada hora trabajada; si baja, se produce menos. No debe confundirse con el 0,4 %, que era solo un ejemplo y ya no se muestra."
     },
     {
       "id": "deficit-publico",
