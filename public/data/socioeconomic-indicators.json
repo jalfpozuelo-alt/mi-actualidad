@@ -37,7 +37,10 @@
         "scheduleNote": "Avance temprano y publicación mensual completa según calendario de Seguridad Social"
       },
       "description": "Mide cuántas personas están de alta en la Seguridad Social y ayuda a seguir el volumen de empleo registrado.",
-      "interpretation": "Si sube, significa que hay más personas trabajando y cotizando. Si baja, hay menos empleo registrado. No equivale exactamente a puestos de trabajo porque una persona puede tener más de un alta."
+      "interpretation": "Si sube, significa que hay más personas trabajando y cotizando. Si baja, hay menos empleo registrado. No equivale exactamente a puestos de trabajo porque una persona puede tener más de un alta.",
+      "initialValue": 22596757,
+      "initialPeriod": "Mitad de noviembre de 2026",
+      "initialPublishedAt": "2026-11-30"
     },
     {
       "id": "paro-registrado",
@@ -74,7 +77,10 @@
         }
       ],
       "description": "Mide las personas inscritas como demandantes en situación de paro según la estadística administrativa del SEPE.",
-      "interpretation": "Si baja, normalmente es una señal favorable porque hay menos personas inscritas como desempleadas. Si sube, indica más paro registrado. No mide a todas las personas sin empleo: solo a quienes constan administrativamente en el SEPE."
+      "interpretation": "Si baja, normalmente es una señal favorable porque hay menos personas inscritas como desempleadas. Si sube, indica más paro registrado. No mide a todas las personas sin empleo: solo a quienes constan administrativamente en el SEPE.",
+      "initialValue": 2355918,
+      "initialPeriod": "Agosto de 2026",
+      "initialPublishedAt": "2026-11-30"
     },
     {
       "id": "tasa-paro-epa",
@@ -285,7 +291,10 @@
         "scheduleNote": "Publicación trimestral de la EPA"
       },
       "description": "Mide el porcentaje de la población activa que está desempleada según la encuesta de hogares del INE.",
-      "interpretation": "Es el porcentaje de personas activas que no tienen trabajo y lo buscan. Cuanto más baja, mejor. La EPA es una encuesta y no coincide exactamente con el paro registrado."
+      "interpretation": "Es el porcentaje de personas activas que no tienen trabajo y lo buscan. Cuanto más baja, mejor. La EPA es una encuesta y no coincide exactamente con el paro registrado.",
+      "initialValue": 10.18,
+      "initialPeriod": "2026 T3",
+      "initialPublishedAt": "2026-11-30"
     },
     {
       "id": "pib-tasa-interanual",
@@ -319,7 +328,10 @@
         }
       ],
       "description": "Mide cuánto ha crecido o disminuido el PIB respecto al mismo trimestre del año anterior.",
-      "interpretation": "Un 2,7 % significa que la economía produjo un 2,7 % más que en el tercer trimestre del año anterior. Es una tasa interanual trimestral; no es el PIB total en euros ni el crecimiento acumulado de todo el año."
+      "interpretation": "Un 2,7 % significa que la economía produjo un 2,7 % más que en el tercer trimestre del año anterior. Es una tasa interanual trimestral; no es el PIB total en euros ni el crecimiento acumulado de todo el año.",
+      "initialValue": 2.7,
+      "initialPeriod": "2026 T3",
+      "initialPublishedAt": "2026-11-30"
     },
     {
       "id": "ipc-general",
@@ -355,7 +367,10 @@
         }
       ],
       "description": "Mide la evolución media de los precios que pagan los hogares por una cesta de bienes y servicios.",
-      "interpretation": "Un 4,9 % significa que los precios son, de media, un 4,9 % más altos que un año antes. No significa que todo haya subido exactamente eso. Una inflación más baja implica que los precios suben más despacio, no que bajen."
+      "interpretation": "Un 4,9 % significa que los precios son, de media, un 4,9 % más altos que un año antes. No significa que todo haya subido exactamente eso. Una inflación más baja implica que los precios suben más despacio, no que bajen.",
+      "initialValue": 4.9,
+      "initialPeriod": "Octubre de 2026",
+      "initialPublishedAt": "2026-11-30"
     },
     {
       "id": "coste-salarial-real",
@@ -391,7 +406,10 @@
           "publishedAt": "2026-09-17",
           "provisional": false
         }
-      ]
+      ],
+      "initialValue": 4,
+      "initialPeriod": "Segundo trimestre de 2026",
+      "initialPublishedAt": "2026-11-30"
     },
     {
       "id": "vivienda",
@@ -427,7 +445,10 @@
         }
       ],
       "description": "Mide la evolución de los precios de compraventa de vivienda libre, nueva y usada.",
-      "interpretation": "Un 12,2 % significa que el precio de compraventa de la vivienda libre fue, de media, un 12,2 % más alto que un año antes. Una subida facilita la revalorización de quien ya tiene vivienda, pero encarece el acceso para quien quiere comprar."
+      "interpretation": "Un 12,2 % significa que el precio de compraventa de la vivienda libre fue, de media, un 12,2 % más alto que un año antes. Una subida facilita la revalorización de quien ya tiene vivienda, pero encarece el acceso para quien quiere comprar.",
+      "initialValue": 12.2,
+      "initialPeriod": "2026 T2",
+      "initialPublishedAt": "2026-11-30"
     },
     {
       "id": "deuda-publica",
@@ -463,7 +484,10 @@
         }
       ],
       "description": "Mide la deuda de las Administraciones Públicas en relación con el PIB.",
-      "interpretation": "Indica cuánto debe el conjunto de las Administraciones en relación con el tamaño de la economía. Una bajada suele mejorar la sostenibilidad de las cuentas públicas; una subida aumenta la carga financiera futura."
+      "interpretation": "Indica cuánto debe el conjunto de las Administraciones en relación con el tamaño de la economía. Una bajada suele mejorar la sostenibilidad de las cuentas públicas; una subida aumenta la carga financiera futura.",
+      "initialValue": 100.3,
+      "initialPeriod": "Septiembre de 2026",
+      "initialPublishedAt": "2026-11-30"
     },
     {
       "id": "produccion-industrial",
@@ -500,7 +524,10 @@
         "scheduleNote": "Difusión mensual; el dato puede ser provisional y revisarse"
       },
       "description": "Mide la evolución mensual del volumen de producción de las ramas industriales.",
-      "interpretation": "Un 0,8 % mensual significa que la producción industrial fue un 0,8 % mayor que el mes anterior, según la serie publicada. Una subida apunta a más actividad industrial; una bajada, a menos producción. Conviene mirar también la tasa anual para evitar interpretar un solo mes."
+      "interpretation": "Un 0,8 % mensual significa que la producción industrial fue un 0,8 % mayor que el mes anterior, según la serie publicada. Una subida apunta a más actividad industrial; una bajada, a menos producción. Conviene mirar también la tasa anual para evitar interpretar un solo mes.",
+      "initialValue": 2,
+      "initialPeriod": "Octubre de 2026",
+      "initialPublishedAt": "2026-11-30"
     },
     {
       "id": "comercio-minorista",
@@ -536,7 +563,10 @@
         "scheduleNote": "Difusión mensual; el dato puede ser provisional y revisarse"
       },
       "description": "Mide la evolución de las ventas minoristas a precios constantes, descontando el efecto de la inflación.",
-      "interpretation": "Un -1,0 % interanual significa que las ventas minoristas reales fueron un 1,0 % inferiores a las de octubre del año anterior. Al estar medido a precios constantes, intenta descontar la inflación. Una cifra positiva indica más compras reales."
+      "interpretation": "Un -1,0 % interanual significa que las ventas minoristas reales fueron un 1,0 % inferiores a las de octubre del año anterior. Al estar medido a precios constantes, intenta descontar la inflación. Una cifra positiva indica más compras reales.",
+      "initialValue": -1,
+      "initialPeriod": "Octubre de 2026",
+      "initialPublishedAt": "2026-11-30"
     },
     {
       "id": "pension-media",
@@ -572,7 +602,10 @@
         "scheduleNote": "Publicación mensual de la nómina de pensiones"
       },
       "description": "Mide la cuantía media mensual de las pensiones contributivas y no contributivas del sistema.",
-      "interpretation": "Una pensión media de 1.379,10 euros es una media: algunas personas cobran menos y otras más. Para saber si mantiene poder de compra hay que compararla con la inflación."
+      "interpretation": "Una pensión media de 1.379,10 euros es una media: algunas personas cobran menos y otras más. Para saber si mantiene poder de compra hay que compararla con la inflación.",
+      "initialValue": 1379.1,
+      "initialPeriod": "Noviembre de 2026",
+      "initialPublishedAt": "2026-11-30"
     },
     {
       "id": "smi",
@@ -609,7 +642,10 @@
         "scheduleNote": "El SMI se fija anualmente mediante norma oficial"
       },
       "description": "Mide el mínimo legal que debe percibir una persona trabajadora a jornada completa, expresado aquí en catorce pagas prorrateadas en doce mensualidades.",
-      "interpretation": "1.221 euros al mes es el mínimo legal para 2026 en el régimen indicado por el real decreto. No es el salario medio ni lo que cobra la mayoría; sirve para proteger los sueldos más bajos."
+      "interpretation": "1.221 euros al mes es el mínimo legal para 2026 en el régimen indicado por el real decreto. No es el salario medio ni lo que cobra la mayoría; sirve para proteger los sueldos más bajos.",
+      "initialValue": 2026,
+      "initialPeriod": "2026",
+      "initialPublishedAt": "2026-11-30"
     },
     {
       "id": "arope",
@@ -645,7 +681,10 @@
         "scheduleNote": "Publicación anual de la Encuesta de Condiciones de Vida"
       },
       "description": "Mide el porcentaje de personas que están en riesgo de pobreza o exclusión social según al menos uno de los criterios oficiales.",
-      "interpretation": "Un 25,7 % significa que aproximadamente una de cada cuatro personas está en esa situación. Cuanto más baja sea la cifra, mejor; no equivale exactamente a estar por debajo de un único nivel de ingresos."
+      "interpretation": "Un 25,7 % significa que aproximadamente una de cada cuatro personas está en esa situación. Cuanto más baja sea la cifra, mejor; no equivale exactamente a estar por debajo de un único nivel de ingresos.",
+      "initialValue": 25.7,
+      "initialPeriod": "2025",
+      "initialPublishedAt": "2026-11-30"
     },
     {
       "id": "productividad-hora",
@@ -682,7 +721,10 @@
         "scheduleNote": "Publicación trimestral y revisable"
       },
       "description": "Mide cuánto produce, de media, la economía por cada hora de trabajo realizada.",
-      "interpretation": "El dato actual es 2,2 %. Significa que la producción por hora trabajada aumentó un 2,2 % respecto al periodo de comparación. Si sube, se produce más por cada hora trabajada; si baja, se produce menos. No debe confundirse con el 0,4 %, que era solo un ejemplo y ya no se muestra."
+      "interpretation": "El dato actual es 2,2 %. Significa que la producción por hora trabajada aumentó un 2,2 % respecto al periodo de comparación. Si sube, se produce más por cada hora trabajada; si baja, se produce menos. No debe confundirse con el 0,4 %, que era solo un ejemplo y ya no se muestra.",
+      "initialValue": 2.2,
+      "initialPeriod": "2026 T3",
+      "initialPublishedAt": "2026-11-30"
     },
     {
       "id": "deficit-publico",
@@ -718,7 +760,10 @@
         "scheduleNote": "Publicación anual de notificación fiscal; puede haber revisiones"
       },
       "description": "Mide cuánto gastan de más las Administraciones respecto a sus ingresos, en relación con el tamaño de la economía.",
-      "interpretation": "Un -2,4 % significa que las Administraciones tuvieron un déficit equivalente al 2,4 % del PIB. Cuanto más cerca de cero, menor necesidad de endeudarse; no debe confundirse con la deuda acumulada."
+      "interpretation": "Un -2,4 % significa que las Administraciones tuvieron un déficit equivalente al 2,4 % del PIB. Cuanto más cerca de cero, menor necesidad de endeudarse; no debe confundirse con la deuda acumulada.",
+      "initialValue": -2.4,
+      "initialPeriod": "2025",
+      "initialPublishedAt": "2026-11-30"
     },
     {
       "id": "salario-medio",
@@ -754,7 +799,10 @@
         "scheduleNote": "Publicación anual de salarios de la EPA"
       },
       "description": "Mide el salario bruto mensual medio del empleo principal, antes de impuestos y cotizaciones.",
-      "interpretation": "2.497,20 euros es una media: no significa que todo el mundo cobre eso. Para saber si el salario gana poder de compra hay que compararlo con la inflación del mismo periodo."
+      "interpretation": "2.497,20 euros es una media: no significa que todo el mundo cobre eso. Para saber si el salario gana poder de compra hay que compararlo con la inflación del mismo periodo.",
+      "initialValue": 2497.2,
+      "initialPeriod": "2025",
+      "initialPublishedAt": "2026-11-30"
     },
     {
       "id": "gini",
@@ -791,7 +839,10 @@
         "scheduleNote": "Publicación anual"
       },
       "description": "Resume cómo se reparte la renta disponible entre los hogares.",
-      "interpretation": "El índice va de 0, igualdad total, a 100, desigualdad máxima. Un valor de 30,8 permite seguir si la distribución mejora o empeora con el tiempo; por sí solo no dice cuánto gana una familia concreta."
+      "interpretation": "El índice va de 0, igualdad total, a 100, desigualdad máxima. Un valor de 30,8 permite seguir si la distribución mejora o empeora con el tiempo; por sí solo no dice cuánto gana una familia concreta.",
+      "initialValue": 104,
+      "initialPeriod": "2025",
+      "initialPublishedAt": "2026-11-30"
     }
   ],
   "updatePlan": {
