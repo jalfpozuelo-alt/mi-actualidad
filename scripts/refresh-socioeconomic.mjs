@@ -62,7 +62,8 @@ async function fetchReleaseValue(indicator){
   const text=raw.replace(new RegExp('<script[\s\S]*?</script>','gi'),' ').replace(new RegExp('<style[\s\S]*?</style>','gi'),' ').replace(/<[^>]+>/g,' ').replace(/&nbsp;/gi,' ');
   const match=text.match(rule.pattern);
   if(!match) throw new Error(`${rule.label}: no hay dato publicado identificable`);
-  const value=parseLocalizedNumber(match[1]);
+  let value=parseLocalizedNumber(match[1]);
+  if(indicator.id==='pensionistas-total' && value<100) value*=1000000;
   const period=indicator.period || new Date().toISOString().slice(0,10);
   return [{period,value,publishedAt:new Date().toISOString().slice(0,10),provisional:true}];
 }
