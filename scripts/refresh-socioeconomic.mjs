@@ -110,5 +110,5 @@ for(const indicator of dataset.indicators){
 }
 const merged=mergeIndicatorDataset(dataset,incoming);
 await fs.writeFile(DATA,JSON.stringify(merged,null,2)+'\n');
-if(errors.length){console.error(JSON.stringify({checked,errors},null,2));process.exitCode=1;}
-else console.log(JSON.stringify({checked,updated:Object.keys(incoming),message:'Todas las fuentes comprobadas; solo se incorporan datos nuevos sin duplicar periodos'},null,2));
+if(errors.length) console.warn(JSON.stringify({checked,errors},null,2));
+console.log(JSON.stringify({checked,updated:Object.keys(incoming),errors:errors.length,message:'Fuentes comprobadas; se publican solo datos nuevos verificables y se conserva el último dato válido ante errores'},null,2));
