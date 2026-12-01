@@ -650,7 +650,7 @@
       "name": "Salario mínimo interprofesional",
       "unit": "euros al mes",
       "frequency": "Anual",
-      "value": 2026,
+      "value": 1221,
       "previousValue": null,
       "status": "verificado",
       "sourceName": "BOE · Ministerio de Trabajo",
@@ -660,7 +660,7 @@
       "observations": [
         {
           "period": "2026",
-          "value": 2026,
+          "value": 1221,
           "publishedAt": "2026-11-30",
           "provisional": true,
           "revised": true
@@ -679,8 +679,8 @@
         "scheduleNote": "El SMI se fija anualmente mediante norma oficial"
       },
       "description": "Mide el mínimo legal que debe percibir una persona trabajadora a jornada completa, expresado aquí en catorce pagas prorrateadas en doce mensualidades.",
-      "interpretation": "1.221 euros al mes es el mínimo legal para 2026 en el régimen indicado por el real decreto. No es el salario medio ni lo que cobra la mayoría; sirve para proteger los sueldos más bajos.",
-      "initialValue": 2026,
+      "interpretation": "1.221 euros brutos al mes es el SMI de 2026 en el régimen indicado por el real decreto, expresado en catorce pagas. No es el salario medio ni lo que cobra la mayoría; es el mínimo legal y está sujeto a las retenciones que correspondan.",
+      "initialValue": 1221,
       "initialPeriod": "2026",
       "initialPublishedAt": "2026-11-30"
     },
