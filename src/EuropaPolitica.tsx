@@ -4,6 +4,7 @@ import {CATEGORY_KEYS,POLITICAL_CATEGORIES,PoliticalCategory,VerifiedStatus} fro
 type Government={country:string;leader:string;role?:string;party:string;executiveParty?:string;executiveCategory?:PoliticalCategory|null;category?:PoliticalCategory|null;status?:VerifiedStatus;coalition?:string;justification?:string;sourceUrl:string;academicSources?:string[];checkedAt?:string;academicVersion?:string;popuList?:{farRight?:boolean;farLeft?:boolean;populist?:boolean;source?:string};ches?:{partyId?:string;name?:string;family?:number|null;lrgen?:number|null;galtan?:number|null}};
 type Dataset={verifiedAt:string|null;governments:Government[];sources?:string[]};
 type Pipeline={stage:string;label:string;progress:number;ok:boolean};
+const textOnColor=(hex:string)=>{const n=parseInt(hex.slice(1),16);const lum=(0.299*((n>>16)&255)+0.587*((n>>8)&255)+0.114*(n&255))/255;return lum<0.58?'#fff':'#111'};
 const members=['Alemania','Austria','Bélgica','Bulgaria','Chequia','Chipre','Croacia','Dinamarca','Eslovaquia','Eslovenia','España','Estonia','Finlandia','Francia','Grecia','Hungría','Irlanda','Italia','Letonia','Lituania','Luxemburgo','Malta','Países Bajos','Polonia','Portugal','Rumanía','Suecia'];
 const institutional=['António Costa','Ursula von der Leyen'];
 const API='https://mi-actualidad.vercel.app/api';
