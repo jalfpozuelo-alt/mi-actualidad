@@ -36,6 +36,7 @@ const PAGE_RULES = {
   'produccion-industrial': { label: 'IPI', pattern: /producci[oó]n industrial[\s\S]{0,500}?([+-]?\d+(?:[.,]\d+)?)\s*%/i },
   'comercio-minorista': { label: 'ICM', pattern: /comercio minorista[\s\S]{0,500}?([+-]?\d+(?:[.,]\d+)?)\s*%/i },
   'pension-media': { label: 'pensión media', pattern: /pensi[oó]n media[\s\S]{0,500}?([\d.]+(?:,\d+)?)/i },
+  'pension-jubilacion-media': { label: 'pensión media de jubilación', pattern: /pensi[oó]n media de jubilaci[oó]n[\s\S]{0,300}?([\d.]+(?:,[\d]+)?)/i },
   'smi': { label: 'SMI', pattern: /salario m[ií]nimo[\s\S]{0,500}?([\d.]+(?:,\d+)?)/i },
   'arope': { label: 'AROPE', pattern: /(?:AROPE|riesgo de pobreza)[\s\S]{0,500}?([+-]?\d+(?:[.,]\d+)?)\s*%/i },
   'productividad-hora': { label: 'productividad', pattern: /productividad[\s\S]{0,500}?([+-]?\d+(?:[.,]\d+)?)\s*%/i },
