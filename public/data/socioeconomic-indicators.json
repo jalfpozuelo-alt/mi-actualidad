@@ -887,35 +887,37 @@
       "name": "Personas pensionistas",
       "unit": "personas",
       "frequency": "Mensual",
-      "value": 9600000,
+      "value": 9555064,
       "previousValue": null,
       "status": "verificado",
       "sourceName": "Seguridad Social",
-      "sourceUrl": "https://revista.seg-social.es/-/nomina-pensiones-noviembre-2026",
-      "period": "Noviembre de 2026",
-      "publishedAt": "2026-11-27",
+      "sourceUrl": "https://www.seg-social.es/wps/wcm/connect/wss/a59fc4a1-faa7-48dd-9a0e-a20302891ae3/PTAS202610.pdf",
+      "period": "Pensionistas en alta a 1 de noviembre de 2026",
+      "publishedAt": "2026-11-30",
       "observations": [
         {
-          "period": "Noviembre de 2026",
-          "value": 9600000,
-          "publishedAt": "2026-11-27",
-          "provisional": true
+          "period": "Pensionistas en alta a 1 de noviembre de 2026",
+          "value": 9555064,
+          "publishedAt": "2026-11-30",
+          "provisional": false
         }
       ],
       "query": {
         "provider": "Seguridad Social",
         "cadence": "monthly",
-        "method": "official-release"
+        "endpoint": "https://www.seg-social.es/wps/portal/wss/internet/EstadisticasPresupuestosEstudios/Estadisticas/EST23/26bce586-014b-4c4e-9484-009cee21e271?changeLanguage=es",
+        "seriesId": null,
+        "method": "official-monthly-book"
       },
       "schedule": {
         "nextReference": "Diciembre de 2026",
         "nextWindow": "Finales de diciembre de 2026",
         "scheduleNote": "Publicación mensual"
       },
-      "description": "Cuenta las personas que reciben al menos una pensión del sistema.",
-      "interpretation": "Es el número total de personas pensionistas, no el número de pensiones: una persona puede cobrar más de una prestación.",
-      "initialValue": 9600000,
-      "initialPeriod": "Noviembre de 2026",
+      "description": "Cuenta las personas pensionistas del sistema que tienen al menos una pensión en vigor en la fecha de referencia.",
+      "interpretation": "La tabla oficial cuenta personas, no pensiones. En noviembre de 2026 son 9.555.064. Incluye pensionistas de incapacidad permanente, jubilación, viudedad, orfandad y favor de familiares; una misma persona se cuenta una sola vez aunque pueda cobrar más de una pensión. No es solo jubilación ni equivale al número de pensiones.",
+      "initialValue": 9555064,
+      "initialPeriod": "Pensionistas en alta a 1 de noviembre de 2026",
       "initialPublishedAt": "2026-11-30"
     },
     {
