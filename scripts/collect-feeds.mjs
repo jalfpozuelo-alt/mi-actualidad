@@ -124,8 +124,11 @@ for (const source of catalog.sources.filter(source => editorial.enabledSources.i
       const maxAgeDays = source.sections.includes('Tecnología') ? 2 : editorial.maxAgeDays;
       if (!url || !originalTitle || !publishedAt || Date.now() - new Date(publishedAt).getTime() > maxAgeDays * 86400000) continue;
       const translatedTitle = spanishSources.has(source.id) ? originalTitle : await withTimeout(translateTitle.call(source, originalTitle), translationTitleTimeout, `Traducción de ${source.name}`).catch(() => null);
+      if (!translatedTitle && !spanishSources.has(source.id)) {
+        translationStats.fallbackOriginal++;
+        continue;
+      }
       const title = translatedTitle || originalTitle;
-      if (!translatedTitle && !spanishSources.has(source.id)) translationStats.fallbackOriginal++;
       if (!title || containsCjk(title)) continue;
       const section = source.sections.includes('Tecnología') && isTechnologyTitle(title) ? 'Tecnología' : source.sections[0];
       if (source.sections.includes('Tecnología') && source.sections.length === 1 && !isTechnologyTitle(title)) continue;
