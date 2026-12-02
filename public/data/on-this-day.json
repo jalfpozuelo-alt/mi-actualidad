@@ -1,1006 +1,1141 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-01",
+  "date": "2026-12-02",
   "source": "Wikimedia",
   "items": [
     {
-      "text": "alerta roja en el norte de Uruguay, provoca vientos de hasta 140 km/h, granizo del tamaño de una naranja, lluvia y mucho relajo en Salto, Rivera, Artigas, Tacuarembó y Melo (lames).",
-      "pages": [],
-      "year": 2024
-    },
-    {
-      "text": "En la madrugada del 1 de diciembre, Boomerang Latinoamerica cierra sus transmisiones siendo reemplazado por Cartoonito en toda América Latina.",
+      "text": "en el parque Carlos Manuel de Céspedes de Manzanillo (provincia de Granma) reciben medalla conmemorativa Aniversario 50 del Movimiento de la Nueva Trova Pedro Enrique Vera Portales (periodista), Wilfredo Pachy Naranjo (Premio Nacional de la Música), Cándido Fabré, la emisora Radio Granma, el canal comunitario Golfovisión y el edificio sede del Gobierno local. También se declara a la Trova Cubana como patrimonio cultural inmaterial de la Nación.",
       "pages": [
         {
           "type": "standard",
-          "title": "Boomerang_(Latinoamérica)",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Boomerang (Latinoamérica)</span></span>",
+          "title": "Cándido_Fabré",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Cándido Fabré</span></span>",
           "namespace": {
             "id": 0,
             "text": ""
           },
-          "wikibase_item": "Q660963",
+          "wikibase_item": "Q323509",
           "titles": {
-            "canonical": "Boomerang_(Latinoamérica)",
-            "normalized": "Boomerang (Latinoamérica)",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Boomerang (Latinoamérica)</span></span>"
+            "canonical": "Cándido_Fabré",
+            "normalized": "Cándido Fabré",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Cándido Fabré</span></span>"
           },
-          "pageid": 742814,
+          "pageid": 196860,
           "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Boomerang_2014_logo.svg/langes-330px-Boomerang_2014_logo.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 251
-          },
-          "originalimage": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Boomerang_2014_logo.svg/langes-330px-Boomerang_2014_logo.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 300,
-            "height": 228
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "175838239",
-          "tid": "397ad429-c89c-11f1-9356-1c3b3f52a5c6",
-          "timestamp": "2026-10-15T13:27:53Z",
-          "description": "canal de televisión",
-          "description_source": "central",
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Boomerang_(Latinoam%C3%A9rica)",
-              "revisions": "https://es.wikipedia.org/wiki/Boomerang_(Latinoam%C3%A9rica)?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Boomerang_(Latinoam%C3%A9rica)?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Boomerang_(Latinoam%C3%A9rica)"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Boomerang_(Latinoam%C3%A9rica)",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Boomerang_(Latinoam%C3%A9rica)",
-              "edit": "https://es.wikipedia.org/wiki/Boomerang_(Latinoam%C3%A9rica)?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Boomerang_(Latinoam%C3%A9rica)"
-            }
-          },
-          "extract": "Boomerang fue un canal de televisión por suscripción infantil latinoamericano de origen estadounidense, el cual fue lanzado el 2 de julio de 2001 y fue operado por WarnerMedia Latin America.",
-          "extract_html": "<p><b>Boomerang</b> fue un canal de televisión por suscripción infantil latinoamericano de origen estadounidense, el cual fue lanzado el 2 de julio de 2001 y fue operado por WarnerMedia Latin America.</p>",
-          "normalizedtitle": "Boomerang (Latinoamérica)"
-        },
-        {
-          "type": "standard",
-          "title": "Cartoonito_(Latinoamérica)",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Cartoonito (Latinoamérica)</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q109444791",
-          "titles": {
-            "canonical": "Cartoonito_(Latinoamérica)",
-            "normalized": "Cartoonito (Latinoamérica)",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Cartoonito (Latinoamérica)</span></span>"
-          },
-          "pageid": 10069337,
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "176501576",
-          "tid": "8c97a51a-eb2d-11f1-a051-87871a2c9d3d",
-          "timestamp": "2026-11-28T13:13:49Z",
-          "description": "canal de televisión",
-          "description_source": "central",
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Cartoonito_(Latinoam%C3%A9rica)",
-              "revisions": "https://es.wikipedia.org/wiki/Cartoonito_(Latinoam%C3%A9rica)?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Cartoonito_(Latinoam%C3%A9rica)?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Cartoonito_(Latinoam%C3%A9rica)"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Cartoonito_(Latinoam%C3%A9rica)",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Cartoonito_(Latinoam%C3%A9rica)",
-              "edit": "https://es.wikipedia.org/wiki/Cartoonito_(Latinoam%C3%A9rica)?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Cartoonito_(Latinoam%C3%A9rica)"
-            }
-          },
-          "extract": "Cartoonito es un canal de televisión por suscripción latinoamericano de origen británico-estadounidense, propiedad de Skydance Corporation y operado por Skydance Latin America and Caribbean. La programación está dirigida a series de carácter preescolar y de jardines infantiles. Sus emisiones comenzaron el 1 de diciembre de 2021, en reemplazo de Boomerang.",
-          "extract_html": "<p><b>Cartoonito</b> es un canal de televisión por suscripción latinoamericano de origen británico-estadounidense, propiedad de Skydance Corporation y operado por Skydance Latin America and Caribbean. La programación está dirigida a series de carácter preescolar y de jardines infantiles. Sus emisiones comenzaron el 1 de diciembre de 2021, en reemplazo de Boomerang.</p>",
-          "normalizedtitle": "Cartoonito (Latinoamérica)"
-        },
-        {
-          "type": "standard",
-          "title": "América_Latina",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">América Latina</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q12585",
-          "titles": {
-            "canonical": "América_Latina",
-            "normalized": "América Latina",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">América Latina</span></span>"
-          },
-          "pageid": 5698,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Latin_America_%28orthographic_projection%29.svg/langes-330px-Latin_America_%28orthographic_projection%29.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 330
-          },
-          "originalimage": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Latin_America_%28orthographic_projection%29.svg/langes-960px-Latin_America_%28orthographic_projection%29.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 550,
-            "height": 550
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "176512452",
-          "tid": "578066dc-ebb0-11f1-8edc-836309ca2f93",
-          "timestamp": "2026-11-29T04:50:04Z",
-          "description": "región del continente americano en donde se hablan mayoritariamente lenguas romances",
-          "description_source": "central",
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Am%C3%A9rica_Latina",
-              "revisions": "https://es.wikipedia.org/wiki/Am%C3%A9rica_Latina?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Am%C3%A9rica_Latina?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Am%C3%A9rica_Latina"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Am%C3%A9rica_Latina",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Am%C3%A9rica_Latina",
-              "edit": "https://es.wikipedia.org/wiki/Am%C3%A9rica_Latina?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Am%C3%A9rica_Latina"
-            }
-          },
-          "extract": "América Latina o Latinoamérica es un constructo político que alude al conjunto de países de América donde predominan las lenguas romances, concretamente la española, portuguesa y francesa.",
-          "extract_html": "<p><b>América Latina</b> o <b>Latinoamérica</b> es un constructo político que alude al conjunto de países de América donde predominan las lenguas romances, concretamente la española, portuguesa y francesa.</p>",
-          "normalizedtitle": "América Latina"
-        }
-      ],
-      "year": 2021
-    },
-    {
-      "text": "en Arecibo, Puerto Rico, se termina de colapsar el radiotelescopio de Arecibo.",
-      "pages": [
-        {
-          "type": "standard",
-          "title": "Arecibo",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Arecibo</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q640728",
-          "titles": {
-            "canonical": "Arecibo",
-            "normalized": "Arecibo",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Arecibo</span></span>"
-          },
-          "pageid": 5416166,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/R%C3%ADo_Grande_de_Arecibo.jpg/330px-R%C3%ADo_Grande_de_Arecibo.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 440
-          },
-          "originalimage": {
-            "source": "https://upload.wikimedia.org/wikipedia/commons/b/be/R%C3%ADo_Grande_de_Arecibo.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-            "width": 600,
-            "height": 800
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "175218890",
-          "tid": "7a8ee69f-a9c6-11f1-bd45-cf621f5f4814",
-          "timestamp": "2026-09-06T07:42:15Z",
-          "description": "municipio en Puerto Rico",
-          "description_source": "central",
-          "coordinates": {
-            "lat": 18.47055556,
-            "lon": -66.72083333
-          },
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Arecibo",
-              "revisions": "https://es.wikipedia.org/wiki/Arecibo?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Arecibo?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Arecibo"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Arecibo",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Arecibo",
-              "edit": "https://es.wikipedia.org/wiki/Arecibo?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Arecibo"
-            }
-          },
-          "extract": "Arecibo es un municipio situado en Puerto Rico. Según el censo de 2020, tiene una población de 87 754 habitantes.",
-          "extract_html": "<p><b>Arecibo</b> es un municipio situado en Puerto Rico. Según el censo de 2020, tiene una población de 87 754 habitantes.</p>",
-          "normalizedtitle": "Arecibo"
-        },
-        {
-          "type": "standard",
-          "title": "Puerto_Rico",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Puerto Rico</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q1183",
-          "titles": {
-            "canonical": "Puerto_Rico",
-            "normalized": "Puerto Rico",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Puerto Rico</span></span>"
-          },
-          "pageid": 2142,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Puerto_Rico_on_the_globe_%28Caribbean_special%29_%28Americas_centered%29.svg/langes-330px-Puerto_Rico_on_the_globe_%28Caribbean_special%29_%28Americas_centered%29.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 330
-          },
-          "originalimage": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Puerto_Rico_on_the_globe_%28Caribbean_special%29_%28Americas_centered%29.svg/langes-960px-Puerto_Rico_on_the_globe_%28Caribbean_special%29_%28Americas_centered%29.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 797,
-            "height": 797
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "176417331",
-          "tid": "92127236-e6a1-11f1-9605-975e0d7905c8",
-          "timestamp": "2026-11-22T18:21:44Z",
-          "description": "territorio no incorporado de los Estados Unidos en el Caribe",
-          "description_source": "central",
-          "coordinates": {
-            "lat": 18.25,
-            "lon": -66.5
-          },
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Puerto_Rico",
-              "revisions": "https://es.wikipedia.org/wiki/Puerto_Rico?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Puerto_Rico?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Puerto_Rico"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Puerto_Rico",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Puerto_Rico",
-              "edit": "https://es.wikipedia.org/wiki/Puerto_Rico?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Puerto_Rico"
-            }
-          },
-          "extract": "Puerto Rico, oficialmente el Estado Libre Asociado de Puerto Rico, es uno de los catorce territorios no incorporados y uno de los dos estados libres asociados con estatus de autogobierno de los Estados Unidos de América. Con aproximadamente 3.2 millones de habitantes, Puerto Rico está organizado políticamente en setenta y ocho municipios, de los cuales el más poblado es el capitalino de San Juan. Está ubicado en las Antillas, en el noreste del Caribe, al este de la isla de La Española, y al oeste de las Islas Vírgenes de los Estados Unidos. El archipiélago de Puerto Rico incluye la isla principal de Puerto Rico (8868 km²) —la más pequeña de las Antillas Mayores— y un sinnúmero de cayos e islas más pequeñas, de las cuales las más grandes son Vieques (348 km²), Mona (55 km²) y Culebra (30 km²). Puerto Rico tiene clima tropical, poseyendo una gran diversidad de ecosistemas: bosques secos y lluviosos, zonas cársticas, cordilleras montañosas y hábitats marinos, incluyendo playas, arrecifes de coral, salares, ríos, lagos, lagunas, manglares y bahías bioluminiscentes.",
-          "extract_html": "<p><b>Puerto Rico</b>, oficialmente el <b>Estado Libre Asociado de Puerto Rico</b>, es uno de los catorce territorios no incorporados y uno de los dos estados libres asociados con estatus de autogobierno de los Estados Unidos de América. Con aproximadamente 3.2 millones de habitantes, Puerto Rico está organizado políticamente en setenta y ocho municipios, de los cuales el más poblado es el capitalino de San Juan. Está ubicado en las Antillas, en el noreste del Caribe, al este de la isla de La Española, y al oeste de las Islas Vírgenes de los Estados Unidos. El archipiélago de Puerto Rico incluye la isla principal de Puerto Rico (8868 km²) —la más pequeña de las Antillas Mayores— y un sinnúmero de cayos e islas más pequeñas, de las cuales las más grandes son Vieques (348 km²), Mona (55 km²) y Culebra (30 km²). Puerto Rico tiene clima tropical, poseyendo una gran diversidad de ecosistemas: bosques secos y lluviosos, zonas cársticas, cordilleras montañosas y hábitats marinos, incluyendo playas, arrecifes de coral, salares, ríos, lagos, lagunas, manglares y bahías bioluminiscentes.</p>",
-          "normalizedtitle": "Puerto Rico"
-        },
-        {
-          "type": "standard",
-          "title": "Radiotelescopio_de_Arecibo",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Radiotelescopio de Arecibo</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q44547",
-          "titles": {
-            "canonical": "Radiotelescopio_de_Arecibo",
-            "normalized": "Radiotelescopio de Arecibo",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Radiotelescopio de Arecibo</span></span>"
-          },
-          "pageid": 207551,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Arecibo_66.75261W_18.34607N.jpg/330px-Arecibo_66.75261W_18.34607N.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 219
-          },
-          "originalimage": {
-            "source": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Arecibo_66.75261W_18.34607N.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-            "width": 1165,
-            "height": 774
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "173323353",
-          "tid": "946ad1e2-48e3-11f1-97c0-8a3662d8fdd3",
-          "timestamp": "2026-05-06T00:36:11Z",
-          "description": "radiotelescopio en Arecibo, Puerto Rico",
-          "description_source": "central",
-          "coordinates": {
-            "lat": 18.344167,
-            "lon": -66.752778
-          },
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Radiotelescopio_de_Arecibo",
-              "revisions": "https://es.wikipedia.org/wiki/Radiotelescopio_de_Arecibo?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Radiotelescopio_de_Arecibo?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Radiotelescopio_de_Arecibo"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Radiotelescopio_de_Arecibo",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Radiotelescopio_de_Arecibo",
-              "edit": "https://es.wikipedia.org/wiki/Radiotelescopio_de_Arecibo?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Radiotelescopio_de_Arecibo"
-            }
-          },
-          "extract": "El radiotelescopio de Arecibo fue un telescopio situado en Arecibo, Puerto Rico, al norte de la isla. Estuvo administrado por 45 años por la Universidad Cornell con un acuerdo de cooperación con la National Science Foundation hasta el mes de octubre de 2011. A partir de esa fecha los nuevos administradores son la Universidad Metropolitana (UMET), SRI International y The Universities Space Research Association (USRA). Con esta nueva alianza de administradores tenían proyectado construir un planetario y un programa doctoral en astronomía y ciencias del espacio, una facultad investigadora para universidades de Puerto Rico y un programa de verano de investigación para estudiantes en universidades estadounidenses.",
-          "extract_html": "<p>El <b>radiotelescopio de Arecibo</b> fue un telescopio situado en Arecibo, Puerto Rico, al norte de la isla. Estuvo administrado por 45 años por la Universidad Cornell con un acuerdo de cooperación con la National Science Foundation hasta el mes de octubre de 2011. A partir de esa fecha los nuevos administradores son la Universidad Metropolitana (UMET), SRI International y The Universities Space Research Association (USRA). Con esta nueva alianza de administradores tenían proyectado construir un planetario y un programa doctoral en astronomía y ciencias del espacio, una facultad investigadora para universidades de Puerto Rico y un programa de verano de investigación para estudiantes en universidades estadounidenses.</p>",
-          "normalizedtitle": "Radiotelescopio de Arecibo"
-        }
-      ],
-      "year": 2020
-    },
-    {
-      "text": "en Wuhan, se registraron los primeros casos de COVID-19 en la República Popular China, por tal se le considera la fecha de inicio del brote de COVID-19 que más adelante sería declarado epidemia y posteriormente pandemia en 2020.",
-      "pages": [
-        {
-          "type": "standard",
-          "title": "Wuhan",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Wuhan</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q11746",
-          "titles": {
-            "canonical": "Wuhan",
-            "normalized": "Wuhan",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Wuhan</span></span>"
-          },
-          "pageid": 125930,
-          "thumbnail": {
-            "source": "https://upload.wikimedia.org/wikipedia/commons/5/56/Wuhan_montage.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-            "width": 280,
-            "height": 382
-          },
-          "originalimage": {
-            "source": "https://upload.wikimedia.org/wikipedia/commons/5/56/Wuhan_montage.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-            "width": 280,
-            "height": 382
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "174549989",
-          "tid": "692ec664-88bf-11f1-9b10-e5dbe32959b4",
-          "timestamp": "2026-07-26T06:58:31Z",
-          "description": "ciudad en China, capital de Hubei",
-          "description_source": "central",
-          "coordinates": {
-            "lat": 30.595,
-            "lon": 114.2975
-          },
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Wuhan",
-              "revisions": "https://es.wikipedia.org/wiki/Wuhan?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Wuhan?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Wuhan"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Wuhan",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Wuhan",
-              "edit": "https://es.wikipedia.org/wiki/Wuhan?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Wuhan"
-            }
-          },
-          "extract": "Wuhan es la capital de la provincia de Hubei y la ciudad más poblada en la zona central de la República Popular China. Está localizada en la confluencia de los ríos Yangtsé y Han. Tiene una población aproximada de 11 millones de habitantes en un área de 8467 km² cuando se incluye el área metropolitana.",
-          "extract_html": "<p><b>Wuhan</b> es la capital de la provincia de Hubei y la ciudad más poblada en la zona central de la República Popular China. Está localizada en la confluencia de los ríos Yangtsé y Han. Tiene una población aproximada de <span>11 millones</span> de habitantes en un área de <span>8467 km²</span> cuando se incluye el área metropolitana.</p>",
-          "normalizedtitle": "Wuhan"
-        },
-        {
-          "type": "standard",
-          "title": "COVID-19",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">COVID-19</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q84263196",
-          "titles": {
-            "canonical": "COVID-19",
-            "normalized": "COVID-19",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">COVID-19</span></span>"
-          },
-          "pageid": 9291525,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Symptoms_of_coronavirus_disease_2019_2.0-es.svg/langes-330px-Symptoms_of_coronavirus_disease_2019_2.0-es.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 243
-          },
-          "originalimage": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Symptoms_of_coronavirus_disease_2019_2.0-es.svg/langes-3840px-Symptoms_of_coronavirus_disease_2019_2.0-es.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 1928,
-            "height": 1421
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "176282136",
-          "tid": "c8057321-df7a-11f1-9d7b-b51e75528bec",
-          "timestamp": "2026-11-13T15:56:26Z",
-          "description": "enfermedad infecciosa causada por el virus SARS-CoV-2",
-          "description_source": "central",
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/COVID-19",
-              "revisions": "https://es.wikipedia.org/wiki/COVID-19?action=history",
-              "edit": "https://es.wikipedia.org/wiki/COVID-19?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:COVID-19"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/COVID-19",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/COVID-19",
-              "edit": "https://es.wikipedia.org/wiki/COVID-19?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:COVID-19"
-            }
-          },
-          "extract": "La enfermedad por coronavirus de 2019, más conocida como COVID-19, covid-19 o covid, e incorrectamente llamada neumonía por coronavirus o coronavirus, es una enfermedad infecciosa causada por el SARS-CoV-2.El total de fallecidos hasta 2024 era de 6.881.955. Asimismo, a fecha de 2023, se habían administrado un total de 13.338.833.198 vacunas.",
-          "extract_html": "<p>La <b>enfermedad por coronavirus de 2019</b>, más conocida como <b>COVID-19</b>, <b>covid-19</b> o <b>covid</b>, e incorrectamente llamada <b>neumonía por coronavirus</b> o <b>coronavirus</b>, es una enfermedad infecciosa causada por el SARS-CoV-2.El total de fallecidos hasta 2024 era de 6.881.955. Asimismo, a fecha de 2023, se habían administrado un total de 13.338.833.198 vacunas.</p>",
-          "normalizedtitle": "COVID-19"
-        },
-        {
-          "type": "standard",
-          "title": "República_Popular_China",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">República Popular China</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q148",
-          "titles": {
-            "canonical": "República_Popular_China",
-            "normalized": "República Popular China",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">República Popular China</span></span>"
-          },
-          "pageid": 17801,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Flag_of_the_People%27s_Republic_of_China.svg/langes-330px-Flag_of_the_People%27s_Republic_of_China.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/C%C3%A1ndido_Fabr%C3%A9.jpg/330px-C%C3%A1ndido_Fabr%C3%A9.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
             "width": 330,
             "height": 220
           },
           "originalimage": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Flag_of_the_People%27s_Republic_of_China.svg/langes-960px-Flag_of_the_People%27s_Republic_of_China.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "source": "https://upload.wikimedia.org/wikipedia/commons/9/9c/C%C3%A1ndido_Fabr%C3%A9.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "width": 809,
+            "height": 539
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "174359911",
+          "tid": "d4e35fc3-7ed5-11f1-a2ca-62c1cebdf204",
+          "timestamp": "2026-07-13T16:13:49Z",
+          "description": "músico cubano",
+          "description_source": "central",
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/C%C3%A1ndido_Fabr%C3%A9",
+              "revisions": "https://es.wikipedia.org/wiki/C%C3%A1ndido_Fabr%C3%A9?action=history",
+              "edit": "https://es.wikipedia.org/wiki/C%C3%A1ndido_Fabr%C3%A9?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:C%C3%A1ndido_Fabr%C3%A9"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/C%C3%A1ndido_Fabr%C3%A9",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/C%C3%A1ndido_Fabr%C3%A9",
+              "edit": "https://es.wikipedia.org/wiki/C%C3%A1ndido_Fabr%C3%A9?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:C%C3%A1ndido_Fabr%C3%A9"
+            }
+          },
+          "extract": "Cándido Fabré Fabré es un músico cubano, conocido como el Rey del Repentismo de la música bailable; con su voz ronca, sonera y aguardientosa, es una de las voces más singulares de Cuba, en la manera en que asume la canción y la creación de letras para hacer bailar al pueblo. Es el único cantante en la isla que comienza en una fiesta a cantar a las 12 de la noche y termina cuando amanece, como es conocido por los bailadores en la zona oriental.",
+          "extract_html": "<p><b>Cándido Fabré Fabré</b> es un músico cubano, conocido como <i>el Rey del Repentismo</i> de la música bailable; con su voz ronca, sonera y aguardientosa, es una de las voces más singulares de Cuba, en la manera en que asume la canción y la creación de letras para hacer bailar al pueblo. Es el único cantante en la isla que comienza en una fiesta a cantar a las 12 de la noche y termina cuando amanece, como es conocido por los bailadores en la zona oriental.</p>",
+          "normalizedtitle": "Cándido Fabré"
+        }
+      ],
+      "year": 2022
+    },
+    {
+      "text": "en la ciudad de Oakland (California) mueren 36 personas en un incendio en un galpón que había sido convertido en una comunidad colectiva de artistas.",
+      "pages": [
+        {
+          "type": "standard",
+          "title": "Oakland_(California)",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Oakland (California)</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q17042",
+          "titles": {
+            "canonical": "Oakland_(California)",
+            "normalized": "Oakland (California)",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Oakland (California)</span></span>"
+          },
+          "pageid": 385004,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Lake_Merritt_2022-06-16.png/330px-Lake_Merritt_2022-06-16.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 220
+          },
+          "originalimage": {
+            "source": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Lake_Merritt_2022-06-16.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "width": 2789,
+            "height": 1859
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "176386196",
+          "tid": "614406c7-e4fa-11f1-821e-30ac1f8ea944",
+          "timestamp": "2026-11-20T15:52:25Z",
+          "description": "ciudad portuaria y sede del condado de Alameda, estado de California, Estados Unidos",
+          "description_source": "central",
+          "coordinates": {
+            "lat": 37.8,
+            "lon": -122.25
+          },
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Oakland_(California)",
+              "revisions": "https://es.wikipedia.org/wiki/Oakland_(California)?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Oakland_(California)?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Oakland_(California)"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Oakland_(California)",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Oakland_(California)",
+              "edit": "https://es.wikipedia.org/wiki/Oakland_(California)?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Oakland_(California)"
+            }
+          },
+          "extract": "Oakland es una ciudad ubicada en la región del Este de la Bahía, dentro del Área de la Bahía de San Francisco, en el estado de California, Estados Unidos. Es la sede del Condado de Alameda y la ciudad más poblada del mismo, con una población de 440,646 habitantes en 2020. Oakland, un importante puerto de la Costa Oeste, es la ciudad más poblada del Este de la Bahía, la tercera más poblada del Área de la Bahía y la octava más poblada de California. Funciona como centro comercial del Área de la Bahía: el Puerto de Oakland es el puerto con mayor actividad del Norte de California y el quinto o sexto con mayor actividad de Estados Unidos. Oakland, una ciudad con estatuto propio, se incorporó el 4 de mayo de 1852, a raíz del aumento de la población del estado debido a la fiebre del oro de California.",
+          "extract_html": "<p><b>Oakland</b> es una ciudad ubicada en la región del Este de la Bahía, dentro del Área de la Bahía de San Francisco, en el estado de California, Estados Unidos. Es la sede del Condado de Alameda y la ciudad más poblada del mismo, con una población de 440,646 habitantes en 2020. Oakland, un importante puerto de la Costa Oeste, es la ciudad más poblada del Este de la Bahía, la tercera más poblada del Área de la Bahía y la octava más poblada de California. Funciona como centro comercial del Área de la Bahía: el Puerto de Oakland es el puerto con mayor actividad del Norte de California y el quinto o sexto con mayor actividad de Estados Unidos. Oakland, una ciudad con estatuto propio, se incorporó el 4 de mayo de 1852, a raíz del aumento de la población del estado debido a la fiebre del oro de California.</p>",
+          "normalizedtitle": "Oakland (California)"
+        }
+      ],
+      "year": 2016
+    },
+    {
+      "text": "en el distrito San Bernardino de Los Ángeles (California) a 106 km del centro de la ciudad, una pareja casada de pakistaníes islamistas asesinan a tiros a 14 personas y hieren a 22.",
+      "pages": [
+        {
+          "type": "disambiguation",
+          "title": "San_Bernardino",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">San Bernardino</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q347363",
+          "titles": {
+            "canonical": "San_Bernardino",
+            "normalized": "San Bernardino",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">San Bernardino</span></span>"
+          },
+          "pageid": 4972535,
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "173428605",
+          "tid": "f46bf5a1-4e58-11f1-8b34-7475725356f2",
+          "timestamp": "2026-05-12T23:18:59Z",
+          "description": "página de desambiguación de Wikimedia",
+          "description_source": "central",
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/San_Bernardino",
+              "revisions": "https://es.wikipedia.org/wiki/San_Bernardino?action=history",
+              "edit": "https://es.wikipedia.org/wiki/San_Bernardino?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:San_Bernardino"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/San_Bernardino",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/San_Bernardino",
+              "edit": "https://es.wikipedia.org/wiki/San_Bernardino?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:San_Bernardino"
+            }
+          },
+          "extract": "San Bernardino puede referirse a:",
+          "extract_html": "<p><b>San Bernardino</b> puede referirse a:</p>",
+          "normalizedtitle": "San Bernardino"
+        },
+        {
+          "type": "standard",
+          "title": "Los_Ángeles",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Los Ángeles</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q65",
+          "titles": {
+            "canonical": "Los_Ángeles",
+            "normalized": "Los Ángeles",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Los Ángeles</span></span>"
+          },
+          "pageid": 12923,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Hollywood_sign_%288485145044%29.jpg/330px-Hollywood_sign_%288485145044%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 220
+          },
+          "originalimage": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Hollywood_sign_%288485145044%29.jpg/3840px-Hollywood_sign_%288485145044%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 3888,
+            "height": 2592
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "176333400",
+          "tid": "c1e6f032-e225-11f1-8513-d1f29e00e78b",
+          "timestamp": "2026-11-17T01:25:22Z",
+          "description": "ciudad más poblada del estado de California, Estados Unidos",
+          "description_source": "central",
+          "coordinates": {
+            "lat": 34.05223,
+            "lon": -118.24368
+          },
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Los_%C3%81ngeles",
+              "revisions": "https://es.wikipedia.org/wiki/Los_%C3%81ngeles?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Los_%C3%81ngeles?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Los_%C3%81ngeles"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Los_%C3%81ngeles",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Los_%C3%81ngeles",
+              "edit": "https://es.wikipedia.org/wiki/Los_%C3%81ngeles?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Los_%C3%81ngeles"
+            }
+          },
+          "extract": "Los Ángeles oficialmente Ciudad de Los Ángeles y abreviado LA, es la ciudad más poblada del estado de California y la segunda ciudad más poblada de Estados Unidos, tras Nueva York. Tiene, según el censo de 2020, una población de 3 983 540 habitantes, experimentando un crecimiento de un 4.9 % en diez años. Está ubicada en el sur de California y abarca una superficie de 1215 km².",
+          "extract_html": "<p><b>Los Ángeles</b> oficialmente <b>Ciudad de Los Ángeles</b> y abreviado <b>LA</b>, es la ciudad más poblada del estado de California y la segunda ciudad más poblada de Estados Unidos, tras Nueva York. Tiene, según el censo de 2020, una población de 3 983 540 habitantes, experimentando un crecimiento de un 4.9 % en diez años. Está ubicada en el sur de California y abarca una superficie de 1215 km².</p>",
+          "normalizedtitle": "Los Ángeles"
+        }
+      ],
+      "year": 2015
+    },
+    {
+      "text": "en Chile, el Club Universidad de Chile derrota por última a vez a su archirrival Club Social y Deportivo Colo Colo, en el estadio La Portada de La Serena, por la Final de la Copa Chile 2015, 5-3 en penaltis tras empatar 1-1 en los 90 minutos.",
+      "pages": [
+        {
+          "type": "standard",
+          "title": "Chile",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Chile</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q298",
+          "titles": {
+            "canonical": "Chile",
+            "normalized": "Chile",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Chile</span></span>"
+          },
+          "pageid": 276780,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Flag_of_Chile.svg/langes-330px-Flag_of_Chile.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 220
+          },
+          "originalimage": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Flag_of_Chile.svg/langes-960px-Flag_of_Chile.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
             "width": 900,
             "height": 600
           },
           "lang": "es",
           "dir": "ltr",
-          "revision": "176236248",
-          "tid": "01cd42d2-dd05-11f1-b58c-79e6d36c18dc",
-          "timestamp": "2026-11-10T12:48:20Z",
-          "description": "país de Asia Oriental",
+          "revision": "176554990",
+          "tid": "be7c673a-edd0-11f1-a425-526b0e3ccc81",
+          "timestamp": "2026-12-01T21:47:03Z",
+          "description": "país de América del Sur",
           "description_source": "central",
           "content_urls": {
             "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Rep%C3%BAblica_Popular_China",
-              "revisions": "https://es.wikipedia.org/wiki/Rep%C3%BAblica_Popular_China?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Rep%C3%BAblica_Popular_China?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Rep%C3%BAblica_Popular_China"
+              "page": "https://es.wikipedia.org/wiki/Chile",
+              "revisions": "https://es.wikipedia.org/wiki/Chile?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Chile?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Chile"
             },
             "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Rep%C3%BAblica_Popular_China",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Rep%C3%BAblica_Popular_China",
-              "edit": "https://es.wikipedia.org/wiki/Rep%C3%BAblica_Popular_China?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Rep%C3%BAblica_Popular_China"
+              "page": "https://es.wikipedia.org/wiki/Chile",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Chile",
+              "edit": "https://es.wikipedia.org/wiki/Chile?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Chile"
             }
           },
-          "extract": "La República Popular China, mayormente conocida como China, es un país soberano de Asia Oriental con capital en Pekín. Es el segundo país más poblado del mundo. Es la primera economía mundial en PIB por paridad de poder adquisitivo (PPA),y la segunda a precios corrientes (nominal), tras Estados Unidos. Se constituye como un Estado socialista de partido hegemónico gobernado por el Partido Comunista de China. \nEstá dividida en veintidós provincias, cinco regiones autónomas, cuatro municipios bajo jurisdicción central y dos regiones administrativas especiales, que son Hong Kong y Macao. Asimismo, reclama la provincia de Taiwán, que es controlada por la República de China con un estatus político de la isla controvertido después del fin de la guerra civil china, cuando sirvió de refugio a los nacionalistas del Kuomintang.",
-          "extract_html": "<p>La <b>República Popular China</b>, mayormente conocida como <b>China</b>, es un país soberano de Asia Oriental con capital en Pekín. Es el segundo país más poblado del mundo. Es la primera economía mundial en PIB por paridad de poder adquisitivo (PPA),y la segunda a precios corrientes (nominal), tras Estados Unidos. Se constituye como un Estado socialista de partido hegemónico gobernado por el Partido Comunista de China. \nEstá dividida en veintidós provincias, cinco regiones autónomas, cuatro municipios bajo jurisdicción central y dos regiones administrativas especiales, que son Hong Kong y Macao. Asimismo, reclama la provincia de Taiwán, que es controlada por la República de China con un estatus político de la isla controvertido después del fin de la guerra civil china, cuando sirvió de refugio a los nacionalistas del Kuomintang.</p>",
-          "normalizedtitle": "República Popular China"
+          "extract": "Chile, oficialmente República de Chile, es un país soberano ubicado en el extremo sudoeste de América del Sur. Adopta la forma de gobierno republicana, democrática, presidencialista y unitaria. Su capital y ciudad más poblada es Santiago.",
+          "extract_html": "<p><b>Chile</b>, oficialmente <b>República de Chile</b>, es un país soberano ubicado en el extremo sudoeste de América del Sur. Adopta la forma de gobierno republicana, democrática, presidencialista y unitaria. Su capital y ciudad más poblada es Santiago.</p>",
+          "normalizedtitle": "Chile"
         },
         {
           "type": "standard",
-          "title": "Pandemia_de_COVID-19",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Pandemia de COVID-19</span></span>",
+          "title": "Club_Universidad_de_Chile",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Club Universidad de Chile</span></span>",
           "namespace": {
             "id": 0,
             "text": ""
           },
-          "wikibase_item": "Q81068910",
+          "wikibase_item": "Q737753",
           "titles": {
-            "canonical": "Pandemia_de_COVID-19",
-            "normalized": "Pandemia de COVID-19",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Pandemia de COVID-19</span></span>"
+            "canonical": "Club_Universidad_de_Chile",
+            "normalized": "Club Universidad de Chile",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Club Universidad de Chile</span></span>"
           },
-          "pageid": 9259143,
+          "pageid": 99185,
           "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/COVID-19_Outbreak_World_Map_per_Capita.svg/langes-330px-COVID-19_Outbreak_World_Map_per_Capita.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 169
-          },
-          "originalimage": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/COVID-19_Outbreak_World_Map_per_Capita.svg/langes-3840px-COVID-19_Outbreak_World_Map_per_Capita.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 2921,
-            "height": 1500
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "175676157",
-          "tid": "8cf163de-c0e1-11f1-ad06-19890671042a",
-          "timestamp": "2026-10-05T17:23:59Z",
-          "description": "epidemia global de la enfermedad ocasionada por el virus SARS-CoV-2",
-          "description_source": "central",
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Pandemia_de_COVID-19",
-              "revisions": "https://es.wikipedia.org/wiki/Pandemia_de_COVID-19?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Pandemia_de_COVID-19?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Pandemia_de_COVID-19"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Pandemia_de_COVID-19",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Pandemia_de_COVID-19",
-              "edit": "https://es.wikipedia.org/wiki/Pandemia_de_COVID-19?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Pandemia_de_COVID-19"
-            }
-          },
-          "extract": "La pandemia de COVID-19, conocida también como pandemia de coronavirus, fue una pandemia derivada de la enfermedad causada por el virus SARS-CoV-2. Inicialmente fue llamada «neumonía de Wuhan», puesto que los primeros casos fueron identificados en diciembre de 2019 en la ciudad china de Wuhan, al reportarse casos de un grupo de personas enfermas con un tipo de neumonía desconocida. La mayoría de los afectados tenía vinculación con trabajadores del Mercado mayorista de mariscos de Huanan. La Organización Mundial de la Salud (OMS) la declaró una emergencia de salud pública de importancia internacional el 30 de enero de 2020, condición que mantuvo hasta el 5 de mayo de 2023, cuando la OMS decretó el fin de la emergencia sanitaria. El curso de la enfermedad se encuentra en endémico, debido a que ya no se reportan casos con tanta frecuencia como en sus primeros años.",
-          "extract_html": "<p>La <b>pandemia de COVID-19</b>, conocida también como <b>pandemia de coronavirus</b>, fue una pandemia derivada de la enfermedad causada por el virus SARS-CoV-2. Inicialmente fue llamada «neumonía de Wuhan», puesto que los primeros casos fueron identificados en diciembre de 2019 en la ciudad china de Wuhan, al reportarse casos de un grupo de personas enfermas con un tipo de neumonía desconocida. La mayoría de los afectados tenía vinculación con trabajadores del Mercado mayorista de mariscos de Huanan. La Organización Mundial de la Salud (OMS) la declaró una emergencia de salud pública de importancia internacional el 30 de enero de 2020, condición que mantuvo hasta el 5 de mayo de 2023, cuando la OMS decretó el fin de la emergencia sanitaria. El curso de la enfermedad se encuentra en endémico, debido a que ya no se reportan casos con tanta frecuencia como en sus primeros años.</p>",
-          "normalizedtitle": "Pandemia de COVID-19"
-        }
-      ],
-      "year": 2019
-    },
-    {
-      "text": "en México, Plutarco Elías Calles asume el cargo de presidente.",
-      "pages": [
-        {
-          "type": "standard",
-          "title": "México",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">México</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q96",
-          "titles": {
-            "canonical": "México",
-            "normalized": "México",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">México</span></span>"
-          },
-          "pageid": 1830,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Flag_of_Mexico.svg/langes-330px-Flag_of_Mexico.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 189
-          },
-          "originalimage": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Flag_of_Mexico.svg/langes-1280px-Flag_of_Mexico.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 980,
-            "height": 560
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "176390856",
-          "tid": "a2eca36d-e52a-11f1-954f-85fe877b44ec",
-          "timestamp": "2026-11-20T21:37:51Z",
-          "description": "país de América del Norte",
-          "description_source": "central",
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/M%C3%A9xico",
-              "revisions": "https://es.wikipedia.org/wiki/M%C3%A9xico?action=history",
-              "edit": "https://es.wikipedia.org/wiki/M%C3%A9xico?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:M%C3%A9xico"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/M%C3%A9xico",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/M%C3%A9xico",
-              "edit": "https://es.wikipedia.org/wiki/M%C3%A9xico?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:M%C3%A9xico"
-            }
-          },
-          "extract": "México, oficialmente Estados Unidos Mexicanos, es un país soberano ubicado en la parte meridional de América del Norte; su capital y ciudad más poblada es la Ciudad de México. De acuerdo con la constitución vigente, su forma de gobierno consiste en una república representativa, democrática, laica y federal, compuesta por 32 entidades federativas.",
-          "extract_html": "<p><b>México</b>, oficialmente <b>Estados Unidos Mexicanos</b>, es un país soberano ubicado en la parte meridional de América del Norte; su capital y ciudad más poblada es la Ciudad de México. De acuerdo con la constitución vigente, su forma de gobierno consiste en una república representativa, democrática, laica y federal, compuesta por 32 entidades federativas.</p>",
-          "normalizedtitle": "México"
-        },
-        {
-          "type": "standard",
-          "title": "Plutarco_Elías_Calles",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Plutarco Elías Calles</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q315066",
-          "titles": {
-            "canonical": "Plutarco_Elías_Calles",
-            "normalized": "Plutarco Elías Calles",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Plutarco Elías Calles</span></span>"
-          },
-          "pageid": 15153,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/General_PE_Calles_%28cropped%29.jpg/330px-General_PE_Calles_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 438
-          },
-          "originalimage": {
-            "source": "https://upload.wikimedia.org/wikipedia/commons/c/cb/General_PE_Calles_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-            "width": 441,
-            "height": 585
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "176439705",
-          "tid": "06433395-e7c0-11f1-84b5-7dacf1d14631",
-          "timestamp": "2026-11-24T04:32:15Z",
-          "description": "político y militar mexicano; 47.º presidente de México",
-          "description_source": "central",
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Plutarco_El%C3%ADas_Calles",
-              "revisions": "https://es.wikipedia.org/wiki/Plutarco_El%C3%ADas_Calles?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Plutarco_El%C3%ADas_Calles?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Plutarco_El%C3%ADas_Calles"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Plutarco_El%C3%ADas_Calles",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Plutarco_El%C3%ADas_Calles",
-              "edit": "https://es.wikipedia.org/wiki/Plutarco_El%C3%ADas_Calles?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Plutarco_El%C3%ADas_Calles"
-            }
-          },
-          "extract": "Francisco Plutarco Elías Campuzano, conocido como Plutarco Elías Calles, fue un político y militar mexicano que se desempeñó como presidente de México entre el 1 de diciembre de 1924 y el 30 de noviembre de 1928. Fue una destacada figura en el México Posrevolucionario, pues después de concluir su presidencia fue apodado el Jefe Máximo de la Revolución controlando a los presidentes entre 1928 y 1934, periodo conocido como el Maximato debido a su apodo.",
-          "extract_html": "<p><b>Francisco Plutarco Elías Campuzano</b>, conocido como <b>Plutarco Elías Calles</b>, fue un político y militar mexicano que se desempeñó como presidente de México entre el 1 de diciembre de 1924 y el 30 de noviembre de 1928. Fue una destacada figura en el México Posrevolucionario, pues después de concluir su presidencia fue apodado el <i>Jefe Máximo</i> de la Revolución controlando a los presidentes entre 1928 y 1934, periodo conocido como el Maximato debido a su apodo.</p>",
-          "normalizedtitle": "Plutarco Elías Calles"
-        }
-      ],
-      "year": 1924
-    },
-    {
-      "text": "en el contexto de la toma de protesta del presidente de México Andrés Manuel López Obrador, en la Ciudad de México, se abre al público El Complejo Cultural Los Pinos, tras 84 años de ser la residencial oficial para los presidentes de México, siendo el último en habitar dicha residencia el presidente de México de 2012 al 2018, Enrique Peña Nieto.",
-      "pages": [
-        {
-          "type": "standard",
-          "title": "Presidente_de_México",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Presidente de México</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q628004",
-          "titles": {
-            "canonical": "Presidente_de_México",
-            "normalized": "Presidente de México",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Presidente de México</span></span>"
-          },
-          "pageid": 58532,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Claudia_Sheinbaum_durante_la_ceremonia_del_Grito_de_Independencia_2026_%28cropped%29.jpg/330px-Claudia_Sheinbaum_durante_la_ceremonia_del_Grito_de_Independencia_2026_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Emblema_del_Club_Universidad_de_Chile.png/330px-Emblema_del_Club_Universidad_de_Chile.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
             "width": 330,
             "height": 436
           },
           "originalimage": {
-            "source": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Claudia_Sheinbaum_durante_la_ceremonia_del_Grito_de_Independencia_2026_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-            "width": 2030,
-            "height": 2682
+            "source": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Emblema_del_Club_Universidad_de_Chile.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "width": 2155,
+            "height": 2850
           },
           "lang": "es",
           "dir": "ltr",
-          "revision": "176215851",
-          "tid": "00f4be13-dbec-11f1-94c8-c0acc07cb965",
-          "timestamp": "2026-11-09T03:16:50Z",
-          "description": "jefe de Estado y Gobierno de México",
+          "revision": "176526969",
+          "tid": "03d254c6-ec6a-11f1-8398-7bacafd42547",
+          "timestamp": "2026-11-30T02:59:10Z",
+          "description": "club de fútbol chileno",
           "description_source": "central",
           "content_urls": {
             "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Presidente_de_M%C3%A9xico",
-              "revisions": "https://es.wikipedia.org/wiki/Presidente_de_M%C3%A9xico?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Presidente_de_M%C3%A9xico?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Presidente_de_M%C3%A9xico"
+              "page": "https://es.wikipedia.org/wiki/Club_Universidad_de_Chile",
+              "revisions": "https://es.wikipedia.org/wiki/Club_Universidad_de_Chile?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Club_Universidad_de_Chile?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Club_Universidad_de_Chile"
             },
             "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Presidente_de_M%C3%A9xico",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Presidente_de_M%C3%A9xico",
-              "edit": "https://es.wikipedia.org/wiki/Presidente_de_M%C3%A9xico?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Presidente_de_M%C3%A9xico"
+              "page": "https://es.wikipedia.org/wiki/Club_Universidad_de_Chile",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Club_Universidad_de_Chile",
+              "edit": "https://es.wikipedia.org/wiki/Club_Universidad_de_Chile?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Club_Universidad_de_Chile"
             }
           },
-          "extract": "El presidente o presidenta de México es la persona titular del poder ejecutivo en ese país. A la vez es jefe o jefa de Estado y de Gobierno. Además, es quien ostenta la comandancia suprema de las Fuerzas Armadas.",
-          "extract_html": "<p>El <b>presidente o presidenta de México</b> es la persona titular del poder ejecutivo en ese país. A la vez es jefe o jefa de Estado y de Gobierno. Además, es quien ostenta la comandancia suprema de las Fuerzas Armadas.</p>",
-          "normalizedtitle": "Presidente de México"
+          "extract": "El Club Universidad de Chile es un club deportivo profesional de Chile con sede en Santiago. La actual concesionaria del club, Azul Azul S.A., establece que fue fundado el 24 de mayo de 1927, sin embargo, distintos autores e investigadores señalan que la fecha de fundación corresponde al 25 de marzo de 1911.",
+          "extract_html": "<p>El <b>Club Universidad de Chile</b> es un club deportivo profesional de Chile con sede en Santiago. La actual concesionaria del club, Azul Azul S.A., establece que fue fundado el 24 de mayo de 1927, sin embargo, distintos autores e investigadores señalan que la fecha de fundación corresponde al 25 de marzo de 1911.</p>",
+          "normalizedtitle": "Club Universidad de Chile"
         },
         {
           "type": "standard",
-          "title": "Andrés_Manuel_López_Obrador",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Andrés Manuel López Obrador</span></span>",
+          "title": "Club_Social_y_Deportivo_Colo-Colo",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Club Social y Deportivo Colo-Colo</span></span>",
           "namespace": {
             "id": 0,
             "text": ""
           },
-          "wikibase_item": "Q318508",
+          "wikibase_item": "Q207373",
           "titles": {
-            "canonical": "Andrés_Manuel_López_Obrador",
-            "normalized": "Andrés Manuel López Obrador",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Andrés Manuel López Obrador</span></span>"
+            "canonical": "Club_Social_y_Deportivo_Colo-Colo",
+            "normalized": "Club Social y Deportivo Colo-Colo",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Club Social y Deportivo Colo-Colo</span></span>"
           },
-          "pageid": 29299,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/01.10.2024_-_Cerim%C3%B4nia_de_transmiss%C3%A3o_do_Poder_Executivo_Federal_%2854036093388%29_%28cropped%29.jpg/330px-01.10.2024_-_Cerim%C3%B4nia_de_transmiss%C3%A3o_do_Poder_Executivo_Federal_%2854036093388%29_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 443
-          },
-          "originalimage": {
-            "source": "https://upload.wikimedia.org/wikipedia/commons/1/13/01.10.2024_-_Cerim%C3%B4nia_de_transmiss%C3%A3o_do_Poder_Executivo_Federal_%2854036093388%29_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-            "width": 2135,
-            "height": 2866
-          },
+          "pageid": 5033505,
           "lang": "es",
           "dir": "ltr",
-          "revision": "176491033",
-          "tid": "a339f097-ea8c-11f1-89b1-bab61d0c6784",
-          "timestamp": "2026-11-27T18:01:58Z",
-          "description": "político y escritor mexicano; 65.º presidente de México",
+          "revision": "176449077",
+          "tid": "c8d6b744-e848-11f1-832a-da02379e671f",
+          "timestamp": "2026-11-24T20:51:13Z",
+          "description": "club deportivo de Santiago, Chile",
           "description_source": "central",
           "content_urls": {
             "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Andr%C3%A9s_Manuel_L%C3%B3pez_Obrador",
-              "revisions": "https://es.wikipedia.org/wiki/Andr%C3%A9s_Manuel_L%C3%B3pez_Obrador?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Andr%C3%A9s_Manuel_L%C3%B3pez_Obrador?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Andr%C3%A9s_Manuel_L%C3%B3pez_Obrador"
+              "page": "https://es.wikipedia.org/wiki/Club_Social_y_Deportivo_Colo-Colo",
+              "revisions": "https://es.wikipedia.org/wiki/Club_Social_y_Deportivo_Colo-Colo?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Club_Social_y_Deportivo_Colo-Colo?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Club_Social_y_Deportivo_Colo-Colo"
             },
             "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Andr%C3%A9s_Manuel_L%C3%B3pez_Obrador",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Andr%C3%A9s_Manuel_L%C3%B3pez_Obrador",
-              "edit": "https://es.wikipedia.org/wiki/Andr%C3%A9s_Manuel_L%C3%B3pez_Obrador?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Andr%C3%A9s_Manuel_L%C3%B3pez_Obrador"
+              "page": "https://es.wikipedia.org/wiki/Club_Social_y_Deportivo_Colo-Colo",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Club_Social_y_Deportivo_Colo-Colo",
+              "edit": "https://es.wikipedia.org/wiki/Club_Social_y_Deportivo_Colo-Colo?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Club_Social_y_Deportivo_Colo-Colo"
             }
           },
-          "extract": "Andrés Manuel López Obrador —referido habitualmente por sus siglas AMLO—, es un expolítico, politólogo, administrador público y escritor mexicano que se desempeñó como presidente de México desde el 1 de diciembre de 2018 hasta el 30 de septiembre de 2024.",
-          "extract_html": "<p><b>Andrés Manuel López Obrador</b> —referido habitualmente por sus siglas <b>AMLO</b>—, es un expolítico, politólogo, administrador público y escritor mexicano que se desempeñó como presidente de México desde el 1 de diciembre de 2018 hasta el 30 de septiembre de 2024.</p>",
-          "normalizedtitle": "Andrés Manuel López Obrador"
+          "extract": "El Club Social y Deportivo Colo-Colo es una institución deportiva con sede en la ciudad de Santiago, Chile, cuya actividad principal es el fútbol profesional. Fue fundado el 19 de abril de 1925 por un grupo de jugadores de Magallanes, liderados por David Arellano, y es administrado, desde 2005, por la sociedad anónima Blanco y Negro bajo un sistema de concesión.",
+          "extract_html": "<p>El <b>Club Social y Deportivo Colo-Colo</b> es una institución deportiva con sede en la ciudad de Santiago, Chile, cuya actividad principal es el fútbol profesional. Fue fundado el 19 de abril de 1925 por un grupo de jugadores de Magallanes, liderados por David Arellano, y es administrado, desde 2005, por la sociedad anónima Blanco y Negro bajo un sistema de concesión.</p>",
+          "normalizedtitle": "Club Social y Deportivo Colo-Colo"
         },
         {
           "type": "standard",
-          "title": "Ciudad_de_México",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Ciudad de México</span></span>",
+          "title": "Estadio_La_Portada",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Estadio La Portada</span></span>",
           "namespace": {
             "id": 0,
             "text": ""
           },
-          "wikibase_item": "Q1489",
+          "wikibase_item": "Q684052",
           "titles": {
-            "canonical": "Ciudad_de_México",
-            "normalized": "Ciudad de México",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Ciudad de México</span></span>"
+            "canonical": "Estadio_La_Portada",
+            "normalized": "Estadio La Portada",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Estadio La Portada</span></span>"
           },
-          "pageid": 122118,
+          "pageid": 467806,
           "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Catedral_Metropolitana_de_la_Ciudad_de_M%C3%A9xico_1.jpg/330px-Catedral_Metropolitana_de_la_Ciudad_de_M%C3%A9xico_1.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 186
-          },
-          "originalimage": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Catedral_Metropolitana_de_la_Ciudad_de_M%C3%A9xico_1.jpg/3840px-Catedral_Metropolitana_de_la_Ciudad_de_M%C3%A9xico_1.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 3921,
-            "height": 2206
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "176477348",
-          "tid": "fd717c3d-e9c8-11f1-b12a-f9f7e0a1b872",
-          "timestamp": "2026-11-26T18:41:28Z",
-          "description": "capital de México",
-          "description_source": "central",
-          "coordinates": {
-            "lat": 19.353773,
-            "lon": -99.13589
-          },
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Ciudad_de_M%C3%A9xico",
-              "revisions": "https://es.wikipedia.org/wiki/Ciudad_de_M%C3%A9xico?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Ciudad_de_M%C3%A9xico?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Ciudad_de_M%C3%A9xico"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Ciudad_de_M%C3%A9xico",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Ciudad_de_M%C3%A9xico",
-              "edit": "https://es.wikipedia.org/wiki/Ciudad_de_M%C3%A9xico?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Ciudad_de_M%C3%A9xico"
-            }
-          },
-          "extract": "La Ciudad de México, antes denominada también México, Distrito Federal, es la capital de los Estados Unidos Mexicanos, sede de los Poderes de la Unión y una de las entidades federativas que, junto con los treinta y un estados, conforman el país. Está dividida en dieciséis demarcaciones territoriales. Se localiza en el valle de México en la región centro sur del país; colinda al norte, oeste y este con el Estado de México y al sur con Morelos. Tiene una extensión territorial de 1495 km², lo que representa el 0.1 % del territorio nacional, siendo la entidad más pequeña del país.",
-          "extract_html": "<p>La <b>Ciudad de México</b>, antes denominada también <b>México, Distrito Federal</b>, es la capital de los Estados Unidos Mexicanos, sede de los Poderes de la Unión y una de las entidades federativas que, junto con los treinta y un estados, conforman el país. Está dividida en dieciséis demarcaciones territoriales. Se localiza en el valle de México en la región centro sur del país; colinda al norte, oeste y este con el Estado de México y al sur con Morelos. Tiene una extensión territorial de 1495 km², lo que representa el 0.1 % del territorio nacional, siendo la entidad más pequeña del país.</p>",
-          "normalizedtitle": "Ciudad de México"
-        },
-        {
-          "type": "standard",
-          "title": "Los_Pinos_(México)",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Los Pinos (México)</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q2418266",
-          "titles": {
-            "canonical": "Los_Pinos_(México)",
-            "normalized": "Los Pinos (México)",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Los Pinos (México)</span></span>"
-          },
-          "pageid": 5518263,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Los_Pinos%2C_Mexico_2018.jpg/330px-Los_Pinos%2C_Mexico_2018.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Portada_2015_5.jpg/330px-Portada_2015_5.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
             "width": 330,
             "height": 248
           },
           "originalimage": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Los_Pinos%2C_Mexico_2018.jpg/3840px-Los_Pinos%2C_Mexico_2018.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 4032,
-            "height": 3024
+            "source": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Portada_2015_5.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "width": 1280,
+            "height": 960
           },
           "lang": "es",
           "dir": "ltr",
-          "revision": "173508611",
-          "tid": "d385160e-5249-11f1-b7b8-1f46a75b5dd0",
-          "timestamp": "2026-05-17T23:40:46Z",
-          "description": "complejo cultural de la Ciudad de México",
+          "revision": "176244265",
+          "tid": "a2505263-dd5f-11f1-b8ab-56e2d0df3f8a",
+          "timestamp": "2026-11-10T23:37:04Z",
+          "description": "estadio de Chile",
           "description_source": "central",
           "coordinates": {
-            "lat": 19.41555556,
-            "lon": -99.19138889
+            "lat": -29.911111,
+            "lon": -71.251944
           },
           "content_urls": {
             "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Los_Pinos_(M%C3%A9xico)",
-              "revisions": "https://es.wikipedia.org/wiki/Los_Pinos_(M%C3%A9xico)?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Los_Pinos_(M%C3%A9xico)?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Los_Pinos_(M%C3%A9xico)"
+              "page": "https://es.wikipedia.org/wiki/Estadio_La_Portada",
+              "revisions": "https://es.wikipedia.org/wiki/Estadio_La_Portada?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Estadio_La_Portada?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Estadio_La_Portada"
             },
             "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Los_Pinos_(M%C3%A9xico)",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Los_Pinos_(M%C3%A9xico)",
-              "edit": "https://es.wikipedia.org/wiki/Los_Pinos_(M%C3%A9xico)?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Los_Pinos_(M%C3%A9xico)"
+              "page": "https://es.wikipedia.org/wiki/Estadio_La_Portada",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Estadio_La_Portada",
+              "edit": "https://es.wikipedia.org/wiki/Estadio_La_Portada?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Estadio_La_Portada"
             }
           },
-          "extract": "El Complejo Cultural Los Pinos, anteriormente Residencia Oficial de Los Pinos y referido coloquialmente como Los Pinos, fue la residencia del Presidente de los Estados Unidos Mexicanos desde 1934 hasta el 30 de noviembre de 2018. Desde el 1 de diciembre de 2018, es un espacio cultural abierto al público dentro del Bosque de Chapultepec.",
-          "extract_html": "<p>El <b>Complejo Cultural Los Pinos</b>, anteriormente <b>Residencia Oficial de Los Pinos</b> y referido coloquialmente como <b>Los Pinos</b>, fue la residencia del Presidente de los Estados Unidos Mexicanos desde 1934 hasta el 30 de noviembre de 2018. Desde el 1 de diciembre de 2018, es un espacio cultural abierto al público dentro del Bosque de Chapultepec.</p>",
-          "normalizedtitle": "Los Pinos (México)"
+          "extract": "El Estadio La Portada se ubica en la ciudad de La Serena, Chile. Fue abierto el 26 de agosto de 1952, durante el Plan Serena en reemplazo de la antigua cancha de La Vega, ubicado donde actualmente se encuentra el ex espejo de agua y el parque Pedro de Valdivia.",
+          "extract_html": "<p>El <b>Estadio La Portada</b> se ubica en la ciudad de La Serena, Chile. Fue abierto el 26 de agosto de 1952, durante el Plan Serena en reemplazo de la antigua <i>cancha de La Vega</i>, ubicado donde actualmente se encuentra el ex espejo de agua y el parque Pedro de Valdivia.</p>",
+          "normalizedtitle": "Estadio La Portada"
         },
         {
           "type": "standard",
-          "title": "México",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">México</span></span>",
+          "title": "La_Serena",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">La Serena</span></span>",
           "namespace": {
             "id": 0,
             "text": ""
           },
-          "wikibase_item": "Q96",
+          "wikibase_item": "Q14467",
           "titles": {
-            "canonical": "México",
-            "normalized": "México",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">México</span></span>"
+            "canonical": "La_Serena",
+            "normalized": "La Serena",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">La Serena</span></span>"
           },
-          "pageid": 1830,
+          "pageid": 43188,
           "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Flag_of_Mexico.svg/langes-330px-Flag_of_Mexico.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Montaje_de_La_Serena.jpg/330px-Montaje_de_La_Serena.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
             "width": 330,
-            "height": 189
+            "height": 645
           },
           "originalimage": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Flag_of_Mexico.svg/langes-1280px-Flag_of_Mexico.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 980,
-            "height": 560
+            "source": "https://upload.wikimedia.org/wikipedia/commons/2/23/Montaje_de_La_Serena.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "width": 1023,
+            "height": 2000
           },
           "lang": "es",
           "dir": "ltr",
-          "revision": "176390856",
-          "tid": "a2eca36d-e52a-11f1-954f-85fe877b44ec",
-          "timestamp": "2026-11-20T21:37:51Z",
-          "description": "país de América del Norte",
+          "revision": "176347124",
+          "tid": "b529d1a7-e2e5-11f1-8711-b0925d776d06",
+          "timestamp": "2026-11-18T00:19:24Z",
+          "description": "ciudad de Chile",
           "description_source": "central",
+          "coordinates": {
+            "lat": -29.9027,
+            "lon": -71.252
+          },
           "content_urls": {
             "desktop": {
-              "page": "https://es.wikipedia.org/wiki/M%C3%A9xico",
-              "revisions": "https://es.wikipedia.org/wiki/M%C3%A9xico?action=history",
-              "edit": "https://es.wikipedia.org/wiki/M%C3%A9xico?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:M%C3%A9xico"
+              "page": "https://es.wikipedia.org/wiki/La_Serena",
+              "revisions": "https://es.wikipedia.org/wiki/La_Serena?action=history",
+              "edit": "https://es.wikipedia.org/wiki/La_Serena?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:La_Serena"
             },
             "mobile": {
-              "page": "https://es.wikipedia.org/wiki/M%C3%A9xico",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/M%C3%A9xico",
-              "edit": "https://es.wikipedia.org/wiki/M%C3%A9xico?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:M%C3%A9xico"
+              "page": "https://es.wikipedia.org/wiki/La_Serena",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/La_Serena",
+              "edit": "https://es.wikipedia.org/wiki/La_Serena?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:La_Serena"
             }
           },
-          "extract": "México, oficialmente Estados Unidos Mexicanos, es un país soberano ubicado en la parte meridional de América del Norte; su capital y ciudad más poblada es la Ciudad de México. De acuerdo con la constitución vigente, su forma de gobierno consiste en una república representativa, democrática, laica y federal, compuesta por 32 entidades federativas.",
-          "extract_html": "<p><b>México</b>, oficialmente <b>Estados Unidos Mexicanos</b>, es un país soberano ubicado en la parte meridional de América del Norte; su capital y ciudad más poblada es la Ciudad de México. De acuerdo con la constitución vigente, su forma de gobierno consiste en una república representativa, democrática, laica y federal, compuesta por 32 entidades federativas.</p>",
-          "normalizedtitle": "México"
+          "extract": "La Serena es una comuna de Chile perteneciente a la provincia de Elqui, en la Región de Coquimbo, ubicada en la zona norte del país, a orillas del océano Pacífico. La ciudad constituye la capital regional y uno de los principales centros urbanos del norte chico de Chile.",
+          "extract_html": "<p><b>La Serena</b> es una comuna de Chile perteneciente a la provincia de Elqui, en la Región de Coquimbo, ubicada en la zona norte del país, a orillas del océano Pacífico. La ciudad constituye la capital regional y uno de los principales centros urbanos del norte chico de Chile.</p>",
+          "normalizedtitle": "La Serena"
         },
         {
           "type": "standard",
-          "title": "2012",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">2012</span></span>",
+          "title": "Final_de_la_Copa_Chile_2015",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Final de la Copa Chile 2015</span></span>",
           "namespace": {
             "id": 0,
             "text": ""
           },
-          "wikibase_item": "Q1990",
+          "wikibase_item": "Q25406212",
           "titles": {
-            "canonical": "2012",
-            "normalized": "2012",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">2012</span></span>"
+            "canonical": "Final_de_la_Copa_Chile_2015",
+            "normalized": "Final de la Copa Chile 2015",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Final de la Copa Chile 2015</span></span>"
           },
-          "pageid": 866572,
+          "pageid": 7195088,
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "171881753",
+          "tid": "0579df57-0171-11f1-9a22-77844b73efd9",
+          "timestamp": "2026-02-04T02:27:16Z",
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Final_de_la_Copa_Chile_2015",
+              "revisions": "https://es.wikipedia.org/wiki/Final_de_la_Copa_Chile_2015?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Final_de_la_Copa_Chile_2015?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Final_de_la_Copa_Chile_2015"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Final_de_la_Copa_Chile_2015",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Final_de_la_Copa_Chile_2015",
+              "edit": "https://es.wikipedia.org/wiki/Final_de_la_Copa_Chile_2015?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Final_de_la_Copa_Chile_2015"
+            }
+          },
+          "extract": "La final de la Copa Chile MTS 2015 fue disputada el miércoles 2 de diciembre de 2015, en el Estadio La Portada de la ciudad de La Serena, siendo protagonizada por los 2 clubes más importantes de Chile, Colo-Colo y Universidad de Chile, que clasificaron al partido decisivo del certamen, tras vencer a Unión Española y Universidad de Concepción, respectivamente en las 2 llaves de semifinales. Como dato interesante, Colo Colo llegó a la final de la Copa Chile MTS por última vez en 1996, cuya final la ganó venciendo a Rangers y es el equipo más goleador de la presente edición del certamen, con 28 goles a favor y 12 en contra. Por su parte, su archirrival la Universidad de Chile, no llega a la final del torneo, desde la edición 2012-13, cuando derrotó por 2-1 a la Universidad Católica, en aquella final a partido único, que se disputó en Temuco.",
+          "extract_html": "<p>La <b>final de la Copa Chile MTS 2015</b> fue disputada el miércoles 2 de diciembre de 2015, en el Estadio La Portada de la ciudad de La Serena, siendo protagonizada por los 2 clubes más importantes de Chile, Colo-Colo y Universidad de Chile, que clasificaron al partido decisivo del certamen, tras vencer a Unión Española y Universidad de Concepción, respectivamente en las 2 llaves de semifinales. Como dato interesante, Colo Colo llegó a la final de la Copa Chile MTS por última vez en 1996, cuya final la ganó venciendo a Rangers y es el equipo más goleador de la presente edición del certamen, con 28 goles a favor y 12 en contra. Por su parte, su archirrival la Universidad de Chile, no llega a la final del torneo, desde la edición 2012-13, cuando derrotó por 2-1 a la Universidad Católica, en aquella final a partido único, que se disputó en Temuco.</p>",
+          "normalizedtitle": "Final de la Copa Chile 2015"
+        },
+        {
+          "type": "standard",
+          "title": "Penalti",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Penalti</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q9087831",
+          "titles": {
+            "canonical": "Penalti",
+            "normalized": "Penalti",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Penalti</span></span>"
+          },
+          "pageid": 143512,
           "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/2012_Events_Collage_V3.png/330px-2012_Events_Collage_V3.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/FWC_2018_-_Round_of_16_-_COL_v_ENG_-_Photo_039.jpg/330px-FWC_2018_-_Round_of_16_-_COL_v_ENG_-_Photo_039.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 248
+          },
+          "originalimage": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/FWC_2018_-_Round_of_16_-_COL_v_ENG_-_Photo_039.jpg/3840px-FWC_2018_-_Round_of_16_-_COL_v_ENG_-_Photo_039.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 4608,
+            "height": 3456
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "176462975",
+          "tid": "67c4e984-e90d-11f1-a827-3052aff93d8b",
+          "timestamp": "2026-11-25T20:18:41Z",
+          "description": "máxima sanción en diversos deportes",
+          "description_source": "central",
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Penalti",
+              "revisions": "https://es.wikipedia.org/wiki/Penalti?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Penalti?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Penalti"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Penalti",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Penalti",
+              "edit": "https://es.wikipedia.org/wiki/Penalti?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Penalti"
+            }
+          },
+          "extract": "El penalti o penalty, penal o tiro penal es la máxima pena que se puede aplicar en diversos deportes de balón, consiste en un lanzamiento sin barrera, desde una distancia prefijada, con la oportunidad de obtener un gol directo y con la única oposición del guardameta.",
+          "extract_html": "<p>El <b>penalti</b> o <i><b>penalty</b></i>, <b>penal</b> o <b>tiro penal</b> es la máxima pena que se puede aplicar en diversos deportes de balón, consiste en un lanzamiento sin barrera, desde una distancia prefijada, con la oportunidad de obtener un gol directo y con la única oposición del guardameta.</p>",
+          "normalizedtitle": "Penalti"
+        }
+      ],
+      "year": 2015
+    },
+    {
+      "text": "en España, el Gobierno comunica que ha terminado la epidemia de ébola tras 56 días desde la aparición del virus.",
+      "pages": [
+        {
+          "type": "standard",
+          "title": "Enfermedad_por_el_virus_del_Ébola",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Enfermedad por el virus del Ébola</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q51993",
+          "titles": {
+            "canonical": "Enfermedad_por_el_virus_del_Ébola",
+            "normalized": "Enfermedad por el virus del Ébola",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Enfermedad por el virus del Ébola</span></span>"
+          },
+          "pageid": 891951,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/7042_lores-Ebola-Zaire-CDC_Photo.jpg/330px-7042_lores-Ebola-Zaire-CDC_Photo.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 504
+          },
+          "originalimage": {
+            "source": "https://upload.wikimedia.org/wikipedia/commons/a/ab/7042_lores-Ebola-Zaire-CDC_Photo.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "width": 1085,
+            "height": 1658
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "176145362",
+          "tid": "50369aff-d84e-11f1-a5b4-22cd5ce49ae3",
+          "timestamp": "2026-11-04T12:50:29Z",
+          "description": "enfermedad de tipo filoviridae",
+          "description_source": "central",
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Enfermedad_por_el_virus_del_%C3%89bola",
+              "revisions": "https://es.wikipedia.org/wiki/Enfermedad_por_el_virus_del_%C3%89bola?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Enfermedad_por_el_virus_del_%C3%89bola?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Enfermedad_por_el_virus_del_%C3%89bola"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Enfermedad_por_el_virus_del_%C3%89bola",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Enfermedad_por_el_virus_del_%C3%89bola",
+              "edit": "https://es.wikipedia.org/wiki/Enfermedad_por_el_virus_del_%C3%89bola?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Enfermedad_por_el_virus_del_%C3%89bola"
+            }
+          },
+          "extract": "La enfermedad por el virus del Ébola (EVE), enfermedad del ébolavirus, fiebre hemorrágica del Ébola  (FHE), enfermedad del Ébola o, simplemente, como ébola, es una enfermedad causada en el ser humano por el virus del Ébola. Normalmente los síntomas comienzan entre los ocho días y las tres semanas después de haber contraído el virus, con fiebre, dolor de garganta, dolores musculares, y dolor de cabeza. Por lo general, siguen náuseas, vómitos y diarrea, junto con fallo hepático y renal. En ese momento, algunos pacientes empiezan a sufrir complicaciones hemorrágicas.",
+          "extract_html": "<p>La <b>enfermedad por el virus del Ébola</b> (<b>EVE</b>), <b>enfermedad del ébolavirus</b>, <b>fiebre hemorrágica del Ébola </b> (<b>FHE</b>), <b>enfermedad del Ébola</b> o, simplemente, como <b>ébola</b>, es una enfermedad causada en el ser humano por el virus del Ébola. Normalmente los síntomas comienzan entre los ocho días y las tres semanas después de haber contraído el virus, con fiebre, dolor de garganta, dolores musculares, y dolor de cabeza. Por lo general, siguen náuseas, vómitos y diarrea, junto con fallo hepático y renal. En ese momento, algunos pacientes empiezan a sufrir complicaciones hemorrágicas.</p>",
+          "normalizedtitle": "Enfermedad por el virus del Ébola"
+        }
+      ],
+      "year": 2014
+    },
+    {
+      "text": "la FIFA otorga la Copa Mundial de Fútbol de 2018XI edición]] de la Copa Mundial de Fútbol a Rusia la cual se llevó a cabo del 8 de junio al 8 de julio de 2018. Así mismo, otorgó la XXII edición de la Copa Mundial de Fútbol a Catar la cual se llevó  a cabo del 20 de noviembre al 18 de diciembre de 2022. Fue la primera vez que el mundial se celebró en Europa Oriental y en el Medio Oriente. El calor de verano catarí llevó a que la organización haga coincidir las fechas del evento con la llegada del invierno.",
+      "pages": [
+        {
+          "type": "standard",
+          "title": "FIFA",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">FIFA</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q253414",
+          "titles": {
+            "canonical": "FIFA",
+            "normalized": "FIFA",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">FIFA</span></span>"
+          },
+          "pageid": 6225,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/FIFA_-_hoofdgebouw.JPG/330px-FIFA_-_hoofdgebouw.JPG?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 220
+          },
+          "originalimage": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/FIFA_-_hoofdgebouw.JPG/3840px-FIFA_-_hoofdgebouw.JPG?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 5184,
+            "height": 3456
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "176513856",
+          "tid": "362d7550-ebcc-11f1-a093-143aeeee524e",
+          "timestamp": "2026-11-29T08:09:34Z",
+          "description": "organización internacional de fútbol",
+          "description_source": "central",
+          "coordinates": {
+            "lat": 47.38138889,
+            "lon": 8.57444444
+          },
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/FIFA",
+              "revisions": "https://es.wikipedia.org/wiki/FIFA?action=history",
+              "edit": "https://es.wikipedia.org/wiki/FIFA?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:FIFA"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/FIFA",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/FIFA",
+              "edit": "https://es.wikipedia.org/wiki/FIFA?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:FIFA"
+            }
+          },
+          "extract": "La Federación Internacional de Fútbol Asociación, conocida por sus siglas en francés FIFA, es la institución global que dirige a las federaciones de fútbol. Se fundó el 21 de mayo de 1904 y tiene su sede en Zúrich, Suiza. Forma parte del IFAB, organismo encargado de modificar las reglas del juego. Organiza la Copa Mundial de Fútbol, los otros campeonatos del mundo en sus distintas categorías, ramas y variaciones de la disciplina, y los Torneos Olímpicos a la par del COI.",
+          "extract_html": "<p>La <b>Federación Internacional de Fútbol Asociación</b>, conocida por sus siglas en francés <b>FIFA</b>, es la institución global que dirige a las federaciones de fútbol. Se fundó el 21 de mayo de 1904 y tiene su sede en Zúrich, Suiza. Forma parte del IFAB, organismo encargado de modificar las reglas del juego. Organiza la Copa Mundial de Fútbol, los otros campeonatos del mundo en sus distintas categorías, ramas y variaciones de la disciplina, y los Torneos Olímpicos a la par del COI.</p>",
+          "normalizedtitle": "FIFA"
+        },
+        {
+          "type": "standard",
+          "title": "Copa_Mundial_de_Fútbol_de_2018",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Copa Mundial de Fútbol de 2018</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q170645",
+          "titles": {
+            "canonical": "Copa_Mundial_de_Fútbol_de_2018",
+            "normalized": "Copa Mundial de Fútbol de 2018",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Copa Mundial de Fútbol de 2018</span></span>"
+          },
+          "pageid": 3179098,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/France_champion_of_the_Football_World_Cup_Russia_2018.jpg/330px-France_champion_of_the_Football_World_Cup_Russia_2018.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 204
+          },
+          "originalimage": {
+            "source": "https://upload.wikimedia.org/wikipedia/commons/e/e5/France_champion_of_the_Football_World_Cup_Russia_2018.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "width": 1880,
+            "height": 1160
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "176537985",
+          "tid": "362d91a7-ecfe-11f1-8e95-9e7a1aff2d8a",
+          "timestamp": "2026-11-30T20:40:00Z",
+          "description": "XXI edición de la Copa Mundial de la FIFA",
+          "description_source": "central",
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Copa_Mundial_de_F%C3%BAtbol_de_2018",
+              "revisions": "https://es.wikipedia.org/wiki/Copa_Mundial_de_F%C3%BAtbol_de_2018?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Copa_Mundial_de_F%C3%BAtbol_de_2018?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Copa_Mundial_de_F%C3%BAtbol_de_2018"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Copa_Mundial_de_F%C3%BAtbol_de_2018",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Copa_Mundial_de_F%C3%BAtbol_de_2018",
+              "edit": "https://es.wikipedia.org/wiki/Copa_Mundial_de_F%C3%BAtbol_de_2018?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Copa_Mundial_de_F%C3%BAtbol_de_2018"
+            }
+          },
+          "extract": "La Copa Mundial de la FIFA Rusia 2018 fue la vigésima primera edición de la Copa Mundial de Fútbol masculino organizada por la FIFA. Esta edición del evento se realizó del 14 de junio al 15 de julio de 2018 en Rusia, que consiguió los derechos de organización el 2 de diciembre de 2010.",
+          "extract_html": "<p>La <b>Copa Mundial de la FIFA Rusia 2018</b> fue la vigésima primera edición de la Copa Mundial de Fútbol masculino organizada por la FIFA. Esta edición del evento se realizó del 14 de junio al 15 de julio de 2018 en Rusia, que consiguió los derechos de organización el 2 de diciembre de 2010.</p>",
+          "normalizedtitle": "Copa Mundial de Fútbol de 2018"
+        },
+        {
+          "type": "standard",
+          "title": "Copa_Mundial_de_Fútbol",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Copa Mundial de Fútbol</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q19317",
+          "titles": {
+            "canonical": "Copa_Mundial_de_Fútbol",
+            "normalized": "Copa Mundial de Fútbol",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Copa Mundial de Fútbol</span></span>"
+          },
+          "pageid": 8915,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/FIFA_World_Cup_Trophy_photo_by_Djuradj_Vujcic.jpg/330px-FIFA_World_Cup_Trophy_photo_by_Djuradj_Vujcic.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 447
+          },
+          "originalimage": {
+            "source": "https://upload.wikimedia.org/wikipedia/commons/c/ce/FIFA_World_Cup_Trophy_photo_by_Djuradj_Vujcic.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "width": 723,
+            "height": 980
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "176064928",
+          "tid": "adc38707-d411-11f1-a912-ec1a85287efc",
+          "timestamp": "2026-10-30T03:26:22Z",
+          "description": "torneo internacional de fútbol masculino a nivel de selecciones nacionales",
+          "description_source": "central",
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Copa_Mundial_de_F%C3%BAtbol",
+              "revisions": "https://es.wikipedia.org/wiki/Copa_Mundial_de_F%C3%BAtbol?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Copa_Mundial_de_F%C3%BAtbol?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Copa_Mundial_de_F%C3%BAtbol"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Copa_Mundial_de_F%C3%BAtbol",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Copa_Mundial_de_F%C3%BAtbol",
+              "edit": "https://es.wikipedia.org/wiki/Copa_Mundial_de_F%C3%BAtbol?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Copa_Mundial_de_F%C3%BAtbol"
+            }
+          },
+          "extract": "La Copa Mundial de la FIFA, también conocida como Copa Mundial de Fútbol, Copa del Mundo o simplemente Mundial, es el principal torneo internacional oficial de fútbol masculino a nivel de selecciones nacionales en el mundo.",
+          "extract_html": "<p>La <b>Copa Mundial de la FIFA</b>, también conocida como <b>Copa Mundial de Fútbol</b>, <b>Copa del Mundo</b> o simplemente <b>Mundial</b>, es el principal torneo internacional oficial de fútbol masculino a nivel de selecciones nacionales en el mundo.</p>",
+          "normalizedtitle": "Copa Mundial de Fútbol"
+        },
+        {
+          "type": "standard",
+          "title": "Rusia",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Rusia</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q159",
+          "titles": {
+            "canonical": "Rusia",
+            "normalized": "Rusia",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Rusia</span></span>"
+          },
+          "pageid": 2400685,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Flag_of_Russia.svg/langes-330px-Flag_of_Russia.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 220
+          },
+          "originalimage": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Flag_of_Russia.svg/langes-960px-Flag_of_Russia.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 900,
+            "height": 600
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "176553569",
+          "tid": "8a4d788b-edc1-11f1-8fb3-2f1f97cef948",
+          "timestamp": "2026-12-01T19:58:13Z",
+          "description": "País de Europa Oriental y Asia Occidental",
+          "description_source": "central",
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Rusia",
+              "revisions": "https://es.wikipedia.org/wiki/Rusia?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Rusia?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Rusia"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Rusia",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Rusia",
+              "edit": "https://es.wikipedia.org/wiki/Rusia?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Rusia"
+            }
+          },
+          "extract": "Rusia, conocida formalmente como Federación de Rusia, es un país euroasiático que se extiende sobre Europa del Este y Asia del Norte. Es el país más extenso del mundo, con una superficie de 17 125 191 km², equivalente a algo más de la novena parte de la tierra firme del planeta, y posee una gran variedad de relieve y de ecosistemas. Su capital es la ciudad federal de Moscú.",
+          "extract_html": "<p><b>Rusia</b>, conocida formalmente como <b>Federación de Rusia</b>, es un país euroasiático que se extiende sobre Europa del Este y Asia del Norte. Es el país más extenso del mundo, con una superficie de <span>17 125 191 km²</span>, equivalente a algo más de la novena parte de la tierra firme del planeta, y posee una gran variedad de relieve y de ecosistemas. Su capital es la ciudad federal de Moscú.</p>",
+          "normalizedtitle": "Rusia"
+        },
+        {
+          "type": "standard",
+          "title": "8_de_junio",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">8 de junio</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q2621",
+          "titles": {
+            "canonical": "8_de_junio",
+            "normalized": "8 de junio",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">8 de junio</span></span>"
+          },
+          "pageid": 7243,
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "176458258",
+          "tid": "90c886bc-e8d3-11f1-8c45-9980efb7fe5c",
+          "timestamp": "2026-11-25T13:24:39Z",
+          "description": "fecha",
+          "description_source": "central",
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/8_de_junio",
+              "revisions": "https://es.wikipedia.org/wiki/8_de_junio?action=history",
+              "edit": "https://es.wikipedia.org/wiki/8_de_junio?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:8_de_junio"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/8_de_junio",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/8_de_junio",
+              "edit": "https://es.wikipedia.org/wiki/8_de_junio?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:8_de_junio"
+            }
+          },
+          "extract": "El 8 de junio es el 159.º día del año del calendario gregoriano y el 160.º en los años bisiestos. Quedan 206 días para finalizar el año.",
+          "extract_html": "<p>El <b>8 de junio</b> es el 159.º día del año del calendario gregoriano y el 160.º en los años bisiestos. Quedan 206 días para finalizar el año.</p>",
+          "normalizedtitle": "8 de junio"
+        },
+        {
+          "type": "standard",
+          "title": "8_de_julio",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">8 de julio</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q2692",
+          "titles": {
+            "canonical": "8_de_julio",
+            "normalized": "8 de julio",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">8 de julio</span></span>"
+          },
+          "pageid": 4556,
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "176050909",
+          "tid": "09cad214-d35a-11f1-9b9a-48f8a4a80333",
+          "timestamp": "2026-10-29T05:31:49Z",
+          "description": "fecha",
+          "description_source": "central",
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/8_de_julio",
+              "revisions": "https://es.wikipedia.org/wiki/8_de_julio?action=history",
+              "edit": "https://es.wikipedia.org/wiki/8_de_julio?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:8_de_julio"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/8_de_julio",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/8_de_julio",
+              "edit": "https://es.wikipedia.org/wiki/8_de_julio?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:8_de_julio"
+            }
+          },
+          "extract": "El 8 de julio es el 189.º día del año en el calendario gregoriano y el 190.º en los años bisiestos. Quedan 176 días para finalizar el año.",
+          "extract_html": "<p>El <b>8 de julio</b> es el 189.º día del año en el calendario gregoriano y el 190.º en los años bisiestos. Quedan 176 días para finalizar el año.</p>",
+          "normalizedtitle": "8 de julio"
+        },
+        {
+          "type": "standard",
+          "title": "2018",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">2018</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q25291",
+          "titles": {
+            "canonical": "2018",
+            "normalized": "2018",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">2018</span></span>"
+          },
+          "pageid": 2374070,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/2018_Events_Collage.png/330px-2018_Events_Collage.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
             "width": 330,
             "height": 298
           },
           "originalimage": {
-            "source": "https://upload.wikimedia.org/wikipedia/commons/8/8c/2012_Events_Collage_V3.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "source": "https://upload.wikimedia.org/wikipedia/commons/4/48/2018_Events_Collage.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
             "width": 930,
             "height": 840
           },
           "lang": "es",
           "dir": "ltr",
-          "revision": "176459132",
-          "tid": "fd954f14-e8de-11f1-a9e3-083daea121c8",
-          "timestamp": "2026-11-25T14:46:26Z",
+          "revision": "176436852",
+          "tid": "30333016-e795-11f1-b4ae-3f32cca88abc",
+          "timestamp": "2026-11-23T23:25:37Z",
           "description": "año",
           "description_source": "central",
           "content_urls": {
             "desktop": {
-              "page": "https://es.wikipedia.org/wiki/2012",
-              "revisions": "https://es.wikipedia.org/wiki/2012?action=history",
-              "edit": "https://es.wikipedia.org/wiki/2012?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:2012"
+              "page": "https://es.wikipedia.org/wiki/2018",
+              "revisions": "https://es.wikipedia.org/wiki/2018?action=history",
+              "edit": "https://es.wikipedia.org/wiki/2018?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:2018"
             },
             "mobile": {
-              "page": "https://es.wikipedia.org/wiki/2012",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/2012",
-              "edit": "https://es.wikipedia.org/wiki/2012?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:2012"
+              "page": "https://es.wikipedia.org/wiki/2018",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/2018",
+              "edit": "https://es.wikipedia.org/wiki/2018?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:2018"
             }
           },
-          "extract": "2012 fue un año bisiesto que comenzó en domingo en el calendario gregoriano. Fue también el número 2012 anno Dómini o de la designación de Era Cristiana, además del decimosegundo del Siglo XXI y tercer milenio y el tercero de los años 2010.",
-          "extract_html": "<p><b>2012</b> fue un año bisiesto que comenzó en domingo en el calendario gregoriano. Fue también el número 2012 anno Dómini o de la designación de Era Cristiana, además del decimosegundo del Siglo <span style=\"text-transform:lowercase\">XXI</span> y tercer milenio y el tercero de los años 2010.</p>",
-          "normalizedtitle": "2012"
+          "extract": "2018 fue un año común que comenzó en lunes en el calendario gregoriano. Fue también el número 2018 anno Dómini o de la designación de la Era Cristiana, además del décimo octavo del siglo XXI y del tercer milenio, el octavo de la segunda década del siglo XXI y el noveno y penúltimo del decenio de los 2010.",
+          "extract_html": "<p><b>2018</b> fue un año común que comenzó en lunes en el calendario gregoriano. Fue también el número 2018 anno Dómini o de la designación de la Era Cristiana, además del décimo octavo del siglo <span style=\"text-transform:lowercase\">XXI</span> y del tercer milenio, el octavo de la segunda década del siglo <span style=\"text-transform:lowercase\">XXI</span> y el noveno y penúltimo del decenio de los 2010.</p>",
+          "normalizedtitle": "2018"
         },
         {
           "type": "standard",
-          "title": "Enrique_Peña_Nieto",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Enrique Peña Nieto</span></span>",
+          "title": "Catar",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Catar</span></span>",
           "namespace": {
             "id": 0,
             "text": ""
           },
-          "wikibase_item": "Q296741",
+          "wikibase_item": "Q846",
           "titles": {
-            "canonical": "Enrique_Peña_Nieto",
-            "normalized": "Enrique Peña Nieto",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Enrique Peña Nieto</span></span>"
+            "canonical": "Catar",
+            "normalized": "Catar",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Catar</span></span>"
           },
-          "pageid": 227172,
+          "pageid": 23572,
           "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Enrique_Pena_Nieto.jpg/330px-Enrique_Pena_Nieto.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Flag_of_Qatar.svg/langes-330px-Flag_of_Qatar.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
             "width": 330,
-            "height": 439
+            "height": 130
           },
           "originalimage": {
-            "source": "https://upload.wikimedia.org/wikipedia/commons/9/98/Enrique_Pena_Nieto.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-            "width": 3028,
-            "height": 4029
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Flag_of_Qatar.svg/langes-1920px-Flag_of_Qatar.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 1400,
+            "height": 550
           },
           "lang": "es",
           "dir": "ltr",
-          "revision": "176334169",
-          "tid": "11311f12-e22e-11f1-95d3-023de7ee8655",
-          "timestamp": "2026-11-17T02:24:51Z",
-          "description": "político y abogado mexicano; 64.º presidente de México",
+          "revision": "176460089",
+          "tid": "4226e6bf-e8eb-11f1-8d2c-afd1174e41e4",
+          "timestamp": "2026-11-25T16:14:15Z",
+          "description": "país de Asia Occidental",
           "description_source": "central",
           "content_urls": {
             "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Enrique_Pe%C3%B1a_Nieto",
-              "revisions": "https://es.wikipedia.org/wiki/Enrique_Pe%C3%B1a_Nieto?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Enrique_Pe%C3%B1a_Nieto?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Enrique_Pe%C3%B1a_Nieto"
+              "page": "https://es.wikipedia.org/wiki/Catar",
+              "revisions": "https://es.wikipedia.org/wiki/Catar?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Catar?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Catar"
             },
             "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Enrique_Pe%C3%B1a_Nieto",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Enrique_Pe%C3%B1a_Nieto",
-              "edit": "https://es.wikipedia.org/wiki/Enrique_Pe%C3%B1a_Nieto?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Enrique_Pe%C3%B1a_Nieto"
+              "page": "https://es.wikipedia.org/wiki/Catar",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Catar",
+              "edit": "https://es.wikipedia.org/wiki/Catar?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Catar"
             }
           },
-          "extract": "Enrique Peña Nieto es un expolítico y abogado mexicano que se desempeñó como presidente de México desde el 1 de diciembre de 2012 hasta el 30 de noviembre de 2018.",
-          "extract_html": "<p><b>Enrique Peña Nieto</b> es un expolítico y abogado mexicano que se desempeñó como presidente de México desde el 1 de diciembre de 2012 hasta el 30 de noviembre de 2018.</p>",
-          "normalizedtitle": "Enrique Peña Nieto"
+          "extract": "Catar, cuyo nombre oficial es Estado de Catar, es un Estado soberano árabe ubicado en el oeste de Asia que ocupa la pequeña península homónima en el este de la península arábiga. Tiene una única frontera terrestre, por el sur con Arabia Saudita, mientras que el resto del territorio lo bañan las aguas del golfo Pérsico. Un estrecho de agua separa esta península del Estado insular de Baréin.",
+          "extract_html": "<p><b>Catar</b>, cuyo nombre oficial es <b>Estado de Catar</b>, es un Estado soberano árabe ubicado en el oeste de Asia que ocupa la pequeña península homónima en el este de la península arábiga. Tiene una única frontera terrestre, por el sur con Arabia Saudita, mientras que el resto del territorio lo bañan las aguas del golfo Pérsico. Un estrecho de agua separa esta península del Estado insular de Baréin.</p>",
+          "normalizedtitle": "Catar"
+        },
+        {
+          "type": "standard",
+          "title": "20_de_noviembre",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">20 de noviembre</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q3024",
+          "titles": {
+            "canonical": "20_de_noviembre",
+            "normalized": "20 de noviembre",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">20 de noviembre</span></span>"
+          },
+          "pageid": 7114,
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "176526834",
+          "tid": "3b4000b2-ec68-11f1-a2f8-1014b363bddd",
+          "timestamp": "2026-11-30T02:46:24Z",
+          "description": "fecha",
+          "description_source": "central",
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/20_de_noviembre",
+              "revisions": "https://es.wikipedia.org/wiki/20_de_noviembre?action=history",
+              "edit": "https://es.wikipedia.org/wiki/20_de_noviembre?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:20_de_noviembre"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/20_de_noviembre",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/20_de_noviembre",
+              "edit": "https://es.wikipedia.org/wiki/20_de_noviembre?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:20_de_noviembre"
+            }
+          },
+          "extract": "El 20 de noviembre es el 324.º día del año en el calendario gregoriano y el 325.º en los años bisiestos. Quedan 41 días para finalizar el año.",
+          "extract_html": "<p>El 20 <b>de noviembre</b> es el 324.º día del año en el calendario gregoriano y el 325.º en los años bisiestos. Quedan 41 días para finalizar el año.</p>",
+          "normalizedtitle": "20 de noviembre"
+        },
+        {
+          "type": "standard",
+          "title": "18_de_diciembre",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">18 de diciembre</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q2438",
+          "titles": {
+            "canonical": "18_de_diciembre",
+            "normalized": "18 de diciembre",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">18 de diciembre</span></span>"
+          },
+          "pageid": 4331,
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "176143050",
+          "tid": "3b92dc03-d827-11f1-b807-e5383ce9e24d",
+          "timestamp": "2026-11-04T08:10:44Z",
+          "description": "fecha",
+          "description_source": "central",
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/18_de_diciembre",
+              "revisions": "https://es.wikipedia.org/wiki/18_de_diciembre?action=history",
+              "edit": "https://es.wikipedia.org/wiki/18_de_diciembre?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:18_de_diciembre"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/18_de_diciembre",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/18_de_diciembre",
+              "edit": "https://es.wikipedia.org/wiki/18_de_diciembre?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:18_de_diciembre"
+            }
+          },
+          "extract": "El 18 de diciembre es el 352.º día del año en el calendario gregoriano y el 353.º en los años bisiestos. Quedan 13 días para finalizar el año.",
+          "extract_html": "<p>El <b>18 de diciembre</b> es el 352.º día del año en el calendario gregoriano y el 353.º en los años bisiestos. Quedan 13 días para finalizar el año.</p>",
+          "normalizedtitle": "18 de diciembre"
+        },
+        {
+          "type": "standard",
+          "title": "2022",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">2022</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q49625",
+          "titles": {
+            "canonical": "2022",
+            "normalized": "2022",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">2022</span></span>"
+          },
+          "pageid": 21624,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Russian_bombardment_of_Kyiv_TV_Tower.jpg/330px-Russian_bombardment_of_Kyiv_TV_Tower.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 330
+          },
+          "originalimage": {
+            "source": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Russian_bombardment_of_Kyiv_TV_Tower.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "width": 1280,
+            "height": 1280
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "175918853",
+          "tid": "c6a29c32-cc93-11f1-9b32-74c79f7d8cb0",
+          "timestamp": "2026-10-20T14:37:29Z",
+          "description": "año",
+          "description_source": "central",
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/2022",
+              "revisions": "https://es.wikipedia.org/wiki/2022?action=history",
+              "edit": "https://es.wikipedia.org/wiki/2022?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:2022"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/2022",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/2022",
+              "edit": "https://es.wikipedia.org/wiki/2022?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:2022"
+            }
+          },
+          "extract": "2022 fue un año común que comenzó en sábado en el calendario gregoriano, el número 2022 anno Domini, además del vigésimo segundo año del siglo XXI y del iii milenio. Fue el tercer año del decenio de los 2020 y el segundo de la 2.ª década del siglo XXI.",
+          "extract_html": "<p><b>2022</b> fue un año común que comenzó en sábado en el calendario gregoriano, el número 2022 <i>anno Domini</i>, además del vigésimo segundo año del <span>siglo <span style=\"text-transform:lowercase\">XXI</span></span> y del <span><span>iii</span> milenio</span>. Fue el tercer año del decenio de los 2020 y el segundo de la 2.ª década del <span>siglo <span style=\"text-transform:lowercase\">XXI</span></span>.</p>",
+          "normalizedtitle": "2022"
         }
       ],
-      "year": 2018
+      "year": 2010
     }
   ]
 }
