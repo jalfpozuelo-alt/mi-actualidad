@@ -98,7 +98,8 @@ for (const source of catalog.sources.filter(source => editorial.enabledSources.i
       const url = item.link || item.guid;
       const originalTitle = item.title?.trim();
       const publishedAt = item.isoDate || item.pubDate || null;
-      if (!url || !originalTitle || !publishedAt || Date.now() - new Date(publishedAt).getTime() > editorial.maxAgeDays * 86400000) continue;
+      const maxAgeDays = source.sections.includes('Tecnología') ? 2 : editorial.maxAgeDays;
+      if (!url || !originalTitle || !publishedAt || Date.now() - new Date(publishedAt).getTime() > maxAgeDays * 86400000) continue;
       const translatedTitle = spanishSources.has(source.id) ? originalTitle : await withTimeout(translateTitle.call(source, originalTitle), translationTitleTimeout, `Traducción de ${source.name}`).catch(() => null);
       const title = translatedTitle || originalTitle;
       if (!title || containsCjk(title)) continue;
