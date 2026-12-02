@@ -850,7 +850,7 @@
       "name": "Desigualdad de renta · índice de Gini",
       "unit": "puntos",
       "frequency": "Anual",
-      "value": 104,
+      "value": 30.8,
       "previousValue": null,
       "status": "verificado",
       "sourceName": "INE · Encuesta de Condiciones de Vida",
@@ -860,9 +860,9 @@
       "observations": [
         {
           "period": "2025",
-          "value": 104,
+          "value": 30.8,
           "publishedAt": "2026-11-30",
-          "provisional": true,
+          "provisional": false,
           "revised": true
         }
       ],
@@ -879,8 +879,8 @@
         "scheduleNote": "Publicación anual"
       },
       "description": "Resume cómo se reparte la renta disponible entre los hogares.",
-      "interpretation": "El índice va de 0, igualdad total, a 100, desigualdad máxima. Un valor de 30,8 permite seguir si la distribución mejora o empeora con el tiempo; por sí solo no dice cuánto gana una familia concreta.",
-      "initialValue": 104,
+      "interpretation": "Un 30,8 indica una desigualdad de renta moderada en la escala del índice: 0 sería igualdad total y 100 desigualdad máxima. Una bajada mejora la distribución; una subida la empeora.",
+      "initialValue": 30.8,
       "initialPeriod": "2025",
       "initialPublishedAt": "2026-11-30"
     },
