@@ -94,3 +94,15 @@ Antes de cambiar algo, leer este documento y localizar el workflow/adaptador afe
 
 Después, revisar diff, workflow y despliegue de Pages. Actualizar este README si cambian rutas, fuentes, frecuencias, variables o reglas de conservación.
 
+## Protocolo para continuar el proyecto
+
+1. Usar el repositorio de GitHub como fuente de verdad para el código publicado.
+2. Leer este README antes de modificar nada.
+3. Revisar el workflow y el JSON que alimentan la funcionalidad concreta.
+4. Mantener los cambios acotados y no sobrescribir históricos ni secretos.
+5. Ejecutar `npm run check` y revisar el diff.
+6. Publicar mediante GitHub Actions y comprobar el resultado en Pages.
+7. Actualizar este README cuando cambien arquitectura, fuentes, horarios, límites o comportamiento visible.
+
+La copia local de trabajo está en `C:\Users\jalfp\Documents\ChatGPT\Web Noticias`. Si la copia local y GitHub difieren, debe compararse el historial y tomar como referencia el último commit publicado, no asumir que la carpeta local es más reciente.
+
