@@ -106,3 +106,14 @@ Después, revisar diff, workflow y despliegue de Pages. Actualizar este README s
 
 La copia local de trabajo está en `C:\Users\jalfp\Documents\ChatGPT\Web Noticias`. Si la copia local y GitHub difieren, debe compararse el historial y tomar como referencia el último commit publicado, no asumir que la carpeta local es más reciente.
 
+## Política de autorización y salvaguarda
+
+- No modificar código, datos, históricos, workflows, configuración, secretos ni documentación sustancial sin autorización expresa del propietario.
+- No publicar, desplegar, ejecutar workflows manuales ni cambiar horarios automáticamente por iniciativa propia.
+- No borrar, resetear, sobrescribir ni migrar datos existentes para resolver un problema visual o de extracción.
+- Antes de una modificación autorizada, conservar el estado actual y trabajar con cambios acotados y reversibles.
+- Separar diagnóstico, propuesta y ejecución: una explicación o recomendación no autoriza por sí sola a escribir en el repositorio.
+- Si una fuente o requisito es ambiguo, detenerse y pedir confirmación antes de usar datos de terceros o fijar cifras.
+- Los secretos y credenciales nunca se muestran, copian a documentación ni se incluyen en logs.
+- Si una tarea no está autorizada, limitarse a inspeccionar, explicar y proponer; no realizar cambios ni despliegues.
+
