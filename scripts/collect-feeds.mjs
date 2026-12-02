@@ -99,8 +99,9 @@ for (const source of catalog.sources.filter(source => editorial.enabledSources.i
       const originalTitle = item.title?.trim();
       const publishedAt = item.isoDate || item.pubDate || null;
       if (!url || !originalTitle || !publishedAt || Date.now() - new Date(publishedAt).getTime() > editorial.maxAgeDays * 86400000) continue;
-      const title = spanishSources.has(source.id) ? originalTitle : await withTimeout(translateTitle.call(source, originalTitle), translationTitleTimeout, `Traducción de ${source.name}`).catch(() => null);
-      if (!title || containsCjk(title) || containsForeignTitle(title)) continue;
+      const translatedTitle = spanishSources.has(source.id) ? originalTitle : await withTimeout(translateTitle.call(source, originalTitle), translationTitleTimeout, `Traducción de ${source.name}`).catch(() => null);
+      const title = translatedTitle || originalTitle;
+      if (!title || containsCjk(title)) continue;
       const section = source.sections.includes('Tecnología') && isTechnologyTitle(title) ? 'Tecnología' : source.sections[0];
       if (source.sections.includes('Tecnología') && source.sections.length === 1 && !isTechnologyTitle(title)) continue;
       const hours = Math.max(0, (Date.now() - new Date(publishedAt).getTime()) / 3_600_000);
