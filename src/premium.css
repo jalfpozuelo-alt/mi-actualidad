@@ -51,3 +51,23 @@
 
 
 .tracking .sectionHead{margin-bottom:10px}.indicatorsSectionHead{margin-top:0!important;padding-top:0!important}.indicatorsSectionHead h2{margin-top:4px}
+
+/* Modo noche coherente en seguimiento e indicadores */
+.dark .indicatorCard{background:#202b28;border-color:#43504b;box-shadow:0 6px 18px rgba(0,0,0,.16)}
+.dark .indicatorCardTop,.dark .indicatorCard p,.dark .indicatorHistory{color:#b8c1ba}
+.dark .indicatorCard h4{color:#f3f0e9}
+.dark .indicatorCard a{color:#f0b38f}
+.dark .indicatorDescription{background:#26332f;color:#d8e2db;border-color:#43504b}
+.dark .indicatorDescription summary,.dark .indicatorDescription h5{color:#f0b38f}
+.dark .indicatorComparison{background:#26332f;border-color:#43504b;color:#d8e2db}
+.dark .indicatorToolbar button,.dark .indicatorCard>button{background:#d18a5d;color:#211812;border-color:#e0a37f}
+.dark .indicatorNotice{background:#3a3325;color:#f6d58a;border-color:#b98c43}
+.dark .indicatorChart{background:#202b28;border-radius:12px;padding:.55rem;border:1px solid #43504b}
+.dark .indicatorChart svg{color:#8bd0bd}
+.dark .indicatorChart .chartGrid line{stroke:#43504b}
+.dark .indicatorCardTop .indicatorInitialToggle{background:transparent;color:#f0b38f;border:1px solid #b97959}
+.dark .euParliament{background:linear-gradient(145deg,#202b28,#17201e);border-color:#43504b;box-shadow:0 14px 36px rgba(0,0,0,.2)}
+.dark .euParliament .euTitle,.dark .euParliament .euTotal{color:#f3f0e9;border-color:#43504b}
+.dark .euParliament .euSubhead{color:#b8c1ba}
+.dark .euParliament svg{background:radial-gradient(circle at 50% 100%,rgba(255,255,255,.08),transparent 58%)}
+.dark .euParliament .euTotals{border-color:#43504b}
