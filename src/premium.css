@@ -45,3 +45,6 @@
 .indicatorChart{margin:.85rem 0}.indicatorChart svg{display:block;width:100%;height:140px;color:#1f7660;overflow:visible}.chartLabels{display:flex;justify-content:space-between;color:#68706d;font-size:.8rem}
 .indicatorDescription{margin:.85rem 0;padding:.85rem 1rem;border-top:1px solid rgba(42,128,106,.25);border-bottom:1px solid rgba(42,128,106,.12);background:#f7fbf9;color:#40534c;line-height:1.5}.indicatorDescription h5{margin:0 0 .35rem;color:#1f6c59;font-size:.9rem;letter-spacing:.02em}
 .indicatorTrend{margin:.35rem 0;font-size:.78rem;font-weight:700}.indicatorTrend--positive{color:#18794e}.indicatorTrend--negative{color:#b42318}.indicatorTrend--neutral{color:#4b5563}
+
+
+.trackingKicker{font-size:15px!important;letter-spacing:.12em}
