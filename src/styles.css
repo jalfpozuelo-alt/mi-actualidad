@@ -71,3 +71,7 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #b15f
 
 /* Cabecera más compacta en la vista de seguimiento. */
 @media(max-width:700px){.app>header{padding-bottom:8px}.tracking .sectionHead{padding-top:8px!important}}
+
+
+/* Compactar el salto entre la cabecera y Seguimiento en ambas pestañas. */
+.app>header{padding-bottom:6px}.tracking{padding-top:0}.tracking .sectionHead{padding-top:4px!important;margin-top:0!important;margin-bottom:8px}
