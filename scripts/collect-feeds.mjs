@@ -54,6 +54,7 @@ async function readCache() {
 }
 const translationCache = await readCache();
 let translationCalls = 0;
+const translationStats = { googleAttempts: 0, googleSuccess: 0, googleErrors: 0, myMemoryAttempts: 0, myMemorySuccess: 0, myMemoryErrors: 0, skippedNoProvider: 0, fallbackOriginal: 0 };
 
 async function translateTitle(title) {
   const sourceLanguage = this.language || 'en';
@@ -65,13 +66,15 @@ async function translateTitle(title) {
   translationCalls++;
   const accept = translated => translated && !containsCjk(translated) && translated.toLowerCase() !== title.toLowerCase() && !looksUntranslated(translated, sourceLanguage) && !containsForeignTitle(translated);
   if (googleTranslateKey) {
+    translationStats.googleAttempts++;
     try {
       const response = await fetch(`https://translation.googleapis.com/language/translate/v2?key=${encodeURIComponent(googleTranslateKey)}`, { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ q: title, source: sourceLanguage, target: 'es', format: 'text' }), signal: AbortSignal.timeout(translationRequestTimeout) });
       const translated = (await response.json())?.data?.translations?.[0]?.translatedText?.trim();
-      if (accept(translated)) { translationCache.set(title, translated); return translated; }
-    } catch {}
+      if (accept(translated)) { translationStats.googleSuccess++; translationCache.set(title, translated); return translated; }
+    } catch { translationStats.googleErrors++; }
   }
-  if (!translationEmail) return null;
+  if (!translationEmail) { translationStats.skippedNoProvider++; return null; }
+  translationStats.myMemoryAttempts++;
   try {
     const url = `https://api.mymemory.translated.net/get?q=${encodeURIComponent(title)}&langpair=${sourceLanguage}|es&de=${encodeURIComponent(translationEmail)}`;
     const translated = (await (await fetch(url, { signal: AbortSignal.timeout(translationRequestTimeout) })).json())?.responseData?.translatedText?.trim();
@@ -102,6 +105,7 @@ for (const source of catalog.sources.filter(source => editorial.enabledSources.i
       if (!url || !originalTitle || !publishedAt || Date.now() - new Date(publishedAt).getTime() > maxAgeDays * 86400000) continue;
       const translatedTitle = spanishSources.has(source.id) ? originalTitle : await withTimeout(translateTitle.call(source, originalTitle), translationTitleTimeout, `Traducción de ${source.name}`).catch(() => null);
       const title = translatedTitle || originalTitle;
+      if (!translatedTitle && !spanishSources.has(source.id)) translationStats.fallbackOriginal++;
       if (!title || containsCjk(title)) continue;
       const section = source.sections.includes('Tecnología') && isTechnologyTitle(title) ? 'Tecnología' : source.sections[0];
       if (source.sections.includes('Tecnología') && source.sections.length === 1 && !isTechnologyTitle(title)) continue;
@@ -134,4 +138,5 @@ await fs.mkdir('generated', { recursive: true });
 await fs.writeFile('generated/news-feed.json', JSON.stringify({ schemaVersion: 1, generatedAt: new Date().toISOString(), isEditoriallyValidated: false, summaryStatus: 'pending-editorial-review', stories: unique }, null, 2));
 await fs.writeFile(cachePath, JSON.stringify({ createdAt: new Date().toISOString(), entries: Object.fromEntries(translationCache) }, null, 2));
 console.log(`Recopiladas ${unique.length} entradas con fuentes identificadas.`);
+console.log(`Diagnóstico de traducción: ${JSON.stringify(translationStats)}`);
 
