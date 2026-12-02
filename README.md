@@ -1,42 +1,96 @@
-# MI ACTUALIDAD
+# Mi Actualidad — guía técnica de continuidad
 
-Periódico digital estático en español, diseñado primero para iPhone y preparado para GitHub Pages.
+Guía única para que otra persona o agente pueda mantener el proyecto sin depender del historial de conversación.
 
-## Estado actual
+## Proyecto y arquitectura
 
-Esta primera versión implementa la navegación por seis secciones, portada con cinco posiciones editoriales, filtros locales por país, modo claro/oscuro, exportación e importación validada de preferencias, PWA básica, datos JSON versionados, pruebas y workflows de validación/despliegue. El contenido incluido está marcado como **datos de demostración** y no debe presentarse como noticias reales.
+- Nombre: Mi Actualidad.
+- Repositorio: jalfpozuelo-alt/mi-actualidad.
+- Publicación: GitHub Pages; Vercel solo expone endpoints protegidos de administración.
+- src/main.tsx: navegación, cabecera, modo día/noche, noticias y montaje de pestañas.
+- src/SeguimientoGobierno.tsx: seguimiento del programa electoral y administración.
+- src/IndicadoresSocioeconomicos.tsx: fichas, históricos, foto inicial y evolución de color.
+- src/ParlamentoEuropeo.tsx y src/EuropaPolitica.tsx: gráficos políticos europeos.
+- src/political-categories.ts: categorías y colores políticos compartidos.
+- src/styles.css, src/premium.css, src/europa-politica.css: estilos generales, premium, modo noche y gráficos.
+- public/data/: JSON consumidos por la web.
+- scripts/: recolectores y adaptadores.
+- .github/workflows/: automatizaciones.
 
-La recopilación RSS/Atom, el contraste, la traducción y los resúmenes con IA quedan preparados como siguiente fase. No se han añadido claves, proveedores de pago ni conexiones externas.
+## Ubicación local
 
-## Desarrollo local
+El proyecto está en:
 
-Requiere Node.js 22 o superior.
+C:\Users\jalfp\Documents\ChatGPT\Web Noticias
 
-```bash
-npm install
-npm run check
-npm run dev
-```
+La documentación que estás leyendo es:
 
-## GitHub Pages
+C:\Users\jalfp\Documents\ChatGPT\Web Noticias\README.md
 
-En el repositorio, activar Pages mediante GitHub Actions. El workflow `deploy.yml` compila con Vite y publica `dist`; `vite.config.ts` usa `base: './'` para funcionar bajo el subdirectorio del repositorio.
+## Desarrollo y despliegue
 
-## Alcance de las consultas de noticias
+Requiere Node.js 22.
 
-- **Ejecución automática:** el workflow diario no recibe filtros de la web y realiza una edición global con las fuentes configuradas para España, Estados Unidos, Francia, Reino Unido, Alemania, Argentina, China, Rusia, India, Japón, Brasil, México, Turquía, Sudáfrica, Nigeria y Ucrania.
-- **Actualización manual:** al lanzarla desde la web, los países, temas y perfiles editoriales seleccionados se envían al workflow y limitan la recopilación a esa selección.
-- **Sin filtros manuales:** la consulta es global y no filtra retrospectivamente las noticias que ya están cargadas en pantalla.
+    npm ci
+    npm run check
+    npm run dev
 
-## Edición y seguridad
+npm run check ejecuta pruebas y compilación Vite. El workflow de Pages publica dist; hay que esperar a que finalice y, en iPhone/PWA, cerrar y abrir para evitar caché.
 
-`generate.yml` tiene ejecución diaria a las 07:00 UTC, equivalente a las 08:00 en Madrid durante el horario de invierno, pero GitHub puede retrasar los cron. Para respetar el cambio horario deberá parametrizarse o ejecutarse con margen y publicar la hora real de edición. La generación real solo debe añadirse con secretos en GitHub Actions, permisos mínimos, límites de coste y validación de JSON. Nunca se pondrán tokens en el navegador.
+## Noticias y traducción
 
-## Decisiones que requieren autorización
+Recolector: scripts/collect-feeds.mjs. Workflow: .github/workflows/generate.yml. Resultado: public/data/news-feed.json.
 
-1. Licencia del repositorio.
-2. Proveedor de IA y presupuesto máximo diario/mensual.
-3. Fuentes concretas y sus permisos de reutilización de metadatos e imágenes.
-4. Política de conservación de ediciones (la especificación propone 30 días, pero no se aplica todavía).
-5. Reautenticación de GitHub CLI y creación del repositorio público `mi-actualidad`.
+- España e Internacional: máximo 24 horas.
+- Tecnología e IA: máximo 48 horas.
+- Solo se muestran imágenes proporcionadas por la fuente.
+- No se añade texto genérico de “titular traducido” o “fuente original”; el titular enlaza directamente.
+
+Google Cloud está desactivado temporalmente porque devolvió HTTP 403. El traductor actual es MyMemory: reintenta, decodifica HTML, valida respuestas, usa caché en generated/translation-cache.json y omite noticias extranjeras que no pueda traducir con fiabilidad. El diagnóstico no debe guardar claves ni datos sensibles.
+
+## Indicadores socioeconómicos
+
+Datos: public/data/socioeconomic-indicators.json. Workflow: .github/workflows/indicators.yml, día 1 de cada mes a las 06:15 (Europe/Madrid) y ejecución manual.
+
+Cada indicador conserva initialValue, initialPeriod e initialPublishedAt; las observaciones nuevas se añaden sin duplicar. “Publicado” es la fecha oficial de la fuente. La fecha general de actualización solo cambia cuando entra un dato nuevo válido. El color es negro sin comparación, verde si mejora y rojo si empeora.
+
+El PIB visible principal es pib-tasa-interanual: tasa interanual trimestral. No sustituirlo por nivel en euros.
+
+### Pensiones
+
+Indicadores mensuales: pensionistas-total, pension-media, pension-jubilacion-media y coste-pensiones-mensual.
+
+La cifra de pensionistas debe proceder de la tabla mensual oficial Evolución mensual de las pensiones de la Seguridad Social, no del comunicado redondeado. Referencia exacta documentada: 9.555.064 personas en noviembre de 2026. Es un recuento de personas, no de pensiones, e incluye incapacidad permanente, jubilación, viudedad, orfandad y favor de familiares. Una persona con varias pensiones cuenta una vez.
+
+Las pensiones medias son importes mensuales brutos antes de IRPF y deducciones. La media del sistema incluye las modalidades contributivas; la media de jubilación solo esa modalidad. Si falla la descarga mensual, conservar el último dato exacto válido.
+
+## Programa electoral
+
+Datos: public/data/pp-2026-measures.json.
+
+Los bloques se abren para mostrar apartados y después medidas. El diseño actual usa tarjetas editoriales; los apartados se leen como índice: etiqueta y contador arriba, título debajo, alineados a la izquierda. En modo noche el menú usa fondo verde oscuro, etiqueta naranja y texto blanco de alto contraste. No reintroducir fondos grises heredados.
+
+Las medidas conservan texto, estado, página, fuente y botones de detalle/verificación. El botón de verificación copia una consulta completa para ChatGPT; no consulta automáticamente.
+
+La administración usa api/admin-measure.ts; los secretos solo viven en Vercel/GitHub.
+
+## Gráficos políticos
+
+Workflow: .github/workflows/governments.yml, diario a las 06:53 (Europe/Madrid) y manual.
+
+- public/data/eu-parliament.json: Parlamento Europeo.
+- public/data/eu-governments.json: gobiernos de la UE.
+- public/data/political-update-status.json: fecha común.
+
+Los dos gráficos comparten categorías y colores. Pulsar un grupo abre el detalle; pulsarlo de nuevo lo cierra; pulsar otro cambia la selección. Los títulos usan el color exacto del segmento con contraste automático.
+
+No se ha incorporado un tercer gráfico del Congreso: el portal oficial ofrece CSV/JSON/XML, pero no se ha verificado una URL fija y estable para automatizarlo. No usar cifras de terceros ni una foto inventada.
+
+## Mantenimiento seguro
+
+Antes de cambiar algo, leer este documento y localizar el workflow/adaptador afectado. Mantener históricos y separar datos oficiales, provisionales y ausentes. No sustituir datos exactos por redondeos.
+
+    npm run check
+
+Después, revisar diff, workflow y despliegue de Pages. Actualizar este README si cambian rutas, fuentes, frecuencias, variables o reglas de conservación.
 
