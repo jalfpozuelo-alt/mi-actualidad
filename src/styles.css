@@ -67,3 +67,7 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #b15f
 
 /* El filtro de países acompaña al contenido durante el scroll. */
 .countryBar{position:static!important;top:auto!important}
+
+
+/* Cabecera más compacta en la vista de seguimiento. */
+@media(max-width:700px){.app>header{padding-bottom:8px}.tracking .sectionHead{padding-top:8px!important}}
