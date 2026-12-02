@@ -44,6 +44,7 @@ const looksUntranslated = (value, language) => {
   return Boolean(sourceWords && words(value).filter(word => sourceWords.has(word)).length >= 2);
 };
 const containsForeignTitle = value => Object.values(foreignWords).some(set => words(value).filter(word => set.has(word)).length >= 2);
+const decodeHtml = value => value.replace(/&amp;/gi, '&').replace(/&quot;/gi, '"').replace(/&#39;|&apos;/gi, "'").replace(/&lt;/gi, '<').replace(/&gt;/gi, '>').replace(/&#(\d+);/g, (_, code) => String.fromCodePoint(Number(code)));
 
 async function readCache() {
   try {
@@ -83,25 +84,39 @@ async function translateTitle(title) {
   }
   if (!translationEmail) { translationStats.skippedNoProvider++; return null; }
   translationStats.myMemoryAttempts++;
-  try {
-    const url = `https://api.mymemory.translated.net/get?q=${encodeURIComponent(title)}&langpair=${sourceLanguage}|es&de=${encodeURIComponent(translationEmail)}`;
-    const response = await fetch(url, { signal: AbortSignal.timeout(translationRequestTimeout) });
-    const payload = await response.json().catch(() => ({}));
-    if (!response.ok) {
-      translationStats.myMemoryHttpErrors++;
-      if (translationStats.diagnostics.length < 10) translationStats.diagnostics.push({ provider: 'mymemory', kind: 'http', status: response.status, message: payload?.responseDetails || 'respuesta HTTP no válida' });
-      return null;
+  const url = `https://api.mymemory.translated.net/get?q=${encodeURIComponent(title)}&langpair=${sourceLanguage}|es&de=${encodeURIComponent(translationEmail)}`;
+  for (let attempt = 1; attempt <= 2; attempt++) {
+    try {
+      const response = await fetch(url, { signal: AbortSignal.timeout(5_000) });
+      const payload = await response.json().catch(() => ({}));
+      if (!response.ok) {
+        translationStats.myMemoryHttpErrors++;
+        if (attempt === 1) { await new Promise(resolve => setTimeout(resolve, 300)); continue; }
+        if (translationStats.diagnostics.length < 10) translationStats.diagnostics.push({ provider: 'mymemory', kind: 'http', status: response.status, message: payload?.responseDetails || 'respuesta HTTP no válida' });
+        return null;
+      }
+      const translated = decodeHtml(String(payload?.responseData?.translatedText || '').trim());
+      if (payload?.responseStatus && String(payload.responseStatus) !== '200') {
+        translationStats.myMemoryInvalidResponses++;
+        if (attempt === 1) { await new Promise(resolve => setTimeout(resolve, 300)); continue; }
+        if (translationStats.diagnostics.length < 10) translationStats.diagnostics.push({ provider: 'mymemory', kind: 'invalid', status: response.status, message: payload?.responseDetails || 'servicio sin traducción válida' });
+        return null;
+      }
+      if (!accept(translated)) {
+        translationStats.myMemoryInvalidResponses++;
+        if (attempt === 1) { await new Promise(resolve => setTimeout(resolve, 300)); continue; }
+        if (translationStats.diagnostics.length < 10) translationStats.diagnostics.push({ provider: 'mymemory', kind: 'invalid', status: response.status, message: translated ? 'traducción rechazada por validación' : 'respuesta sin traducción' });
+        return null;
+      }
+      translationStats.myMemorySuccess++;
+      translationCache.set(title, translated);
+      return translated;
+    } catch (error) {
+      translationStats.myMemoryErrors++;
+      if (attempt === 1) { await new Promise(resolve => setTimeout(resolve, 300)); continue; }
     }
-    const translated = payload?.responseData?.translatedText?.trim();
-    if (!accept(translated)) {
-      translationStats.myMemoryInvalidResponses++;
-      if (translationStats.diagnostics.length < 10) translationStats.diagnostics.push({ provider: 'mymemory', kind: 'invalid', status: response.status, message: payload?.responseDetails || (translated ? 'traducción rechazada por validación' : 'respuesta sin traducción') });
-      return null;
-    }
-    translationStats.myMemorySuccess++;
-    translationCache.set(title, translated);
-    return translated;
-  } catch { return null; }
+  }
+  return null;
 }
 
 const imageUrl = item => item?.enclosure?.url || item?.['media:content']?.$?.url || item?.['media:thumbnail']?.$?.url || null;
