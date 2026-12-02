@@ -1,14 +1,80 @@
 {
-  "generatedAt": "2026-12-02T08:15:23.925Z",
+  "generatedAt": "2026-12-02T08:19:05.733Z",
   "stats": {
-    "googleAttempts": 40,
+    "googleAttempts": 26,
     "googleSuccess": 0,
     "googleErrors": 0,
-    "myMemoryAttempts": 40,
-    "myMemorySuccess": 0,
+    "googleHttpErrors": 26,
+    "googleInvalidResponses": 0,
+    "myMemoryAttempts": 26,
+    "myMemorySuccess": 19,
     "myMemoryErrors": 0,
+    "myMemoryHttpErrors": 0,
+    "myMemoryInvalidResponses": 7,
     "skippedNoProvider": 0,
-    "fallbackOriginal": 21
+    "fallbackOriginal": 7,
+    "diagnostics": [
+      {
+        "provider": "google",
+        "kind": "http",
+        "status": 403,
+        "message": "Requests to this API translate method google.cloud.translate.v2.TranslateService.TranslateText are blocked."
+      },
+      {
+        "provider": "mymemory",
+        "kind": "invalid",
+        "status": 200,
+        "message": "traducción rechazada por validación"
+      },
+      {
+        "provider": "google",
+        "kind": "http",
+        "status": 403,
+        "message": "Requests to this API translate method google.cloud.translate.v2.TranslateService.TranslateText are blocked."
+      },
+      {
+        "provider": "google",
+        "kind": "http",
+        "status": 403,
+        "message": "Requests to this API translate method google.cloud.translate.v2.TranslateService.TranslateText are blocked."
+      },
+      {
+        "provider": "mymemory",
+        "kind": "invalid",
+        "status": 200,
+        "message": "traducción rechazada por validación"
+      },
+      {
+        "provider": "google",
+        "kind": "http",
+        "status": 403,
+        "message": "Requests to this API translate method google.cloud.translate.v2.TranslateService.TranslateText are blocked."
+      },
+      {
+        "provider": "mymemory",
+        "kind": "invalid",
+        "status": 200,
+        "message": "traducción rechazada por validación"
+      },
+      {
+        "provider": "google",
+        "kind": "http",
+        "status": 403,
+        "message": "Requests to this API translate method google.cloud.translate.v2.TranslateService.TranslateText are blocked."
+      },
+      {
+        "provider": "mymemory",
+        "kind": "invalid",
+        "status": 200,
+        "message": "traducción rechazada por validación"
+      },
+      {
+        "provider": "google",
+        "kind": "http",
+        "status": 403,
+        "message": "Requests to this API translate method google.cloud.translate.v2.TranslateService.TranslateText are blocked."
+      }
+    ]
   },
   "publishedStories": 40,
   "untranslated": []
