@@ -60,11 +60,11 @@ async function translateTitle(title) {
   const sourceLanguage = this.language || 'en';
   if (spanishSources.has(this.id)) return title;
   const cached = translationCache.get(title);
-  if (cached && !containsCjk(cached) && !looksUntranslated(cached, sourceLanguage) && !containsForeignTitle(cached)) return cached;
+  if (cached && !containsCjk(cached) && !looksUntranslated(cached, sourceLanguage)) return cached;
   if (cached) translationCache.delete(title);
   if (translationCalls >= 40 || Date.now() > deadline) return null;
   translationCalls++;
-  const accept = translated => translated && !containsCjk(translated) && translated.toLowerCase() !== title.toLowerCase() && !looksUntranslated(translated, sourceLanguage) && !containsForeignTitle(translated);
+  const accept = translated => translated && !containsCjk(translated) && translated.toLowerCase() !== title.toLowerCase() && !looksUntranslated(translated, sourceLanguage);
   if (googleTranslateKey) {
     translationStats.googleAttempts++;
     try {
