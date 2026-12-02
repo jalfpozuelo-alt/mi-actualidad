@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-02T08:19:05.733Z",
+  "generatedAt": "2026-12-02T08:21:07.867Z",
   "stats": {
-    "googleAttempts": 26,
+    "googleAttempts": 16,
     "googleSuccess": 0,
     "googleErrors": 0,
-    "googleHttpErrors": 26,
+    "googleHttpErrors": 16,
     "googleInvalidResponses": 0,
-    "myMemoryAttempts": 26,
-    "myMemorySuccess": 19,
+    "myMemoryAttempts": 16,
+    "myMemorySuccess": 9,
     "myMemoryErrors": 0,
     "myMemoryHttpErrors": 0,
     "myMemoryInvalidResponses": 7,
@@ -33,12 +33,6 @@
         "message": "Requests to this API translate method google.cloud.translate.v2.TranslateService.TranslateText are blocked."
       },
       {
-        "provider": "google",
-        "kind": "http",
-        "status": 403,
-        "message": "Requests to this API translate method google.cloud.translate.v2.TranslateService.TranslateText are blocked."
-      },
-      {
         "provider": "mymemory",
         "kind": "invalid",
         "status": 200,
@@ -73,9 +67,15 @@
         "kind": "http",
         "status": 403,
         "message": "Requests to this API translate method google.cloud.translate.v2.TranslateService.TranslateText are blocked."
+      },
+      {
+        "provider": "mymemory",
+        "kind": "invalid",
+        "status": 200,
+        "message": "traducción rechazada por validación"
       }
     ]
   },
-  "publishedStories": 40,
+  "publishedStories": 42,
   "untranslated": []
 }
