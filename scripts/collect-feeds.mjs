@@ -54,7 +54,7 @@ async function readCache() {
 }
 const translationCache = await readCache();
 let translationCalls = 0;
-const translationStats = { googleAttempts: 0, googleSuccess: 0, googleErrors: 0, myMemoryAttempts: 0, myMemorySuccess: 0, myMemoryErrors: 0, skippedNoProvider: 0, fallbackOriginal: 0 };
+const translationStats = { googleAttempts: 0, googleSuccess: 0, googleErrors: 0, googleHttpErrors: 0, googleInvalidResponses: 0, myMemoryAttempts: 0, myMemorySuccess: 0, myMemoryErrors: 0, myMemoryHttpErrors: 0, myMemoryInvalidResponses: 0, skippedNoProvider: 0, fallbackOriginal: 0, diagnostics: [] };
 
 async function translateTitle(title) {
   const sourceLanguage = this.language || 'en';
@@ -69,16 +69,36 @@ async function translateTitle(title) {
     translationStats.googleAttempts++;
     try {
       const response = await fetch(`https://translation.googleapis.com/language/translate/v2?key=${encodeURIComponent(googleTranslateKey)}`, { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ q: title, source: sourceLanguage, target: 'es', format: 'text' }), signal: AbortSignal.timeout(translationRequestTimeout) });
-      const translated = (await response.json())?.data?.translations?.[0]?.translatedText?.trim();
-      if (accept(translated)) { translationStats.googleSuccess++; translationCache.set(title, translated); return translated; }
+      const payload = await response.json().catch(() => ({}));
+      if (!response.ok) {
+        translationStats.googleHttpErrors++;
+        if (translationStats.diagnostics.length < 10) translationStats.diagnostics.push({ provider: 'google', kind: 'http', status: response.status, message: payload?.error?.message || 'respuesta HTTP no válida' });
+      } else {
+        const translated = payload?.data?.translations?.[0]?.translatedText?.trim();
+        if (accept(translated)) { translationStats.googleSuccess++; translationCache.set(title, translated); return translated; }
+        translationStats.googleInvalidResponses++;
+        if (translationStats.diagnostics.length < 10) translationStats.diagnostics.push({ provider: 'google', kind: 'invalid', status: response.status, message: translated ? 'traducción rechazada por validación' : 'respuesta sin traducción' });
+      }
     } catch { translationStats.googleErrors++; }
   }
   if (!translationEmail) { translationStats.skippedNoProvider++; return null; }
   translationStats.myMemoryAttempts++;
   try {
     const url = `https://api.mymemory.translated.net/get?q=${encodeURIComponent(title)}&langpair=${sourceLanguage}|es&de=${encodeURIComponent(translationEmail)}`;
-    const translated = (await (await fetch(url, { signal: AbortSignal.timeout(translationRequestTimeout) })).json())?.responseData?.translatedText?.trim();
-    if (!accept(translated)) return null;
+    const response = await fetch(url, { signal: AbortSignal.timeout(translationRequestTimeout) });
+    const payload = await response.json().catch(() => ({}));
+    if (!response.ok) {
+      translationStats.myMemoryHttpErrors++;
+      if (translationStats.diagnostics.length < 10) translationStats.diagnostics.push({ provider: 'mymemory', kind: 'http', status: response.status, message: payload?.responseDetails || 'respuesta HTTP no válida' });
+      return null;
+    }
+    const translated = payload?.responseData?.translatedText?.trim();
+    if (!accept(translated)) {
+      translationStats.myMemoryInvalidResponses++;
+      if (translationStats.diagnostics.length < 10) translationStats.diagnostics.push({ provider: 'mymemory', kind: 'invalid', status: response.status, message: payload?.responseDetails || (translated ? 'traducción rechazada por validación' : 'respuesta sin traducción') });
+      return null;
+    }
+    translationStats.myMemorySuccess++;
     translationCache.set(title, translated);
     return translated;
   } catch { return null; }
