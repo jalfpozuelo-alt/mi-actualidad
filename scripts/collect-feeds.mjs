@@ -149,7 +149,7 @@ for (const source of catalog.sources.filter(source => editorial.enabledSources.i
       if (source.sections.includes('Tecnología') && source.sections.length === 1 && !isTechnologyTitle(title)) continue;
       const hours = Math.max(0, (Date.now() - new Date(publishedAt).getTime()) / 3_600_000);
       const importance = Math.max(1, 100 - Math.min(70, hours * 2) + impactBoost({ section }) + sourceQuality(source));
-      const summary = spanishSources.has(source.id) ? (item.contentSnippet || item.summary || '').replace(/\s+/g, ' ').trim().slice(0, 600) : 'Titular traducido al español. Pulsa para leer la información completa en la fuente original.';
+      const summary = spanishSources.has(source.id) ? (item.contentSnippet || item.summary || '').replace(/\s+/g, ' ').trim().slice(0, 600) : '';
       stories.push({ id: `${source.id}-${crypto.createHash('sha1').update(url).digest('hex').slice(0, 16)}`, title, summary, publishedAt, updatedAt: new Date().toISOString(), country: source.country, countryCode: source.countryCode, section, category: section, importance, source: { name: source.name, url, editorialProfile: source.editorialProfile || 'generalist' }, topicKey: topicKey(title), image: imageUrl(item), isVerifiedSource: true, isEditorialSummary: false });
     }
   } catch { console.warn(`Fuente no disponible: ${source.name}`); }
