@@ -119,3 +119,7 @@ La copia local de trabajo está en `C:\Users\jalfp\Documents\ChatGPT\Web Noticia
 - Toda modificación autorizada que afecte al funcionamiento, arquitectura, fuentes, workflows, seguridad o mantenimiento debe actualizar este README y sincronizar la misma versión en GitHub y en la copia local de Web Noticias.
 - Antes de cerrar una modificación, comprobar que ambos README contienen el mismo contenido y que la documentación describe el estado realmente publicado.
 
+## Recuperación y protección
+
+GitHub conserva el historial de commits y sirve como copia versionada de recuperación. La copia local no debe eliminarse ni sustituirse sin conservar antes una copia del estado vigente. Ante un fallo, primero se identifica el último commit estable y se revierte de forma controlada; no se usa un reset destructivo ni se borran históricos para “arreglar” la publicación. Antes de publicar una mejora se debe pasar la compilación y, si afecta a datos, comprobar también el JSON y el workflow correspondiente.
+
