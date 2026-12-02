@@ -116,4 +116,6 @@ La copia local de trabajo está en `C:\Users\jalfp\Documents\ChatGPT\Web Noticia
 - Si una fuente o requisito es ambiguo, detenerse y pedir confirmación antes de usar datos de terceros o fijar cifras.
 - Los secretos y credenciales nunca se muestran, copian a documentación ni se incluyen en logs.
 - Si una tarea no está autorizada, limitarse a inspeccionar, explicar y proponer; no realizar cambios ni despliegues.
+- Toda modificación autorizada que afecte al funcionamiento, arquitectura, fuentes, workflows, seguridad o mantenimiento debe actualizar este README y sincronizar la misma versión en GitHub y en la copia local de Web Noticias.
+- Antes de cerrar una modificación, comprobar que ambos README contienen el mismo contenido y que la documentación describe el estado realmente publicado.
 
