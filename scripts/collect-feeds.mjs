@@ -23,7 +23,7 @@ const fetchFeedText = async url => {
 };
 const spanishSources = new Set(catalog.sources.filter(source => source.language === 'es').map(source => source.id));
 const translationEmail = process.env.MYMEMORY_EMAIL || '';
-const googleTranslateKey = process.env.GOOGLE_TRANSLATE_API_KEY || '';
+const googleTranslateKey = process.env.ENABLE_GOOGLE_TRANSLATION === 'true' ? (process.env.GOOGLE_TRANSLATE_API_KEY || '') : '';
 const cachePath = 'generated/translation-cache.json';
 const cacheAge = 3 * 24 * 60 * 60 * 1000;
 
