@@ -14,10 +14,17 @@ export function mergeIndicatorObservations(indicator, incoming) {
 }
 
 export function mergeIndicatorDataset(dataset, incomingById) {
+  const indicators = dataset.indicators.map(indicator =>
+    mergeIndicatorObservations(indicator, incomingById?.[indicator.id] || [])
+  );
+  const incomingDates = Object.values(incomingById || {})
+    .flat()
+    .map(item => item?.publishedAt)
+    .filter(Boolean)
+    .sort();
   return {
     ...dataset,
-    indicators: dataset.indicators.map(indicator =>
-      mergeIndicatorObservations(indicator, incomingById?.[indicator.id] || [])
-    )
+    snapshotDate: incomingDates.at(-1) || dataset.snapshotDate,
+    indicators
   };
 }
