@@ -137,6 +137,7 @@ const unique = deduped.sort((a, b) => b.importance - a.importance).filter(story 
 await fs.mkdir('generated', { recursive: true });
 await fs.writeFile('generated/news-feed.json', JSON.stringify({ schemaVersion: 1, generatedAt: new Date().toISOString(), isEditoriallyValidated: false, summaryStatus: 'pending-editorial-review', stories: unique }, null, 2));
 await fs.writeFile(cachePath, JSON.stringify({ createdAt: new Date().toISOString(), entries: Object.fromEntries(translationCache) }, null, 2));
+await fs.writeFile('generated/translation-diagnostics.json', JSON.stringify({ generatedAt: new Date().toISOString(), stats: translationStats, publishedStories: unique.length, untranslated: unique.filter(story => story.source?.editorialProfile && /\\b(the|and|is|with|from|this|how|what|new|for)\\b/i.test(story.title)).map(story => ({ title: story.title, section: story.section, source: story.source?.name })) }, null, 2));
 console.log(`Recopiladas ${unique.length} entradas con fuentes identificadas.`);
 console.log(`Diagnóstico de traducción: ${JSON.stringify(translationStats)}`);
 
