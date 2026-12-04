@@ -64,6 +64,8 @@ La cifra de pensionistas debe proceder de la tabla mensual oficial Evolución me
 
 Las pensiones medias son importes mensuales brutos antes de IRPF y deducciones. La media del sistema incluye las modalidades contributivas; la media de jubilación solo esa modalidad. Si falla la descarga mensual, conservar el último dato exacto válido.
 
+El adaptador aplica controles de plausibilidad antes de fusionar datos: el SMI debe ser un importe mensual dentro de un rango salarial razonable, nunca un año; las pensiones medias deben estar dentro de un rango de euros mensual razonable. Si una extracción devuelve 2026 para el SMI, 6,7 para la pensión de jubilación u otro valor fuera de rango, se rechaza y se conserva el último valor válido.
+
 ## Programa electoral
 
 Datos: public/data/pp-2026-measures.json.
