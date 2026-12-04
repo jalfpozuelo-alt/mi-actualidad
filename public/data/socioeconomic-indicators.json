@@ -1,5 +1,5 @@
 {
-  "snapshotDate": "2026-12-03",
+  "snapshotDate": "2026-12-04",
   "referenceLabel": "Fotografía inicial · 30 de noviembre de 2026",
   "indicators": [
     {
@@ -574,7 +574,7 @@
       "name": "Pensión media de jubilación",
       "unit": "euros al mes",
       "frequency": "Mensual",
-      "value": 6.7,
+      "value": 1580.6,
       "previousValue": null,
       "status": "verificado",
       "sourceName": "Seguridad Social",
@@ -584,7 +584,7 @@
       "observations": [
         {
           "period": "Noviembre de 2026",
-          "value": 6.7,
+          "value": 1580.6,
           "publishedAt": "2026-12-03",
           "provisional": true,
           "revised": true
@@ -652,7 +652,7 @@
       "name": "Salario mínimo interprofesional",
       "unit": "euros al mes",
       "frequency": "Anual",
-      "value": 2026,
+      "value": 1221,
       "previousValue": null,
       "status": "verificado",
       "sourceName": "BOE · Ministerio de Trabajo",
@@ -662,7 +662,7 @@
       "observations": [
         {
           "period": "2026",
-          "value": 2026,
+          "value": 1221,
           "publishedAt": "2026-12-03",
           "provisional": true,
           "revised": true
