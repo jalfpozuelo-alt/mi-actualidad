@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "legislature": "2024–2029",
   "totalSeats": 720,
-  "assignedSeats": 719,
-  "vacantSeats": 1,
-  "checkedAt": "2026-12-03T05:41:09.773Z",
+  "assignedSeats": 720,
+  "vacantSeats": 0,
+  "checkedAt": "2026-12-04T06:24:31.303Z",
   "sourceUrl": "https://data.europarl.europa.eu/api/v2/meps/show-current?format=application%2Fld%2Bjson",
   "groups": [
     {
@@ -91,11 +91,10 @@
     {
       "key": "conservative",
       "label": "conservative",
-      "seats": 268,
+      "seats": 269,
       "countries": {
-        "BG": 9,
         "DE": 31,
-        "ES": 23,
+        "ES": 24,
         "PL": 43,
         "BE": 6,
         "MT": 3,
@@ -108,6 +107,7 @@
         "IE": 4,
         "LT": 5,
         "SI": 4,
+        "BG": 9,
         "PT": 7,
         "HR": 7,
         "SE": 8,
@@ -192,6 +192,6 @@
     "stage": "completed",
     "label": "Composición recalculada desde datos oficiales",
     "progress": 100,
-    "checkedAt": "2026-12-03T05:41:09.773Z"
+    "checkedAt": "2026-12-04T06:24:31.303Z"
   }
 }
