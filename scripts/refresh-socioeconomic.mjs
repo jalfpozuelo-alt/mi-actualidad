@@ -46,6 +46,26 @@ const PAGE_RULES = {
   'gini': { label: 'Gini', pattern: /(?:Gini|desigualdad)[\s\S]{0,500}?([+-]?\d+(?:[.,]\d+)?)/i }
 };
 
+const VALUE_RANGES = {
+  'smi': [700, 3000],
+  'pension-jubilacion-media': [500, 4000],
+  'pension-media': [400, 4000],
+  'salario-medio': [500, 10000],
+  'pensionistas-total': [1000000, 20000000],
+  'coste-pensiones-mensual': [1000, 30000],
+  'gini': [0, 100],
+  'tasa-paro-epa': [0, 50],
+  'productividad-hora': [-50, 50]
+};
+
+function assertPlausibleValue(indicator, value){
+  const range=VALUE_RANGES[indicator.id];
+  if(range && (value<range[0] || value>range[1])){
+    throw new Error(`${indicator.id}: valor fuera de rango (${value}); se conserva el último dato válido`);
+  }
+  return value;
+}
+
 function parseLocalizedNumber(value){
   const normalized=String(value).replace(/\./g,'').replace(',','.');
   const result=Number(normalized);
@@ -64,6 +84,7 @@ async function fetchReleaseValue(indicator){
   if(!match) throw new Error(`${rule.label}: no hay dato publicado identificable`);
   let value=parseLocalizedNumber(match[1]);
   if(indicator.id==='pensionistas-total' && value<100) value*=1000000;
+  value=assertPlausibleValue(indicator,value);
   const period=indicator.period || new Date().toISOString().slice(0,10);
   return [{period,value,publishedAt:new Date().toISOString().slice(0,10),provisional:true}];
 }
