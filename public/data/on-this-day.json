@@ -270,62 +270,6 @@
       "year": 2022
     },
     {
-      "text": "fallece de cáncer de colon la actriz estadounidense Kirstie Alley (71).",
-      "pages": [
-        {
-          "type": "standard",
-          "title": "Kirstie_Alley",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Kirstie Alley</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q151935",
-          "titles": {
-            "canonical": "Kirstie_Alley",
-            "normalized": "Kirstie Alley",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Kirstie Alley</span></span>"
-          },
-          "pageid": 70814,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/KirstieAlley1994.jpg/330px-KirstieAlley1994.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 442
-          },
-          "originalimage": {
-            "source": "https://upload.wikimedia.org/wikipedia/commons/2/23/KirstieAlley1994.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-            "width": 617,
-            "height": 827
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "175543562",
-          "tid": "afa9bdf5-ba03-11f1-abf9-105b6ab67227",
-          "timestamp": "2026-09-26T23:40:42Z",
-          "description": "actriz estadounidense",
-          "description_source": "central",
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Kirstie_Alley",
-              "revisions": "https://es.wikipedia.org/wiki/Kirstie_Alley?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Kirstie_Alley?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Kirstie_Alley"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Kirstie_Alley",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Kirstie_Alley",
-              "edit": "https://es.wikipedia.org/wiki/Kirstie_Alley?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Kirstie_Alley"
-            }
-          },
-          "extract": "Kirstie Louise Alley fue una actriz, productora y guionista estadounidense. Su trayectoria comenzó en el cine durante los años ochenta, y desde entonces apareció en películas y series televisivas donde interpretó roles cómicos y dramáticos.",
-          "extract_html": "<p><b>Kirstie Louise Alley</b> fue una actriz, productora y guionista estadounidense. Su trayectoria comenzó en el cine durante los años ochenta, y desde entonces apareció en películas y series televisivas donde interpretó roles cómicos y dramáticos.</p>",
-          "normalizedtitle": "Kirstie Alley"
-        }
-      ],
-      "year": 2022
-    },
-    {
       "text": "en Bogotá (Colombia) se realiza la edición 87.º del Campeonato Mundial de Halterofilia, que originalmente se iba a celebrar en la ciudad china de Chongqing pero se trasladó debido a los rebrotes por covid‑19.",
       "pages": [
         {
@@ -824,6 +768,156 @@
         }
       ],
       "year": 2021
+    },
+    {
+      "text": "en la Ciudad de México, Andrés Manuel López Obrador asume el Gobierno del Distrito Federal; es el primer gobernante elegido para un periodo de 6 años.",
+      "pages": [
+        {
+          "type": "standard",
+          "title": "Ciudad_de_México",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Ciudad de México</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q1489",
+          "titles": {
+            "canonical": "Ciudad_de_México",
+            "normalized": "Ciudad de México",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Ciudad de México</span></span>"
+          },
+          "pageid": 122118,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Catedral_Metropolitana_de_la_Ciudad_de_M%C3%A9xico_1.jpg/330px-Catedral_Metropolitana_de_la_Ciudad_de_M%C3%A9xico_1.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 186
+          },
+          "originalimage": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Catedral_Metropolitana_de_la_Ciudad_de_M%C3%A9xico_1.jpg/3840px-Catedral_Metropolitana_de_la_Ciudad_de_M%C3%A9xico_1.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 3921,
+            "height": 2206
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "176477348",
+          "tid": "fd717c3d-e9c8-11f1-b12a-f9f7e0a1b872",
+          "timestamp": "2026-11-26T18:41:28Z",
+          "description": "capital de México",
+          "description_source": "central",
+          "coordinates": {
+            "lat": 19.353773,
+            "lon": -99.13589
+          },
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Ciudad_de_M%C3%A9xico",
+              "revisions": "https://es.wikipedia.org/wiki/Ciudad_de_M%C3%A9xico?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Ciudad_de_M%C3%A9xico?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Ciudad_de_M%C3%A9xico"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Ciudad_de_M%C3%A9xico",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Ciudad_de_M%C3%A9xico",
+              "edit": "https://es.wikipedia.org/wiki/Ciudad_de_M%C3%A9xico?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Ciudad_de_M%C3%A9xico"
+            }
+          },
+          "extract": "La Ciudad de México, antes denominada también México, Distrito Federal, es la capital de los Estados Unidos Mexicanos, sede de los Poderes de la Unión y una de las entidades federativas que, junto con los treinta y un estados, conforman el país. Está dividida en dieciséis demarcaciones territoriales. Se localiza en el valle de México en la región centro sur del país; colinda al norte, oeste y este con el Estado de México y al sur con Morelos. Tiene una extensión territorial de 1495 km², lo que representa el 0.1 % del territorio nacional, siendo la entidad más pequeña del país.",
+          "extract_html": "<p>La <b>Ciudad de México</b>, antes denominada también <b>México, Distrito Federal</b>, es la capital de los Estados Unidos Mexicanos, sede de los Poderes de la Unión y una de las entidades federativas que, junto con los treinta y un estados, conforman el país. Está dividida en dieciséis demarcaciones territoriales. Se localiza en el valle de México en la región centro sur del país; colinda al norte, oeste y este con el Estado de México y al sur con Morelos. Tiene una extensión territorial de 1495 km², lo que representa el 0.1 % del territorio nacional, siendo la entidad más pequeña del país.</p>",
+          "normalizedtitle": "Ciudad de México"
+        },
+        {
+          "type": "standard",
+          "title": "Andrés_Manuel_López_Obrador",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Andrés Manuel López Obrador</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q318508",
+          "titles": {
+            "canonical": "Andrés_Manuel_López_Obrador",
+            "normalized": "Andrés Manuel López Obrador",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Andrés Manuel López Obrador</span></span>"
+          },
+          "pageid": 29299,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/01.10.2024_-_Cerim%C3%B4nia_de_transmiss%C3%A3o_do_Poder_Executivo_Federal_%2854036093388%29_%28cropped%29.jpg/330px-01.10.2024_-_Cerim%C3%B4nia_de_transmiss%C3%A3o_do_Poder_Executivo_Federal_%2854036093388%29_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 443
+          },
+          "originalimage": {
+            "source": "https://upload.wikimedia.org/wikipedia/commons/1/13/01.10.2024_-_Cerim%C3%B4nia_de_transmiss%C3%A3o_do_Poder_Executivo_Federal_%2854036093388%29_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "width": 2135,
+            "height": 2866
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "176607003",
+          "tid": "bd6d61f0-f078-11f1-91b9-abe405852633",
+          "timestamp": "2026-12-05T06:54:39Z",
+          "description": "político y escritor mexicano; 65.º presidente de México",
+          "description_source": "central",
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Andr%C3%A9s_Manuel_L%C3%B3pez_Obrador",
+              "revisions": "https://es.wikipedia.org/wiki/Andr%C3%A9s_Manuel_L%C3%B3pez_Obrador?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Andr%C3%A9s_Manuel_L%C3%B3pez_Obrador?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Andr%C3%A9s_Manuel_L%C3%B3pez_Obrador"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Andr%C3%A9s_Manuel_L%C3%B3pez_Obrador",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Andr%C3%A9s_Manuel_L%C3%B3pez_Obrador",
+              "edit": "https://es.wikipedia.org/wiki/Andr%C3%A9s_Manuel_L%C3%B3pez_Obrador?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Andr%C3%A9s_Manuel_L%C3%B3pez_Obrador"
+            }
+          },
+          "extract": "Andrés Manuel López Obrador —referido habitualmente por sus siglas AMLO—, es un expolítico, politólogo y escritor mexicano que se desempeñó como presidente de México desde el 1 de diciembre de 2018 hasta el 30 de septiembre de 2024.",
+          "extract_html": "<p><b>Andrés Manuel López Obrador</b> —referido habitualmente por sus siglas <b>AMLO</b>—, es un expolítico, politólogo y escritor mexicano que se desempeñó como presidente de México desde el 1 de diciembre de 2018 hasta el 30 de septiembre de 2024.</p>",
+          "normalizedtitle": "Andrés Manuel López Obrador"
+        },
+        {
+          "type": "standard",
+          "title": "Gobierno_de_la_Ciudad_de_México",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Gobierno de la Ciudad de México</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q5881992",
+          "titles": {
+            "canonical": "Gobierno_de_la_Ciudad_de_México",
+            "normalized": "Gobierno de la Ciudad de México",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Gobierno de la Ciudad de México</span></span>"
+          },
+          "pageid": 2908053,
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "176580702",
+          "tid": "6fdde491-ef20-11f1-9300-6f5dcc8c3188",
+          "timestamp": "2026-12-03T13:50:02Z",
+          "description": "gobierno de la Ciudad de México",
+          "description_source": "central",
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Gobierno_de_la_Ciudad_de_M%C3%A9xico",
+              "revisions": "https://es.wikipedia.org/wiki/Gobierno_de_la_Ciudad_de_M%C3%A9xico?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Gobierno_de_la_Ciudad_de_M%C3%A9xico?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Gobierno_de_la_Ciudad_de_M%C3%A9xico"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Gobierno_de_la_Ciudad_de_M%C3%A9xico",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Gobierno_de_la_Ciudad_de_M%C3%A9xico",
+              "edit": "https://es.wikipedia.org/wiki/Gobierno_de_la_Ciudad_de_M%C3%A9xico?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Gobierno_de_la_Ciudad_de_M%C3%A9xico"
+            }
+          },
+          "extract": "El Gobierno de la Ciudad de México es el conjunto de instituciones políticas y administrativas que rigen la capital mexicana, conforme a lo establecido por la Constitución Política de los Estados Unidos Mexicanos, la Constitución Política de la Ciudad de México, y por las demás disposiciones legales aplicables emitidas por el Congreso de la Unión y el Congreso de la Ciudad de México.",
+          "extract_html": "<p>El <b>Gobierno de la Ciudad de México</b> es el conjunto de instituciones políticas y administrativas que rigen la capital mexicana, conforme a lo establecido por la Constitución Política de los Estados Unidos Mexicanos, la Constitución Política de la Ciudad de México, y por las demás disposiciones legales aplicables emitidas por el Congreso de la Unión y el Congreso de la Ciudad de México.</p>",
+          "normalizedtitle": "Gobierno de la Ciudad de México"
+        }
+      ],
+      "year": 2000
     }
   ]
 }
