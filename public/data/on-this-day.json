@@ -1,897 +1,829 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "source": "Wikimedia",
   "items": [
     {
-      "text": "Debido a una filtración ocurrida a las 23H CET aproximadamente, Rockstar Games lanza oficialmente 15 horas antes el primer tráiler de su próxima entrega Grand Theft Auto, el cual estaba previsto lanzarse oficialmente el 5 de diciembre.",
+      "text": "en Perú, el expresidente Alberto Fujimori recupera su libertad tras darse a conocer el fallo del Tribunal Constitucional en la que procedía su excarcelación.",
       "pages": [
         {
           "type": "standard",
-          "title": "Hora_central_europea",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Hora central europea</span></span>",
+          "title": "Alberto_Fujimori",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Alberto Fujimori</span></span>",
           "namespace": {
             "id": 0,
             "text": ""
           },
-          "wikibase_item": "Q25989",
+          "wikibase_item": "Q133040",
           "titles": {
-            "canonical": "Hora_central_europea",
-            "normalized": "Hora central europea",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Hora central europea</span></span>"
+            "canonical": "Alberto_Fujimori",
+            "normalized": "Alberto Fujimori",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Alberto Fujimori</span></span>"
           },
-          "pageid": 601677,
+          "pageid": 9914,
           "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Time_zones_of_Europe.svg/langes-330px-Time_zones_of_Europe.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Alberto_Fujimori_en_1991.jpg/330px-Alberto_Fujimori_en_1991.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
             "width": 330,
-            "height": 337
+            "height": 454
           },
           "originalimage": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Time_zones_of_Europe.svg/langes-960px-Time_zones_of_Europe.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 593,
-            "height": 606
+            "source": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Alberto_Fujimori_en_1991.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "width": 839,
+            "height": 1153
           },
           "lang": "es",
           "dir": "ltr",
-          "revision": "175039894",
-          "tid": "a25c8f11-a126-11f1-b3dd-4af65fb1c6a2",
-          "timestamp": "2026-08-26T08:17:53Z",
-          "description": "huso horario",
+          "revision": "176593155",
+          "tid": "48892477-efbd-11f1-9b76-c548a94f813c",
+          "timestamp": "2026-12-04T08:32:47Z",
+          "description": "presidente del Perú de 1990 a 2000",
           "description_source": "central",
           "content_urls": {
             "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Hora_central_europea",
-              "revisions": "https://es.wikipedia.org/wiki/Hora_central_europea?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Hora_central_europea?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Hora_central_europea"
+              "page": "https://es.wikipedia.org/wiki/Alberto_Fujimori",
+              "revisions": "https://es.wikipedia.org/wiki/Alberto_Fujimori?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Alberto_Fujimori?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Alberto_Fujimori"
             },
             "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Hora_central_europea",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Hora_central_europea",
-              "edit": "https://es.wikipedia.org/wiki/Hora_central_europea?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Hora_central_europea"
+              "page": "https://es.wikipedia.org/wiki/Alberto_Fujimori",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Alberto_Fujimori",
+              "edit": "https://es.wikipedia.org/wiki/Alberto_Fujimori?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Alberto_Fujimori"
             }
           },
-          "extract": "Hora central europea u hora de Europa Central (HEC) o CET es uno de los nombres del huso horario que está una hora por delante del tiempo universal coordinado (UTC). Se utiliza en la mayoría de los países europeos y en los del norte de África.",
-          "extract_html": "<p><b>Hora central europea</b> u <b>hora de Europa Central</b> (<b>HEC</b>) o <b>CET</b> es uno de los nombres del huso horario que está una hora por delante del tiempo universal coordinado (UTC). Se utiliza en la mayoría de los países europeos y en los del norte de África.</p>",
-          "normalizedtitle": "Hora central europea"
-        },
-        {
-          "type": "standard",
-          "title": "Rockstar_Games",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Rockstar Games</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q94912",
-          "titles": {
-            "canonical": "Rockstar_Games",
-            "normalized": "Rockstar Games",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Rockstar Games</span></span>"
-          },
-          "pageid": 286374,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Rockstar_Games_Logo.svg/langes-330px-Rockstar_Games_Logo.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 304
-          },
-          "originalimage": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Rockstar_Games_Logo.svg/langes-960px-Rockstar_Games_Logo.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 512,
-            "height": 471
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "176454339",
-          "tid": "94d1b768-e88d-11f1-b3bf-3eb21512805a",
-          "timestamp": "2026-11-25T05:03:41Z",
-          "description": "desarrolladora estadounidense de videojuegos",
-          "description_source": "central",
-          "coordinates": {
-            "lat": 40.72888889,
-            "lon": -73.99
-          },
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Rockstar_Games",
-              "revisions": "https://es.wikipedia.org/wiki/Rockstar_Games?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Rockstar_Games?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Rockstar_Games"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Rockstar_Games",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Rockstar_Games",
-              "edit": "https://es.wikipedia.org/wiki/Rockstar_Games?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Rockstar_Games"
-            }
-          },
-          "extract": "Rockstar Games, Inc. es una compañía desarrolladora y distribuidora de videojuegos adquirido por el distribuidor de videojuegos Take-Two Interactive y creador del motor de videojuego RAGE. La compañía es internacionalmente conocida por títulos como la serie Grand Theft Auto, Max Payne, Midnight Club y Red Dead. Comprende estudios que han sido adquiridos y renombrados, así como otros creados internamente. Mientras la mayoría de los estudios que Take-Two Interactive ha adquirido se fusionaron en la marca Rockstar, otros más recientes han mantenido sus propias identidades y forman parte de la división de la compañía 2K Games.",
-          "extract_html": "<p><b>Rockstar Games, Inc.</b> es una compañía desarrolladora y distribuidora de videojuegos adquirido por el distribuidor de videojuegos Take-Two Interactive y creador del motor de videojuego RAGE. La compañía es internacionalmente conocida por títulos como la serie <i>Grand Theft Auto</i>, <i>Max Payne</i>, <i>Midnight Club</i> y <i>Red Dead</i>. Comprende estudios que han sido adquiridos y renombrados, así como otros creados internamente. Mientras la mayoría de los estudios que Take-Two Interactive ha adquirido se fusionaron en la marca Rockstar, otros más recientes han mantenido sus propias identidades y forman parte de la división de la compañía 2K Games.</p>",
-          "normalizedtitle": "Rockstar Games"
-        },
-        {
-          "type": "standard",
-          "title": "Grand_Theft_Auto_VI",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Grand Theft Auto VI</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q23648408",
-          "titles": {
-            "canonical": "Grand_Theft_Auto_VI",
-            "normalized": "Grand Theft Auto VI",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Grand Theft Auto VI</span></span>"
-          },
-          "pageid": 10337727,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Grand_Theft_Auto_VI_logo.svg/langes-330px-Grand_Theft_Auto_VI_logo.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 256
-          },
-          "originalimage": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Grand_Theft_Auto_VI_logo.svg/langes-960px-Grand_Theft_Auto_VI_logo.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 950,
-            "height": 737
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "176578187",
-          "tid": "7018b581-eefd-11f1-80c5-b2b08dd21675",
-          "timestamp": "2026-12-03T09:39:30Z",
-          "description": "videojuego de 2026",
-          "description_source": "central",
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Grand_Theft_Auto_VI",
-              "revisions": "https://es.wikipedia.org/wiki/Grand_Theft_Auto_VI?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Grand_Theft_Auto_VI?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Grand_Theft_Auto_VI"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Grand_Theft_Auto_VI",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Grand_Theft_Auto_VI",
-              "edit": "https://es.wikipedia.org/wiki/Grand_Theft_Auto_VI?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Grand_Theft_Auto_VI"
-            }
-          },
-          "extract": "Grand Theft Auto VI es un videojuego de acción y aventura desarrollado y publicado por Rockstar Games. Es el octavo juego principal de la serie Grand Theft Auto, después de Grand Theft Auto V (2013), y el decimosexto en total. Ambientado en el estado ficticio de Leonida, basado en Florida, la historia sigue a la pareja de criminales Jason Duval y Lucia Caminos. Los jugadores pueden explorar libremente el mundo abierto de Leonida, que incluye la ciudad ficticia de Vice City, inspirada en Miami.",
-          "extract_html": "<p><i><b>Grand Theft Auto VI</b></i> es un videojuego de acción y aventura desarrollado y publicado por Rockstar Games. Es el octavo juego principal de la serie <i>Grand Theft Auto</i>, después de <i>Grand Theft Auto V</i> (2013), y el decimosexto en total. Ambientado en el estado ficticio de Leonida, basado en Florida, la historia sigue a la pareja de criminales Jason Duval y Lucia Caminos. Los jugadores pueden explorar libremente el mundo abierto de Leonida, que incluye la ciudad ficticia de Vice City, inspirada en Miami.</p>",
-          "normalizedtitle": "Grand Theft Auto VI"
+          "extract": "Alberto Kenya Fujimori Inomoto fue un político e ingeniero agrónomo peruano-japonés, presidente de la República del Perú desde el 28 de julio de 1990 hasta su destitución por el Congreso el 21 de noviembre de 2000. Su mandato derivó en una dictadura cívico-militar tras el autogolpe de Estado que él mismo lideró en 1992. Dicho régimen dictatorial se caracterizó por la imposición de un drástico programa de reformas neoliberales, el uso sistemático de la propaganda y un grave caso de corrupción política endémica, así como también la perpetración de graves violaciones de los derechos humanos, por las cuales fue juzgado y condenado. Dentro de la historia del Perú, su régimen de más de una década es posicionado como el más largo desde el oncenio de Leguía.",
+          "extract_html": "<p><b>Alberto Kenya Fujimori Inomoto</b> fue un político e ingeniero agrónomo peruano-japonés, presidente de la República del Perú desde el 28 de julio de 1990 hasta su destitución por el Congreso el 21 de noviembre de 2000. Su mandato derivó en una dictadura cívico-militar tras el autogolpe de Estado que él mismo lideró en 1992. Dicho régimen dictatorial se caracterizó por la imposición de un drástico programa de reformas neoliberales, el uso sistemático de la propaganda y un grave caso de corrupción política endémica, así como también la perpetración de graves violaciones de los derechos humanos, por las cuales fue juzgado y condenado. Dentro de la historia del Perú, su régimen de más de una década es posicionado como el más largo desde el oncenio de Leguía.</p>",
+          "normalizedtitle": "Alberto Fujimori"
         }
       ],
       "year": 2023
     },
     {
-      "text": "En Italia, se confirma que oficialmente el estadio del Napoli pasa a llamarse «Estadio Diego Armando Maradona».",
+      "text": "68 km al este de San Francisco (estado de California), un equipo de la inmensa Instalación Nacional de Ignición (del tamaño de un estadio de fútbol) ubicada en el Laboratorio Nacional Lawrence Livermore, realizaron el primer experimento de fusión nuclear controlada de la historia. En 4 nanosegundos, 192 potentes láseres suministraron 512,5 millones de MW (megavatios) de energía a una cápsula de 2 mm de diámetro que contenía deuterio y tritio (isótopos pesados del hidrógeno), generando 3.3 millones de °C. La reacción de fusión produjo aproximadamente 787,5 millones de MW de energía, un 54 % más energía que el láser de entrada, y unas 1500 veces el consumo de energía eléctrica de todo Estados Unidos en ese mismo lapso de tiempo.",
       "pages": [
         {
           "type": "standard",
-          "title": "Italia",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Italia</span></span>",
+          "title": "National_Ignition_Facility",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">National Ignition Facility</span></span>",
           "namespace": {
             "id": 0,
             "text": ""
           },
-          "wikibase_item": "Q38",
+          "wikibase_item": "Q1431014",
           "titles": {
-            "canonical": "Italia",
-            "normalized": "Italia",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Italia</span></span>"
+            "canonical": "National_Ignition_Facility",
+            "normalized": "National Ignition Facility",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">National Ignition Facility</span></span>"
           },
-          "pageid": 3544,
+          "pageid": 336898,
           "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Flag_of_Italy.svg/langes-330px-Flag_of_Italy.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Exterior_patio_of_the_National_Ignition_Facility.jpg/330px-Exterior_patio_of_the_National_Ignition_Facility.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
             "width": 330,
             "height": 220
           },
           "originalimage": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Flag_of_Italy.svg/langes-1920px-Flag_of_Italy.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 1500,
-            "height": 1000
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Exterior_patio_of_the_National_Ignition_Facility.jpg/3840px-Exterior_patio_of_the_National_Ignition_Facility.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 5557,
+            "height": 3705
           },
           "lang": "es",
           "dir": "ltr",
-          "revision": "176574186",
-          "tid": "21e4c102-eebf-11f1-a51e-e832e7cba3d1",
-          "timestamp": "2026-12-03T02:13:30Z",
-          "description": "país de Europa del Sur",
-          "description_source": "central",
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Italia",
-              "revisions": "https://es.wikipedia.org/wiki/Italia?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Italia?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Italia"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Italia",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Italia",
-              "edit": "https://es.wikipedia.org/wiki/Italia?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Italia"
-            }
-          },
-          "extract": "Italia, oficialmente la República Italiana, es un país soberano ubicado en Europa meridional, y uno de los \nveintisiete Estados miembros de la Unión Europea. Está constituido en una república parlamentaria compuesta por veinte regiones, integradas a su vez por ciento diez provincias. Su capital y ciudad más poblada es Roma. Aunque casi todo su territorio se encuentra en el continente europeo, Italia es un país transcontinental: pues a él pertenecen algunas pequeñas islas africanas, próximas a la costa de Túnez.",
-          "extract_html": "<p><b>Italia</b>, oficialmente la <b>República Italiana</b>, es un país soberano ubicado en Europa meridional, y uno de los \nveintisiete Estados miembros de la Unión Europea. Está constituido en una república parlamentaria compuesta por veinte regiones, integradas a su vez por ciento diez provincias. Su capital y ciudad más poblada es Roma. Aunque casi todo su territorio se encuentra en el continente europeo, Italia es un país transcontinental: pues a él pertenecen algunas pequeñas islas africanas, próximas a la costa de Túnez.</p>",
-          "normalizedtitle": "Italia"
-        },
-        {
-          "type": "standard",
-          "title": "Società_Sportiva_Calcio_Napoli",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Società Sportiva Calcio Napoli</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q2641",
-          "titles": {
-            "canonical": "Società_Sportiva_Calcio_Napoli",
-            "normalized": "Società Sportiva Calcio Napoli",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Società Sportiva Calcio Napoli</span></span>"
-          },
-          "pageid": 624261,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/SSC_Napoli_2025_%28white_and_azure%29.svg/langes-330px-SSC_Napoli_2025_%28white_and_azure%29.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 330
-          },
-          "originalimage": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/SSC_Napoli_2025_%28white_and_azure%29.svg/langes-960px-SSC_Napoli_2025_%28white_and_azure%29.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 570,
-            "height": 570
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "176423078",
-          "tid": "e553e273-e6d8-11f1-a4e1-1d7cf011a6bb",
-          "timestamp": "2026-11-23T00:57:46Z",
-          "description": "club de fútbol italiano",
-          "description_source": "central",
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Societ%C3%A0_Sportiva_Calcio_Napoli",
-              "revisions": "https://es.wikipedia.org/wiki/Societ%C3%A0_Sportiva_Calcio_Napoli?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Societ%C3%A0_Sportiva_Calcio_Napoli?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Societ%C3%A0_Sportiva_Calcio_Napoli"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Societ%C3%A0_Sportiva_Calcio_Napoli",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Societ%C3%A0_Sportiva_Calcio_Napoli",
-              "edit": "https://es.wikipedia.org/wiki/Societ%C3%A0_Sportiva_Calcio_Napoli?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Societ%C3%A0_Sportiva_Calcio_Napoli"
-            }
-          },
-          "extract": "La Società Sportiva Calcio Napoli S.p.A., también conocida como S. S. C. Napoli o simplemente Napoli, es un club de fútbol con sede en la ciudad de Nápoles, en la región de Campania, Italia. Fue fundado como Associazione Calcio Napoli en 1926, tomando el nombre actual en 1964 y tras la refundación en 2006, siendo refundado como Napoli Soccer en 2004. Actualmente participa en la Serie A, máxima división del fútbol en Italia.",
-          "extract_html": "<p>La <b>Società Sportiva Calcio Napoli S.p.A.</b>, también conocida como <b>S. S. C. Napoli</b> o simplemente <b>Napoli</b>, es un club de fútbol con sede en la ciudad de Nápoles, en la región de Campania, Italia. Fue fundado como <i>Associazione Calcio Napoli</i> en 1926, tomando el nombre actual en 1964 y tras la refundación en 2006, siendo refundado como <i>Napoli Soccer</i> en 2004. Actualmente participa en la Serie A, máxima división del fútbol en Italia.</p>",
-          "normalizedtitle": "Società Sportiva Calcio Napoli"
-        },
-        {
-          "type": "standard",
-          "title": "Estadio_Diego_Armando_Maradona_(Italia)",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Estadio Diego Armando Maradona (Italia)</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q82709",
-          "titles": {
-            "canonical": "Estadio_Diego_Armando_Maradona_(Italia)",
-            "normalized": "Estadio Diego Armando Maradona (Italia)",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Estadio Diego Armando Maradona (Italia)</span></span>"
-          },
-          "pageid": 331458,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Stadio_Maradona_Serie_A.jpg/330px-Stadio_Maradona_Serie_A.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 160
-          },
-          "originalimage": {
-            "source": "https://upload.wikimedia.org/wikipedia/commons/7/71/Stadio_Maradona_Serie_A.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-            "width": 3561,
-            "height": 1730
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "175813528",
-          "tid": "ff9cb81e-c74f-11f1-9c7e-cdc269487075",
-          "timestamp": "2026-10-13T21:49:43Z",
-          "description": "estadio multiusos en Nápoles, Campania, Italia",
+          "revision": "176486609",
+          "tid": "9dbdb54c-ea4e-11f1-9ec0-c90beee5736a",
+          "timestamp": "2026-11-27T10:38:00Z",
+          "description": "instituto de investigación sobre fusión nuclear en EE.UU.",
           "description_source": "central",
           "coordinates": {
-            "lat": 40.827967,
-            "lon": 14.193008
+            "lat": 37.690859,
+            "lon": -121.700556
           },
           "content_urls": {
             "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Estadio_Diego_Armando_Maradona_(Italia)",
-              "revisions": "https://es.wikipedia.org/wiki/Estadio_Diego_Armando_Maradona_(Italia)?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Estadio_Diego_Armando_Maradona_(Italia)?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Estadio_Diego_Armando_Maradona_(Italia)"
+              "page": "https://es.wikipedia.org/wiki/National_Ignition_Facility",
+              "revisions": "https://es.wikipedia.org/wiki/National_Ignition_Facility?action=history",
+              "edit": "https://es.wikipedia.org/wiki/National_Ignition_Facility?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:National_Ignition_Facility"
             },
             "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Estadio_Diego_Armando_Maradona_(Italia)",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Estadio_Diego_Armando_Maradona_(Italia)",
-              "edit": "https://es.wikipedia.org/wiki/Estadio_Diego_Armando_Maradona_(Italia)?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Estadio_Diego_Armando_Maradona_(Italia)"
+              "page": "https://es.wikipedia.org/wiki/National_Ignition_Facility",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/National_Ignition_Facility",
+              "edit": "https://es.wikipedia.org/wiki/National_Ignition_Facility?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:National_Ignition_Facility"
             }
           },
-          "extract": "El Estadio Diego Armando Maradona, anteriormente denominado San Paolo, es un estadio multiusos situado en el barrio de Fuorigrotta, en la ciudad de Nápoles, capital de Campania, Italia. Es la principal instalación polideportiva de la ciudad, dotada de gimnasios polivalentes y de artes marciales, de una pista de atletismo y de un campo de baloncesto. Sirve de sede habitual al S. S. C. Napoli.",
-          "extract_html": "<p>El <b>Estadio Diego Armando Maradona</b>, anteriormente denominado <b>San Paolo</b>, es un estadio multiusos situado en el barrio de Fuorigrotta, en la ciudad de Nápoles, capital de Campania, Italia. Es la principal instalación polideportiva de la ciudad, dotada de gimnasios polivalentes y de artes marciales, de una pista de atletismo y de un campo de baloncesto. Sirve de sede habitual al S. S. C. Napoli.</p>",
-          "normalizedtitle": "Estadio Diego Armando Maradona (Italia)"
-        }
-      ],
-      "year": 2020
-    },
-    {
-      "text": "en Córdoba (Argentina) se producen saqueos masivos por toda la ciudad. La policía estaba en huelga.",
-      "pages": [
-        {
-          "type": "standard",
-          "title": "Córdoba_(Argentina)",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Córdoba (Argentina)</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q44210",
-          "titles": {
-            "canonical": "Córdoba_(Argentina)",
-            "normalized": "Córdoba (Argentina)",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Córdoba (Argentina)</span></span>"
-          },
-          "pageid": 68959,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Cathedral_Main_Square.jpg/330px-Cathedral_Main_Square.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 248
-          },
-          "originalimage": {
-            "source": "https://upload.wikimedia.org/wikipedia/commons/2/26/Cathedral_Main_Square.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-            "width": 3648,
-            "height": 2736
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "176557073",
-          "tid": "520d60dd-ede8-11f1-873c-da7721c28203",
-          "timestamp": "2026-12-02T00:35:49Z",
-          "description": "capital de la provincia de Córdoba, Argentina",
-          "description_source": "central",
-          "coordinates": {
-            "lat": -31.41666667,
-            "lon": -64.18333333
-          },
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/C%C3%B3rdoba_(Argentina)",
-              "revisions": "https://es.wikipedia.org/wiki/C%C3%B3rdoba_(Argentina)?action=history",
-              "edit": "https://es.wikipedia.org/wiki/C%C3%B3rdoba_(Argentina)?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:C%C3%B3rdoba_(Argentina)"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/C%C3%B3rdoba_(Argentina)",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/C%C3%B3rdoba_(Argentina)",
-              "edit": "https://es.wikipedia.org/wiki/C%C3%B3rdoba_(Argentina)?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:C%C3%B3rdoba_(Argentina)"
-            }
-          },
-          "extract": "Córdoba es la capital de la provincia de Córdoba, Argentina. Con una superficie de 576 km², es la ciudad más grande de Argentina y, con 1 637 000 habitantes, la segunda más poblada. Su aglomerado con continuidad edilicia, llamado Gran Córdoba, integra localidades como Villa Allende, La Calera y Malvinas Argentinas, y el área metropolitana alcanza una población aproximada de 2 millones de personas. Se sitúa en la región central a orillas del río Suquía o Primero y es reconocida históricamente como \"La Docta\" o \"La Ciudad de las Campanas\".",
-          "extract_html": "<p><b>Córdoba</b> es la capital de la provincia de Córdoba, Argentina. Con una superficie de 576 km², es la ciudad más grande de Argentina y, con 1 637 000 habitantes, la segunda más poblada. Su aglomerado con continuidad edilicia, llamado Gran Córdoba, integra localidades como Villa Allende, La Calera y Malvinas Argentinas, y el área metropolitana alcanza una población aproximada de 2 millones de personas. Se sitúa en la región central a orillas del río Suquía o Primero y es reconocida históricamente como \"La Docta\" o \"La Ciudad de las Campanas\".</p>",
-          "normalizedtitle": "Córdoba (Argentina)"
-        }
-      ],
-      "year": 2013
-    },
-    {
-      "text": "se declara el estado de alarma en España, por primera vez en la democracia, con la finalidad de afrontar el caos aeroportuario provocado por una huelga de controladores de tráfico aéreo.",
-      "pages": [
-        {
-          "type": "standard",
-          "title": "Estados_de_alarma,_excepción_y_sitio_en_España",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Estados de alarma, excepción y sitio en España</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q97159268",
-          "titles": {
-            "canonical": "Estados_de_alarma,_excepción_y_sitio_en_España",
-            "normalized": "Estados de alarma, excepción y sitio en España",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Estados de alarma, excepción y sitio en España</span></span>"
-          },
-          "pageid": 9508105,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Miranda_de_Ebro_-_Panel_informativo_COVID-19_%281%29_02.jpg/330px-Miranda_de_Ebro_-_Panel_informativo_COVID-19_%281%29_02.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 393
-          },
-          "originalimage": {
-            "source": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Miranda_de_Ebro_-_Panel_informativo_COVID-19_%281%29_02.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-            "width": 1530,
-            "height": 1824
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "175548208",
-          "tid": "b0b6097b-ba52-11f1-9bdc-88431c384842",
-          "timestamp": "2026-09-27T09:06:14Z",
-          "description": "regímenes de excepción de España",
-          "description_source": "central",
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Estados_de_alarma%2C_excepci%C3%B3n_y_sitio_en_Espa%C3%B1a",
-              "revisions": "https://es.wikipedia.org/wiki/Estados_de_alarma%2C_excepci%C3%B3n_y_sitio_en_Espa%C3%B1a?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Estados_de_alarma%2C_excepci%C3%B3n_y_sitio_en_Espa%C3%B1a?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Estados_de_alarma%2C_excepci%C3%B3n_y_sitio_en_Espa%C3%B1a"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Estados_de_alarma%2C_excepci%C3%B3n_y_sitio_en_Espa%C3%B1a",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Estados_de_alarma%2C_excepci%C3%B3n_y_sitio_en_Espa%C3%B1a",
-              "edit": "https://es.wikipedia.org/wiki/Estados_de_alarma%2C_excepci%C3%B3n_y_sitio_en_Espa%C3%B1a?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Estados_de_alarma%2C_excepci%C3%B3n_y_sitio_en_Espa%C3%B1a"
-            }
-          },
-          "extract": "Los estados de alarma, excepción y sitio son los tres regímenes de excepción contemplados en el artículo 116 de la Constitución española de 1978 que otorgan poderes excepcionales a las autoridades civiles o militares de España para poder afrontar situaciones extraordinarias y graves.",
-          "extract_html": "<p>Los <b>estados de alarma, excepción y sitio</b> son los tres regímenes de excepción contemplados en el artículo 116 de la Constitución española de 1978 que otorgan poderes excepcionales a las autoridades civiles o militares de España para poder afrontar situaciones extraordinarias y graves.</p>",
-          "normalizedtitle": "Estados de alarma, excepción y sitio en España"
+          "extract": "La instalación NIF, es un proyecto de investigación sobre fusión por confinamiento inercial que se desarrolla en los Estados Unidos en las instalaciones del Laboratorio Nacional Lawrence Livermore, ubicado en Livermore, California.",
+          "extract_html": "<p>La instalación NIF, es un proyecto de investigación sobre fusión por confinamiento inercial que se desarrolla en los Estados Unidos en las instalaciones del Laboratorio Nacional Lawrence Livermore, ubicado en Livermore, California.</p>",
+          "normalizedtitle": "National Ignition Facility"
         },
         {
           "type": "standard",
-          "title": "España",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">España</span></span>",
+          "title": "Fusión_nuclear",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Fusión nuclear</span></span>",
           "namespace": {
             "id": 0,
             "text": ""
           },
-          "wikibase_item": "Q29",
+          "wikibase_item": "Q13082",
           "titles": {
-            "canonical": "España",
-            "normalized": "España",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">España</span></span>"
+            "canonical": "Fusión_nuclear",
+            "normalized": "Fusión nuclear",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Fusión nuclear</span></span>"
           },
-          "pageid": 972,
+          "pageid": 9922,
           "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Flag_of_the_Kingdom_of_Spain.svg/langes-330px-Flag_of_the_Kingdom_of_Spain.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Deuterium-tritium_fusion.svg/langes-330px-Deuterium-tritium_fusion.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
             "width": 330,
-            "height": 220
+            "height": 396
           },
           "originalimage": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Flag_of_the_Kingdom_of_Spain.svg/langes-960px-Flag_of_the_Kingdom_of_Spain.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 750,
-            "height": 500
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "176587989",
-          "tid": "4054c6f2-ef6c-11f1-a15d-a453d5cce281",
-          "timestamp": "2026-12-03T22:52:44Z",
-          "description": "país del suroeste de Europa",
-          "description_source": "central",
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Espa%C3%B1a",
-              "revisions": "https://es.wikipedia.org/wiki/Espa%C3%B1a?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Espa%C3%B1a?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Espa%C3%B1a"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Espa%C3%B1a",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Espa%C3%B1a",
-              "edit": "https://es.wikipedia.org/wiki/Espa%C3%B1a?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Espa%C3%B1a"
-            }
-          },
-          "extract": "España, formalmente Reino de España, es un país soberano transcontinental situado principalmente en el suroeste de Europa, con territorios en el norte de África. Constituido en un Estado social y Estado de Derecho, su forma de gobierno es la monarquía parlamentaria. Es uno de los veintisiete Estados de la Unión Europea y su capital y ciudad más poblada es Madrid.",
-          "extract_html": "<p><b>España</b>, formalmente <b>Reino de España</b>, es un país soberano transcontinental situado principalmente en el suroeste de Europa, con territorios en el norte de África. Constituido en un Estado social y Estado de Derecho, su forma de gobierno es la monarquía parlamentaria. Es uno de los veintisiete Estados de la Unión Europea y su capital y ciudad más poblada es Madrid.</p>",
-          "normalizedtitle": "España"
-        },
-        {
-          "type": "standard",
-          "title": "Crisis_de_los_controladores_aéreos_en_España_en_2010",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Crisis de los controladores aéreos en España en 2010</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q3774866",
-          "titles": {
-            "canonical": "Crisis_de_los_controladores_aéreos_en_España_en_2010",
-            "normalized": "Crisis de los controladores aéreos en España en 2010",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Crisis de los controladores aéreos en España en 2010</span></span>"
-          },
-          "pageid": 4337587,
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "173866525",
-          "tid": "7d0990fb-6417-11f1-bc5f-1ed45e5041c3",
-          "timestamp": "2026-06-09T15:25:47Z",
-          "description": "una serie de eventos, derivados del conflicto entre el colectivo de controladores aéreos de España y la empresa pública Aena",
-          "description_source": "central",
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Crisis_de_los_controladores_a%C3%A9reos_en_Espa%C3%B1a_en_2010",
-              "revisions": "https://es.wikipedia.org/wiki/Crisis_de_los_controladores_a%C3%A9reos_en_Espa%C3%B1a_en_2010?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Crisis_de_los_controladores_a%C3%A9reos_en_Espa%C3%B1a_en_2010?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Crisis_de_los_controladores_a%C3%A9reos_en_Espa%C3%B1a_en_2010"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Crisis_de_los_controladores_a%C3%A9reos_en_Espa%C3%B1a_en_2010",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Crisis_de_los_controladores_a%C3%A9reos_en_Espa%C3%B1a_en_2010",
-              "edit": "https://es.wikipedia.org/wiki/Crisis_de_los_controladores_a%C3%A9reos_en_Espa%C3%B1a_en_2010?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Crisis_de_los_controladores_a%C3%A9reos_en_Espa%C3%B1a_en_2010"
-            }
-          },
-          "extract": "La crisis de los controladores aéreos en España en 2010 se refiere a una serie de eventos, derivados del conflicto entre el colectivo de controladores aéreos de España y la empresa pública Aena por sus diferencias en el cómputo de la jornada laboral de los controladores aéreos, siendo ministro de Fomento el socialista José Blanco, que condujeron a cancelaciones y retrasos de vuelos en Galicia desde la noche del 26 de noviembre de 2010 y sucesivos días y que desembocaron en que Aena ordenase el cierre total del espacio aéreo en el territorio español durante los días 3 y 4 de diciembre de 2010.",
-          "extract_html": "<p>La <b>crisis de los controladores aéreos en España en 2010</b> se refiere a una serie de eventos, derivados del conflicto entre el colectivo de controladores aéreos de España y la empresa pública Aena por sus diferencias en el cómputo de la jornada laboral de los controladores aéreos, siendo ministro de Fomento el socialista José Blanco, que condujeron a cancelaciones y retrasos de vuelos en Galicia desde la noche del 26 de noviembre de 2010 y sucesivos días y que desembocaron en que Aena ordenase el cierre total del espacio aéreo en el territorio español durante los días 3 y 4 de diciembre de 2010.</p>",
-          "normalizedtitle": "Crisis de los controladores aéreos en España en 2010"
-        },
-        {
-          "type": "standard",
-          "title": "Huelga",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Huelga</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q49776",
-          "titles": {
-            "canonical": "Huelga",
-            "normalized": "Huelga",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Huelga</span></span>"
-          },
-          "pageid": 15316,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Stanis%C5%82aw_Lentz%2C_Strajk.jpg/330px-Stanis%C5%82aw_Lentz%2C_Strajk.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 532
-          },
-          "originalimage": {
-            "source": "https://upload.wikimedia.org/wikipedia/commons/4/46/Stanis%C5%82aw_Lentz%2C_Strajk.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-            "width": 3024,
-            "height": 4872
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "175794431",
-          "tid": "e7f1011f-c675-11f1-b783-ab319e69111c",
-          "timestamp": "2026-10-12T19:48:33Z",
-          "description": "paro laboral provocado por la negativa masiva de los empleados a trabajar",
-          "description_source": "central",
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Huelga",
-              "revisions": "https://es.wikipedia.org/wiki/Huelga?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Huelga?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Huelga"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Huelga",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Huelga",
-              "edit": "https://es.wikipedia.org/wiki/Huelga?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Huelga"
-            }
-          },
-          "extract": "La huelga o paro es una protesta en la que sus miembros se abstienen de realizar la actividad que realizan normalmente en perjuicio de aquellos a los que dirigen sus reclamos o sus quejas. El tipo más importante y extendido es la huelga laboral o paro, que es la suspensión colectiva de su actividad por parte de los trabajadores con el fin de reivindicar mejoras en las condiciones de trabajo o manifestarse contra recortes en los derechos sociales; según la Organización Internacional del Trabajo, es uno de los medios legítimos fundamentales de que disponen los ciudadanos y específicamente los trabajadores para la promoción y defensa de sus intereses económicos y sociales.",
-          "extract_html": "<p>La <b>huelga</b> o <b>paro</b> es una protesta en la que sus miembros se abstienen de realizar la actividad que realizan normalmente en perjuicio de aquellos a los que dirigen sus reclamos o sus quejas. El tipo más importante y extendido es la huelga laboral o paro, que es la suspensión colectiva de su actividad por parte de los trabajadores con el fin de reivindicar mejoras en las condiciones de trabajo o manifestarse contra recortes en los derechos sociales; según la Organización Internacional del Trabajo, es uno de los medios legítimos fundamentales de que disponen los ciudadanos y específicamente los trabajadores para la promoción y defensa de sus intereses económicos y sociales.</p>",
-          "normalizedtitle": "Huelga"
-        },
-        {
-          "type": "standard",
-          "title": "Control_del_tráfico_aéreo",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Control del tráfico aéreo</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q221395",
-          "titles": {
-            "canonical": "Control_del_tráfico_aéreo",
-            "normalized": "Control del tráfico aéreo",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Control del tráfico aéreo</span></span>"
-          },
-          "pageid": 45217,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Verkeerstoren_Brussels_Airport.jpg/330px-Verkeerstoren_Brussels_Airport.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 220
-          },
-          "originalimage": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Verkeerstoren_Brussels_Airport.jpg/3840px-Verkeerstoren_Brussels_Airport.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 4101,
-            "height": 2734
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "170343160",
-          "tid": "dc10cd86-baff-11f0-bbc1-f7d64cc0c5fe",
-          "timestamp": "2025-11-06T11:00:52Z",
-          "description": "servicio para guiar a las aeronaves",
-          "description_source": "central",
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Control_del_tr%C3%A1fico_a%C3%A9reo",
-              "revisions": "https://es.wikipedia.org/wiki/Control_del_tr%C3%A1fico_a%C3%A9reo?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Control_del_tr%C3%A1fico_a%C3%A9reo?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Control_del_tr%C3%A1fico_a%C3%A9reo"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Control_del_tr%C3%A1fico_a%C3%A9reo",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Control_del_tr%C3%A1fico_a%C3%A9reo",
-              "edit": "https://es.wikipedia.org/wiki/Control_del_tr%C3%A1fico_a%C3%A9reo?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Control_del_tr%C3%A1fico_a%C3%A9reo"
-            }
-          },
-          "extract": "El control del tráfico aéreo, también conocido como ATC, es un servicio proporcionado por controladores situados en tierra, que guían a las aeronaves en los espacios aéreos controlados y ofrecen información y apoyo a los pilotos en los espacios aéreos no controlados. Su objetivo es proporcionar seguridad, orden y eficiencia al tráfico aéreo.",
-          "extract_html": "<p>El <b>control del tráfico aéreo</b>, también conocido como <b>ATC</b>, es un servicio proporcionado por controladores situados en tierra, que guían a las aeronaves en los espacios aéreos controlados y ofrecen información y apoyo a los pilotos en los espacios aéreos no controlados. Su objetivo es proporcionar seguridad, orden y eficiencia al tráfico aéreo.</p>",
-          "normalizedtitle": "Control del tráfico aéreo"
-        }
-      ],
-      "year": 2010
-    },
-    {
-      "text": "en Venezuela se celebran elecciones legislativas, en donde el partido oficialista gana la mayor parte de escaños a la Asamblea Nacional.",
-      "pages": [
-        {
-          "type": "standard",
-          "title": "Elecciones_parlamentarias_de_Venezuela_de_2005",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Elecciones parlamentarias de Venezuela de 2005</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q3587259",
-          "titles": {
-            "canonical": "Elecciones_parlamentarias_de_Venezuela_de_2005",
-            "normalized": "Elecciones parlamentarias de Venezuela de 2005",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Elecciones parlamentarias de Venezuela de 2005</span></span>"
-          },
-          "pageid": 205513,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Mapa_elecciones_parlamentarias_de_Venezuela_de_2005.svg/langes-330px-Mapa_elecciones_parlamentarias_de_Venezuela_de_2005.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 205
-          },
-          "originalimage": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Mapa_elecciones_parlamentarias_de_Venezuela_de_2005.svg/langes-3840px-Mapa_elecciones_parlamentarias_de_Venezuela_de_2005.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 2384,
-            "height": 1479
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "175823354",
-          "tid": "e5aab659-c7df-11f1-b54e-a5aec32545b9",
-          "timestamp": "2026-10-14T14:59:47Z",
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Elecciones_parlamentarias_de_Venezuela_de_2005",
-              "revisions": "https://es.wikipedia.org/wiki/Elecciones_parlamentarias_de_Venezuela_de_2005?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Elecciones_parlamentarias_de_Venezuela_de_2005?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Elecciones_parlamentarias_de_Venezuela_de_2005"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Elecciones_parlamentarias_de_Venezuela_de_2005",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Elecciones_parlamentarias_de_Venezuela_de_2005",
-              "edit": "https://es.wikipedia.org/wiki/Elecciones_parlamentarias_de_Venezuela_de_2005?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Elecciones_parlamentarias_de_Venezuela_de_2005"
-            }
-          },
-          "extract": "Las elecciones parlamentarias de Venezuela de 2005 fueron celebradas el domingo 4 de diciembre del 2005 para elegir a los diputados de la Asamblea Nacional para su II legislatura, en el marco del quinquenio constitucional 2006-2011, debiendo suceder a los diputados de la I legislatura, elegida en elecciones extraordinarias en julio del 2000, y este cumplía un mandato provisional de casi seis años. Fueron los primeros comicios parlamentarios celebrados en diciembre bajo la constitución de 1999, así como las segundas elecciones celebradas separadamente de las presidenciales, las cuales no llegarán a coincidir hasta el 2030 según el calendario electoral vigente.",
-          "extract_html": "<p>Las <b>elecciones parlamentarias</b> <b>de Venezuela de 2005</b> fueron celebradas el domingo 4 de diciembre del 2005 para elegir a los diputados de la Asamblea Nacional para su II legislatura, en el marco del quinquenio constitucional 2006-2011, debiendo suceder a los diputados de la I legislatura, elegida en elecciones extraordinarias en julio del 2000, y este cumplía un mandato provisional de casi seis años. Fueron los primeros comicios parlamentarios celebrados en diciembre bajo la constitución de 1999, así como las segundas elecciones celebradas separadamente de las presidenciales, las cuales no llegarán a coincidir hasta el 2030 según el calendario electoral vigente.</p>",
-          "normalizedtitle": "Elecciones parlamentarias de Venezuela de 2005"
-        }
-      ],
-      "year": 2005
-    },
-    {
-      "text": "en el restaurante Pozzeto, en Bogotá (Colombia), el veterano de Vietnam colombiano Campo Elías Delgado, armado con un revólver, asesina a varias personas; la policía ingresa disparando con ametralladoras Uzi y lo mata junto con una docena más de clientes.",
-      "pages": [
-        {
-          "type": "standard",
-          "title": "Bogotá",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Bogotá</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q2841",
-          "titles": {
-            "canonical": "Bogotá",
-            "normalized": "Bogotá",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Bogotá</span></span>"
-          },
-          "pageid": 5131,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Museo-del-Oro-Fachada_%2827842494739%29.jpg/330px-Museo-del-Oro-Fachada_%2827842494739%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 221
-          },
-          "originalimage": {
-            "source": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Museo-del-Oro-Fachada_%2827842494739%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-            "width": 3360,
-            "height": 2248
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "176587762",
-          "tid": "1a2e2712-ef6a-11f1-88ba-7a24eb89750d",
-          "timestamp": "2026-12-03T22:37:21Z",
-          "description": "capital de Colombia",
-          "description_source": "central",
-          "coordinates": {
-            "lat": 4.60971,
-            "lon": -74.08175
-          },
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Bogot%C3%A1",
-              "revisions": "https://es.wikipedia.org/wiki/Bogot%C3%A1?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Bogot%C3%A1?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Bogot%C3%A1"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Bogot%C3%A1",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Bogot%C3%A1",
-              "edit": "https://es.wikipedia.org/wiki/Bogot%C3%A1?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Bogot%C3%A1"
-            }
-          },
-          "extract": "Bogotá, oficialmente Bogotá, Distrito Capital, es la capital de la República de Colombia y del departamento de Cundinamarca. Está administrada como distrito capital, y goza de autonomía para la gestión de sus intereses dentro de los límites de la Constitución y la ley. A diferencia de los demás distritos de Colombia, Bogotá es una entidad territorial de primer orden, con las atribuciones administrativas que la ley confiere a los departamentos. Está constituida por 20 localidades, cada una con su propio alcalde local y una Junta Administradora Local (JAL). Es el epicentro político, económico, administrativo, industrial, artístico, cultural, deportivo y turístico del país.",
-          "extract_html": "<p><b>Bogotá</b>, oficialmente <b>Bogotá, Distrito Capital</b>, es la capital de la República de Colombia y del departamento de Cundinamarca. Está administrada como distrito capital, y goza de autonomía para la gestión de sus intereses dentro de los límites de la Constitución y la ley. A diferencia de los demás distritos de Colombia, Bogotá es una entidad territorial de primer orden, con las atribuciones administrativas que la ley confiere a los departamentos. Está constituida por 20 localidades, cada una con su propio alcalde local y una Junta Administradora Local (JAL). Es el epicentro político, económico, administrativo, industrial, artístico, cultural, deportivo y turístico del país.</p>",
-          "normalizedtitle": "Bogotá"
-        },
-        {
-          "type": "standard",
-          "title": "Colombia",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Colombia</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q739",
-          "titles": {
-            "canonical": "Colombia",
-            "normalized": "Colombia",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Colombia</span></span>"
-          },
-          "pageid": 456,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Flag_of_Colombia.svg/langes-330px-Flag_of_Colombia.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 220
-          },
-          "originalimage": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Flag_of_Colombia.svg/langes-960px-Flag_of_Colombia.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 900,
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Deuterium-tritium_fusion.svg/langes-500px-Deuterium-tritium_fusion.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 500,
             "height": 600
           },
           "lang": "es",
           "dir": "ltr",
-          "revision": "176579686",
-          "tid": "102d0aa0-ef13-11f1-b91f-04e421ec9ef2",
-          "timestamp": "2026-12-03T12:14:18Z",
-          "description": "país de América del Sur",
+          "revision": "176483100",
+          "tid": "595bf5e1-ea09-11f1-acdb-9c27106e602e",
+          "timestamp": "2026-11-27T02:22:10Z",
+          "description": "proceso por el cual varios núcleos atómicos de carga similar se unen y forman un núcleo más pesado",
           "description_source": "central",
           "content_urls": {
             "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Colombia",
-              "revisions": "https://es.wikipedia.org/wiki/Colombia?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Colombia?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Colombia"
+              "page": "https://es.wikipedia.org/wiki/Fusi%C3%B3n_nuclear",
+              "revisions": "https://es.wikipedia.org/wiki/Fusi%C3%B3n_nuclear?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Fusi%C3%B3n_nuclear?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Fusi%C3%B3n_nuclear"
             },
             "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Colombia",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Colombia",
-              "edit": "https://es.wikipedia.org/wiki/Colombia?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Colombia"
+              "page": "https://es.wikipedia.org/wiki/Fusi%C3%B3n_nuclear",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Fusi%C3%B3n_nuclear",
+              "edit": "https://es.wikipedia.org/wiki/Fusi%C3%B3n_nuclear?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Fusi%C3%B3n_nuclear"
             }
           },
-          "extract": "Colombia, oficialmente la República de Colombia, es un país soberano situado en la región noroccidental de América del Sur, con territorios en América Central como la Isla de San Andrés y el Urabá. Se constituye en un Estado unitario, democrático y social de derecho, organizado en 32 departamentos y el distrito Capital de Bogotá. Es el único país de América del Sur con costas en dos océanos: en el océano Pacífico donde posee la Isla de Malpelo y la Isla Gorgona y en el océano Atlántico a través del Mar Caribe donde posee el Archipiélago de San Bernardo, el Archipiélago de San Andrés, Providencia y Santa Catalina, las Islas Corales del Rosario, y la Isla Tierra Bomba. Su ubicación geográfica, entre el mar Caribe, el océano Pacífico, América Central y la cuenca amazónica, le confiere una posición estratégica en el continente americano.",
-          "extract_html": "<p><b>Colombia</b>, oficialmente la <b>República de Colombia</b>, es un país soberano situado en la región noroccidental de América del Sur, con territorios en América Central como la Isla de San Andrés y el Urabá. Se constituye en un Estado unitario, democrático y social de derecho, organizado en 32 departamentos y el distrito Capital de Bogotá. Es el único país de América del Sur con costas en dos océanos: en el océano Pacífico donde posee la Isla de Malpelo y la Isla Gorgona y en el océano Atlántico a través del Mar Caribe donde posee el Archipiélago de San Bernardo, el Archipiélago de San Andrés, Providencia y Santa Catalina, las Islas Corales del Rosario, y la Isla Tierra Bomba. Su ubicación geográfica, entre el mar Caribe, el océano Pacífico, América Central y la cuenca amazónica, le confiere una posición estratégica en el continente americano.</p>",
-          "normalizedtitle": "Colombia"
+          "extract": "En física nuclear, la fusión nuclear es una reacción nuclear en la que varios núcleos atómicos se unen y forman un núcleo más pesado. Estas reacciones son, en general, exotérmicas cuando ocurre entre átomos más ligeros que el hierro y endotérmicas si son más pesados. Esta energía absorbida o cedida durante la reacción se debe al efecto conocido como defecto de masa. Las reacciones de fusión, mediadas por la interacción nuclear fuerte, ocurren cuando los átomos ligeros que van a fusionarse disponen de la suficiente energía como para vencer a las fuerzas electromagnéticas que los repelen. Estas condiciones solo se dan a gran temperatura, cuando la materia que forman estos átomos está en estado de plasma. La fusión nuclear es, por tanto, el proceso inverso de la fisión nuclear, reacción nuclear en la que un átomo pesado da lugar a dos átomos más ligeros.",
+          "extract_html": "<p>En física nuclear, la <b>fusión nuclear</b> es una reacción nuclear en la que varios núcleos atómicos se unen y forman un núcleo más pesado. Estas reacciones son, en general, exotérmicas cuando ocurre entre átomos más ligeros que el hierro y endotérmicas si son más pesados. Esta energía absorbida o cedida durante la reacción se debe al efecto conocido como defecto de masa. Las reacciones de fusión, mediadas por la interacción nuclear fuerte, ocurren cuando los átomos ligeros que van a fusionarse disponen de la suficiente energía como para vencer a las fuerzas electromagnéticas que los repelen. Estas condiciones solo se dan a gran temperatura, cuando la materia que forman estos átomos está en estado de plasma. La fusión nuclear es, por tanto, el proceso inverso de la fisión nuclear, reacción nuclear en la que un átomo pesado da lugar a dos átomos más ligeros.</p>",
+          "normalizedtitle": "Fusión nuclear"
         },
         {
           "type": "standard",
-          "title": "Campo_Elías_Delgado",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Campo Elías Delgado</span></span>",
+          "title": "Vatio",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Vatio</span></span>",
           "namespace": {
             "id": 0,
             "text": ""
           },
-          "wikibase_item": "Q429502",
+          "wikibase_item": "Q25236",
           "titles": {
-            "canonical": "Campo_Elías_Delgado",
-            "normalized": "Campo Elías Delgado",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Campo Elías Delgado</span></span>"
+            "canonical": "Vatio",
+            "normalized": "Vatio",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Vatio</span></span>"
           },
-          "pageid": 930949,
+          "pageid": 1526741,
           "thumbnail": {
-            "source": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Campoeliasdelgado.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-            "width": 250,
-            "height": 347
-          },
-          "originalimage": {
-            "source": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Campoeliasdelgado.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-            "width": 250,
-            "height": 347
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "176483994",
-          "tid": "2835f20a-ea16-11f1-be9f-83e8fb72ac61",
-          "timestamp": "2026-11-27T03:53:51Z",
-          "description": "asesino relámpago colombiano",
-          "description_source": "central",
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Campo_El%C3%ADas_Delgado",
-              "revisions": "https://es.wikipedia.org/wiki/Campo_El%C3%ADas_Delgado?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Campo_El%C3%ADas_Delgado?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Campo_El%C3%ADas_Delgado"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Campo_El%C3%ADas_Delgado",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Campo_El%C3%ADas_Delgado",
-              "edit": "https://es.wikipedia.org/wiki/Campo_El%C3%ADas_Delgado?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Campo_El%C3%ADas_Delgado"
-            }
-          },
-          "extract": "Campo Elías Delgado Morales fue un asesino relámpago colombiano. El 4 de diciembre de 1986, asesinó a 29 personas e hirió a 15 más en tres sitios de Bogotá: un edificio del norte donde dictaba clases particulares de inglés, el edificio donde vivía y el restaurante Pozzetto, que visitaba regularmente. El crimen se conoce como «la masacre de Pozzetto».",
-          "extract_html": "<p><b>Campo Elías Delgado Morales</b> fue un asesino relámpago colombiano. El 4 de diciembre de 1986, asesinó a 29 personas e hirió a 15 más en tres sitios de Bogotá: un edificio del norte donde dictaba clases particulares de inglés, el edificio donde vivía y el restaurante Pozzetto, que visitaba regularmente. El crimen se conoce como «<b>la masacre de Pozzetto</b>».</p>",
-          "normalizedtitle": "Campo Elías Delgado"
-        },
-        {
-          "type": "standard",
-          "title": "Uzi",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Uzi</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q155644",
-          "titles": {
-            "canonical": "Uzi",
-            "normalized": "Uzi",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Uzi</span></span>"
-          },
-          "pageid": 929689,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Uzi_of_the_israeli_armed_forces.jpg/330px-Uzi_of_the_israeli_armed_forces.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Wattmeter.jpg/330px-Wattmeter.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
             "width": 330,
-            "height": 204
+            "height": 393
           },
           "originalimage": {
-            "source": "https://upload.wikimedia.org/wikipedia/commons/5/58/Uzi_of_the_israeli_armed_forces.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-            "width": 1200,
-            "height": 740
+            "source": "https://upload.wikimedia.org/wikipedia/commons/0/01/Wattmeter.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "width": 1644,
+            "height": 1960
           },
           "lang": "es",
           "dir": "ltr",
-          "revision": "176580512",
-          "tid": "47ed7e35-ef1e-11f1-a5c7-6b5a4c829444",
-          "timestamp": "2026-12-03T13:34:36Z",
-          "description": "subfusil israelí",
+          "revision": "175236980",
+          "tid": "71c60f94-aaaf-11f1-ba12-64ef3bc267c2",
+          "timestamp": "2026-09-07T11:29:53Z",
+          "description": "unidad de potencia del Sistema Internacional de Unidades",
           "description_source": "central",
           "content_urls": {
             "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Uzi",
-              "revisions": "https://es.wikipedia.org/wiki/Uzi?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Uzi?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Uzi"
+              "page": "https://es.wikipedia.org/wiki/Vatio",
+              "revisions": "https://es.wikipedia.org/wiki/Vatio?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Vatio?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Vatio"
             },
             "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Uzi",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Uzi",
-              "edit": "https://es.wikipedia.org/wiki/Uzi?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Uzi"
+              "page": "https://es.wikipedia.org/wiki/Vatio",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Vatio",
+              "edit": "https://es.wikipedia.org/wiki/Vatio?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Vatio"
             }
           },
-          "extract": "El Uzi es un subfusil de origen israelí, diseñado y fabricado inicialmente por Israel Military Industries (IMI) y posteriormente por Israel Weapon Industries (IWI). Pertenece a la familia de armas de fuego que empezaron a compactar y aligerar el peso de los subfusiles. Las versiones más pequeñas y las más novedosas son consideradas como pistolas automáticas. El Uzi fue una de las primeras armas en emplear un cerrojo telescópico, que permite insertar el cargador en el pistolete y acortar su longitud, un diseño que no había sido visto desde la pistola ametralladora Tipo 2 japonesa.",
-          "extract_html": "<p>El <b>Uzi</b> es un subfusil de origen israelí, diseñado y fabricado inicialmente por Israel Military Industries (IMI) y posteriormente por Israel Weapon Industries (IWI). Pertenece a la familia de armas de fuego que empezaron a compactar y aligerar el peso de los subfusiles. Las versiones más pequeñas y las más novedosas son consideradas como pistolas automáticas. El Uzi fue una de las primeras armas en emplear un cerrojo telescópico, que permite insertar el cargador en el pistolete y acortar su longitud, un diseño que no había sido visto desde la pistola ametralladora Tipo 2 japonesa.</p>",
-          "normalizedtitle": "Uzi"
+          "extract": "El vatio o watt es la unidad derivada coherente del Sistema Internacional de Unidades (SI) para la potencia. Es igual a 1 julio por segundo (1 J/s). Se utiliza para cuantificar la tasa a la que se transfiere la energía. En términos de unidades básicas del SI, el vatio se describe como kg⋅m²/s³.",
+          "extract_html": "<p>El <b>vatio</b> o <i><b>watt</b></i> es la unidad derivada coherente del Sistema Internacional de Unidades (SI) para la potencia. Es igual a 1 julio por segundo (1 J/s). Se utiliza para cuantificar la tasa a la que se transfiere la energía. En términos de unidades básicas del SI, el vatio se describe como kg⋅m²/s³.</p>",
+          "normalizedtitle": "Vatio"
+        },
+        {
+          "type": "standard",
+          "title": "Grado_Celsius",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Grado Celsius</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q25267",
+          "titles": {
+            "canonical": "Grado_Celsius",
+            "normalized": "Grado Celsius",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Grado Celsius</span></span>"
+          },
+          "pageid": 1292,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Digitales_Fieberthermometer_2.jpg/330px-Digitales_Fieberthermometer_2.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 212
+          },
+          "originalimage": {
+            "source": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Digitales_Fieberthermometer_2.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "width": 2223,
+            "height": 1428
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "175498170",
+          "tid": "93e6b271-b788-11f1-b96a-ba1afa9fa8f4",
+          "timestamp": "2026-09-23T19:54:25Z",
+          "description": "unidad termométrica",
+          "description_source": "central",
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Grado_Celsius",
+              "revisions": "https://es.wikipedia.org/wiki/Grado_Celsius?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Grado_Celsius?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Grado_Celsius"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Grado_Celsius",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Grado_Celsius",
+              "edit": "https://es.wikipedia.org/wiki/Grado_Celsius?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Grado_Celsius"
+            }
+          },
+          "extract": "El grado Celsius reemplaza, desde 1948, a los grados centígrados en el Sistema Internacional de Unidades. En consecuencia, el grado Celsius se ha convertido en la unidad vigente termométrica, cuyo 0 se ubica 0.01 grados por debajo del punto triple del agua y cuya intensidad calórica equivale a la del grado kelvin.",
+          "extract_html": "<p>El <b>grado Celsius</b> reemplaza, desde 1948, a los <b>grados centígrados</b> en el Sistema Internacional de Unidades. En consecuencia, el grado Celsius se ha convertido en la unidad vigente termométrica, cuyo 0 se ubica 0.01 grados por debajo del punto triple del agua y cuya intensidad calórica equivale a la del grado kelvin.</p>",
+          "normalizedtitle": "Grado Celsius"
         }
       ],
-      "year": 1986
+      "year": 2022
+    },
+    {
+      "text": "fallece de cáncer de colon la actriz estadounidense Kirstie Alley (71).",
+      "pages": [
+        {
+          "type": "standard",
+          "title": "Kirstie_Alley",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Kirstie Alley</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q151935",
+          "titles": {
+            "canonical": "Kirstie_Alley",
+            "normalized": "Kirstie Alley",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Kirstie Alley</span></span>"
+          },
+          "pageid": 70814,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/KirstieAlley1994.jpg/330px-KirstieAlley1994.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 442
+          },
+          "originalimage": {
+            "source": "https://upload.wikimedia.org/wikipedia/commons/2/23/KirstieAlley1994.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "width": 617,
+            "height": 827
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "175543562",
+          "tid": "afa9bdf5-ba03-11f1-abf9-105b6ab67227",
+          "timestamp": "2026-09-26T23:40:42Z",
+          "description": "actriz estadounidense",
+          "description_source": "central",
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Kirstie_Alley",
+              "revisions": "https://es.wikipedia.org/wiki/Kirstie_Alley?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Kirstie_Alley?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Kirstie_Alley"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Kirstie_Alley",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Kirstie_Alley",
+              "edit": "https://es.wikipedia.org/wiki/Kirstie_Alley?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Kirstie_Alley"
+            }
+          },
+          "extract": "Kirstie Louise Alley fue una actriz, productora y guionista estadounidense. Su trayectoria comenzó en el cine durante los años ochenta, y desde entonces apareció en películas y series televisivas donde interpretó roles cómicos y dramáticos.",
+          "extract_html": "<p><b>Kirstie Louise Alley</b> fue una actriz, productora y guionista estadounidense. Su trayectoria comenzó en el cine durante los años ochenta, y desde entonces apareció en películas y series televisivas donde interpretó roles cómicos y dramáticos.</p>",
+          "normalizedtitle": "Kirstie Alley"
+        }
+      ],
+      "year": 2022
+    },
+    {
+      "text": "en Bogotá (Colombia) se realiza la edición 87.º del Campeonato Mundial de Halterofilia, que originalmente se iba a celebrar en la ciudad china de Chongqing pero se trasladó debido a los rebrotes por covid‑19.",
+      "pages": [
+        {
+          "type": "standard",
+          "title": "Campeonato_Mundial_de_Halterofilia_de_2022",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Campeonato Mundial de Halterofilia de 2022</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q73619597",
+          "titles": {
+            "canonical": "Campeonato_Mundial_de_Halterofilia_de_2022",
+            "normalized": "Campeonato Mundial de Halterofilia de 2022",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Campeonato Mundial de Halterofilia de 2022</span></span>"
+          },
+          "pageid": 9098755,
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "174814597",
+          "tid": "c72b1003-961a-11f1-891d-abff241f39b0",
+          "timestamp": "2026-08-12T06:55:18Z",
+          "description": "87.ª edición deportiva, celebrada en Colombia",
+          "description_source": "central",
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Campeonato_Mundial_de_Halterofilia_de_2022",
+              "revisions": "https://es.wikipedia.org/wiki/Campeonato_Mundial_de_Halterofilia_de_2022?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Campeonato_Mundial_de_Halterofilia_de_2022?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Campeonato_Mundial_de_Halterofilia_de_2022"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Campeonato_Mundial_de_Halterofilia_de_2022",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Campeonato_Mundial_de_Halterofilia_de_2022",
+              "edit": "https://es.wikipedia.org/wiki/Campeonato_Mundial_de_Halterofilia_de_2022?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Campeonato_Mundial_de_Halterofilia_de_2022"
+            }
+          },
+          "extract": "El LXXXVII Campeonato Mundial de Halterofilia se celebró en Bogotá (Colombia) entre el 5 y el 16 de diciembre de 2022 bajo la organización de la Federación Internacional de Halterofilia (IWF) y la Federación Colombiana de Halterofilia.",
+          "extract_html": "<p>El <b>LXXXVII Campeonato Mundial de Halterofilia</b> se celebró en Bogotá (Colombia) entre el 5 y el 16 de diciembre de 2022 bajo la organización de la Federación Internacional de Halterofilia (IWF) y la Federación Colombiana de Halterofilia.</p>",
+          "normalizedtitle": "Campeonato Mundial de Halterofilia de 2022"
+        },
+        {
+          "type": "standard",
+          "title": "Chongqing",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Chongqing</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q11725",
+          "titles": {
+            "canonical": "Chongqing",
+            "normalized": "Chongqing",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Chongqing</span></span>"
+          },
+          "pageid": 119164,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Chongqing_Skyline_At_Night.png/330px-Chongqing_Skyline_At_Night.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 220
+          },
+          "originalimage": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Chongqing_Skyline_At_Night.png/3840px-Chongqing_Skyline_At_Night.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 5712,
+            "height": 3808
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "176067632",
+          "tid": "fb5de246-d44d-11f1-8b5c-756c4fb72a92",
+          "timestamp": "2026-10-30T10:38:02Z",
+          "description": "municipalidad de China",
+          "description_source": "central",
+          "coordinates": {
+            "lat": 29.55,
+            "lon": 106.50694444
+          },
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Chongqing",
+              "revisions": "https://es.wikipedia.org/wiki/Chongqing?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Chongqing?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Chongqing"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Chongqing",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Chongqing",
+              "edit": "https://es.wikipedia.org/wiki/Chongqing?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Chongqing"
+            }
+          },
+          "extract": "Chongqing es uno de los cuatro municipios bajo jurisdicción central de la República Popular China. Se creó como municipio, el 14 de marzo de 1997, para potenciar la zona y controlar la presa de las Tres Gargantas. Hasta antes de crearse como municipio formaba parte de la provincia de Sichuan.",
+          "extract_html": "<p><b>Chongqing</b> es uno de los cuatro municipios bajo jurisdicción central de la República Popular China. Se creó como municipio, el 14 de marzo de 1997, para potenciar la zona y controlar la presa de las Tres Gargantas. Hasta antes de crearse como municipio formaba parte de la provincia de Sichuan.</p>",
+          "normalizedtitle": "Chongqing"
+        },
+        {
+          "type": "standard",
+          "title": "COVID-19",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">COVID-19</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q84263196",
+          "titles": {
+            "canonical": "COVID-19",
+            "normalized": "COVID-19",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">COVID-19</span></span>"
+          },
+          "pageid": 9291525,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Symptoms_of_coronavirus_disease_2019_2.0-es.svg/langes-330px-Symptoms_of_coronavirus_disease_2019_2.0-es.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 243
+          },
+          "originalimage": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Symptoms_of_coronavirus_disease_2019_2.0-es.svg/langes-3840px-Symptoms_of_coronavirus_disease_2019_2.0-es.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 1928,
+            "height": 1421
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "176282136",
+          "tid": "c805723d-df7a-11f1-9ad5-366d6c6e5b87",
+          "timestamp": "2026-11-13T15:56:26Z",
+          "description": "enfermedad infecciosa causada por el virus SARS-CoV-2",
+          "description_source": "central",
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/COVID-19",
+              "revisions": "https://es.wikipedia.org/wiki/COVID-19?action=history",
+              "edit": "https://es.wikipedia.org/wiki/COVID-19?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:COVID-19"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/COVID-19",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/COVID-19",
+              "edit": "https://es.wikipedia.org/wiki/COVID-19?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:COVID-19"
+            }
+          },
+          "extract": "La enfermedad por coronavirus de 2019, más conocida como COVID-19, covid-19 o covid, e incorrectamente llamada neumonía por coronavirus o coronavirus, es una enfermedad infecciosa causada por el SARS-CoV-2.El total de fallecidos hasta 2024 era de 6.881.955. Asimismo, a fecha de 2023, se habían administrado un total de 13.338.833.198 vacunas.",
+          "extract_html": "<p>La <b>enfermedad por coronavirus de 2019</b>, más conocida como <b>COVID-19</b>, <b>covid-19</b> o <b>covid</b>, e incorrectamente llamada <b>neumonía por coronavirus</b> o <b>coronavirus</b>, es una enfermedad infecciosa causada por el SARS-CoV-2.El total de fallecidos hasta 2024 era de 6.881.955. Asimismo, a fecha de 2023, se habían administrado un total de 13.338.833.198 vacunas.</p>",
+          "normalizedtitle": "COVID-19"
+        }
+      ],
+      "year": 2022
+    },
+    {
+      "text": "en el Estadio El Teniente, ubicado en la ciudad de Rancagua (Chile), el Club de Fútbol Universidad de Chile logra la hazaña de evitar el descenso a la Primera B de Chile anotando tres goles en los últimos 10 minutos de partido contra el club Unión La Calera.",
+      "pages": [
+        {
+          "type": "standard",
+          "title": "Estadio_El_Teniente",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Estadio El Teniente</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q991407",
+          "titles": {
+            "canonical": "Estadio_El_Teniente",
+            "normalized": "Estadio El Teniente",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Estadio El Teniente</span></span>"
+          },
+          "pageid": 297997,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/20250830_Estadio_Codelco_El_Teniente_2.jpg/330px-20250830_Estadio_Codelco_El_Teniente_2.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 227
+          },
+          "originalimage": {
+            "source": "https://upload.wikimedia.org/wikipedia/commons/6/6d/20250830_Estadio_Codelco_El_Teniente_2.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "width": 3636,
+            "height": 2499
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "176310982",
+          "tid": "ac37d37a-e118-11f1-a27b-08cb05899f94",
+          "timestamp": "2026-11-15T17:19:11Z",
+          "description": "Estadio en Rancagua, Chile",
+          "description_source": "central",
+          "coordinates": {
+            "lat": -34.17777778,
+            "lon": -70.7375
+          },
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Estadio_El_Teniente",
+              "revisions": "https://es.wikipedia.org/wiki/Estadio_El_Teniente?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Estadio_El_Teniente?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Estadio_El_Teniente"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Estadio_El_Teniente",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Estadio_El_Teniente",
+              "edit": "https://es.wikipedia.org/wiki/Estadio_El_Teniente?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Estadio_El_Teniente"
+            }
+          },
+          "extract": "El Parque y Estadio Codelco El Teniente es un recinto polideportivo y estadio chileno ubicado en la ciudad de Rancagua, inaugurado en 1945 y propiedad de Codelco. Es uno de los principales recintos deportivos de la región de O'Higgins, y se destaca por haber sido una de las cuatro sedes de la Copa Mundial de Fútbol de 1962.",
+          "extract_html": "<p>El <b>Parque y Estadio Codelco El Teniente</b> es un recinto polideportivo y estadio chileno ubicado en la ciudad de Rancagua, inaugurado en 1945 y propiedad de Codelco. Es uno de los principales recintos deportivos de la región de O'Higgins, y se destaca por haber sido una de las cuatro sedes de la Copa Mundial de Fútbol de 1962.</p>",
+          "normalizedtitle": "Estadio El Teniente"
+        },
+        {
+          "type": "standard",
+          "title": "Rancagua",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Rancagua</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q4582",
+          "titles": {
+            "canonical": "Rancagua",
+            "normalized": "Rancagua",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Rancagua</span></span>"
+          },
+          "pageid": 17394,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Plaza_de_los_H%C3%A9roes%2C_Rancagua_20241013_04.jpg/330px-Plaza_de_los_H%C3%A9roes%2C_Rancagua_20241013_04.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 220
+          },
+          "originalimage": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Plaza_de_los_H%C3%A9roes%2C_Rancagua_20241013_04.jpg/3840px-Plaza_de_los_H%C3%A9roes%2C_Rancagua_20241013_04.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 3973,
+            "height": 2649
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "176516037",
+          "tid": "0a23ec73-ebf0-11f1-ae98-67393b3ab36a",
+          "timestamp": "2026-11-29T12:26:02Z",
+          "description": "ciudad de Chile",
+          "description_source": "central",
+          "coordinates": {
+            "lat": -34.16538889,
+            "lon": -70.73980556
+          },
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Rancagua",
+              "revisions": "https://es.wikipedia.org/wiki/Rancagua?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Rancagua?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Rancagua"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Rancagua",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Rancagua",
+              "edit": "https://es.wikipedia.org/wiki/Rancagua?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Rancagua"
+            }
+          },
+          "extract": "Rancagua es una ciudad y comuna de la zona central de Chile, capital de la provincia de Cachapoal y de la región del Libertador General Bernardo O'Higgins. Debido a la gran expansión de la ciudad durante los últimos años, actualmente conforma el Área Metropolitana de O'Higgins (AMO'H) con las comunas de Machalí, Graneros y Olivar, siendo la octava aglomeración urbana más poblada del país.",
+          "extract_html": "<p><b>Rancagua</b> es una ciudad y comuna de la zona central de Chile, capital de la provincia de Cachapoal y de la región del Libertador General Bernardo O'Higgins. Debido a la gran expansión de la ciudad durante los últimos años, actualmente conforma el Área Metropolitana de O'Higgins (AMO'H) con las comunas de Machalí, Graneros y Olivar, siendo la octava aglomeración urbana más poblada del país.</p>",
+          "normalizedtitle": "Rancagua"
+        },
+        {
+          "type": "standard",
+          "title": "Club_Universidad_de_Chile",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Club Universidad de Chile</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q737753",
+          "titles": {
+            "canonical": "Club_Universidad_de_Chile",
+            "normalized": "Club Universidad de Chile",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Club Universidad de Chile</span></span>"
+          },
+          "pageid": 99185,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Emblema_del_Club_Universidad_de_Chile.png/330px-Emblema_del_Club_Universidad_de_Chile.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 436
+          },
+          "originalimage": {
+            "source": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Emblema_del_Club_Universidad_de_Chile.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "width": 2155,
+            "height": 2850
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "176495594",
+          "tid": "bb2e6799-eac6-11f1-a6b6-48d107bb3849",
+          "timestamp": "2026-11-28T00:57:49Z",
+          "description": "club de fútbol chileno",
+          "description_source": "central",
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Club_Universidad_de_Chile",
+              "revisions": "https://es.wikipedia.org/wiki/Club_Universidad_de_Chile?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Club_Universidad_de_Chile?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Club_Universidad_de_Chile"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Club_Universidad_de_Chile",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Club_Universidad_de_Chile",
+              "edit": "https://es.wikipedia.org/wiki/Club_Universidad_de_Chile?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Club_Universidad_de_Chile"
+            }
+          },
+          "extract": "El Club Universidad de Chile es un club deportivo profesional de Chile con sede en Santiago. La actual concesionaria del club, Azul Azul S.A., establece que fue fundado el 24 de mayo de 1927, sin embargo, distintos autores e investigadores señalan que la fecha de fundación corresponde al 25 de marzo de 1911.",
+          "extract_html": "<p>El <b>Club Universidad de Chile</b> es un club deportivo profesional de Chile con sede en Santiago. La actual concesionaria del club, Azul Azul S.A., establece que fue fundado el 24 de mayo de 1927, sin embargo, distintos autores e investigadores señalan que la fecha de fundación corresponde al 25 de marzo de 1911.</p>",
+          "normalizedtitle": "Club Universidad de Chile"
+        },
+        {
+          "type": "standard",
+          "title": "Liga_de_Ascenso_de_Chile",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Liga de Ascenso de Chile</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q2686290",
+          "titles": {
+            "canonical": "Liga_de_Ascenso_de_Chile",
+            "normalized": "Liga de Ascenso de Chile",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Liga de Ascenso de Chile</span></span>"
+          },
+          "pageid": 624991,
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "176524011",
+          "tid": "af1de355-ec47-11f1-b636-59184f9a62e3",
+          "timestamp": "2026-11-29T22:53:25Z",
+          "description": "torneo de segundo nivel del fútbol profesional masculino de Chile",
+          "description_source": "central",
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Liga_de_Ascenso_de_Chile",
+              "revisions": "https://es.wikipedia.org/wiki/Liga_de_Ascenso_de_Chile?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Liga_de_Ascenso_de_Chile?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Liga_de_Ascenso_de_Chile"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Liga_de_Ascenso_de_Chile",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Liga_de_Ascenso_de_Chile",
+              "edit": "https://es.wikipedia.org/wiki/Liga_de_Ascenso_de_Chile?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Liga_de_Ascenso_de_Chile"
+            }
+          },
+          "extract": "La Liga de Ascenso es el campeonato de segunda categoría del fútbol chileno. Es la división inferior a la Primera División de Chile, y es organizada por la Asociación Nacional de Fútbol Profesional (ANFP), perteneciente a la Federación de Fútbol de Chile. Corresponde a una de las 3 categorías profesionales del fútbol en Chile.",
+          "extract_html": "<p>La <b>Liga de Ascenso</b> es el campeonato de segunda categoría del fútbol chileno. Es la división inferior a la Primera División de Chile, y es organizada por la Asociación Nacional de Fútbol Profesional (ANFP), perteneciente a la Federación de Fútbol de Chile. Corresponde a una de las 3 categorías profesionales del fútbol en Chile.</p>",
+          "normalizedtitle": "Liga de Ascenso de Chile"
+        },
+        {
+          "type": "standard",
+          "title": "Club_de_Deportes_Unión_La_Calera",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Club de Deportes Unión La Calera</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q719383",
+          "titles": {
+            "canonical": "Club_de_Deportes_Unión_La_Calera",
+            "normalized": "Club de Deportes Unión La Calera",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Club de Deportes Unión La Calera</span></span>"
+          },
+          "pageid": 260559,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Escudo_Union_La_Calera.png/330px-Escudo_Union_La_Calera.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 356
+          },
+          "originalimage": {
+            "source": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Escudo_Union_La_Calera.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "width": 1000,
+            "height": 1080
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "176451437",
+          "tid": "cfbef55f-e863-11f1-bb7e-cbf908aa6f6e",
+          "timestamp": "2026-11-25T00:04:41Z",
+          "description": "club de fútbol chileno, de la ciudad de La Calera",
+          "description_source": "central",
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Club_de_Deportes_Uni%C3%B3n_La_Calera",
+              "revisions": "https://es.wikipedia.org/wiki/Club_de_Deportes_Uni%C3%B3n_La_Calera?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Club_de_Deportes_Uni%C3%B3n_La_Calera?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Club_de_Deportes_Uni%C3%B3n_La_Calera"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Club_de_Deportes_Uni%C3%B3n_La_Calera",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Club_de_Deportes_Uni%C3%B3n_La_Calera",
+              "edit": "https://es.wikipedia.org/wiki/Club_de_Deportes_Uni%C3%B3n_La_Calera?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Club_de_Deportes_Uni%C3%B3n_La_Calera"
+            }
+          },
+          "extract": "El Club de Deportes Unión La Calera es un club de fútbol de Chile de la ciudad de La Calera, Región de Valparaíso. Desde la temporada 2018 juega en la Liga de Primera de Chile.",
+          "extract_html": "<p>El <b>Club de Deportes Unión La Calera</b> es un club de fútbol de Chile de la ciudad de La Calera, Región de Valparaíso. Desde la temporada 2018 juega en la Liga de Primera de Chile.</p>",
+          "normalizedtitle": "Club de Deportes Unión La Calera"
+        }
+      ],
+      "year": 2021
+    },
+    {
+      "text": "se celebra el primer Gran Premio de Arabia Saudita de Fórmula 1.",
+      "pages": [
+        {
+          "type": "standard",
+          "title": "Gran_Premio_de_Arabia_Saudita",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Gran Premio de Arabia Saudita</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q101206065",
+          "titles": {
+            "canonical": "Gran_Premio_de_Arabia_Saudita",
+            "normalized": "Gran Premio de Arabia Saudita",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Gran Premio de Arabia Saudita</span></span>"
+          },
+          "pageid": 9655876,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Jeddah_Street_Circuit_2021.svg/langes-330px-Jeddah_Street_Circuit_2021.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 206
+          },
+          "originalimage": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Jeddah_Street_Circuit_2021.svg/langes-3840px-Jeddah_Street_Circuit_2021.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 2000,
+            "height": 1250
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "174609912",
+          "tid": "c1f2af75-8ba4-11f1-8388-ea154bbce42f",
+          "timestamp": "2026-07-29T23:25:17Z",
+          "description": "Carrera de automovilismo de velocidad",
+          "description_source": "central",
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Gran_Premio_de_Arabia_Saudita",
+              "revisions": "https://es.wikipedia.org/wiki/Gran_Premio_de_Arabia_Saudita?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Gran_Premio_de_Arabia_Saudita?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Gran_Premio_de_Arabia_Saudita"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Gran_Premio_de_Arabia_Saudita",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Gran_Premio_de_Arabia_Saudita",
+              "edit": "https://es.wikipedia.org/wiki/Gran_Premio_de_Arabia_Saudita?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Gran_Premio_de_Arabia_Saudita"
+            }
+          },
+          "extract": "El Gran Premio de Arabia Saudita es una carrera de automovilismo de velocidad puntuable para el Campeonato Mundial de Fórmula 1 a partir de 2021.",
+          "extract_html": "<p>El <b>Gran Premio de Arabia Saudita</b> es una carrera de automovilismo de velocidad puntuable para el Campeonato Mundial de Fórmula 1 a partir de 2021.</p>",
+          "normalizedtitle": "Gran Premio de Arabia Saudita"
+        },
+        {
+          "type": "standard",
+          "title": "Fórmula_1",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Fórmula 1</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q1968",
+          "titles": {
+            "canonical": "Fórmula_1",
+            "normalized": "Fórmula 1",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Fórmula 1</span></span>"
+          },
+          "pageid": 51705,
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "176546666",
+          "tid": "1d5ec3b0-ed72-11f1-8f34-9dab6ee31926",
+          "timestamp": "2026-12-01T10:29:40Z",
+          "description": "campeonato mundial de automovilismo",
+          "description_source": "central",
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/F%C3%B3rmula_1",
+              "revisions": "https://es.wikipedia.org/wiki/F%C3%B3rmula_1?action=history",
+              "edit": "https://es.wikipedia.org/wiki/F%C3%B3rmula_1?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:F%C3%B3rmula_1"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/F%C3%B3rmula_1",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/F%C3%B3rmula_1",
+              "edit": "https://es.wikipedia.org/wiki/F%C3%B3rmula_1?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:F%C3%B3rmula_1"
+            }
+          },
+          "extract": "El Campeonato Mundial de Fórmula 1 de la FIA, más conocido como Fórmula 1, F1 o Fórmula Uno, es la principal competición de automovilismo internacional y el campeonato de deportes de motor más popular y prestigioso del mundo. La entidad que la dirige es la Federación Internacional del Automóvil (FIA). Desde septiembre de 2016, tras la adquisición de Formula One Group, la empresa estadounidense Liberty Media es la responsable de gestionar y operar el campeonato.",
+          "extract_html": "<p>El <b>Campeonato Mundial de Fórmula 1 de la FIA</b>, más conocido como <b>Fórmula 1</b>, <b>F1</b> o <b>Fórmula Uno</b>, es la principal competición de automovilismo internacional y el campeonato de deportes de motor más popular y prestigioso del mundo. La entidad que la dirige es la Federación Internacional del Automóvil (FIA). Desde septiembre de 2016, tras la adquisición de Formula One Group, la empresa estadounidense Liberty Media es la responsable de gestionar y operar el campeonato.</p>",
+          "normalizedtitle": "Fórmula 1"
+        }
+      ],
+      "year": 2021
     }
   ]
 }
