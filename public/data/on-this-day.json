@@ -1,923 +1,761 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "source": "Wikimedia",
   "items": [
     {
-      "text": "en Perú, el expresidente Alberto Fujimori recupera su libertad tras darse a conocer el fallo del Tribunal Constitucional en la que procedía su excarcelación.",
+      "text": "en Argentina, al emitirse la sentencia contra Cristina Fernández de Kirchner, se condenó penalmente por primera vez a un vicepresidente mientras ejercía su cargo por corrupción.",
       "pages": [
         {
           "type": "standard",
-          "title": "Alberto_Fujimori",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Alberto Fujimori</span></span>",
+          "title": "Argentina",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Argentina</span></span>",
           "namespace": {
             "id": 0,
             "text": ""
           },
-          "wikibase_item": "Q133040",
+          "wikibase_item": "Q414",
           "titles": {
-            "canonical": "Alberto_Fujimori",
-            "normalized": "Alberto Fujimori",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Alberto Fujimori</span></span>"
+            "canonical": "Argentina",
+            "normalized": "Argentina",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Argentina</span></span>"
           },
-          "pageid": 9914,
+          "pageid": 10,
           "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Alberto_Fujimori_en_1991.jpg/330px-Alberto_Fujimori_en_1991.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 454
-          },
-          "originalimage": {
-            "source": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Alberto_Fujimori_en_1991.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-            "width": 839,
-            "height": 1153
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "176593155",
-          "tid": "48892477-efbd-11f1-9b76-c548a94f813c",
-          "timestamp": "2026-12-04T08:32:47Z",
-          "description": "presidente del Perú de 1990 a 2000",
-          "description_source": "central",
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Alberto_Fujimori",
-              "revisions": "https://es.wikipedia.org/wiki/Alberto_Fujimori?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Alberto_Fujimori?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Alberto_Fujimori"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Alberto_Fujimori",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Alberto_Fujimori",
-              "edit": "https://es.wikipedia.org/wiki/Alberto_Fujimori?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Alberto_Fujimori"
-            }
-          },
-          "extract": "Alberto Kenya Fujimori Inomoto fue un político e ingeniero agrónomo peruano-japonés, presidente de la República del Perú desde el 28 de julio de 1990 hasta su destitución por el Congreso el 21 de noviembre de 2000. Su mandato derivó en una dictadura cívico-militar tras el autogolpe de Estado que él mismo lideró en 1992. Dicho régimen dictatorial se caracterizó por la imposición de un drástico programa de reformas neoliberales, el uso sistemático de la propaganda y un grave caso de corrupción política endémica, así como también la perpetración de graves violaciones de los derechos humanos, por las cuales fue juzgado y condenado. Dentro de la historia del Perú, su régimen de más de una década es posicionado como el más largo desde el oncenio de Leguía.",
-          "extract_html": "<p><b>Alberto Kenya Fujimori Inomoto</b> fue un político e ingeniero agrónomo peruano-japonés, presidente de la República del Perú desde el 28 de julio de 1990 hasta su destitución por el Congreso el 21 de noviembre de 2000. Su mandato derivó en una dictadura cívico-militar tras el autogolpe de Estado que él mismo lideró en 1992. Dicho régimen dictatorial se caracterizó por la imposición de un drástico programa de reformas neoliberales, el uso sistemático de la propaganda y un grave caso de corrupción política endémica, así como también la perpetración de graves violaciones de los derechos humanos, por las cuales fue juzgado y condenado. Dentro de la historia del Perú, su régimen de más de una década es posicionado como el más largo desde el oncenio de Leguía.</p>",
-          "normalizedtitle": "Alberto Fujimori"
-        }
-      ],
-      "year": 2023
-    },
-    {
-      "text": "68 km al este de San Francisco (estado de California), un equipo de la inmensa Instalación Nacional de Ignición (del tamaño de un estadio de fútbol) ubicada en el Laboratorio Nacional Lawrence Livermore, realizaron el primer experimento de fusión nuclear controlada de la historia. En 4 nanosegundos, 192 potentes láseres suministraron 512,5 millones de MW (megavatios) de energía a una cápsula de 2 mm de diámetro que contenía deuterio y tritio (isótopos pesados del hidrógeno), generando 3.3 millones de °C. La reacción de fusión produjo aproximadamente 787,5 millones de MW de energía, un 54 % más energía que el láser de entrada, y unas 1500 veces el consumo de energía eléctrica de todo Estados Unidos en ese mismo lapso de tiempo.",
-      "pages": [
-        {
-          "type": "standard",
-          "title": "National_Ignition_Facility",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">National Ignition Facility</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q1431014",
-          "titles": {
-            "canonical": "National_Ignition_Facility",
-            "normalized": "National Ignition Facility",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">National Ignition Facility</span></span>"
-          },
-          "pageid": 336898,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Exterior_patio_of_the_National_Ignition_Facility.jpg/330px-Exterior_patio_of_the_National_Ignition_Facility.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 220
-          },
-          "originalimage": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Exterior_patio_of_the_National_Ignition_Facility.jpg/3840px-Exterior_patio_of_the_National_Ignition_Facility.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 5557,
-            "height": 3705
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "176486609",
-          "tid": "9dbdb54c-ea4e-11f1-9ec0-c90beee5736a",
-          "timestamp": "2026-11-27T10:38:00Z",
-          "description": "instituto de investigación sobre fusión nuclear en EE.UU.",
-          "description_source": "central",
-          "coordinates": {
-            "lat": 37.690859,
-            "lon": -121.700556
-          },
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/National_Ignition_Facility",
-              "revisions": "https://es.wikipedia.org/wiki/National_Ignition_Facility?action=history",
-              "edit": "https://es.wikipedia.org/wiki/National_Ignition_Facility?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:National_Ignition_Facility"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/National_Ignition_Facility",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/National_Ignition_Facility",
-              "edit": "https://es.wikipedia.org/wiki/National_Ignition_Facility?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:National_Ignition_Facility"
-            }
-          },
-          "extract": "La instalación NIF, es un proyecto de investigación sobre fusión por confinamiento inercial que se desarrolla en los Estados Unidos en las instalaciones del Laboratorio Nacional Lawrence Livermore, ubicado en Livermore, California.",
-          "extract_html": "<p>La instalación NIF, es un proyecto de investigación sobre fusión por confinamiento inercial que se desarrolla en los Estados Unidos en las instalaciones del Laboratorio Nacional Lawrence Livermore, ubicado en Livermore, California.</p>",
-          "normalizedtitle": "National Ignition Facility"
-        },
-        {
-          "type": "standard",
-          "title": "Fusión_nuclear",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Fusión nuclear</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q13082",
-          "titles": {
-            "canonical": "Fusión_nuclear",
-            "normalized": "Fusión nuclear",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Fusión nuclear</span></span>"
-          },
-          "pageid": 9922,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Deuterium-tritium_fusion.svg/langes-330px-Deuterium-tritium_fusion.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 396
-          },
-          "originalimage": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Deuterium-tritium_fusion.svg/langes-500px-Deuterium-tritium_fusion.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 500,
-            "height": 600
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "176483100",
-          "tid": "595bf5e1-ea09-11f1-acdb-9c27106e602e",
-          "timestamp": "2026-11-27T02:22:10Z",
-          "description": "proceso por el cual varios núcleos atómicos de carga similar se unen y forman un núcleo más pesado",
-          "description_source": "central",
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Fusi%C3%B3n_nuclear",
-              "revisions": "https://es.wikipedia.org/wiki/Fusi%C3%B3n_nuclear?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Fusi%C3%B3n_nuclear?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Fusi%C3%B3n_nuclear"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Fusi%C3%B3n_nuclear",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Fusi%C3%B3n_nuclear",
-              "edit": "https://es.wikipedia.org/wiki/Fusi%C3%B3n_nuclear?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Fusi%C3%B3n_nuclear"
-            }
-          },
-          "extract": "En física nuclear, la fusión nuclear es una reacción nuclear en la que varios núcleos atómicos se unen y forman un núcleo más pesado. Estas reacciones son, en general, exotérmicas cuando ocurre entre átomos más ligeros que el hierro y endotérmicas si son más pesados. Esta energía absorbida o cedida durante la reacción se debe al efecto conocido como defecto de masa. Las reacciones de fusión, mediadas por la interacción nuclear fuerte, ocurren cuando los átomos ligeros que van a fusionarse disponen de la suficiente energía como para vencer a las fuerzas electromagnéticas que los repelen. Estas condiciones solo se dan a gran temperatura, cuando la materia que forman estos átomos está en estado de plasma. La fusión nuclear es, por tanto, el proceso inverso de la fisión nuclear, reacción nuclear en la que un átomo pesado da lugar a dos átomos más ligeros.",
-          "extract_html": "<p>En física nuclear, la <b>fusión nuclear</b> es una reacción nuclear en la que varios núcleos atómicos se unen y forman un núcleo más pesado. Estas reacciones son, en general, exotérmicas cuando ocurre entre átomos más ligeros que el hierro y endotérmicas si son más pesados. Esta energía absorbida o cedida durante la reacción se debe al efecto conocido como defecto de masa. Las reacciones de fusión, mediadas por la interacción nuclear fuerte, ocurren cuando los átomos ligeros que van a fusionarse disponen de la suficiente energía como para vencer a las fuerzas electromagnéticas que los repelen. Estas condiciones solo se dan a gran temperatura, cuando la materia que forman estos átomos está en estado de plasma. La fusión nuclear es, por tanto, el proceso inverso de la fisión nuclear, reacción nuclear en la que un átomo pesado da lugar a dos átomos más ligeros.</p>",
-          "normalizedtitle": "Fusión nuclear"
-        },
-        {
-          "type": "standard",
-          "title": "Vatio",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Vatio</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q25236",
-          "titles": {
-            "canonical": "Vatio",
-            "normalized": "Vatio",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Vatio</span></span>"
-          },
-          "pageid": 1526741,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Wattmeter.jpg/330px-Wattmeter.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 393
-          },
-          "originalimage": {
-            "source": "https://upload.wikimedia.org/wikipedia/commons/0/01/Wattmeter.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-            "width": 1644,
-            "height": 1960
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "175236980",
-          "tid": "71c60f94-aaaf-11f1-ba12-64ef3bc267c2",
-          "timestamp": "2026-09-07T11:29:53Z",
-          "description": "unidad de potencia del Sistema Internacional de Unidades",
-          "description_source": "central",
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Vatio",
-              "revisions": "https://es.wikipedia.org/wiki/Vatio?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Vatio?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Vatio"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Vatio",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Vatio",
-              "edit": "https://es.wikipedia.org/wiki/Vatio?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Vatio"
-            }
-          },
-          "extract": "El vatio o watt es la unidad derivada coherente del Sistema Internacional de Unidades (SI) para la potencia. Es igual a 1 julio por segundo (1 J/s). Se utiliza para cuantificar la tasa a la que se transfiere la energía. En términos de unidades básicas del SI, el vatio se describe como kg⋅m²/s³.",
-          "extract_html": "<p>El <b>vatio</b> o <i><b>watt</b></i> es la unidad derivada coherente del Sistema Internacional de Unidades (SI) para la potencia. Es igual a 1 julio por segundo (1 J/s). Se utiliza para cuantificar la tasa a la que se transfiere la energía. En términos de unidades básicas del SI, el vatio se describe como kg⋅m²/s³.</p>",
-          "normalizedtitle": "Vatio"
-        },
-        {
-          "type": "standard",
-          "title": "Grado_Celsius",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Grado Celsius</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q25267",
-          "titles": {
-            "canonical": "Grado_Celsius",
-            "normalized": "Grado Celsius",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Grado Celsius</span></span>"
-          },
-          "pageid": 1292,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Digitales_Fieberthermometer_2.jpg/330px-Digitales_Fieberthermometer_2.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 212
-          },
-          "originalimage": {
-            "source": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Digitales_Fieberthermometer_2.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-            "width": 2223,
-            "height": 1428
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "175498170",
-          "tid": "93e6b271-b788-11f1-b96a-ba1afa9fa8f4",
-          "timestamp": "2026-09-23T19:54:25Z",
-          "description": "unidad termométrica",
-          "description_source": "central",
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Grado_Celsius",
-              "revisions": "https://es.wikipedia.org/wiki/Grado_Celsius?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Grado_Celsius?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Grado_Celsius"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Grado_Celsius",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Grado_Celsius",
-              "edit": "https://es.wikipedia.org/wiki/Grado_Celsius?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Grado_Celsius"
-            }
-          },
-          "extract": "El grado Celsius reemplaza, desde 1948, a los grados centígrados en el Sistema Internacional de Unidades. En consecuencia, el grado Celsius se ha convertido en la unidad vigente termométrica, cuyo 0 se ubica 0.01 grados por debajo del punto triple del agua y cuya intensidad calórica equivale a la del grado kelvin.",
-          "extract_html": "<p>El <b>grado Celsius</b> reemplaza, desde 1948, a los <b>grados centígrados</b> en el Sistema Internacional de Unidades. En consecuencia, el grado Celsius se ha convertido en la unidad vigente termométrica, cuyo 0 se ubica 0.01 grados por debajo del punto triple del agua y cuya intensidad calórica equivale a la del grado kelvin.</p>",
-          "normalizedtitle": "Grado Celsius"
-        }
-      ],
-      "year": 2022
-    },
-    {
-      "text": "en Bogotá (Colombia) se realiza la edición 87.º del Campeonato Mundial de Halterofilia, que originalmente se iba a celebrar en la ciudad china de Chongqing pero se trasladó debido a los rebrotes por covid‑19.",
-      "pages": [
-        {
-          "type": "standard",
-          "title": "Campeonato_Mundial_de_Halterofilia_de_2022",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Campeonato Mundial de Halterofilia de 2022</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q73619597",
-          "titles": {
-            "canonical": "Campeonato_Mundial_de_Halterofilia_de_2022",
-            "normalized": "Campeonato Mundial de Halterofilia de 2022",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Campeonato Mundial de Halterofilia de 2022</span></span>"
-          },
-          "pageid": 9098755,
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "174814597",
-          "tid": "c72b1003-961a-11f1-891d-abff241f39b0",
-          "timestamp": "2026-08-12T06:55:18Z",
-          "description": "87.ª edición deportiva, celebrada en Colombia",
-          "description_source": "central",
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Campeonato_Mundial_de_Halterofilia_de_2022",
-              "revisions": "https://es.wikipedia.org/wiki/Campeonato_Mundial_de_Halterofilia_de_2022?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Campeonato_Mundial_de_Halterofilia_de_2022?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Campeonato_Mundial_de_Halterofilia_de_2022"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Campeonato_Mundial_de_Halterofilia_de_2022",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Campeonato_Mundial_de_Halterofilia_de_2022",
-              "edit": "https://es.wikipedia.org/wiki/Campeonato_Mundial_de_Halterofilia_de_2022?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Campeonato_Mundial_de_Halterofilia_de_2022"
-            }
-          },
-          "extract": "El LXXXVII Campeonato Mundial de Halterofilia se celebró en Bogotá (Colombia) entre el 5 y el 16 de diciembre de 2022 bajo la organización de la Federación Internacional de Halterofilia (IWF) y la Federación Colombiana de Halterofilia.",
-          "extract_html": "<p>El <b>LXXXVII Campeonato Mundial de Halterofilia</b> se celebró en Bogotá (Colombia) entre el 5 y el 16 de diciembre de 2022 bajo la organización de la Federación Internacional de Halterofilia (IWF) y la Federación Colombiana de Halterofilia.</p>",
-          "normalizedtitle": "Campeonato Mundial de Halterofilia de 2022"
-        },
-        {
-          "type": "standard",
-          "title": "Chongqing",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Chongqing</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q11725",
-          "titles": {
-            "canonical": "Chongqing",
-            "normalized": "Chongqing",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Chongqing</span></span>"
-          },
-          "pageid": 119164,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Chongqing_Skyline_At_Night.png/330px-Chongqing_Skyline_At_Night.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 220
-          },
-          "originalimage": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Chongqing_Skyline_At_Night.png/3840px-Chongqing_Skyline_At_Night.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 5712,
-            "height": 3808
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "176067632",
-          "tid": "fb5de246-d44d-11f1-8b5c-756c4fb72a92",
-          "timestamp": "2026-10-30T10:38:02Z",
-          "description": "municipalidad de China",
-          "description_source": "central",
-          "coordinates": {
-            "lat": 29.55,
-            "lon": 106.50694444
-          },
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Chongqing",
-              "revisions": "https://es.wikipedia.org/wiki/Chongqing?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Chongqing?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Chongqing"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Chongqing",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Chongqing",
-              "edit": "https://es.wikipedia.org/wiki/Chongqing?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Chongqing"
-            }
-          },
-          "extract": "Chongqing es uno de los cuatro municipios bajo jurisdicción central de la República Popular China. Se creó como municipio, el 14 de marzo de 1997, para potenciar la zona y controlar la presa de las Tres Gargantas. Hasta antes de crearse como municipio formaba parte de la provincia de Sichuan.",
-          "extract_html": "<p><b>Chongqing</b> es uno de los cuatro municipios bajo jurisdicción central de la República Popular China. Se creó como municipio, el 14 de marzo de 1997, para potenciar la zona y controlar la presa de las Tres Gargantas. Hasta antes de crearse como municipio formaba parte de la provincia de Sichuan.</p>",
-          "normalizedtitle": "Chongqing"
-        },
-        {
-          "type": "standard",
-          "title": "COVID-19",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">COVID-19</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q84263196",
-          "titles": {
-            "canonical": "COVID-19",
-            "normalized": "COVID-19",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">COVID-19</span></span>"
-          },
-          "pageid": 9291525,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Symptoms_of_coronavirus_disease_2019_2.0-es.svg/langes-330px-Symptoms_of_coronavirus_disease_2019_2.0-es.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 243
-          },
-          "originalimage": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Symptoms_of_coronavirus_disease_2019_2.0-es.svg/langes-3840px-Symptoms_of_coronavirus_disease_2019_2.0-es.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 1928,
-            "height": 1421
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "176282136",
-          "tid": "c805723d-df7a-11f1-9ad5-366d6c6e5b87",
-          "timestamp": "2026-11-13T15:56:26Z",
-          "description": "enfermedad infecciosa causada por el virus SARS-CoV-2",
-          "description_source": "central",
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/COVID-19",
-              "revisions": "https://es.wikipedia.org/wiki/COVID-19?action=history",
-              "edit": "https://es.wikipedia.org/wiki/COVID-19?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:COVID-19"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/COVID-19",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/COVID-19",
-              "edit": "https://es.wikipedia.org/wiki/COVID-19?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:COVID-19"
-            }
-          },
-          "extract": "La enfermedad por coronavirus de 2019, más conocida como COVID-19, covid-19 o covid, e incorrectamente llamada neumonía por coronavirus o coronavirus, es una enfermedad infecciosa causada por el SARS-CoV-2.El total de fallecidos hasta 2024 era de 6.881.955. Asimismo, a fecha de 2023, se habían administrado un total de 13.338.833.198 vacunas.",
-          "extract_html": "<p>La <b>enfermedad por coronavirus de 2019</b>, más conocida como <b>COVID-19</b>, <b>covid-19</b> o <b>covid</b>, e incorrectamente llamada <b>neumonía por coronavirus</b> o <b>coronavirus</b>, es una enfermedad infecciosa causada por el SARS-CoV-2.El total de fallecidos hasta 2024 era de 6.881.955. Asimismo, a fecha de 2023, se habían administrado un total de 13.338.833.198 vacunas.</p>",
-          "normalizedtitle": "COVID-19"
-        }
-      ],
-      "year": 2022
-    },
-    {
-      "text": "en el Estadio El Teniente, ubicado en la ciudad de Rancagua (Chile), el Club de Fútbol Universidad de Chile logra la hazaña de evitar el descenso a la Primera B de Chile anotando tres goles en los últimos 10 minutos de partido contra el club Unión La Calera.",
-      "pages": [
-        {
-          "type": "standard",
-          "title": "Estadio_El_Teniente",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Estadio El Teniente</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q991407",
-          "titles": {
-            "canonical": "Estadio_El_Teniente",
-            "normalized": "Estadio El Teniente",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Estadio El Teniente</span></span>"
-          },
-          "pageid": 297997,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/20250830_Estadio_Codelco_El_Teniente_2.jpg/330px-20250830_Estadio_Codelco_El_Teniente_2.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 227
-          },
-          "originalimage": {
-            "source": "https://upload.wikimedia.org/wikipedia/commons/6/6d/20250830_Estadio_Codelco_El_Teniente_2.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-            "width": 3636,
-            "height": 2499
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "176310982",
-          "tid": "ac37d37a-e118-11f1-a27b-08cb05899f94",
-          "timestamp": "2026-11-15T17:19:11Z",
-          "description": "Estadio en Rancagua, Chile",
-          "description_source": "central",
-          "coordinates": {
-            "lat": -34.17777778,
-            "lon": -70.7375
-          },
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Estadio_El_Teniente",
-              "revisions": "https://es.wikipedia.org/wiki/Estadio_El_Teniente?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Estadio_El_Teniente?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Estadio_El_Teniente"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Estadio_El_Teniente",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Estadio_El_Teniente",
-              "edit": "https://es.wikipedia.org/wiki/Estadio_El_Teniente?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Estadio_El_Teniente"
-            }
-          },
-          "extract": "El Parque y Estadio Codelco El Teniente es un recinto polideportivo y estadio chileno ubicado en la ciudad de Rancagua, inaugurado en 1945 y propiedad de Codelco. Es uno de los principales recintos deportivos de la región de O'Higgins, y se destaca por haber sido una de las cuatro sedes de la Copa Mundial de Fútbol de 1962.",
-          "extract_html": "<p>El <b>Parque y Estadio Codelco El Teniente</b> es un recinto polideportivo y estadio chileno ubicado en la ciudad de Rancagua, inaugurado en 1945 y propiedad de Codelco. Es uno de los principales recintos deportivos de la región de O'Higgins, y se destaca por haber sido una de las cuatro sedes de la Copa Mundial de Fútbol de 1962.</p>",
-          "normalizedtitle": "Estadio El Teniente"
-        },
-        {
-          "type": "standard",
-          "title": "Rancagua",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Rancagua</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q4582",
-          "titles": {
-            "canonical": "Rancagua",
-            "normalized": "Rancagua",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Rancagua</span></span>"
-          },
-          "pageid": 17394,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Plaza_de_los_H%C3%A9roes%2C_Rancagua_20241013_04.jpg/330px-Plaza_de_los_H%C3%A9roes%2C_Rancagua_20241013_04.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 220
-          },
-          "originalimage": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Plaza_de_los_H%C3%A9roes%2C_Rancagua_20241013_04.jpg/3840px-Plaza_de_los_H%C3%A9roes%2C_Rancagua_20241013_04.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 3973,
-            "height": 2649
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "176516037",
-          "tid": "0a23ec73-ebf0-11f1-ae98-67393b3ab36a",
-          "timestamp": "2026-11-29T12:26:02Z",
-          "description": "ciudad de Chile",
-          "description_source": "central",
-          "coordinates": {
-            "lat": -34.16538889,
-            "lon": -70.73980556
-          },
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Rancagua",
-              "revisions": "https://es.wikipedia.org/wiki/Rancagua?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Rancagua?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Rancagua"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Rancagua",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Rancagua",
-              "edit": "https://es.wikipedia.org/wiki/Rancagua?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Rancagua"
-            }
-          },
-          "extract": "Rancagua es una ciudad y comuna de la zona central de Chile, capital de la provincia de Cachapoal y de la región del Libertador General Bernardo O'Higgins. Debido a la gran expansión de la ciudad durante los últimos años, actualmente conforma el Área Metropolitana de O'Higgins (AMO'H) con las comunas de Machalí, Graneros y Olivar, siendo la octava aglomeración urbana más poblada del país.",
-          "extract_html": "<p><b>Rancagua</b> es una ciudad y comuna de la zona central de Chile, capital de la provincia de Cachapoal y de la región del Libertador General Bernardo O'Higgins. Debido a la gran expansión de la ciudad durante los últimos años, actualmente conforma el Área Metropolitana de O'Higgins (AMO'H) con las comunas de Machalí, Graneros y Olivar, siendo la octava aglomeración urbana más poblada del país.</p>",
-          "normalizedtitle": "Rancagua"
-        },
-        {
-          "type": "standard",
-          "title": "Club_Universidad_de_Chile",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Club Universidad de Chile</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q737753",
-          "titles": {
-            "canonical": "Club_Universidad_de_Chile",
-            "normalized": "Club Universidad de Chile",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Club Universidad de Chile</span></span>"
-          },
-          "pageid": 99185,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Emblema_del_Club_Universidad_de_Chile.png/330px-Emblema_del_Club_Universidad_de_Chile.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 436
-          },
-          "originalimage": {
-            "source": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Emblema_del_Club_Universidad_de_Chile.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-            "width": 2155,
-            "height": 2850
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "176495594",
-          "tid": "bb2e6799-eac6-11f1-a6b6-48d107bb3849",
-          "timestamp": "2026-11-28T00:57:49Z",
-          "description": "club de fútbol chileno",
-          "description_source": "central",
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Club_Universidad_de_Chile",
-              "revisions": "https://es.wikipedia.org/wiki/Club_Universidad_de_Chile?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Club_Universidad_de_Chile?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Club_Universidad_de_Chile"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Club_Universidad_de_Chile",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Club_Universidad_de_Chile",
-              "edit": "https://es.wikipedia.org/wiki/Club_Universidad_de_Chile?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Club_Universidad_de_Chile"
-            }
-          },
-          "extract": "El Club Universidad de Chile es un club deportivo profesional de Chile con sede en Santiago. La actual concesionaria del club, Azul Azul S.A., establece que fue fundado el 24 de mayo de 1927, sin embargo, distintos autores e investigadores señalan que la fecha de fundación corresponde al 25 de marzo de 1911.",
-          "extract_html": "<p>El <b>Club Universidad de Chile</b> es un club deportivo profesional de Chile con sede en Santiago. La actual concesionaria del club, Azul Azul S.A., establece que fue fundado el 24 de mayo de 1927, sin embargo, distintos autores e investigadores señalan que la fecha de fundación corresponde al 25 de marzo de 1911.</p>",
-          "normalizedtitle": "Club Universidad de Chile"
-        },
-        {
-          "type": "standard",
-          "title": "Liga_de_Ascenso_de_Chile",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Liga de Ascenso de Chile</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q2686290",
-          "titles": {
-            "canonical": "Liga_de_Ascenso_de_Chile",
-            "normalized": "Liga de Ascenso de Chile",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Liga de Ascenso de Chile</span></span>"
-          },
-          "pageid": 624991,
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "176524011",
-          "tid": "af1de355-ec47-11f1-b636-59184f9a62e3",
-          "timestamp": "2026-11-29T22:53:25Z",
-          "description": "torneo de segundo nivel del fútbol profesional masculino de Chile",
-          "description_source": "central",
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Liga_de_Ascenso_de_Chile",
-              "revisions": "https://es.wikipedia.org/wiki/Liga_de_Ascenso_de_Chile?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Liga_de_Ascenso_de_Chile?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Liga_de_Ascenso_de_Chile"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Liga_de_Ascenso_de_Chile",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Liga_de_Ascenso_de_Chile",
-              "edit": "https://es.wikipedia.org/wiki/Liga_de_Ascenso_de_Chile?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Liga_de_Ascenso_de_Chile"
-            }
-          },
-          "extract": "La Liga de Ascenso es el campeonato de segunda categoría del fútbol chileno. Es la división inferior a la Primera División de Chile, y es organizada por la Asociación Nacional de Fútbol Profesional (ANFP), perteneciente a la Federación de Fútbol de Chile. Corresponde a una de las 3 categorías profesionales del fútbol en Chile.",
-          "extract_html": "<p>La <b>Liga de Ascenso</b> es el campeonato de segunda categoría del fútbol chileno. Es la división inferior a la Primera División de Chile, y es organizada por la Asociación Nacional de Fútbol Profesional (ANFP), perteneciente a la Federación de Fútbol de Chile. Corresponde a una de las 3 categorías profesionales del fútbol en Chile.</p>",
-          "normalizedtitle": "Liga de Ascenso de Chile"
-        },
-        {
-          "type": "standard",
-          "title": "Club_de_Deportes_Unión_La_Calera",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Club de Deportes Unión La Calera</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q719383",
-          "titles": {
-            "canonical": "Club_de_Deportes_Unión_La_Calera",
-            "normalized": "Club de Deportes Unión La Calera",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Club de Deportes Unión La Calera</span></span>"
-          },
-          "pageid": 260559,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Escudo_Union_La_Calera.png/330px-Escudo_Union_La_Calera.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 356
-          },
-          "originalimage": {
-            "source": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Escudo_Union_La_Calera.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-            "width": 1000,
-            "height": 1080
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "176451437",
-          "tid": "cfbef55f-e863-11f1-bb7e-cbf908aa6f6e",
-          "timestamp": "2026-11-25T00:04:41Z",
-          "description": "club de fútbol chileno, de la ciudad de La Calera",
-          "description_source": "central",
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Club_de_Deportes_Uni%C3%B3n_La_Calera",
-              "revisions": "https://es.wikipedia.org/wiki/Club_de_Deportes_Uni%C3%B3n_La_Calera?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Club_de_Deportes_Uni%C3%B3n_La_Calera?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Club_de_Deportes_Uni%C3%B3n_La_Calera"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Club_de_Deportes_Uni%C3%B3n_La_Calera",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Club_de_Deportes_Uni%C3%B3n_La_Calera",
-              "edit": "https://es.wikipedia.org/wiki/Club_de_Deportes_Uni%C3%B3n_La_Calera?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Club_de_Deportes_Uni%C3%B3n_La_Calera"
-            }
-          },
-          "extract": "El Club de Deportes Unión La Calera es un club de fútbol de Chile de la ciudad de La Calera, Región de Valparaíso. Desde la temporada 2018 juega en la Liga de Primera de Chile.",
-          "extract_html": "<p>El <b>Club de Deportes Unión La Calera</b> es un club de fútbol de Chile de la ciudad de La Calera, Región de Valparaíso. Desde la temporada 2018 juega en la Liga de Primera de Chile.</p>",
-          "normalizedtitle": "Club de Deportes Unión La Calera"
-        }
-      ],
-      "year": 2021
-    },
-    {
-      "text": "se celebra el primer Gran Premio de Arabia Saudita de Fórmula 1.",
-      "pages": [
-        {
-          "type": "standard",
-          "title": "Gran_Premio_de_Arabia_Saudita",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Gran Premio de Arabia Saudita</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q101206065",
-          "titles": {
-            "canonical": "Gran_Premio_de_Arabia_Saudita",
-            "normalized": "Gran Premio de Arabia Saudita",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Gran Premio de Arabia Saudita</span></span>"
-          },
-          "pageid": 9655876,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Jeddah_Street_Circuit_2021.svg/langes-330px-Jeddah_Street_Circuit_2021.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Flag_of_Argentina.svg/langes-330px-Flag_of_Argentina.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
             "width": 330,
             "height": 206
           },
           "originalimage": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Jeddah_Street_Circuit_2021.svg/langes-3840px-Jeddah_Street_Circuit_2021.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 2000,
-            "height": 1250
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Flag_of_Argentina.svg/langes-960px-Flag_of_Argentina.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 800,
+            "height": 500
           },
           "lang": "es",
           "dir": "ltr",
-          "revision": "174609912",
-          "tid": "c1f2af75-8ba4-11f1-8388-ea154bbce42f",
-          "timestamp": "2026-07-29T23:25:17Z",
-          "description": "Carrera de automovilismo de velocidad",
+          "revision": "176605092",
+          "tid": "7029ca80-f051-11f1-bd21-30270873c5ac",
+          "timestamp": "2026-12-05T02:13:19Z",
+          "description": "país de América del Sur",
           "description_source": "central",
           "content_urls": {
             "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Gran_Premio_de_Arabia_Saudita",
-              "revisions": "https://es.wikipedia.org/wiki/Gran_Premio_de_Arabia_Saudita?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Gran_Premio_de_Arabia_Saudita?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Gran_Premio_de_Arabia_Saudita"
+              "page": "https://es.wikipedia.org/wiki/Argentina",
+              "revisions": "https://es.wikipedia.org/wiki/Argentina?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Argentina?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Argentina"
             },
             "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Gran_Premio_de_Arabia_Saudita",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Gran_Premio_de_Arabia_Saudita",
-              "edit": "https://es.wikipedia.org/wiki/Gran_Premio_de_Arabia_Saudita?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Gran_Premio_de_Arabia_Saudita"
+              "page": "https://es.wikipedia.org/wiki/Argentina",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Argentina",
+              "edit": "https://es.wikipedia.org/wiki/Argentina?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Argentina"
             }
           },
-          "extract": "El Gran Premio de Arabia Saudita es una carrera de automovilismo de velocidad puntuable para el Campeonato Mundial de Fórmula 1 a partir de 2021.",
-          "extract_html": "<p>El <b>Gran Premio de Arabia Saudita</b> es una carrera de automovilismo de velocidad puntuable para el Campeonato Mundial de Fórmula 1 a partir de 2021.</p>",
-          "normalizedtitle": "Gran Premio de Arabia Saudita"
+          "extract": "Argentina, oficialmente República Argentina, es un país soberano ubicado en el extremo sur y sudeste de América del Sur. Adopta la forma de gobierno democrática, federal, representativa y republicana. Se constituye como un país federal descentralizado, compuesto por veintitrés provincias más la Ciudad Autónoma de Buenos Aires, designada como capital federal.",
+          "extract_html": "<p><b>Argentina</b>, oficialmente <b>República Argentina</b>, es un país soberano ubicado en el extremo sur y sudeste de América del Sur. Adopta la forma de gobierno democrática, federal, representativa y republicana. Se constituye como un país federal descentralizado, compuesto por veintitrés provincias más la Ciudad Autónoma de Buenos Aires, designada como capital federal.</p>",
+          "normalizedtitle": "Argentina"
         },
         {
           "type": "standard",
-          "title": "Fórmula_1",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Fórmula 1</span></span>",
+          "title": "Cristina_Fernández_de_Kirchner",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Cristina Fernández de Kirchner</span></span>",
           "namespace": {
             "id": 0,
             "text": ""
           },
-          "wikibase_item": "Q1968",
+          "wikibase_item": "Q40649",
           "titles": {
-            "canonical": "Fórmula_1",
-            "normalized": "Fórmula 1",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Fórmula 1</span></span>"
+            "canonical": "Cristina_Fernández_de_Kirchner",
+            "normalized": "Cristina Fernández de Kirchner",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Cristina Fernández de Kirchner</span></span>"
           },
-          "pageid": 51705,
+          "pageid": 308084,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Cristinakirchnermensaje2010.jpg/330px-Cristinakirchnermensaje2010.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 439
+          },
+          "originalimage": {
+            "source": "https://upload.wikimedia.org/wikipedia/commons/2/22/Cristinakirchnermensaje2010.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "width": 647,
+            "height": 860
+          },
           "lang": "es",
           "dir": "ltr",
-          "revision": "176546666",
-          "tid": "1d5ec3b0-ed72-11f1-8f34-9dab6ee31926",
-          "timestamp": "2026-12-01T10:29:40Z",
-          "description": "campeonato mundial de automovilismo",
+          "revision": "176459665",
+          "tid": "c8d8c68a-e8e5-11f1-a79b-5bfb456a4b08",
+          "timestamp": "2026-11-25T15:35:04Z",
+          "description": "presidenta de Argentina entre 2007 y 2015",
           "description_source": "central",
           "content_urls": {
             "desktop": {
-              "page": "https://es.wikipedia.org/wiki/F%C3%B3rmula_1",
-              "revisions": "https://es.wikipedia.org/wiki/F%C3%B3rmula_1?action=history",
-              "edit": "https://es.wikipedia.org/wiki/F%C3%B3rmula_1?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:F%C3%B3rmula_1"
+              "page": "https://es.wikipedia.org/wiki/Cristina_Fern%C3%A1ndez_de_Kirchner",
+              "revisions": "https://es.wikipedia.org/wiki/Cristina_Fern%C3%A1ndez_de_Kirchner?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Cristina_Fern%C3%A1ndez_de_Kirchner?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Cristina_Fern%C3%A1ndez_de_Kirchner"
             },
             "mobile": {
-              "page": "https://es.wikipedia.org/wiki/F%C3%B3rmula_1",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/F%C3%B3rmula_1",
-              "edit": "https://es.wikipedia.org/wiki/F%C3%B3rmula_1?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:F%C3%B3rmula_1"
+              "page": "https://es.wikipedia.org/wiki/Cristina_Fern%C3%A1ndez_de_Kirchner",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Cristina_Fern%C3%A1ndez_de_Kirchner",
+              "edit": "https://es.wikipedia.org/wiki/Cristina_Fern%C3%A1ndez_de_Kirchner?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Cristina_Fern%C3%A1ndez_de_Kirchner"
             }
           },
-          "extract": "El Campeonato Mundial de Fórmula 1 de la FIA, más conocido como Fórmula 1, F1 o Fórmula Uno, es la principal competición de automovilismo internacional y el campeonato de deportes de motor más popular y prestigioso del mundo. La entidad que la dirige es la Federación Internacional del Automóvil (FIA). Desde septiembre de 2016, tras la adquisición de Formula One Group, la empresa estadounidense Liberty Media es la responsable de gestionar y operar el campeonato.",
-          "extract_html": "<p>El <b>Campeonato Mundial de Fórmula 1 de la FIA</b>, más conocido como <b>Fórmula 1</b>, <b>F1</b> o <b>Fórmula Uno</b>, es la principal competición de automovilismo internacional y el campeonato de deportes de motor más popular y prestigioso del mundo. La entidad que la dirige es la Federación Internacional del Automóvil (FIA). Desde septiembre de 2016, tras la adquisición de Formula One Group, la empresa estadounidense Liberty Media es la responsable de gestionar y operar el campeonato.</p>",
-          "normalizedtitle": "Fórmula 1"
+          "extract": "Cristina Elisabet Fernández de Kirchner, también conocida por sus siglas CFK, es una política y abogada argentina, presidenta de la Nación Argentina entre el 10 de diciembre de 2007 y el 9 de diciembre de 2015 y vicepresidenta de la Nación Argentina entre el 10 de diciembre de 2019 y el 10 de diciembre de 2023. Además, ha ocupado los cargos de diputada provincial de Santa Cruz (1989-1995), primera dama de la Nación (2003-2007), diputada y senadora nacional en representación de las provincias de Santa Cruz y Buenos Aires. Actualmente es la presidenta del Partido Justicialista y líder de la coalición política Fuerza Patria.",
+          "extract_html": "<p><b>Cristina Elisabet Fernández de Kirchner</b>, también conocida por sus siglas <b>CFK</b>, es una política y abogada argentina, presidenta de la Nación Argentina entre el 10 de diciembre de 2007 y el 9 de diciembre de 2015 y vicepresidenta de la Nación Argentina entre el 10 de diciembre de 2019 y el 10 de diciembre de 2023. Además, ha ocupado los cargos de diputada provincial de Santa Cruz (1989-1995), primera dama de la Nación (2003-2007), diputada y senadora nacional en representación de las provincias de Santa Cruz y Buenos Aires. Actualmente es la presidenta del Partido Justicialista y líder de la coalición política Fuerza Patria.</p>",
+          "normalizedtitle": "Cristina Fernández de Kirchner"
         }
       ],
-      "year": 2021
+      "year": 2022
     },
     {
-      "text": "en la Ciudad de México, Andrés Manuel López Obrador asume el Gobierno del Distrito Federal; es el primer gobernante elegido para un periodo de 6 años.",
+      "text": "en la ciudad de Guadalajara (México), el sacerdote Miguel Hidalgo y Costilla declara la abolición de la esclavitud.",
       "pages": [
         {
           "type": "standard",
-          "title": "Ciudad_de_México",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Ciudad de México</span></span>",
+          "title": "Guadalajara_(México)",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Guadalajara (México)</span></span>",
           "namespace": {
             "id": 0,
             "text": ""
           },
-          "wikibase_item": "Q1489",
+          "wikibase_item": "Q9022",
           "titles": {
-            "canonical": "Ciudad_de_México",
-            "normalized": "Ciudad de México",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Ciudad de México</span></span>"
+            "canonical": "Guadalajara_(México)",
+            "normalized": "Guadalajara (México)",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Guadalajara (México)</span></span>"
           },
-          "pageid": 122118,
+          "pageid": 37865,
           "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Catedral_Metropolitana_de_la_Ciudad_de_M%C3%A9xico_1.jpg/330px-Catedral_Metropolitana_de_la_Ciudad_de_M%C3%A9xico_1.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Hospicio_caba%C3%B1as.JPG/330px-Hospicio_caba%C3%B1as.JPG?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
             "width": 330,
-            "height": 186
+            "height": 219
           },
           "originalimage": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Catedral_Metropolitana_de_la_Ciudad_de_M%C3%A9xico_1.jpg/3840px-Catedral_Metropolitana_de_la_Ciudad_de_M%C3%A9xico_1.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 3921,
-            "height": 2206
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Hospicio_caba%C3%B1as.JPG/3840px-Hospicio_caba%C3%B1as.JPG?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 4288,
+            "height": 2848
           },
           "lang": "es",
           "dir": "ltr",
-          "revision": "176477348",
-          "tid": "fd717c3d-e9c8-11f1-b12a-f9f7e0a1b872",
-          "timestamp": "2026-11-26T18:41:28Z",
-          "description": "capital de México",
+          "revision": "176549376",
+          "tid": "485a0ebd-ed94-11f1-98bb-ce17d504dba7",
+          "timestamp": "2026-12-01T14:34:15Z",
+          "description": "capital del estado de Jalisco, México",
           "description_source": "central",
           "coordinates": {
-            "lat": 19.353773,
-            "lon": -99.13589
+            "lat": 20.67638889,
+            "lon": -103.34222222
           },
           "content_urls": {
             "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Ciudad_de_M%C3%A9xico",
-              "revisions": "https://es.wikipedia.org/wiki/Ciudad_de_M%C3%A9xico?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Ciudad_de_M%C3%A9xico?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Ciudad_de_M%C3%A9xico"
+              "page": "https://es.wikipedia.org/wiki/Guadalajara_(M%C3%A9xico)",
+              "revisions": "https://es.wikipedia.org/wiki/Guadalajara_(M%C3%A9xico)?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Guadalajara_(M%C3%A9xico)?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Guadalajara_(M%C3%A9xico)"
             },
             "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Ciudad_de_M%C3%A9xico",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Ciudad_de_M%C3%A9xico",
-              "edit": "https://es.wikipedia.org/wiki/Ciudad_de_M%C3%A9xico?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Ciudad_de_M%C3%A9xico"
+              "page": "https://es.wikipedia.org/wiki/Guadalajara_(M%C3%A9xico)",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Guadalajara_(M%C3%A9xico)",
+              "edit": "https://es.wikipedia.org/wiki/Guadalajara_(M%C3%A9xico)?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Guadalajara_(M%C3%A9xico)"
             }
           },
-          "extract": "La Ciudad de México, antes denominada también México, Distrito Federal, es la capital de los Estados Unidos Mexicanos, sede de los Poderes de la Unión y una de las entidades federativas que, junto con los treinta y un estados, conforman el país. Está dividida en dieciséis demarcaciones territoriales. Se localiza en el valle de México en la región centro sur del país; colinda al norte, oeste y este con el Estado de México y al sur con Morelos. Tiene una extensión territorial de 1495 km², lo que representa el 0.1 % del territorio nacional, siendo la entidad más pequeña del país.",
-          "extract_html": "<p>La <b>Ciudad de México</b>, antes denominada también <b>México, Distrito Federal</b>, es la capital de los Estados Unidos Mexicanos, sede de los Poderes de la Unión y una de las entidades federativas que, junto con los treinta y un estados, conforman el país. Está dividida en dieciséis demarcaciones territoriales. Se localiza en el valle de México en la región centro sur del país; colinda al norte, oeste y este con el Estado de México y al sur con Morelos. Tiene una extensión territorial de 1495 km², lo que representa el 0.1 % del territorio nacional, siendo la entidad más pequeña del país.</p>",
-          "normalizedtitle": "Ciudad de México"
+          "extract": "Guadalajara es una ciudad mexicana, capital del estado de Jalisco y cabecera del municipio homónimo. Está ubicada en el occidente del país, en la zona geográfica conocida como Valle de Atemajac. La ciudad es considerada como uno de los centros políticos, económicos, sociales, culturales y turísticos más importantes de México. Guadalajara es también conocida como «La Perla Tapatía», «La Perla de Occidente», «La Ciudad de las Rosas», «Guanatos», así como «El Valle de Silicio de México».",
+          "extract_html": "<p><b>Guadalajara</b> es una ciudad mexicana, capital del estado de Jalisco y cabecera del municipio homónimo. Está ubicada en el occidente del país, en la zona geográfica conocida como Valle de Atemajac. La ciudad es considerada como uno de los centros políticos, económicos, sociales, culturales y turísticos más importantes de México. Guadalajara es también conocida como «La Perla Tapatía», «La Perla de Occidente», «La Ciudad de las Rosas», «Guanatos», así como «El Valle de Silicio de México».</p>",
+          "normalizedtitle": "Guadalajara (México)"
         },
         {
           "type": "standard",
-          "title": "Andrés_Manuel_López_Obrador",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Andrés Manuel López Obrador</span></span>",
+          "title": "México",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">México</span></span>",
           "namespace": {
             "id": 0,
             "text": ""
           },
-          "wikibase_item": "Q318508",
+          "wikibase_item": "Q96",
           "titles": {
-            "canonical": "Andrés_Manuel_López_Obrador",
-            "normalized": "Andrés Manuel López Obrador",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Andrés Manuel López Obrador</span></span>"
+            "canonical": "México",
+            "normalized": "México",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">México</span></span>"
           },
-          "pageid": 29299,
+          "pageid": 1830,
           "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/01.10.2024_-_Cerim%C3%B4nia_de_transmiss%C3%A3o_do_Poder_Executivo_Federal_%2854036093388%29_%28cropped%29.jpg/330px-01.10.2024_-_Cerim%C3%B4nia_de_transmiss%C3%A3o_do_Poder_Executivo_Federal_%2854036093388%29_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Flag_of_Mexico.svg/langes-330px-Flag_of_Mexico.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
             "width": 330,
-            "height": 443
+            "height": 189
           },
           "originalimage": {
-            "source": "https://upload.wikimedia.org/wikipedia/commons/1/13/01.10.2024_-_Cerim%C3%B4nia_de_transmiss%C3%A3o_do_Poder_Executivo_Federal_%2854036093388%29_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-            "width": 2135,
-            "height": 2866
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Flag_of_Mexico.svg/langes-1280px-Flag_of_Mexico.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 980,
+            "height": 560
           },
           "lang": "es",
           "dir": "ltr",
-          "revision": "176607003",
-          "tid": "bd6d61f0-f078-11f1-91b9-abe405852633",
-          "timestamp": "2026-12-05T06:54:39Z",
-          "description": "político y escritor mexicano; 65.º presidente de México",
+          "revision": "176578089",
+          "tid": "4199dd91-eefb-11f1-88c0-e69a5f7c9e23",
+          "timestamp": "2026-12-03T09:23:53Z",
+          "description": "país de América del Norte",
           "description_source": "central",
           "content_urls": {
             "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Andr%C3%A9s_Manuel_L%C3%B3pez_Obrador",
-              "revisions": "https://es.wikipedia.org/wiki/Andr%C3%A9s_Manuel_L%C3%B3pez_Obrador?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Andr%C3%A9s_Manuel_L%C3%B3pez_Obrador?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Andr%C3%A9s_Manuel_L%C3%B3pez_Obrador"
+              "page": "https://es.wikipedia.org/wiki/M%C3%A9xico",
+              "revisions": "https://es.wikipedia.org/wiki/M%C3%A9xico?action=history",
+              "edit": "https://es.wikipedia.org/wiki/M%C3%A9xico?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:M%C3%A9xico"
             },
             "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Andr%C3%A9s_Manuel_L%C3%B3pez_Obrador",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Andr%C3%A9s_Manuel_L%C3%B3pez_Obrador",
-              "edit": "https://es.wikipedia.org/wiki/Andr%C3%A9s_Manuel_L%C3%B3pez_Obrador?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Andr%C3%A9s_Manuel_L%C3%B3pez_Obrador"
+              "page": "https://es.wikipedia.org/wiki/M%C3%A9xico",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/M%C3%A9xico",
+              "edit": "https://es.wikipedia.org/wiki/M%C3%A9xico?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:M%C3%A9xico"
             }
           },
-          "extract": "Andrés Manuel López Obrador —referido habitualmente por sus siglas AMLO—, es un expolítico, politólogo y escritor mexicano que se desempeñó como presidente de México desde el 1 de diciembre de 2018 hasta el 30 de septiembre de 2024.",
-          "extract_html": "<p><b>Andrés Manuel López Obrador</b> —referido habitualmente por sus siglas <b>AMLO</b>—, es un expolítico, politólogo y escritor mexicano que se desempeñó como presidente de México desde el 1 de diciembre de 2018 hasta el 30 de septiembre de 2024.</p>",
-          "normalizedtitle": "Andrés Manuel López Obrador"
+          "extract": "México, oficialmente Estados Unidos Mexicanos, es un país soberano ubicado en la parte meridional de América del Norte; su capital y ciudad más poblada es la Ciudad de México. De acuerdo con la constitución vigente, su forma de gobierno consiste en una república representativa, democrática, laica y federal, compuesta por 32 entidades federativas.",
+          "extract_html": "<p><b>México</b>, oficialmente <b>Estados Unidos Mexicanos</b>, es un país soberano ubicado en la parte meridional de América del Norte; su capital y ciudad más poblada es la Ciudad de México. De acuerdo con la constitución vigente, su forma de gobierno consiste en una república representativa, democrática, laica y federal, compuesta por 32 entidades federativas.</p>",
+          "normalizedtitle": "México"
         },
         {
           "type": "standard",
-          "title": "Gobierno_de_la_Ciudad_de_México",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Gobierno de la Ciudad de México</span></span>",
+          "title": "Miguel_Hidalgo_y_Costilla",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Miguel Hidalgo y Costilla</span></span>",
           "namespace": {
             "id": 0,
             "text": ""
           },
-          "wikibase_item": "Q5881992",
+          "wikibase_item": "Q55636",
           "titles": {
-            "canonical": "Gobierno_de_la_Ciudad_de_México",
-            "normalized": "Gobierno de la Ciudad de México",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Gobierno de la Ciudad de México</span></span>"
+            "canonical": "Miguel_Hidalgo_y_Costilla",
+            "normalized": "Miguel Hidalgo y Costilla",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Miguel Hidalgo y Costilla</span></span>"
           },
-          "pageid": 2908053,
+          "pageid": 10973,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/General%C3%ADsimo_Miguel_Hidalgo_y_Costilla.png/330px-General%C3%ADsimo_Miguel_Hidalgo_y_Costilla.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 410
+          },
+          "originalimage": {
+            "source": "https://upload.wikimedia.org/wikipedia/commons/a/ad/General%C3%ADsimo_Miguel_Hidalgo_y_Costilla.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "width": 1788,
+            "height": 2220
+          },
           "lang": "es",
           "dir": "ltr",
-          "revision": "176580702",
-          "tid": "6fdde491-ef20-11f1-9300-6f5dcc8c3188",
-          "timestamp": "2026-12-03T13:50:02Z",
-          "description": "gobierno de la Ciudad de México",
+          "revision": "176478696",
+          "tid": "0d448e4b-e9d8-11f1-95e9-718d98544a46",
+          "timestamp": "2026-11-26T20:29:17Z",
+          "description": "sacerdote y militar mexicano, líder de la guerra de independencia de Mexico",
           "description_source": "central",
           "content_urls": {
             "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Gobierno_de_la_Ciudad_de_M%C3%A9xico",
-              "revisions": "https://es.wikipedia.org/wiki/Gobierno_de_la_Ciudad_de_M%C3%A9xico?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Gobierno_de_la_Ciudad_de_M%C3%A9xico?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Gobierno_de_la_Ciudad_de_M%C3%A9xico"
+              "page": "https://es.wikipedia.org/wiki/Miguel_Hidalgo_y_Costilla",
+              "revisions": "https://es.wikipedia.org/wiki/Miguel_Hidalgo_y_Costilla?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Miguel_Hidalgo_y_Costilla?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Miguel_Hidalgo_y_Costilla"
             },
             "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Gobierno_de_la_Ciudad_de_M%C3%A9xico",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Gobierno_de_la_Ciudad_de_M%C3%A9xico",
-              "edit": "https://es.wikipedia.org/wiki/Gobierno_de_la_Ciudad_de_M%C3%A9xico?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Gobierno_de_la_Ciudad_de_M%C3%A9xico"
+              "page": "https://es.wikipedia.org/wiki/Miguel_Hidalgo_y_Costilla",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Miguel_Hidalgo_y_Costilla",
+              "edit": "https://es.wikipedia.org/wiki/Miguel_Hidalgo_y_Costilla?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Miguel_Hidalgo_y_Costilla"
             }
           },
-          "extract": "El Gobierno de la Ciudad de México es el conjunto de instituciones políticas y administrativas que rigen la capital mexicana, conforme a lo establecido por la Constitución Política de los Estados Unidos Mexicanos, la Constitución Política de la Ciudad de México, y por las demás disposiciones legales aplicables emitidas por el Congreso de la Unión y el Congreso de la Ciudad de México.",
-          "extract_html": "<p>El <b>Gobierno de la Ciudad de México</b> es el conjunto de instituciones políticas y administrativas que rigen la capital mexicana, conforme a lo establecido por la Constitución Política de los Estados Unidos Mexicanos, la Constitución Política de la Ciudad de México, y por las demás disposiciones legales aplicables emitidas por el Congreso de la Unión y el Congreso de la Ciudad de México.</p>",
-          "normalizedtitle": "Gobierno de la Ciudad de México"
+          "extract": "Miguel Gregorio Antonio Ignacio Hidalgo y Costilla Gallaga Mandarte y Villaseñor, conocido como Miguel Hidalgo o El Cura Hidalgo, fue un sacerdote, académico y militar. En México se le considera el padre de la Patria.",
+          "extract_html": "<p><b>Miguel Gregorio Antonio Ignacio Hidalgo y Costilla Gallaga Mandarte y Villaseñor</b>, conocido como <b>Miguel Hidalgo</b> o <b>El Cura Hidalgo</b>, fue un sacerdote, académico y militar. En México se le considera el padre de la Patria.</p>",
+          "normalizedtitle": "Miguel Hidalgo y Costilla"
         }
       ],
-      "year": 2000
+      "year": 1810
+    },
+    {
+      "text": "en (Venezuela), se realizan Elecciones parlamentarias. Por primera vez en 17 años el chavismo pierde una cuota de poder en Venezuela.",
+      "pages": [
+        {
+          "type": "standard",
+          "title": "Venezuela",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Venezuela</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q717",
+          "titles": {
+            "canonical": "Venezuela",
+            "normalized": "Venezuela",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Venezuela</span></span>"
+          },
+          "pageid": 1353806,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Flag_of_Venezuela.svg/langes-330px-Flag_of_Venezuela.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 220
+          },
+          "originalimage": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Flag_of_Venezuela.svg/langes-960px-Flag_of_Venezuela.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 900,
+            "height": 600
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "176582145",
+          "tid": "0addbaa9-ef2f-11f1-ab89-a4251a643e0b",
+          "timestamp": "2026-12-03T15:34:35Z",
+          "description": "país de América del Sur y el Caribe",
+          "description_source": "central",
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Venezuela",
+              "revisions": "https://es.wikipedia.org/wiki/Venezuela?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Venezuela?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Venezuela"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Venezuela",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Venezuela",
+              "edit": "https://es.wikipedia.org/wiki/Venezuela?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Venezuela"
+            }
+          },
+          "extract": "Venezuela, oficialmente República Bolivariana de Venezuela, es un país soberano de América, ubicado en el norte de América del Sur, en la región del Caribe. Está constituido por un territorio continental y por numerosas islas, islotes, cayos y archipiélagos en el mar Caribe. Su capital y ciudad más poblada es Caracas.",
+          "extract_html": "<p><b>Venezuela</b>, oficialmente <b>República Bolivariana de Venezuela</b>, es un país soberano de América, ubicado en el norte de América del Sur, en la región del Caribe. Está constituido por un territorio continental y por numerosas islas, islotes, cayos y archipiélagos en el mar Caribe. Su capital y ciudad más poblada es Caracas.</p>",
+          "normalizedtitle": "Venezuela"
+        },
+        {
+          "type": "standard",
+          "title": "Elecciones_parlamentarias_de_Venezuela_de_2015",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Elecciones parlamentarias de Venezuela de 2015</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q19789001",
+          "titles": {
+            "canonical": "Elecciones_parlamentarias_de_Venezuela_de_2015",
+            "normalized": "Elecciones parlamentarias de Venezuela de 2015",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Elecciones parlamentarias de Venezuela de 2015</span></span>"
+          },
+          "pageid": 6610509,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Elecciones_parlamentarias_de_Venezuela_de_2015_-_Resultados_por_circunscripci%C3%B3n.svg/langes-330px-Elecciones_parlamentarias_de_Venezuela_de_2015_-_Resultados_por_circunscripci%C3%B3n.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 205
+          },
+          "originalimage": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Elecciones_parlamentarias_de_Venezuela_de_2015_-_Resultados_por_circunscripci%C3%B3n.svg/langes-3840px-Elecciones_parlamentarias_de_Venezuela_de_2015_-_Resultados_por_circunscripci%C3%B3n.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 2384,
+            "height": 1479
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "175823359",
+          "tid": "f49166bc-c7df-11f1-a46c-81891d7aa038",
+          "timestamp": "2026-10-14T15:00:12Z",
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Elecciones_parlamentarias_de_Venezuela_de_2015",
+              "revisions": "https://es.wikipedia.org/wiki/Elecciones_parlamentarias_de_Venezuela_de_2015?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Elecciones_parlamentarias_de_Venezuela_de_2015?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Elecciones_parlamentarias_de_Venezuela_de_2015"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Elecciones_parlamentarias_de_Venezuela_de_2015",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Elecciones_parlamentarias_de_Venezuela_de_2015",
+              "edit": "https://es.wikipedia.org/wiki/Elecciones_parlamentarias_de_Venezuela_de_2015?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Elecciones_parlamentarias_de_Venezuela_de_2015"
+            }
+          },
+          "extract": "Las elecciones parlamentarias de Venezuela de 2015 se celebraron el 6 de diciembre de 2015 para renovar todos los escaños de la Asamblea Nacional, mediante votación universal, directa, personalizada y secreta con representación proporcional. Los diputados electos durarán cinco años en el ejercicio de sus funciones, por el período constitucional comprendido entre el 5 de enero de 2016 y el 5 de enero de 2021.",
+          "extract_html": "<p>Las <b>elecciones parlamentarias de Venezuela de 2015</b> se celebraron el 6 de diciembre de 2015 para renovar todos los escaños de la Asamblea Nacional, mediante votación universal, directa, personalizada y secreta con representación proporcional. Los diputados electos durarán cinco años en el ejercicio de sus funciones, por el período constitucional comprendido entre el 5 de enero de 2016 y el 5 de enero de 2021.</p>",
+          "normalizedtitle": "Elecciones parlamentarias de Venezuela de 2015"
+        }
+      ],
+      "year": 2015
+    },
+    {
+      "text": "en (Brasil), se realiza el sorteo de grupos para la Copa Mundial de Fútbol de 2014.",
+      "pages": [
+        {
+          "type": "standard",
+          "title": "Brasil",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Brasil</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q155",
+          "titles": {
+            "canonical": "Brasil",
+            "normalized": "Brasil",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Brasil</span></span>"
+          },
+          "pageid": 410,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Flag_of_Brazil.svg/langes-330px-Flag_of_Brazil.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 231
+          },
+          "originalimage": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Flag_of_Brazil.svg/langes-1280px-Flag_of_Brazil.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 1000,
+            "height": 700
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "176591946",
+          "tid": "0e0e8d80-ef9b-11f1-afa1-054559326abc",
+          "timestamp": "2026-12-04T04:27:46Z",
+          "description": "país de América del Sur",
+          "description_source": "central",
+          "coordinates": {
+            "lat": -23.55,
+            "lon": -46.63333333
+          },
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Brasil",
+              "revisions": "https://es.wikipedia.org/wiki/Brasil?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Brasil?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Brasil"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Brasil",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Brasil",
+              "edit": "https://es.wikipedia.org/wiki/Brasil?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Brasil"
+            }
+          },
+          "extract": "Brasil, oficialmente República Federativa de Brasil, es un país soberano de América del Sur que comprende la mitad oriental del subcontinente y algunos grupos de pequeñas islas en el océano Atlántico. Su capital es Brasilia y su ciudad más poblada, São Paulo. Con una superficie estimada en más de 8 500 000 km², es el tercer mayor país de América y el quinto mayor del mundo en área total.",
+          "extract_html": "<p><b>Brasil</b>, oficialmente <b>República Federativa de Brasil</b>, es un país soberano de América del Sur que comprende la mitad oriental del subcontinente y algunos grupos de pequeñas islas en el océano Atlántico. Su capital es Brasilia y su ciudad más poblada, São Paulo. Con una superficie estimada en más de 8 500 000 km², es el tercer mayor país de América y el quinto mayor del mundo en área total.</p>",
+          "normalizedtitle": "Brasil"
+        },
+        {
+          "type": "standard",
+          "title": "Copa_Mundial_de_Fútbol_de_2014",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Copa Mundial de Fútbol de 2014</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q79859",
+          "titles": {
+            "canonical": "Copa_Mundial_de_Fútbol_de_2014",
+            "normalized": "Copa Mundial de Fútbol de 2014",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Copa Mundial de Fútbol de 2014</span></span>"
+          },
+          "pageid": 143603,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Award_ceremony_of_the_World_Cup_in_Brazil_06.jpg/330px-Award_ceremony_of_the_World_Cup_in_Brazil_06.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 196
+          },
+          "originalimage": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Award_ceremony_of_the_World_Cup_in_Brazil_06.jpg/3840px-Award_ceremony_of_the_World_Cup_in_Brazil_06.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 4256,
+            "height": 2524
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "176540690",
+          "tid": "536f5896-ed18-11f1-b8ab-904ff050260d",
+          "timestamp": "2026-11-30T23:46:56Z",
+          "description": "XX edición de la Copa Mundial de la FIFA",
+          "description_source": "central",
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Copa_Mundial_de_F%C3%BAtbol_de_2014",
+              "revisions": "https://es.wikipedia.org/wiki/Copa_Mundial_de_F%C3%BAtbol_de_2014?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Copa_Mundial_de_F%C3%BAtbol_de_2014?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Copa_Mundial_de_F%C3%BAtbol_de_2014"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Copa_Mundial_de_F%C3%BAtbol_de_2014",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Copa_Mundial_de_F%C3%BAtbol_de_2014",
+              "edit": "https://es.wikipedia.org/wiki/Copa_Mundial_de_F%C3%BAtbol_de_2014?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Copa_Mundial_de_F%C3%BAtbol_de_2014"
+            }
+          },
+          "extract": "La Copa Mundial de la FIFA Brasil 2014 fue la vigésima edición de la Copa Mundial de Fútbol. Se realizó en Brasil entre el 12 de junio y el 13 de julio de 2014, por segunda vez en dicho país, tras el campeonato de 1950.",
+          "extract_html": "<p>La <b>Copa Mundial de la FIFA Brasil 2014</b> fue la vigésima edición de la Copa Mundial de Fútbol. Se realizó en Brasil entre el 12 de junio y el 13 de julio de 2014, por segunda vez en dicho país, tras el campeonato de 1950.</p>",
+          "normalizedtitle": "Copa Mundial de Fútbol de 2014"
+        }
+      ],
+      "year": 2013
+    },
+    {
+      "text": "en el barrio ateniense de Exarcheia un policía asesina al adolescente de 15 años Alexandros Grigorópulos, lo que provoca una serie de disturbios por todo el país.",
+      "pages": [
+        {
+          "type": "standard",
+          "title": "Atenas",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Atenas</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q1524",
+          "titles": {
+            "canonical": "Atenas",
+            "normalized": "Atenas",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Atenas</span></span>"
+          },
+          "pageid": 7530,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Greece_location_map.svg/langes-330px-Greece_location_map.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 271
+          },
+          "originalimage": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Greece_location_map.svg/langes-1280px-Greece_location_map.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 1003,
+            "height": 825
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "176512000",
+          "tid": "163889d1-eba9-11f1-b2fd-e3ec72145942",
+          "timestamp": "2026-11-29T03:58:08Z",
+          "description": "capital de Grecia",
+          "description_source": "central",
+          "coordinates": {
+            "lat": 37.98416667,
+            "lon": 23.72805556
+          },
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Atenas",
+              "revisions": "https://es.wikipedia.org/wiki/Atenas?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Atenas?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Atenas"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Atenas",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Atenas",
+              "edit": "https://es.wikipedia.org/wiki/Atenas?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Atenas"
+            }
+          },
+          "extract": "Atenas es la capital de Grecia y actualmente la ciudad más grande, importante y poblada del país. La población del municipio de Atenas era de 643,452 (2021), y su área metropolitana comprende una población de 3,6 millones. Es el centro principal de la vida económica, cultural y política griega.",
+          "extract_html": "<p><b>Atenas</b> es la capital de Grecia y actualmente la ciudad más grande, importante y poblada del país. La población del municipio de Atenas era de 643,452 (2021), y su área metropolitana comprende una población de 3,6 millones. Es el centro principal de la vida económica, cultural y política griega.</p>",
+          "normalizedtitle": "Atenas"
+        },
+        {
+          "type": "standard",
+          "title": "Exarcheia",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Exarcheia</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q531602",
+          "titles": {
+            "canonical": "Exarcheia",
+            "normalized": "Exarcheia",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Exarcheia</span></span>"
+          },
+          "pageid": 7926884,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Arxitektoniki-eksarxeia.jpg/330px-Arxitektoniki-eksarxeia.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 198
+          },
+          "originalimage": {
+            "source": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Arxitektoniki-eksarxeia.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "width": 900,
+            "height": 539
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "175246436",
+          "tid": "1dee1244-ab15-11f1-980c-676deb106681",
+          "timestamp": "2026-09-07T23:37:41Z",
+          "description": "barrio en Atenas, Grecia",
+          "description_source": "central",
+          "coordinates": {
+            "lat": 37.98611111,
+            "lon": 23.73472222
+          },
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Exarcheia",
+              "revisions": "https://es.wikipedia.org/wiki/Exarcheia?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Exarcheia?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Exarcheia"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Exarcheia",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Exarcheia",
+              "edit": "https://es.wikipedia.org/wiki/Exarcheia?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Exarcheia"
+            }
+          },
+          "extract": "Exarcheia es un barrio situado en el centro de Atenas, Grecia, cerca del edificio histórico de la Universidad Técnica Nacional de Atenas. La zona de Exarcheia es famosa por ser residencia de numerosos anarquistas griegos. Recibió este nombre por un comerciante llamado Exarchos, que abrió unos grandes almacenes en la zona a finales del siglo XIX. Exarcheia está bordeada al este por Kolonaki y está delimitada por la Calle Patission, la Calle Panepistimiou y la Avenida Alexandras.",
+          "extract_html": "<p><b>Exarcheia</b> es un barrio situado en el centro de Atenas, Grecia, cerca del edificio histórico de la Universidad Técnica Nacional de Atenas. La zona de Exarcheia es famosa por ser residencia de numerosos anarquistas griegos. Recibió este nombre por un comerciante llamado Exarchos, que abrió unos grandes almacenes en la zona a finales del siglo <span style=\"text-transform:lowercase\">XIX</span>. Exarcheia está bordeada al este por Kolonaki y está delimitada por la Calle Patission, la Calle Panepistimiou y la Avenida Alexandras.</p>",
+          "normalizedtitle": "Exarcheia"
+        },
+        {
+          "type": "standard",
+          "title": "Revuelta_en_Grecia_de_2008",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Revuelta en Grecia de 2008</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q152372",
+          "titles": {
+            "canonical": "Revuelta_en_Grecia_de_2008",
+            "normalized": "Revuelta en Grecia de 2008",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Revuelta en Grecia de 2008</span></span>"
+          },
+          "pageid": 2126350,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/GreekRiotMontage.jpg/330px-GreekRiotMontage.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 330
+          },
+          "originalimage": {
+            "source": "https://upload.wikimedia.org/wikipedia/commons/2/21/GreekRiotMontage.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "width": 684,
+            "height": 684
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "172379673",
+          "tid": "5c700d89-19ce-11f1-a227-2b8bacf7717b",
+          "timestamp": "2026-03-07T02:35:53Z",
+          "description": "movimiento social en Grecia",
+          "description_source": "central",
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Revuelta_en_Grecia_de_2008",
+              "revisions": "https://es.wikipedia.org/wiki/Revuelta_en_Grecia_de_2008?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Revuelta_en_Grecia_de_2008?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Revuelta_en_Grecia_de_2008"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Revuelta_en_Grecia_de_2008",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Revuelta_en_Grecia_de_2008",
+              "edit": "https://es.wikipedia.org/wiki/Revuelta_en_Grecia_de_2008?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Revuelta_en_Grecia_de_2008"
+            }
+          },
+          "extract": "La revuelta en Grecia de 2008 fue un conflicto civil iniciado abiertamente el sábado 6 de diciembre de 2008 a raíz de la muerte de Alexandros Grigorópulos, un adolescente de 15 años que murió por el disparo de un policía en Exarcheia, un barrio céntrico de Atenas identificado con el anarquismo.",
+          "extract_html": "<p>La <b>revuelta en Grecia de 2008</b> fue un conflicto civil iniciado abiertamente el sábado 6 de diciembre de 2008 a raíz de la muerte de Alexandros Grigorópulos, un adolescente de 15 años que murió por el disparo de un policía en Exarcheia, un barrio céntrico de Atenas identificado con el anarquismo.</p>",
+          "normalizedtitle": "Revuelta en Grecia de 2008"
+        }
+      ],
+      "year": 2008
+    },
+    {
+      "text": "en México, la empresa Organización Soriana adquiere los Supermercados Gigante.",
+      "pages": [
+        {
+          "type": "standard",
+          "title": "Organización_Soriana",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Organización Soriana</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q735562",
+          "titles": {
+            "canonical": "Organización_Soriana",
+            "normalized": "Organización Soriana",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Organización Soriana</span></span>"
+          },
+          "pageid": 282208,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Soriana_Triana.jpg/330px-Soriana_Triana.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 248
+          },
+          "originalimage": {
+            "source": "https://upload.wikimedia.org/wikipedia/commons/3/39/Soriana_Triana.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "width": 2304,
+            "height": 1728
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "176560363",
+          "tid": "52bfeaa9-ee1c-11f1-b82c-1916c875fd16",
+          "timestamp": "2026-12-02T06:48:04Z",
+          "description": "cadena mexicana de hipermercados, supermercados y almacenes de origen lagunero-regiomontano",
+          "description_source": "central",
+          "coordinates": {
+            "lat": 25.72793889,
+            "lon": -100.38938889
+          },
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Organizaci%C3%B3n_Soriana",
+              "revisions": "https://es.wikipedia.org/wiki/Organizaci%C3%B3n_Soriana?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Organizaci%C3%B3n_Soriana?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Organizaci%C3%B3n_Soriana"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Organizaci%C3%B3n_Soriana",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Organizaci%C3%B3n_Soriana",
+              "edit": "https://es.wikipedia.org/wiki/Organizaci%C3%B3n_Soriana?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Organizaci%C3%B3n_Soriana"
+            }
+          },
+          "extract": "Soriana es una cadena mexicana de supermercados y almacenes, fundada en 1968 por los hermanos Francisco y Armando Martín Borque en Torreón, Coahuila, México, aunque originalmente su primera tienda departamental se abrió en esa ciudad en 1905.",
+          "extract_html": "<p><b>Soriana</b> es una cadena mexicana de supermercados y almacenes, fundada en 1968 por los hermanos Francisco y Armando Martín Borque en Torreón, Coahuila, México, aunque originalmente su primera tienda departamental se abrió en esa ciudad en 1905.</p>",
+          "normalizedtitle": "Organización Soriana"
+        },
+        {
+          "type": "standard",
+          "title": "Supermercados_Gigante",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Supermercados Gigante</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q3504746",
+          "titles": {
+            "canonical": "Supermercados_Gigante",
+            "normalized": "Supermercados Gigante",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Supermercados Gigante</span></span>"
+          },
+          "pageid": 157703,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Bolsa_de_tienda_Gigante.jpg/330px-Bolsa_de_tienda_Gigante.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 391
+          },
+          "originalimage": {
+            "source": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Bolsa_de_tienda_Gigante.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "width": 3180,
+            "height": 3772
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "175515915",
+          "tid": "8d376626-b878-11f1-b830-efb7779685b1",
+          "timestamp": "2026-09-25T00:32:13Z",
+          "description": "cadena mexicana de supermercados, propiedad de Grupo Gigante",
+          "description_source": "central",
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Supermercados_Gigante",
+              "revisions": "https://es.wikipedia.org/wiki/Supermercados_Gigante?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Supermercados_Gigante?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Supermercados_Gigante"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Supermercados_Gigante",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Supermercados_Gigante",
+              "edit": "https://es.wikipedia.org/wiki/Supermercados_Gigante?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Supermercados_Gigante"
+            }
+          },
+          "extract": "Gigante fue una cadena mexicana de supermercados, fundada en el año 1940 por Ángel Losada Gómez, contó con la mayoría de sus sucursales en México, la cual también llegó a tener presencia en Estados Unidos. Fue declarada en bancarrota en el año 2007, año de su desaparición.",
+          "extract_html": "<p><b>Gigante</b> fue una cadena mexicana de supermercados, fundada en el año 1940 por Ángel Losada Gómez, contó con la mayoría de sus sucursales en México, la cual también llegó a tener presencia en Estados Unidos. Fue declarada en bancarrota en el año 2007, año de su desaparición.</p>",
+          "normalizedtitle": "Supermercados Gigante"
+        }
+      ],
+      "year": 2007
     }
   ]
 }
