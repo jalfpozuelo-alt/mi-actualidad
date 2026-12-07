@@ -1,761 +1,457 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "source": "Wikimedia",
   "items": [
     {
-      "text": "en Argentina, al emitirse la sentencia contra Cristina Fernández de Kirchner, se condenó penalmente por primera vez a un vicepresidente mientras ejercía su cargo por corrupción.",
+      "text": "en Benín se produce un intento de golpe de Estado contra el presidente Patrice Talon (67), pero la situación se controla.",
       "pages": [
         {
           "type": "standard",
-          "title": "Argentina",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Argentina</span></span>",
+          "title": "Benín",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Benín</span></span>",
           "namespace": {
             "id": 0,
             "text": ""
           },
-          "wikibase_item": "Q414",
+          "wikibase_item": "Q962",
           "titles": {
-            "canonical": "Argentina",
-            "normalized": "Argentina",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Argentina</span></span>"
+            "canonical": "Benín",
+            "normalized": "Benín",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Benín</span></span>"
           },
-          "pageid": 10,
+          "pageid": 7825,
           "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Flag_of_Argentina.svg/langes-330px-Flag_of_Argentina.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 206
-          },
-          "originalimage": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Flag_of_Argentina.svg/langes-960px-Flag_of_Argentina.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 800,
-            "height": 500
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "176605092",
-          "tid": "7029ca80-f051-11f1-bd21-30270873c5ac",
-          "timestamp": "2026-12-05T02:13:19Z",
-          "description": "país de América del Sur",
-          "description_source": "central",
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Argentina",
-              "revisions": "https://es.wikipedia.org/wiki/Argentina?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Argentina?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Argentina"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Argentina",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Argentina",
-              "edit": "https://es.wikipedia.org/wiki/Argentina?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Argentina"
-            }
-          },
-          "extract": "Argentina, oficialmente República Argentina, es un país soberano ubicado en el extremo sur y sudeste de América del Sur. Adopta la forma de gobierno democrática, federal, representativa y republicana. Se constituye como un país federal descentralizado, compuesto por veintitrés provincias más la Ciudad Autónoma de Buenos Aires, designada como capital federal.",
-          "extract_html": "<p><b>Argentina</b>, oficialmente <b>República Argentina</b>, es un país soberano ubicado en el extremo sur y sudeste de América del Sur. Adopta la forma de gobierno democrática, federal, representativa y republicana. Se constituye como un país federal descentralizado, compuesto por veintitrés provincias más la Ciudad Autónoma de Buenos Aires, designada como capital federal.</p>",
-          "normalizedtitle": "Argentina"
-        },
-        {
-          "type": "standard",
-          "title": "Cristina_Fernández_de_Kirchner",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Cristina Fernández de Kirchner</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q40649",
-          "titles": {
-            "canonical": "Cristina_Fernández_de_Kirchner",
-            "normalized": "Cristina Fernández de Kirchner",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Cristina Fernández de Kirchner</span></span>"
-          },
-          "pageid": 308084,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Cristinakirchnermensaje2010.jpg/330px-Cristinakirchnermensaje2010.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 439
-          },
-          "originalimage": {
-            "source": "https://upload.wikimedia.org/wikipedia/commons/2/22/Cristinakirchnermensaje2010.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-            "width": 647,
-            "height": 860
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "176459665",
-          "tid": "c8d8c68a-e8e5-11f1-a79b-5bfb456a4b08",
-          "timestamp": "2026-11-25T15:35:04Z",
-          "description": "presidenta de Argentina entre 2007 y 2015",
-          "description_source": "central",
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Cristina_Fern%C3%A1ndez_de_Kirchner",
-              "revisions": "https://es.wikipedia.org/wiki/Cristina_Fern%C3%A1ndez_de_Kirchner?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Cristina_Fern%C3%A1ndez_de_Kirchner?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Cristina_Fern%C3%A1ndez_de_Kirchner"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Cristina_Fern%C3%A1ndez_de_Kirchner",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Cristina_Fern%C3%A1ndez_de_Kirchner",
-              "edit": "https://es.wikipedia.org/wiki/Cristina_Fern%C3%A1ndez_de_Kirchner?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Cristina_Fern%C3%A1ndez_de_Kirchner"
-            }
-          },
-          "extract": "Cristina Elisabet Fernández de Kirchner, también conocida por sus siglas CFK, es una política y abogada argentina, presidenta de la Nación Argentina entre el 10 de diciembre de 2007 y el 9 de diciembre de 2015 y vicepresidenta de la Nación Argentina entre el 10 de diciembre de 2019 y el 10 de diciembre de 2023. Además, ha ocupado los cargos de diputada provincial de Santa Cruz (1989-1995), primera dama de la Nación (2003-2007), diputada y senadora nacional en representación de las provincias de Santa Cruz y Buenos Aires. Actualmente es la presidenta del Partido Justicialista y líder de la coalición política Fuerza Patria.",
-          "extract_html": "<p><b>Cristina Elisabet Fernández de Kirchner</b>, también conocida por sus siglas <b>CFK</b>, es una política y abogada argentina, presidenta de la Nación Argentina entre el 10 de diciembre de 2007 y el 9 de diciembre de 2015 y vicepresidenta de la Nación Argentina entre el 10 de diciembre de 2019 y el 10 de diciembre de 2023. Además, ha ocupado los cargos de diputada provincial de Santa Cruz (1989-1995), primera dama de la Nación (2003-2007), diputada y senadora nacional en representación de las provincias de Santa Cruz y Buenos Aires. Actualmente es la presidenta del Partido Justicialista y líder de la coalición política Fuerza Patria.</p>",
-          "normalizedtitle": "Cristina Fernández de Kirchner"
-        }
-      ],
-      "year": 2022
-    },
-    {
-      "text": "en la ciudad de Guadalajara (México), el sacerdote Miguel Hidalgo y Costilla declara la abolición de la esclavitud.",
-      "pages": [
-        {
-          "type": "standard",
-          "title": "Guadalajara_(México)",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Guadalajara (México)</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q9022",
-          "titles": {
-            "canonical": "Guadalajara_(México)",
-            "normalized": "Guadalajara (México)",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Guadalajara (México)</span></span>"
-          },
-          "pageid": 37865,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Hospicio_caba%C3%B1as.JPG/330px-Hospicio_caba%C3%B1as.JPG?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 219
-          },
-          "originalimage": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Hospicio_caba%C3%B1as.JPG/3840px-Hospicio_caba%C3%B1as.JPG?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 4288,
-            "height": 2848
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "176549376",
-          "tid": "485a0e6a-ed94-11f1-aac2-6904ba3fd8ec",
-          "timestamp": "2026-12-01T14:34:15Z",
-          "description": "capital del estado de Jalisco, México",
-          "description_source": "central",
-          "coordinates": {
-            "lat": 20.67638889,
-            "lon": -103.34222222
-          },
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Guadalajara_(M%C3%A9xico)",
-              "revisions": "https://es.wikipedia.org/wiki/Guadalajara_(M%C3%A9xico)?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Guadalajara_(M%C3%A9xico)?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Guadalajara_(M%C3%A9xico)"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Guadalajara_(M%C3%A9xico)",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Guadalajara_(M%C3%A9xico)",
-              "edit": "https://es.wikipedia.org/wiki/Guadalajara_(M%C3%A9xico)?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Guadalajara_(M%C3%A9xico)"
-            }
-          },
-          "extract": "Guadalajara es una ciudad mexicana, capital del estado de Jalisco y cabecera del municipio homónimo. Está ubicada en el occidente del país, en la zona geográfica conocida como Valle de Atemajac. La ciudad es considerada como uno de los centros políticos, económicos, sociales, culturales y turísticos más importantes de México. Guadalajara es también conocida como «La Perla Tapatía», «La Perla de Occidente», «La Ciudad de las Rosas», «Guanatos», así como «El Valle de Silicio de México».",
-          "extract_html": "<p><b>Guadalajara</b> es una ciudad mexicana, capital del estado de Jalisco y cabecera del municipio homónimo. Está ubicada en el occidente del país, en la zona geográfica conocida como Valle de Atemajac. La ciudad es considerada como uno de los centros políticos, económicos, sociales, culturales y turísticos más importantes de México. Guadalajara es también conocida como «La Perla Tapatía», «La Perla de Occidente», «La Ciudad de las Rosas», «Guanatos», así como «El Valle de Silicio de México».</p>",
-          "normalizedtitle": "Guadalajara (México)"
-        },
-        {
-          "type": "standard",
-          "title": "México",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">México</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q96",
-          "titles": {
-            "canonical": "México",
-            "normalized": "México",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">México</span></span>"
-          },
-          "pageid": 1830,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Flag_of_Mexico.svg/langes-330px-Flag_of_Mexico.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 189
-          },
-          "originalimage": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Flag_of_Mexico.svg/langes-1280px-Flag_of_Mexico.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 980,
-            "height": 560
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "176578089",
-          "tid": "4199dd91-eefb-11f1-88c0-e69a5f7c9e23",
-          "timestamp": "2026-12-03T09:23:53Z",
-          "description": "país de América del Norte",
-          "description_source": "central",
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/M%C3%A9xico",
-              "revisions": "https://es.wikipedia.org/wiki/M%C3%A9xico?action=history",
-              "edit": "https://es.wikipedia.org/wiki/M%C3%A9xico?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:M%C3%A9xico"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/M%C3%A9xico",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/M%C3%A9xico",
-              "edit": "https://es.wikipedia.org/wiki/M%C3%A9xico?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:M%C3%A9xico"
-            }
-          },
-          "extract": "México, oficialmente Estados Unidos Mexicanos, es un país soberano ubicado en la parte meridional de América del Norte; su capital y ciudad más poblada es la Ciudad de México. De acuerdo con la constitución vigente, su forma de gobierno consiste en una república representativa, democrática, laica y federal, compuesta por 32 entidades federativas.",
-          "extract_html": "<p><b>México</b>, oficialmente <b>Estados Unidos Mexicanos</b>, es un país soberano ubicado en la parte meridional de América del Norte; su capital y ciudad más poblada es la Ciudad de México. De acuerdo con la constitución vigente, su forma de gobierno consiste en una república representativa, democrática, laica y federal, compuesta por 32 entidades federativas.</p>",
-          "normalizedtitle": "México"
-        },
-        {
-          "type": "standard",
-          "title": "Miguel_Hidalgo_y_Costilla",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Miguel Hidalgo y Costilla</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q55636",
-          "titles": {
-            "canonical": "Miguel_Hidalgo_y_Costilla",
-            "normalized": "Miguel Hidalgo y Costilla",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Miguel Hidalgo y Costilla</span></span>"
-          },
-          "pageid": 10973,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/General%C3%ADsimo_Miguel_Hidalgo_y_Costilla.png/330px-General%C3%ADsimo_Miguel_Hidalgo_y_Costilla.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 410
-          },
-          "originalimage": {
-            "source": "https://upload.wikimedia.org/wikipedia/commons/a/ad/General%C3%ADsimo_Miguel_Hidalgo_y_Costilla.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-            "width": 1788,
-            "height": 2220
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "176478696",
-          "tid": "0d448e4b-e9d8-11f1-95e9-718d98544a46",
-          "timestamp": "2026-11-26T20:29:17Z",
-          "description": "sacerdote y militar mexicano, líder de la guerra de independencia de Mexico",
-          "description_source": "central",
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Miguel_Hidalgo_y_Costilla",
-              "revisions": "https://es.wikipedia.org/wiki/Miguel_Hidalgo_y_Costilla?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Miguel_Hidalgo_y_Costilla?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Miguel_Hidalgo_y_Costilla"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Miguel_Hidalgo_y_Costilla",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Miguel_Hidalgo_y_Costilla",
-              "edit": "https://es.wikipedia.org/wiki/Miguel_Hidalgo_y_Costilla?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Miguel_Hidalgo_y_Costilla"
-            }
-          },
-          "extract": "Miguel Gregorio Antonio Ignacio Hidalgo y Costilla Gallaga Mandarte y Villaseñor, conocido como Miguel Hidalgo o El Cura Hidalgo, fue un sacerdote, académico y militar. En México se le considera el padre de la Patria.",
-          "extract_html": "<p><b>Miguel Gregorio Antonio Ignacio Hidalgo y Costilla Gallaga Mandarte y Villaseñor</b>, conocido como <b>Miguel Hidalgo</b> o <b>El Cura Hidalgo</b>, fue un sacerdote, académico y militar. En México se le considera el padre de la Patria.</p>",
-          "normalizedtitle": "Miguel Hidalgo y Costilla"
-        }
-      ],
-      "year": 1810
-    },
-    {
-      "text": "en (Venezuela), se realizan Elecciones parlamentarias. Por primera vez en 17 años el chavismo pierde una cuota de poder en Venezuela.",
-      "pages": [
-        {
-          "type": "standard",
-          "title": "Venezuela",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Venezuela</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q717",
-          "titles": {
-            "canonical": "Venezuela",
-            "normalized": "Venezuela",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Venezuela</span></span>"
-          },
-          "pageid": 1353806,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Flag_of_Venezuela.svg/langes-330px-Flag_of_Venezuela.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Flag_of_Benin.svg/langes-330px-Flag_of_Benin.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
             "width": 330,
             "height": 220
           },
           "originalimage": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Flag_of_Venezuela.svg/langes-960px-Flag_of_Venezuela.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Flag_of_Benin.svg/langes-960px-Flag_of_Benin.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
             "width": 900,
             "height": 600
           },
           "lang": "es",
           "dir": "ltr",
-          "revision": "176582145",
-          "tid": "0addb90e-ef2f-11f1-92d6-4598b89a944b",
-          "timestamp": "2026-12-03T15:34:35Z",
-          "description": "país de América del Sur y el Caribe",
+          "revision": "176572542",
+          "tid": "34a2ca75-eeae-11f1-acad-a1531aa44533",
+          "timestamp": "2026-12-03T00:12:20Z",
+          "description": "país de África Occidental",
           "description_source": "central",
           "content_urls": {
             "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Venezuela",
-              "revisions": "https://es.wikipedia.org/wiki/Venezuela?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Venezuela?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Venezuela"
+              "page": "https://es.wikipedia.org/wiki/Ben%C3%ADn",
+              "revisions": "https://es.wikipedia.org/wiki/Ben%C3%ADn?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Ben%C3%ADn?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Ben%C3%ADn"
             },
             "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Venezuela",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Venezuela",
-              "edit": "https://es.wikipedia.org/wiki/Venezuela?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Venezuela"
+              "page": "https://es.wikipedia.org/wiki/Ben%C3%ADn",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Ben%C3%ADn",
+              "edit": "https://es.wikipedia.org/wiki/Ben%C3%ADn?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Ben%C3%ADn"
             }
           },
-          "extract": "Venezuela, oficialmente República Bolivariana de Venezuela, es un país soberano de América, ubicado en el norte de América del Sur, en la región del Caribe. Está constituido por un territorio continental y por numerosas islas, islotes, cayos y archipiélagos en el mar Caribe. Su capital y ciudad más poblada es Caracas.",
-          "extract_html": "<p><b>Venezuela</b>, oficialmente <b>República Bolivariana de Venezuela</b>, es un país soberano de América, ubicado en el norte de América del Sur, en la región del Caribe. Está constituido por un territorio continental y por numerosas islas, islotes, cayos y archipiélagos en el mar Caribe. Su capital y ciudad más poblada es Caracas.</p>",
-          "normalizedtitle": "Venezuela"
+          "extract": "Benín, hasta 1975 Dahomey, oficialmente la República de Benín, es un país ubicado en el oeste de África. Está limitado por Togo al oeste, por Nigeria al este y por Burkina Faso y Níger al norte. La mayoría de la población vive en el golfo de Benín. La capital de Benín es Porto Novo, pero la sede del gobierno está en Cotonú, la ciudad más poblada del país. Benín cubre aproximadamente un área de 112.622 km², con una población de 13,4 millones de personas. Benín es una nación tropical y subsahariana. La agricultura es la principal fuente de empleo.",
+          "extract_html": "<p><b>Benín</b>, hasta 1975 <b>Dahomey</b>, oficialmente la <b>República de Benín</b>, es un país ubicado en el oeste de África. Está limitado por Togo al oeste, por Nigeria al este y por Burkina Faso y Níger al norte. La mayoría de la población vive en el golfo de Benín. La capital de Benín es Porto Novo, pero la sede del gobierno está en Cotonú, la ciudad más poblada del país. Benín cubre aproximadamente un área de 112.622 km², con una población de 13,4 millones de personas. Benín es una nación tropical y subsahariana. La agricultura es la principal fuente de empleo.</p>",
+          "normalizedtitle": "Benín"
         },
         {
           "type": "standard",
-          "title": "Elecciones_parlamentarias_de_Venezuela_de_2015",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Elecciones parlamentarias de Venezuela de 2015</span></span>",
+          "title": "Patrice_Talon",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Patrice Talon</span></span>",
           "namespace": {
             "id": 0,
             "text": ""
           },
-          "wikibase_item": "Q19789001",
+          "wikibase_item": "Q16669148",
           "titles": {
-            "canonical": "Elecciones_parlamentarias_de_Venezuela_de_2015",
-            "normalized": "Elecciones parlamentarias de Venezuela de 2015",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Elecciones parlamentarias de Venezuela de 2015</span></span>"
+            "canonical": "Patrice_Talon",
+            "normalized": "Patrice Talon",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Patrice Talon</span></span>"
           },
-          "pageid": 6610509,
+          "pageid": 7349048,
           "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Elecciones_parlamentarias_de_Venezuela_de_2015_-_Resultados_por_circunscripci%C3%B3n.svg/langes-330px-Elecciones_parlamentarias_de_Venezuela_de_2015_-_Resultados_por_circunscripci%C3%B3n.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Patrice_Talon_at_USAID_HQ_%284%29_%28cropped%29.jpg/330px-Patrice_Talon_at_USAID_HQ_%284%29_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
             "width": 330,
-            "height": 205
+            "height": 437
           },
           "originalimage": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Elecciones_parlamentarias_de_Venezuela_de_2015_-_Resultados_por_circunscripci%C3%B3n.svg/langes-3840px-Elecciones_parlamentarias_de_Venezuela_de_2015_-_Resultados_por_circunscripci%C3%B3n.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 2384,
-            "height": 1479
+            "source": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Patrice_Talon_at_USAID_HQ_%284%29_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "width": 996,
+            "height": 1320
           },
           "lang": "es",
           "dir": "ltr",
-          "revision": "175823359",
-          "tid": "f49166bc-c7df-11f1-a46c-81891d7aa038",
-          "timestamp": "2026-10-14T15:00:12Z",
+          "revision": "173894272",
+          "tid": "4308cfe2-6582-11f1-842a-a26e1f787d69",
+          "timestamp": "2026-06-11T10:42:37Z",
+          "description": "8.° Presidente de la República de Benín",
+          "description_source": "central",
           "content_urls": {
             "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Elecciones_parlamentarias_de_Venezuela_de_2015",
-              "revisions": "https://es.wikipedia.org/wiki/Elecciones_parlamentarias_de_Venezuela_de_2015?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Elecciones_parlamentarias_de_Venezuela_de_2015?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Elecciones_parlamentarias_de_Venezuela_de_2015"
+              "page": "https://es.wikipedia.org/wiki/Patrice_Talon",
+              "revisions": "https://es.wikipedia.org/wiki/Patrice_Talon?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Patrice_Talon?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Patrice_Talon"
             },
             "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Elecciones_parlamentarias_de_Venezuela_de_2015",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Elecciones_parlamentarias_de_Venezuela_de_2015",
-              "edit": "https://es.wikipedia.org/wiki/Elecciones_parlamentarias_de_Venezuela_de_2015?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Elecciones_parlamentarias_de_Venezuela_de_2015"
+              "page": "https://es.wikipedia.org/wiki/Patrice_Talon",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Patrice_Talon",
+              "edit": "https://es.wikipedia.org/wiki/Patrice_Talon?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Patrice_Talon"
             }
           },
-          "extract": "Las elecciones parlamentarias de Venezuela de 2015 se celebraron el 6 de diciembre de 2015 para renovar todos los escaños de la Asamblea Nacional, mediante votación universal, directa, personalizada y secreta con representación proporcional. Los diputados electos durarán cinco años en el ejercicio de sus funciones, por el período constitucional comprendido entre el 5 de enero de 2016 y el 5 de enero de 2021.",
-          "extract_html": "<p>Las <b>elecciones parlamentarias de Venezuela de 2015</b> se celebraron el 6 de diciembre de 2015 para renovar todos los escaños de la Asamblea Nacional, mediante votación universal, directa, personalizada y secreta con representación proporcional. Los diputados electos durarán cinco años en el ejercicio de sus funciones, por el período constitucional comprendido entre el 5 de enero de 2016 y el 5 de enero de 2021.</p>",
-          "normalizedtitle": "Elecciones parlamentarias de Venezuela de 2015"
+          "extract": "Patrice Guillaume Athanase Talon es un empresario y político beninés, que se desempeñó como el undécimo presidente de la República de Benín desde 2016 hasta 2026.",
+          "extract_html": "<p><b>Patrice Guillaume Athanase Talon</b> es un empresario y político beninés, que se desempeñó como el undécimo presidente de la República de Benín desde 2016 hasta 2026.</p>",
+          "normalizedtitle": "Patrice Talon"
         }
       ],
-      "year": 2015
+      "year": 2025
     },
     {
-      "text": "en (Brasil), se realiza el sorteo de grupos para la Copa Mundial de Fútbol de 2014.",
+      "text": "en Bucarest (Rumania), el liberal-conservador Ciprian Ciucu (47) es elegido alcalde.",
+      "pages": [],
+      "year": 2025
+    },
+    {
+      "text": "a menos de 20 km de Damasco (capital de Siria), las fuerzas de la oposición siria ―formadas por miles de miembros de la banda terrorista Estado Islámico― entran en la gobernación de Rif Dimashq al vencer la batalla de Damasco.",
       "pages": [
         {
           "type": "standard",
-          "title": "Brasil",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Brasil</span></span>",
+          "title": "Damasco",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Damasco</span></span>",
           "namespace": {
             "id": 0,
             "text": ""
           },
-          "wikibase_item": "Q155",
+          "wikibase_item": "Q3766",
           "titles": {
-            "canonical": "Brasil",
-            "normalized": "Brasil",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Brasil</span></span>"
+            "canonical": "Damasco",
+            "normalized": "Damasco",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Damasco</span></span>"
           },
-          "pageid": 410,
+          "pageid": 42280,
           "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Flag_of_Brazil.svg/langes-330px-Flag_of_Brazil.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Syria_adm_location_map.svg/langes-330px-Syria_adm_location_map.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
             "width": 330,
-            "height": 231
+            "height": 273
           },
           "originalimage": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Flag_of_Brazil.svg/langes-1280px-Flag_of_Brazil.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 1000,
-            "height": 700
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Syria_adm_location_map.svg/langes-960px-Syria_adm_location_map.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 921,
+            "height": 761
           },
           "lang": "es",
           "dir": "ltr",
-          "revision": "176591946",
-          "tid": "0e0e8d80-ef9b-11f1-afa1-054559326abc",
-          "timestamp": "2026-12-04T04:27:46Z",
-          "description": "país de América del Sur",
+          "revision": "175629039",
+          "tid": "fb44e3bf-be9b-11f1-9ca7-0c846796f225",
+          "timestamp": "2026-10-02T20:00:57Z",
+          "description": "capital de Siria",
           "description_source": "central",
           "coordinates": {
-            "lat": -23.55,
-            "lon": -46.63333333
+            "lat": 33.51305556,
+            "lon": 36.29194444
           },
           "content_urls": {
             "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Brasil",
-              "revisions": "https://es.wikipedia.org/wiki/Brasil?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Brasil?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Brasil"
+              "page": "https://es.wikipedia.org/wiki/Damasco",
+              "revisions": "https://es.wikipedia.org/wiki/Damasco?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Damasco?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Damasco"
             },
             "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Brasil",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Brasil",
-              "edit": "https://es.wikipedia.org/wiki/Brasil?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Brasil"
+              "page": "https://es.wikipedia.org/wiki/Damasco",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Damasco",
+              "edit": "https://es.wikipedia.org/wiki/Damasco?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Damasco"
             }
           },
-          "extract": "Brasil, oficialmente República Federativa de Brasil, es un país soberano de América del Sur que comprende la mitad oriental del subcontinente y algunos grupos de pequeñas islas en el océano Atlántico. Su capital es Brasilia y su ciudad más poblada, São Paulo. Con una superficie estimada en más de 8 500 000 km², es el tercer mayor país de América y el quinto mayor del mundo en área total.",
-          "extract_html": "<p><b>Brasil</b>, oficialmente <b>República Federativa de Brasil</b>, es un país soberano de América del Sur que comprende la mitad oriental del subcontinente y algunos grupos de pequeñas islas en el océano Atlántico. Su capital es Brasilia y su ciudad más poblada, São Paulo. Con una superficie estimada en más de 8 500 000 km², es el tercer mayor país de América y el quinto mayor del mundo en área total.</p>",
-          "normalizedtitle": "Brasil"
+          "extract": "Damasco, comúnmente conocida en Siria como الشام ash-Shām y apodada la «Ciudad del Jazmín», es la capital y la segunda ciudad más poblada de Siria después de Alepo. Además de ser una de las ciudades habitadas más antiguas del mundo con más de 4000 años de historia, Damasco es un importante centro cultural y religioso del Levante mediterráneo. La ciudad tenía una población estimada de 1 711 000 habitantes en 2009.",
+          "extract_html": "<p><b>Damasco</b>, comúnmente conocida en Siria como الشام <i lang=\"ar-Latn\" title=\"Romanización del idioma árabe\">ash-Shām</i> y apodada la «Ciudad del Jazmín», es la capital y la segunda ciudad más poblada de Siria después de Alepo. Además de ser una de las ciudades habitadas más antiguas del mundo con más de 4000 años de historia, Damasco es un importante centro cultural y religioso del Levante mediterráneo. La ciudad tenía una población estimada de 1 711 000 habitantes en 2009.</p>",
+          "normalizedtitle": "Damasco"
         },
         {
           "type": "standard",
-          "title": "Copa_Mundial_de_Fútbol_de_2014",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Copa Mundial de Fútbol de 2014</span></span>",
+          "title": "Campiña_de_Damasco",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Campiña de Damasco</span></span>",
           "namespace": {
             "id": 0,
             "text": ""
           },
-          "wikibase_item": "Q79859",
+          "wikibase_item": "Q232399",
           "titles": {
-            "canonical": "Copa_Mundial_de_Fútbol_de_2014",
-            "normalized": "Copa Mundial de Fútbol de 2014",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Copa Mundial de Fútbol de 2014</span></span>"
+            "canonical": "Campiña_de_Damasco",
+            "normalized": "Campiña de Damasco",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Campiña de Damasco</span></span>"
           },
-          "pageid": 143603,
+          "pageid": 2887478,
           "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Award_ceremony_of_the_World_Cup_in_Brazil_06.jpg/330px-Award_ceremony_of_the_World_Cup_in_Brazil_06.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 196
-          },
-          "originalimage": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Award_ceremony_of_the_World_Cup_in_Brazil_06.jpg/3840px-Award_ceremony_of_the_World_Cup_in_Brazil_06.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 4256,
-            "height": 2524
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "176540690",
-          "tid": "536f5896-ed18-11f1-b8ab-904ff050260d",
-          "timestamp": "2026-11-30T23:46:56Z",
-          "description": "XX edición de la Copa Mundial de la FIFA",
-          "description_source": "central",
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Copa_Mundial_de_F%C3%BAtbol_de_2014",
-              "revisions": "https://es.wikipedia.org/wiki/Copa_Mundial_de_F%C3%BAtbol_de_2014?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Copa_Mundial_de_F%C3%BAtbol_de_2014?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Copa_Mundial_de_F%C3%BAtbol_de_2014"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Copa_Mundial_de_F%C3%BAtbol_de_2014",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Copa_Mundial_de_F%C3%BAtbol_de_2014",
-              "edit": "https://es.wikipedia.org/wiki/Copa_Mundial_de_F%C3%BAtbol_de_2014?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Copa_Mundial_de_F%C3%BAtbol_de_2014"
-            }
-          },
-          "extract": "La Copa Mundial de la FIFA Brasil 2014 fue la vigésima edición de la Copa Mundial de Fútbol. Se realizó en Brasil entre el 12 de junio y el 13 de julio de 2014, por segunda vez en dicho país, tras el campeonato de 1950.",
-          "extract_html": "<p>La <b>Copa Mundial de la FIFA Brasil 2014</b> fue la vigésima edición de la Copa Mundial de Fútbol. Se realizó en Brasil entre el 12 de junio y el 13 de julio de 2014, por segunda vez en dicho país, tras el campeonato de 1950.</p>",
-          "normalizedtitle": "Copa Mundial de Fútbol de 2014"
-        }
-      ],
-      "year": 2013
-    },
-    {
-      "text": "en el barrio ateniense de Exarcheia un policía asesina al adolescente de 15 años Alexandros Grigorópulos, lo que provoca una serie de disturbios por todo el país.",
-      "pages": [
-        {
-          "type": "standard",
-          "title": "Atenas",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Atenas</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q1524",
-          "titles": {
-            "canonical": "Atenas",
-            "normalized": "Atenas",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Atenas</span></span>"
-          },
-          "pageid": 7530,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Greece_location_map.svg/langes-330px-Greece_location_map.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 271
-          },
-          "originalimage": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Greece_location_map.svg/langes-1280px-Greece_location_map.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 1003,
-            "height": 825
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "176512000",
-          "tid": "16388807-eba9-11f1-bfff-b009874eea43",
-          "timestamp": "2026-11-29T03:58:08Z",
-          "description": "capital de Grecia",
-          "description_source": "central",
-          "coordinates": {
-            "lat": 37.98416667,
-            "lon": 23.72805556
-          },
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Atenas",
-              "revisions": "https://es.wikipedia.org/wiki/Atenas?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Atenas?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Atenas"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Atenas",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Atenas",
-              "edit": "https://es.wikipedia.org/wiki/Atenas?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Atenas"
-            }
-          },
-          "extract": "Atenas es la capital de Grecia y actualmente la ciudad más grande, importante y poblada del país. La población del municipio de Atenas era de 643,452 (2021), y su área metropolitana comprende una población de 3,6 millones. Es el centro principal de la vida económica, cultural y política griega.",
-          "extract_html": "<p><b>Atenas</b> es la capital de Grecia y actualmente la ciudad más grande, importante y poblada del país. La población del municipio de Atenas era de 643,452 (2021), y su área metropolitana comprende una población de 3,6 millones. Es el centro principal de la vida económica, cultural y política griega.</p>",
-          "normalizedtitle": "Atenas"
-        },
-        {
-          "type": "standard",
-          "title": "Exarcheia",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Exarcheia</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q531602",
-          "titles": {
-            "canonical": "Exarcheia",
-            "normalized": "Exarcheia",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Exarcheia</span></span>"
-          },
-          "pageid": 7926884,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Arxitektoniki-eksarxeia.jpg/330px-Arxitektoniki-eksarxeia.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 198
-          },
-          "originalimage": {
-            "source": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Arxitektoniki-eksarxeia.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-            "width": 900,
-            "height": 539
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "175246436",
-          "tid": "1dee1244-ab15-11f1-980c-676deb106681",
-          "timestamp": "2026-09-07T23:37:41Z",
-          "description": "barrio en Atenas, Grecia",
-          "description_source": "central",
-          "coordinates": {
-            "lat": 37.98611111,
-            "lon": 23.73472222
-          },
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Exarcheia",
-              "revisions": "https://es.wikipedia.org/wiki/Exarcheia?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Exarcheia?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Exarcheia"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Exarcheia",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Exarcheia",
-              "edit": "https://es.wikipedia.org/wiki/Exarcheia?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Exarcheia"
-            }
-          },
-          "extract": "Exarcheia es un barrio situado en el centro de Atenas, Grecia, cerca del edificio histórico de la Universidad Técnica Nacional de Atenas. La zona de Exarcheia es famosa por ser residencia de numerosos anarquistas griegos. Recibió este nombre por un comerciante llamado Exarchos, que abrió unos grandes almacenes en la zona a finales del siglo XIX. Exarcheia está bordeada al este por Kolonaki y está delimitada por la Calle Patission, la Calle Panepistimiou y la Avenida Alexandras.",
-          "extract_html": "<p><b>Exarcheia</b> es un barrio situado en el centro de Atenas, Grecia, cerca del edificio histórico de la Universidad Técnica Nacional de Atenas. La zona de Exarcheia es famosa por ser residencia de numerosos anarquistas griegos. Recibió este nombre por un comerciante llamado Exarchos, que abrió unos grandes almacenes en la zona a finales del siglo <span style=\"text-transform:lowercase\">XIX</span>. Exarcheia está bordeada al este por Kolonaki y está delimitada por la Calle Patission, la Calle Panepistimiou y la Avenida Alexandras.</p>",
-          "normalizedtitle": "Exarcheia"
-        },
-        {
-          "type": "standard",
-          "title": "Revuelta_en_Grecia_de_2008",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Revuelta en Grecia de 2008</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q152372",
-          "titles": {
-            "canonical": "Revuelta_en_Grecia_de_2008",
-            "normalized": "Revuelta en Grecia de 2008",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Revuelta en Grecia de 2008</span></span>"
-          },
-          "pageid": 2126350,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/GreekRiotMontage.jpg/330px-GreekRiotMontage.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 330
-          },
-          "originalimage": {
-            "source": "https://upload.wikimedia.org/wikipedia/commons/2/21/GreekRiotMontage.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-            "width": 684,
-            "height": 684
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "172379673",
-          "tid": "5c700d89-19ce-11f1-a227-2b8bacf7717b",
-          "timestamp": "2026-03-07T02:35:53Z",
-          "description": "movimiento social en Grecia",
-          "description_source": "central",
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Revuelta_en_Grecia_de_2008",
-              "revisions": "https://es.wikipedia.org/wiki/Revuelta_en_Grecia_de_2008?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Revuelta_en_Grecia_de_2008?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Revuelta_en_Grecia_de_2008"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Revuelta_en_Grecia_de_2008",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Revuelta_en_Grecia_de_2008",
-              "edit": "https://es.wikipedia.org/wiki/Revuelta_en_Grecia_de_2008?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Revuelta_en_Grecia_de_2008"
-            }
-          },
-          "extract": "La revuelta en Grecia de 2008 fue un conflicto civil iniciado abiertamente el sábado 6 de diciembre de 2008 a raíz de la muerte de Alexandros Grigorópulos, un adolescente de 15 años que murió por el disparo de un policía en Exarcheia, un barrio céntrico de Atenas identificado con el anarquismo.",
-          "extract_html": "<p>La <b>revuelta en Grecia de 2008</b> fue un conflicto civil iniciado abiertamente el sábado 6 de diciembre de 2008 a raíz de la muerte de Alexandros Grigorópulos, un adolescente de 15 años que murió por el disparo de un policía en Exarcheia, un barrio céntrico de Atenas identificado con el anarquismo.</p>",
-          "normalizedtitle": "Revuelta en Grecia de 2008"
-        }
-      ],
-      "year": 2008
-    },
-    {
-      "text": "en México, la empresa Organización Soriana adquiere los Supermercados Gigante.",
-      "pages": [
-        {
-          "type": "standard",
-          "title": "Organización_Soriana",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Organización Soriana</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q735562",
-          "titles": {
-            "canonical": "Organización_Soriana",
-            "normalized": "Organización Soriana",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Organización Soriana</span></span>"
-          },
-          "pageid": 282208,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Soriana_Triana.jpg/330px-Soriana_Triana.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/%D9%85%D9%86%D8%B8%D8%B1_%D8%B9%D8%A7%D9%85_%D9%84%D9%82%D8%B1%D9%8A%D8%A9_%D8%B9%D9%8A%D9%86_%D8%AD%D9%88%D8%B1_2014-03-18_09-29.jpg/330px-%D9%85%D9%86%D8%B8%D8%B1_%D8%B9%D8%A7%D9%85_%D9%84%D9%82%D8%B1%D9%8A%D8%A9_%D8%B9%D9%8A%D9%86_%D8%AD%D9%88%D8%B1_2014-03-18_09-29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
             "width": 330,
             "height": 248
           },
           "originalimage": {
-            "source": "https://upload.wikimedia.org/wikipedia/commons/3/39/Soriana_Triana.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-            "width": 2304,
-            "height": 1728
+            "source": "https://upload.wikimedia.org/wikipedia/commons/7/73/%D9%85%D9%86%D8%B8%D8%B1_%D8%B9%D8%A7%D9%85_%D9%84%D9%82%D8%B1%D9%8A%D8%A9_%D8%B9%D9%8A%D9%86_%D8%AD%D9%88%D8%B1_2014-03-18_09-29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "width": 2592,
+            "height": 1944
           },
           "lang": "es",
           "dir": "ltr",
-          "revision": "176560363",
-          "tid": "52bfeaa9-ee1c-11f1-b82c-1916c875fd16",
-          "timestamp": "2026-12-02T06:48:04Z",
-          "description": "cadena mexicana de hipermercados, supermercados y almacenes de origen lagunero-regiomontano",
+          "revision": "172709637",
+          "tid": "6a4707b0-2a31-11f1-b336-0302c455d492",
+          "timestamp": "2026-03-27T23:05:15Z",
+          "description": "gobernación de Siria",
           "description_source": "central",
           "coordinates": {
-            "lat": 25.72793889,
-            "lon": -100.38938889
+            "lat": 33.45,
+            "lon": 37.03
           },
           "content_urls": {
             "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Organizaci%C3%B3n_Soriana",
-              "revisions": "https://es.wikipedia.org/wiki/Organizaci%C3%B3n_Soriana?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Organizaci%C3%B3n_Soriana?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Organizaci%C3%B3n_Soriana"
+              "page": "https://es.wikipedia.org/wiki/Campi%C3%B1a_de_Damasco",
+              "revisions": "https://es.wikipedia.org/wiki/Campi%C3%B1a_de_Damasco?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Campi%C3%B1a_de_Damasco?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Campi%C3%B1a_de_Damasco"
             },
             "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Organizaci%C3%B3n_Soriana",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Organizaci%C3%B3n_Soriana",
-              "edit": "https://es.wikipedia.org/wiki/Organizaci%C3%B3n_Soriana?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Organizaci%C3%B3n_Soriana"
+              "page": "https://es.wikipedia.org/wiki/Campi%C3%B1a_de_Damasco",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Campi%C3%B1a_de_Damasco",
+              "edit": "https://es.wikipedia.org/wiki/Campi%C3%B1a_de_Damasco?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Campi%C3%B1a_de_Damasco"
             }
           },
-          "extract": "Soriana es una cadena mexicana de supermercados y almacenes, fundada en 1968 por los hermanos Francisco y Armando Martín Borque en Torreón, Coahuila, México, aunque originalmente su primera tienda departamental se abrió en esa ciudad en 1905.",
-          "extract_html": "<p><b>Soriana</b> es una cadena mexicana de supermercados y almacenes, fundada en 1968 por los hermanos Francisco y Armando Martín Borque en Torreón, Coahuila, México, aunque originalmente su primera tienda departamental se abrió en esa ciudad en 1905.</p>",
-          "normalizedtitle": "Organización Soriana"
+          "extract": "La gobernación de la Campiña de Damasco, traducido también como gobernación del Damasco Rural, es una de las catorce gobernaciones en las que se divide Siria, ocupando el área centro-sur del país, y completamente rodeando a la gobernación y ciudad capital de Damasco. Su capital es la ciudad de Duma.",
+          "extract_html": "<p>La <b>gobernación de la Campiña de Damasco</b>, traducido también como <b>gobernación del Damasco Rural</b>, es una de las catorce gobernaciones en las que se divide Siria, ocupando el área centro-sur del país, y completamente rodeando a la gobernación y ciudad capital de Damasco. Su capital es la ciudad de Duma.</p>",
+          "normalizedtitle": "Campiña de Damasco"
         },
         {
           "type": "standard",
-          "title": "Supermercados_Gigante",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Supermercados Gigante</span></span>",
+          "title": "Caída_de_Damasco",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Caída de Damasco</span></span>",
           "namespace": {
             "id": 0,
             "text": ""
           },
-          "wikibase_item": "Q3504746",
+          "wikibase_item": "Q131401087",
           "titles": {
-            "canonical": "Supermercados_Gigante",
-            "normalized": "Supermercados Gigante",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Supermercados Gigante</span></span>"
+            "canonical": "Caída_de_Damasco",
+            "normalized": "Caída de Damasco",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Caída de Damasco</span></span>"
           },
-          "pageid": 157703,
+          "pageid": 11061466,
           "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Bolsa_de_tienda_Gigante.jpg/330px-Bolsa_de_tienda_Gigante.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Caida_de_Damasco.png/330px-Caida_de_Damasco.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
             "width": 330,
-            "height": 391
+            "height": 250
           },
           "originalimage": {
-            "source": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Bolsa_de_tienda_Gigante.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-            "width": 3180,
-            "height": 3772
+            "source": "https://upload.wikimedia.org/wikipedia/commons/2/22/Caida_de_Damasco.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "width": 375,
+            "height": 284
           },
           "lang": "es",
           "dir": "ltr",
-          "revision": "175515915",
-          "tid": "8d376626-b878-11f1-b830-efb7779685b1",
-          "timestamp": "2026-09-25T00:32:13Z",
-          "description": "cadena mexicana de supermercados, propiedad de Grupo Gigante",
+          "revision": "175210022",
+          "tid": "4416877d-a950-11f1-94af-ffe8f90e81cd",
+          "timestamp": "2026-09-05T17:36:03Z",
+          "description": "conquista de la ciudad durante la guerra civil siria",
+          "description_source": "central",
+          "coordinates": {
+            "lat": 33.51666667,
+            "lon": 36.25
+          },
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Ca%C3%ADda_de_Damasco",
+              "revisions": "https://es.wikipedia.org/wiki/Ca%C3%ADda_de_Damasco?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Ca%C3%ADda_de_Damasco?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Ca%C3%ADda_de_Damasco"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Ca%C3%ADda_de_Damasco",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Ca%C3%ADda_de_Damasco",
+              "edit": "https://es.wikipedia.org/wiki/Ca%C3%ADda_de_Damasco?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Ca%C3%ADda_de_Damasco"
+            }
+          },
+          "extract": "La caída de Damasco o segunda batalla de Damasco ocurrió el 7 de diciembre de 2024 cuando el grupo de oposición sirio conocido como Sala de Operaciones del Sur, en coordinación con el Comando de Operaciones Militares, dirigió fuerzas que ingresaron a la región de Rif Dimashq de Siria desde el sur, y esas fuerzas luego llegaron a 20 kilómetros (12,4 mi) al este de la capital del país, Damasco. El ejército sirio se retiró de varios puntos de las afueras. Simultáneamente con el avance hacia Damasco, la milicia opositora Tahrir al-Sham y el Ejército Nacional Sirio respaldado por Turquía en el norte lanzaron una ofensiva en Homs, mientras que el Ejército Libre Sirio avanzó hacia la capital desde el sureste. El 8 de diciembre de 2024, las fuerzas rebeldes entraron en el barrio de Barzeh de la ciudad. Según informes oficiales en los medios de comunicación rusos y en imágenes de los medios, el presidente Bashar al-Ásad salió de Damasco en avión hacia Moscú, donde se le concedió asilo, sellando la caída de su régimen.",
+          "extract_html": "<p>La <b>caída de Damasco</b> o <b>segunda batalla de Damasco</b> ocurrió el 7 de diciembre de 2024 cuando el grupo de oposición sirio conocido como Sala de Operaciones del Sur, en coordinación con el Comando de Operaciones Militares, dirigió fuerzas que ingresaron a la región de Rif Dimashq de Siria desde el sur, y esas fuerzas luego llegaron a 20 kilómetros (12,4 mi) al este de la capital del país, Damasco. El ejército sirio se retiró de varios puntos de las afueras. Simultáneamente con el avance hacia Damasco, la milicia opositora Tahrir al-Sham y el Ejército Nacional Sirio respaldado por Turquía en el norte lanzaron una ofensiva en Homs, mientras que el Ejército Libre Sirio avanzó hacia la capital desde el sureste. El 8 de diciembre de 2024, las fuerzas rebeldes entraron en el barrio de Barzeh de la ciudad. Según informes oficiales en los medios de comunicación rusos y en imágenes de los medios, el presidente Bashar al-Ásad salió de Damasco en avión hacia Moscú, donde se le concedió asilo, sellando la caída de su régimen.</p>",
+          "normalizedtitle": "Caída de Damasco"
+        }
+      ],
+      "year": 2024
+    },
+    {
+      "text": "en París (Francia), la Catedral de Notre Dame, en restauración tras el devastador incendio de 2019, reabre sus puertas en presencia de numerosos jefes de Estado y de gobierno.",
+      "pages": [
+        {
+          "type": "standard",
+          "title": "Catedral_de_Notre_Dame_de_París",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Catedral de Notre Dame de París</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q2981",
+          "titles": {
+            "canonical": "Catedral_de_Notre_Dame_de_París",
+            "normalized": "Catedral de Notre Dame de París",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Catedral de Notre Dame de París</span></span>"
+          },
+          "pageid": 38102,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Notre-Dame_de_Paris_2013-07-24.jpg/330px-Notre-Dame_de_Paris_2013-07-24.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 445
+          },
+          "originalimage": {
+            "source": "https://upload.wikimedia.org/wikipedia/commons/a/af/Notre-Dame_de_Paris_2013-07-24.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "width": 3348,
+            "height": 4519
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "174537185",
+          "tid": "82c60594-8812-11f1-a491-2e35f4afbed0",
+          "timestamp": "2026-07-25T10:20:51Z",
+          "description": "catedral católica en París, Francia",
+          "description_source": "central",
+          "coordinates": {
+            "lat": 48.853,
+            "lon": 2.3498
+          },
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Catedral_de_Notre_Dame_de_Par%C3%ADs",
+              "revisions": "https://es.wikipedia.org/wiki/Catedral_de_Notre_Dame_de_Par%C3%ADs?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Catedral_de_Notre_Dame_de_Par%C3%ADs?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Catedral_de_Notre_Dame_de_Par%C3%ADs"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Catedral_de_Notre_Dame_de_Par%C3%ADs",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Catedral_de_Notre_Dame_de_Par%C3%ADs",
+              "edit": "https://es.wikipedia.org/wiki/Catedral_de_Notre_Dame_de_Par%C3%ADs?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Catedral_de_Notre_Dame_de_Par%C3%ADs"
+            }
+          },
+          "extract": "La catedral de Notre Dame es una catedral de culto católico, sede de la arquidiócesis de París, la capital de Francia. Dedicada a la Virgen María, en su advocación de Nuestra Señora de París, se sitúa en la pequeña isla de la Cité, rodeada por las aguas del río Sena. Es uno de los monumentos más populares de la capital francesa.",
+          "extract_html": "<p>La <b>catedral de Notre Dame</b> es una catedral de culto católico, sede de la arquidiócesis de París, la capital de Francia. Dedicada a la Virgen María, en su advocación de Nuestra Señora de París, se sitúa en la pequeña isla de la Cité, rodeada por las aguas del río Sena. Es uno de los monumentos más populares de la capital francesa.</p>",
+          "normalizedtitle": "Catedral de Notre Dame de París"
+        }
+      ],
+      "year": 2024
+    },
+    {
+      "text": "en el distrito Tarwekamp de la ciudad de La Haya (Países Bajos) dos explosiones destruyen cinco apartamentos. Mueren seis personas y cuatro resultan heridas.",
+      "pages": [],
+      "year": 2024
+    },
+    {
+      "text": "en Río de Janeiro (Brasil), Bolivia es admitida como miembro pleno del Mercosur.",
+      "pages": [
+        {
+          "type": "standard",
+          "title": "Bolivia",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Bolivia</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q750",
+          "titles": {
+            "canonical": "Bolivia",
+            "normalized": "Bolivia",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Bolivia</span></span>"
+          },
+          "pageid": 110229,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Flag_of_Bolivia.svg/langes-330px-Flag_of_Bolivia.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 225
+          },
+          "originalimage": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Flag_of_Bolivia.svg/langes-1280px-Flag_of_Bolivia.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 1100,
+            "height": 750
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "176587275",
+          "tid": "e4d30b93-ef64-11f1-872c-6ad046b1e93a",
+          "timestamp": "2026-12-03T22:00:04Z",
+          "description": "país de América del Sur",
           "description_source": "central",
           "content_urls": {
             "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Supermercados_Gigante",
-              "revisions": "https://es.wikipedia.org/wiki/Supermercados_Gigante?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Supermercados_Gigante?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Supermercados_Gigante"
+              "page": "https://es.wikipedia.org/wiki/Bolivia",
+              "revisions": "https://es.wikipedia.org/wiki/Bolivia?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Bolivia?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Bolivia"
             },
             "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Supermercados_Gigante",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Supermercados_Gigante",
-              "edit": "https://es.wikipedia.org/wiki/Supermercados_Gigante?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Supermercados_Gigante"
+              "page": "https://es.wikipedia.org/wiki/Bolivia",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Bolivia",
+              "edit": "https://es.wikipedia.org/wiki/Bolivia?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Bolivia"
             }
           },
-          "extract": "Gigante fue una cadena mexicana de supermercados, fundada en el año 1940 por Ángel Losada Gómez, contó con la mayoría de sus sucursales en México, la cual también llegó a tener presencia en Estados Unidos. Fue declarada en bancarrota en el año 2007, año de su desaparición.",
-          "extract_html": "<p><b>Gigante</b> fue una cadena mexicana de supermercados, fundada en el año 1940 por Ángel Losada Gómez, contó con la mayoría de sus sucursales en México, la cual también llegó a tener presencia en Estados Unidos. Fue declarada en bancarrota en el año 2007, año de su desaparición.</p>",
-          "normalizedtitle": "Supermercados Gigante"
+          "extract": "Bolivia, oficialmente siendo Estado Plurinacional de Bolivia, es un país soberano ubicado en el oeste de América del Sur, miembro de la Comunidad Andina,constituido políticamente como un Estado social plurinacional, unitario, descentralizado y con autonomías. El país está organizado en nueve departamentos, ciento doce provincias. trescientos cuarenta municipios y tres regiones autónomas especiales.",
+          "extract_html": "<p><b>Bolivia</b>, oficialmente siendo <b>Estado Plurinacional de Bolivia</b>, es un país soberano ubicado en el oeste de América del Sur, miembro de la Comunidad Andina,constituido políticamente como un Estado social plurinacional, unitario, descentralizado y con autonomías. El país está organizado en nueve departamentos, ciento doce provincias. trescientos cuarenta municipios y tres regiones autónomas especiales.</p>",
+          "normalizedtitle": "Bolivia"
+        },
+        {
+          "type": "standard",
+          "title": "Mercosur",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Mercosur</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q4264",
+          "titles": {
+            "canonical": "Mercosur",
+            "normalized": "Mercosur",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Mercosur</span></span>"
+          },
+          "pageid": 33705,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Flag_of_Mercosur_Mercosul.svg/langes-330px-Flag_of_Mercosur_Mercosul.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 127
+          },
+          "originalimage": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Flag_of_Mercosur_Mercosul.svg/langes-3840px-Flag_of_Mercosur_Mercosul.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 2600,
+            "height": 1000
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "176603209",
+          "tid": "bd4c73d3-f036-11f1-8835-bcdf99414d06",
+          "timestamp": "2026-12-04T23:02:12Z",
+          "description": "bloque comercial sudamericano",
+          "description_source": "central",
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Mercosur",
+              "revisions": "https://es.wikipedia.org/wiki/Mercosur?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Mercosur?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Mercosur"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Mercosur",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Mercosur",
+              "edit": "https://es.wikipedia.org/wiki/Mercosur?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Mercosur"
+            }
+          },
+          "extract": "El Mercado Común del Sur, más conocido como Mercosur, es el cuarto mayor bloque económico del mundo, fundado en 1991 en Asunción e integrado por Bolivia, Argentina, Brasil, Paraguay y Uruguay. En 2012, el Mercosur incorporó a Venezuela, miembro suspendido del bloque a partir de 2016. El Senado de Brasil ratificó el ingreso de Bolivia como miembro pleno del Mercosur el 28 de noviembre de 2023.",
+          "extract_html": "<p>El <b>Mercado Común del Sur</b>, más conocido como <b>Mercosur</b>, es el cuarto mayor bloque económico del mundo, fundado en 1991 en Asunción e integrado por Bolivia, Argentina, Brasil, Paraguay y Uruguay. En 2012, el Mercosur incorporó a Venezuela, miembro suspendido del bloque a partir de 2016. El Senado de Brasil ratificó el ingreso de Bolivia como miembro pleno del Mercosur el 28 de noviembre de 2023.</p>",
+          "normalizedtitle": "Mercosur"
         }
       ],
-      "year": 2007
+      "year": 2023
     }
   ]
 }
