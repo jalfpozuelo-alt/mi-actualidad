@@ -1,121 +1,10 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "source": "Wikimedia",
   "items": [
     {
-      "text": "en Benín se produce un intento de golpe de Estado contra el presidente Patrice Talon (67), pero la situación se controla.",
-      "pages": [
-        {
-          "type": "standard",
-          "title": "Benín",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Benín</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q962",
-          "titles": {
-            "canonical": "Benín",
-            "normalized": "Benín",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Benín</span></span>"
-          },
-          "pageid": 7825,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Flag_of_Benin.svg/langes-330px-Flag_of_Benin.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 220
-          },
-          "originalimage": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Flag_of_Benin.svg/langes-960px-Flag_of_Benin.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 900,
-            "height": 600
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "176572542",
-          "tid": "34a2ca75-eeae-11f1-acad-a1531aa44533",
-          "timestamp": "2026-12-03T00:12:20Z",
-          "description": "país de África Occidental",
-          "description_source": "central",
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Ben%C3%ADn",
-              "revisions": "https://es.wikipedia.org/wiki/Ben%C3%ADn?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Ben%C3%ADn?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Ben%C3%ADn"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Ben%C3%ADn",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Ben%C3%ADn",
-              "edit": "https://es.wikipedia.org/wiki/Ben%C3%ADn?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Ben%C3%ADn"
-            }
-          },
-          "extract": "Benín, hasta 1975 Dahomey, oficialmente la República de Benín, es un país ubicado en el oeste de África. Está limitado por Togo al oeste, por Nigeria al este y por Burkina Faso y Níger al norte. La mayoría de la población vive en el golfo de Benín. La capital de Benín es Porto Novo, pero la sede del gobierno está en Cotonú, la ciudad más poblada del país. Benín cubre aproximadamente un área de 112.622 km², con una población de 13,4 millones de personas. Benín es una nación tropical y subsahariana. La agricultura es la principal fuente de empleo.",
-          "extract_html": "<p><b>Benín</b>, hasta 1975 <b>Dahomey</b>, oficialmente la <b>República de Benín</b>, es un país ubicado en el oeste de África. Está limitado por Togo al oeste, por Nigeria al este y por Burkina Faso y Níger al norte. La mayoría de la población vive en el golfo de Benín. La capital de Benín es Porto Novo, pero la sede del gobierno está en Cotonú, la ciudad más poblada del país. Benín cubre aproximadamente un área de 112.622 km², con una población de 13,4 millones de personas. Benín es una nación tropical y subsahariana. La agricultura es la principal fuente de empleo.</p>",
-          "normalizedtitle": "Benín"
-        },
-        {
-          "type": "standard",
-          "title": "Patrice_Talon",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Patrice Talon</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q16669148",
-          "titles": {
-            "canonical": "Patrice_Talon",
-            "normalized": "Patrice Talon",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Patrice Talon</span></span>"
-          },
-          "pageid": 7349048,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Patrice_Talon_at_USAID_HQ_%284%29_%28cropped%29.jpg/330px-Patrice_Talon_at_USAID_HQ_%284%29_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 437
-          },
-          "originalimage": {
-            "source": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Patrice_Talon_at_USAID_HQ_%284%29_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-            "width": 996,
-            "height": 1320
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "173894272",
-          "tid": "4308cfe2-6582-11f1-842a-a26e1f787d69",
-          "timestamp": "2026-06-11T10:42:37Z",
-          "description": "8.° Presidente de la República de Benín",
-          "description_source": "central",
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Patrice_Talon",
-              "revisions": "https://es.wikipedia.org/wiki/Patrice_Talon?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Patrice_Talon?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Patrice_Talon"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Patrice_Talon",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Patrice_Talon",
-              "edit": "https://es.wikipedia.org/wiki/Patrice_Talon?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Patrice_Talon"
-            }
-          },
-          "extract": "Patrice Guillaume Athanase Talon es un empresario y político beninés, que se desempeñó como el undécimo presidente de la República de Benín desde 2016 hasta 2026.",
-          "extract_html": "<p><b>Patrice Guillaume Athanase Talon</b> es un empresario y político beninés, que se desempeñó como el undécimo presidente de la República de Benín desde 2016 hasta 2026.</p>",
-          "normalizedtitle": "Patrice Talon"
-        }
-      ],
-      "year": 2025
-    },
-    {
-      "text": "en Bucarest (Rumania), el liberal-conservador Ciprian Ciucu (47) es elegido alcalde.",
-      "pages": [],
-      "year": 2025
-    },
-    {
-      "text": "a menos de 20 km de Damasco (capital de Siria), las fuerzas de la oposición siria ―formadas por miles de miembros de la banda terrorista Estado Islámico― entran en la gobernación de Rif Dimashq al vencer la batalla de Damasco.",
+      "text": "en Damasco (Siria), fuerzas opositoras al gobierno logran tomar el control de la ciudad tras la huida del presidente Bashar al-Ásad, marcando la caída de la dinastía Ásad tras 53 años en el poder.",
       "pages": [
         {
           "type": "standard",
@@ -173,285 +62,1025 @@
         },
         {
           "type": "standard",
-          "title": "Campiña_de_Damasco",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Campiña de Damasco</span></span>",
+          "title": "Siria",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Siria</span></span>",
           "namespace": {
             "id": 0,
             "text": ""
           },
-          "wikibase_item": "Q232399",
+          "wikibase_item": "Q858",
           "titles": {
-            "canonical": "Campiña_de_Damasco",
-            "normalized": "Campiña de Damasco",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Campiña de Damasco</span></span>"
+            "canonical": "Siria",
+            "normalized": "Siria",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Siria</span></span>"
           },
-          "pageid": 2887478,
+          "pageid": 14007,
           "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/%D9%85%D9%86%D8%B8%D8%B1_%D8%B9%D8%A7%D9%85_%D9%84%D9%82%D8%B1%D9%8A%D8%A9_%D8%B9%D9%8A%D9%86_%D8%AD%D9%88%D8%B1_2014-03-18_09-29.jpg/330px-%D9%85%D9%86%D8%B8%D8%B1_%D8%B9%D8%A7%D9%85_%D9%84%D9%82%D8%B1%D9%8A%D8%A9_%D8%B9%D9%8A%D9%86_%D8%AD%D9%88%D8%B1_2014-03-18_09-29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Flag_of_Syria_%282025-%29.svg/langes-330px-Flag_of_Syria_%282025-%29.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 220
+          },
+          "originalimage": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Flag_of_Syria_%282025-%29.svg/langes-960px-Flag_of_Syria_%282025-%29.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 900,
+            "height": 600
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "176572689",
+          "tid": "acbdbfc1-eeaf-11f1-9ec3-81cc715802f4",
+          "timestamp": "2026-12-03T00:22:51Z",
+          "description": "país de Asia Occidental",
+          "description_source": "central",
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Siria",
+              "revisions": "https://es.wikipedia.org/wiki/Siria?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Siria?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Siria"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Siria",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Siria",
+              "edit": "https://es.wikipedia.org/wiki/Siria?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Siria"
+            }
+          },
+          "extract": "Siria, oficialmente República Árabe Siria, es un país soberano del Oriente Próximo, bañado por la costa levantina mediterránea. Comparte fronteras con Turquía por el norte, con Irak por el este, con Israel y Jordania al sur, y con Líbano y el mar Mediterráneo por el oeste, pudiéndose ver desde sus costas a lo lejos la isla de Chipre. Siria es miembro de la Organización de las Naciones Unidas desde su fundación.",
+          "extract_html": "<p><b>Siria</b>, oficialmente <b>República Árabe Siria</b>, es un país soberano del Oriente Próximo, bañado por la costa levantina mediterránea. Comparte fronteras con Turquía por el norte, con Irak por el este, con Israel y Jordania al sur, y con Líbano y el mar Mediterráneo por el oeste, pudiéndose ver desde sus costas a lo lejos la isla de Chipre. Siria es miembro de la Organización de las Naciones Unidas desde su fundación.</p>",
+          "normalizedtitle": "Siria"
+        },
+        {
+          "type": "standard",
+          "title": "Oposición_siria_a_Bashar_al-Ásad",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Oposición siria a Bashar al-Ásad</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q3024068",
+          "titles": {
+            "canonical": "Oposición_siria_a_Bashar_al-Ásad",
+            "normalized": "Oposición siria a Bashar al-Ásad",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Oposición siria a Bashar al-Ásad</span></span>"
+          },
+          "pageid": 7028488,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Flag_of_Syria_%282025-%29.svg/langes-330px-Flag_of_Syria_%282025-%29.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 220
+          },
+          "originalimage": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Flag_of_Syria_%282025-%29.svg/langes-960px-Flag_of_Syria_%282025-%29.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 900,
+            "height": 600
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "176424272",
+          "tid": "8ac182b9-e6e6-11f1-ba94-f8028feacc11",
+          "timestamp": "2026-11-23T02:35:27Z",
+          "description": "Grupos de oposición hacia el gobierno de la dinastía Ásad en Siria",
+          "description_source": "central",
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Oposici%C3%B3n_siria_a_Bashar_al-%C3%81sad",
+              "revisions": "https://es.wikipedia.org/wiki/Oposici%C3%B3n_siria_a_Bashar_al-%C3%81sad?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Oposici%C3%B3n_siria_a_Bashar_al-%C3%81sad?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Oposici%C3%B3n_siria_a_Bashar_al-%C3%81sad"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Oposici%C3%B3n_siria_a_Bashar_al-%C3%81sad",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Oposici%C3%B3n_siria_a_Bashar_al-%C3%81sad",
+              "edit": "https://es.wikipedia.org/wiki/Oposici%C3%B3n_siria_a_Bashar_al-%C3%81sad?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Oposici%C3%B3n_siria_a_Bashar_al-%C3%81sad"
+            }
+          },
+          "extract": "La oposición siria, también denominada como antiasadismo u oposición antibaazista, fue un término global para las entidades políticas representadas por grupos opositores de diversa índole con cierto control territorial a lo largo de la Siria baazista. Con anterioridad a la guerra civil siria, el término «oposición» había sido utilizado para referirse a los actores políticos tradicionales.",
+          "extract_html": "<p>La <b>oposición siria</b>, también denominada como <b>antiasadismo</b> u <b>oposición antibaazista</b>, fue un término global para las entidades políticas representadas por grupos opositores de diversa índole con cierto control territorial a lo largo de la Siria baazista. Con anterioridad a la guerra civil siria, el término «oposición» había sido utilizado para referirse a los actores políticos tradicionales.</p>",
+          "normalizedtitle": "Oposición siria a Bashar al-Ásad"
+        },
+        {
+          "type": "standard",
+          "title": "Bashar_al-Ásad",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Bashar al-Ásad</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q44329",
+          "titles": {
+            "canonical": "Bashar_al-Ásad",
+            "normalized": "Bashar al-Ásad",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Bashar al-Ásad</span></span>"
+          },
+          "pageid": 35502,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Bashar_al-Assad_%282018-05-17%29_03.jpg/330px-Bashar_al-Assad_%282018-05-17%29_03.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 481
+          },
+          "originalimage": {
+            "source": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Bashar_al-Assad_%282018-05-17%29_03.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "width": 782,
+            "height": 1139
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "176380435",
+          "tid": "e5ff35f6-e49a-11f1-8f58-adc0c431532c",
+          "timestamp": "2026-11-20T04:28:56Z",
+          "description": "político e militare sirio, presidente de Siria (2000-2024)",
+          "description_source": "central",
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Bashar_al-%C3%81sad",
+              "revisions": "https://es.wikipedia.org/wiki/Bashar_al-%C3%81sad?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Bashar_al-%C3%81sad?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Bashar_al-%C3%81sad"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Bashar_al-%C3%81sad",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Bashar_al-%C3%81sad",
+              "edit": "https://es.wikipedia.org/wiki/Bashar_al-%C3%81sad?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Bashar_al-%C3%81sad"
+            }
+          },
+          "extract": "Bashar Háfez al-Ásad es un médico, político, militar y dictador sirio que se desempeñó como presidente de la República Árabe Siria entre 2000 y 2024. Sucedió a su padre Háfez al-Ásad y gobernó el país hasta su derrocamiento en diciembre de 2024, después de trece años de guerra civil. Fue, durante ese tiempo, el líder de la rama siria del Partido Baaz Árabe Socialista.",
+          "extract_html": "<p><b>Bashar Háfez al-Ásad</b> es un médico, político, militar y dictador sirio que se desempeñó como presidente de la República Árabe Siria entre 2000 y 2024. Sucedió a su padre Háfez al-Ásad y gobernó el país hasta su derrocamiento en diciembre de 2024, después de trece años de guerra civil. Fue, durante ese tiempo, el líder de la rama siria del Partido Baaz Árabe Socialista.</p>",
+          "normalizedtitle": "Bashar al-Ásad"
+        },
+        {
+          "type": "standard",
+          "title": "Caída_de_la_dinastía_Ásad",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Caída de la dinastía Ásad</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q131404510",
+          "titles": {
+            "canonical": "Caída_de_la_dinastía_Ásad",
+            "normalized": "Caída de la dinastía Ásad",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Caída de la dinastía Ásad</span></span>"
+          },
+          "pageid": 11061897,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Syrians_celebrate_the_fall_of_Assad_at_the_Umayyad_mosque%2C_14_December_2024.jpg/330px-Syrians_celebrate_the_fall_of_Assad_at_the_Umayyad_mosque%2C_14_December_2024.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 184
+          },
+          "originalimage": {
+            "source": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Syrians_celebrate_the_fall_of_Assad_at_the_Umayyad_mosque%2C_14_December_2024.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "width": 1005,
+            "height": 559
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "176572763",
+          "tid": "7896cec0-eeb0-11f1-90c9-5bd357762daa",
+          "timestamp": "2026-12-03T00:28:33Z",
+          "description": "caída del régimen político liderado por Bashar al-Ásad",
+          "description_source": "central",
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Ca%C3%ADda_de_la_dinast%C3%ADa_%C3%81sad",
+              "revisions": "https://es.wikipedia.org/wiki/Ca%C3%ADda_de_la_dinast%C3%ADa_%C3%81sad?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Ca%C3%ADda_de_la_dinast%C3%ADa_%C3%81sad?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Ca%C3%ADda_de_la_dinast%C3%ADa_%C3%81sad"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Ca%C3%ADda_de_la_dinast%C3%ADa_%C3%81sad",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Ca%C3%ADda_de_la_dinast%C3%ADa_%C3%81sad",
+              "edit": "https://es.wikipedia.org/wiki/Ca%C3%ADda_de_la_dinast%C3%ADa_%C3%81sad?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Ca%C3%ADda_de_la_dinast%C3%ADa_%C3%81sad"
+            }
+          },
+          "extract": "La caída de la dinastía Ásad tuvo lugar en la madrugada del domingo 8 de diciembre de 2024, cuando las fuerzas opositoras agrupadas en la llamada Sala de Operaciones del Sur culminaron una ofensiva militar contra el gobierno de Bashar Háfez al-Ásad, iniciada el 27 de noviembre de 2024. La caída de Damasco supuso el fin del régimen que había regido en el país bajo estado de emergencia desde la década de 1970, cuando el llamado Movimiento Correctivo encumbró al poder a Háfez al-Ásad, padre de Bashar.",
+          "extract_html": "<p>La <b>caída de la dinastía Ásad</b> tuvo lugar en la madrugada del domingo 8 de diciembre de 2024, cuando las fuerzas opositoras agrupadas en la llamada Sala de Operaciones del Sur culminaron una ofensiva militar contra el gobierno de Bashar Háfez al-Ásad, iniciada el 27 de noviembre de 2024. La caída de Damasco supuso el fin del régimen que había regido en el país bajo estado de emergencia desde la década de 1970, cuando el llamado Movimiento Correctivo encumbró al poder a Háfez al-Ásad, padre de Bashar.</p>",
+          "normalizedtitle": "Caída de la dinastía Ásad"
+        }
+      ],
+      "year": 2024
+    },
+    {
+      "text": "en la aldea mexicana de Paso del Norte (hoy Ciudad Juárez), el fraile franciscano García de San Francisco funda la Misión de Nuestra Señora de Guadalupe de Mansos del Paso del Río del Norte.",
+      "pages": [
+        {
+          "type": "standard",
+          "title": "México",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">México</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q96",
+          "titles": {
+            "canonical": "México",
+            "normalized": "México",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">México</span></span>"
+          },
+          "pageid": 1830,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Flag_of_Mexico.svg/langes-330px-Flag_of_Mexico.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 189
+          },
+          "originalimage": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Flag_of_Mexico.svg/langes-1280px-Flag_of_Mexico.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 980,
+            "height": 560
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "176578089",
+          "tid": "4199dd91-eefb-11f1-88c0-e69a5f7c9e23",
+          "timestamp": "2026-12-03T09:23:53Z",
+          "description": "país de América del Norte",
+          "description_source": "central",
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/M%C3%A9xico",
+              "revisions": "https://es.wikipedia.org/wiki/M%C3%A9xico?action=history",
+              "edit": "https://es.wikipedia.org/wiki/M%C3%A9xico?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:M%C3%A9xico"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/M%C3%A9xico",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/M%C3%A9xico",
+              "edit": "https://es.wikipedia.org/wiki/M%C3%A9xico?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:M%C3%A9xico"
+            }
+          },
+          "extract": "México, oficialmente Estados Unidos Mexicanos, es un país soberano ubicado en la parte meridional de América del Norte; su capital y ciudad más poblada es la Ciudad de México. De acuerdo con la constitución vigente, su forma de gobierno consiste en una república representativa, democrática, laica y federal, compuesta por 32 entidades federativas.",
+          "extract_html": "<p><b>México</b>, oficialmente <b>Estados Unidos Mexicanos</b>, es un país soberano ubicado en la parte meridional de América del Norte; su capital y ciudad más poblada es la Ciudad de México. De acuerdo con la constitución vigente, su forma de gobierno consiste en una república representativa, democrática, laica y federal, compuesta por 32 entidades federativas.</p>",
+          "normalizedtitle": "México"
+        },
+        {
+          "type": "standard",
+          "title": "Ciudad_Juárez",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Ciudad Juárez</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q26590",
+          "titles": {
+            "canonical": "Ciudad_Juárez",
+            "normalized": "Ciudad Juárez",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Ciudad Juárez</span></span>"
+          },
+          "pageid": 31079,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Catedral_de_Ciudad_Ju%C3%A1rez%2C_Paloma_de_la_Esperanza.jpg/330px-Catedral_de_Ciudad_Ju%C3%A1rez%2C_Paloma_de_la_Esperanza.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
             "width": 330,
             "height": 248
           },
           "originalimage": {
-            "source": "https://upload.wikimedia.org/wikipedia/commons/7/73/%D9%85%D9%86%D8%B8%D8%B1_%D8%B9%D8%A7%D9%85_%D9%84%D9%82%D8%B1%D9%8A%D8%A9_%D8%B9%D9%8A%D9%86_%D8%AD%D9%88%D8%B1_2014-03-18_09-29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-            "width": 2592,
-            "height": 1944
+            "source": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Catedral_de_Ciudad_Ju%C3%A1rez%2C_Paloma_de_la_Esperanza.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "width": 3648,
+            "height": 2736
           },
           "lang": "es",
           "dir": "ltr",
-          "revision": "172709637",
-          "tid": "6a4707b0-2a31-11f1-b336-0302c455d492",
-          "timestamp": "2026-03-27T23:05:15Z",
-          "description": "gobernación de Siria",
+          "revision": "176619016",
+          "tid": "c49082db-f109-11f1-81b2-03e065da9d83",
+          "timestamp": "2026-12-06T00:12:48Z",
+          "description": "Cabecera del municipio de Juárez, Chihuahua, México",
           "description_source": "central",
           "coordinates": {
-            "lat": 33.45,
-            "lon": 37.03
+            "lat": 31.6685,
+            "lon": -106.42
           },
           "content_urls": {
             "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Campi%C3%B1a_de_Damasco",
-              "revisions": "https://es.wikipedia.org/wiki/Campi%C3%B1a_de_Damasco?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Campi%C3%B1a_de_Damasco?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Campi%C3%B1a_de_Damasco"
+              "page": "https://es.wikipedia.org/wiki/Ciudad_Ju%C3%A1rez",
+              "revisions": "https://es.wikipedia.org/wiki/Ciudad_Ju%C3%A1rez?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Ciudad_Ju%C3%A1rez?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Ciudad_Ju%C3%A1rez"
             },
             "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Campi%C3%B1a_de_Damasco",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Campi%C3%B1a_de_Damasco",
-              "edit": "https://es.wikipedia.org/wiki/Campi%C3%B1a_de_Damasco?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Campi%C3%B1a_de_Damasco"
+              "page": "https://es.wikipedia.org/wiki/Ciudad_Ju%C3%A1rez",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Ciudad_Ju%C3%A1rez",
+              "edit": "https://es.wikipedia.org/wiki/Ciudad_Ju%C3%A1rez?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Ciudad_Ju%C3%A1rez"
             }
           },
-          "extract": "La gobernación de la Campiña de Damasco, traducido también como gobernación del Damasco Rural, es una de las catorce gobernaciones en las que se divide Siria, ocupando el área centro-sur del país, y completamente rodeando a la gobernación y ciudad capital de Damasco. Su capital es la ciudad de Duma.",
-          "extract_html": "<p>La <b>gobernación de la Campiña de Damasco</b>, traducido también como <b>gobernación del Damasco Rural</b>, es una de las catorce gobernaciones en las que se divide Siria, ocupando el área centro-sur del país, y completamente rodeando a la gobernación y ciudad capital de Damasco. Su capital es la ciudad de Duma.</p>",
-          "normalizedtitle": "Campiña de Damasco"
-        },
-        {
-          "type": "standard",
-          "title": "Caída_de_Damasco",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Caída de Damasco</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q131401087",
-          "titles": {
-            "canonical": "Caída_de_Damasco",
-            "normalized": "Caída de Damasco",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Caída de Damasco</span></span>"
-          },
-          "pageid": 11061466,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Caida_de_Damasco.png/330px-Caida_de_Damasco.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 250
-          },
-          "originalimage": {
-            "source": "https://upload.wikimedia.org/wikipedia/commons/2/22/Caida_de_Damasco.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-            "width": 375,
-            "height": 284
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "175210022",
-          "tid": "4416877d-a950-11f1-94af-ffe8f90e81cd",
-          "timestamp": "2026-09-05T17:36:03Z",
-          "description": "conquista de la ciudad durante la guerra civil siria",
-          "description_source": "central",
-          "coordinates": {
-            "lat": 33.51666667,
-            "lon": 36.25
-          },
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Ca%C3%ADda_de_Damasco",
-              "revisions": "https://es.wikipedia.org/wiki/Ca%C3%ADda_de_Damasco?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Ca%C3%ADda_de_Damasco?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Ca%C3%ADda_de_Damasco"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Ca%C3%ADda_de_Damasco",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Ca%C3%ADda_de_Damasco",
-              "edit": "https://es.wikipedia.org/wiki/Ca%C3%ADda_de_Damasco?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Ca%C3%ADda_de_Damasco"
-            }
-          },
-          "extract": "La caída de Damasco o segunda batalla de Damasco ocurrió el 7 de diciembre de 2024 cuando el grupo de oposición sirio conocido como Sala de Operaciones del Sur, en coordinación con el Comando de Operaciones Militares, dirigió fuerzas que ingresaron a la región de Rif Dimashq de Siria desde el sur, y esas fuerzas luego llegaron a 20 kilómetros (12,4 mi) al este de la capital del país, Damasco. El ejército sirio se retiró de varios puntos de las afueras. Simultáneamente con el avance hacia Damasco, la milicia opositora Tahrir al-Sham y el Ejército Nacional Sirio respaldado por Turquía en el norte lanzaron una ofensiva en Homs, mientras que el Ejército Libre Sirio avanzó hacia la capital desde el sureste. El 8 de diciembre de 2024, las fuerzas rebeldes entraron en el barrio de Barzeh de la ciudad. Según informes oficiales en los medios de comunicación rusos y en imágenes de los medios, el presidente Bashar al-Ásad salió de Damasco en avión hacia Moscú, donde se le concedió asilo, sellando la caída de su régimen.",
-          "extract_html": "<p>La <b>caída de Damasco</b> o <b>segunda batalla de Damasco</b> ocurrió el 7 de diciembre de 2024 cuando el grupo de oposición sirio conocido como Sala de Operaciones del Sur, en coordinación con el Comando de Operaciones Militares, dirigió fuerzas que ingresaron a la región de Rif Dimashq de Siria desde el sur, y esas fuerzas luego llegaron a 20 kilómetros (12,4 mi) al este de la capital del país, Damasco. El ejército sirio se retiró de varios puntos de las afueras. Simultáneamente con el avance hacia Damasco, la milicia opositora Tahrir al-Sham y el Ejército Nacional Sirio respaldado por Turquía en el norte lanzaron una ofensiva en Homs, mientras que el Ejército Libre Sirio avanzó hacia la capital desde el sureste. El 8 de diciembre de 2024, las fuerzas rebeldes entraron en el barrio de Barzeh de la ciudad. Según informes oficiales en los medios de comunicación rusos y en imágenes de los medios, el presidente Bashar al-Ásad salió de Damasco en avión hacia Moscú, donde se le concedió asilo, sellando la caída de su régimen.</p>",
-          "normalizedtitle": "Caída de Damasco"
+          "extract": "Ciudad Juárez, oficialmente Heroica Ciudad Juárez es una ciudad mexicana ubicada en el estado de Chihuahua, siendo la ciudad más poblada del mismo y la cabecera del municipio de Juárez. Se encuentra asentada a orillas del río Bravo en la región noroeste de México. Es una ciudad fronteriza e industrial que junto con El Paso, Estados Unidos, conforma la segunda zona metropolitana transnacional más poblada de México y de los Estados Unidos, la cual ronda aproximadamente los 2.5 millones de habitantes, misma que es la novena más grande de México. La ciudad, con una población de 1 501 551 habitantes según el Censo de Población y Vivienda de 2020 del INEGI, es también la sexta más poblada del país.",
+          "extract_html": "<p><b>Ciudad Juárez</b>, oficialmente <b>Heroica Ciudad Juárez</b> es una ciudad mexicana ubicada en el estado de Chihuahua, siendo la ciudad más poblada del mismo y la cabecera del municipio de Juárez. Se encuentra asentada a orillas del río Bravo en la región noroeste de México. Es una ciudad fronteriza e industrial que junto con El Paso, Estados Unidos, conforma la segunda zona metropolitana transnacional más poblada de México y de los Estados Unidos, la cual ronda aproximadamente los 2.5 millones de habitantes, misma que es la novena más grande de México. La ciudad, con una población de <span>1 501 551 habitantes</span> según el Censo de Población y Vivienda de 2020 del INEGI, es también la sexta más poblada del país.</p>",
+          "normalizedtitle": "Ciudad Juárez"
         }
       ],
-      "year": 2024
+      "year": 1659
     },
     {
-      "text": "en París (Francia), la Catedral de Notre Dame, en restauración tras el devastador incendio de 2019, reabre sus puertas en presencia de numerosos jefes de Estado y de gobierno.",
+      "text": "en Reino Unido se vacunó por COVID-19 a la primera mujer en el mundo, una señora de 90 años, se usó la vacuna de Pfizer.",
       "pages": [
         {
           "type": "standard",
-          "title": "Catedral_de_Notre_Dame_de_París",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Catedral de Notre Dame de París</span></span>",
+          "title": "Reino_Unido",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Reino Unido</span></span>",
           "namespace": {
             "id": 0,
             "text": ""
           },
-          "wikibase_item": "Q2981",
+          "wikibase_item": "Q145",
           "titles": {
-            "canonical": "Catedral_de_Notre_Dame_de_París",
-            "normalized": "Catedral de Notre Dame de París",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Catedral de Notre Dame de París</span></span>"
+            "canonical": "Reino_Unido",
+            "normalized": "Reino Unido",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Reino Unido</span></span>"
           },
-          "pageid": 38102,
+          "pageid": 5343,
           "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Notre-Dame_de_Paris_2013-07-24.jpg/330px-Notre-Dame_de_Paris_2013-07-24.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Flag_of_the_United_Kingdom_%283-5%29.svg/langes-330px-Flag_of_the_United_Kingdom_%283-5%29.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
             "width": 330,
-            "height": 445
+            "height": 198
           },
           "originalimage": {
-            "source": "https://upload.wikimedia.org/wikipedia/commons/a/af/Notre-Dame_de_Paris_2013-07-24.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-            "width": 3348,
-            "height": 4519
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Flag_of_the_United_Kingdom_%283-5%29.svg/langes-1280px-Flag_of_the_United_Kingdom_%283-5%29.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 1000,
+            "height": 600
           },
           "lang": "es",
           "dir": "ltr",
-          "revision": "174537185",
-          "tid": "82c60594-8812-11f1-a491-2e35f4afbed0",
-          "timestamp": "2026-07-25T10:20:51Z",
-          "description": "catedral católica en París, Francia",
-          "description_source": "central",
-          "coordinates": {
-            "lat": 48.853,
-            "lon": 2.3498
-          },
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Catedral_de_Notre_Dame_de_Par%C3%ADs",
-              "revisions": "https://es.wikipedia.org/wiki/Catedral_de_Notre_Dame_de_Par%C3%ADs?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Catedral_de_Notre_Dame_de_Par%C3%ADs?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Catedral_de_Notre_Dame_de_Par%C3%ADs"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Catedral_de_Notre_Dame_de_Par%C3%ADs",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Catedral_de_Notre_Dame_de_Par%C3%ADs",
-              "edit": "https://es.wikipedia.org/wiki/Catedral_de_Notre_Dame_de_Par%C3%ADs?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Catedral_de_Notre_Dame_de_Par%C3%ADs"
-            }
-          },
-          "extract": "La catedral de Notre Dame es una catedral de culto católico, sede de la arquidiócesis de París, la capital de Francia. Dedicada a la Virgen María, en su advocación de Nuestra Señora de París, se sitúa en la pequeña isla de la Cité, rodeada por las aguas del río Sena. Es uno de los monumentos más populares de la capital francesa.",
-          "extract_html": "<p>La <b>catedral de Notre Dame</b> es una catedral de culto católico, sede de la arquidiócesis de París, la capital de Francia. Dedicada a la Virgen María, en su advocación de Nuestra Señora de París, se sitúa en la pequeña isla de la Cité, rodeada por las aguas del río Sena. Es uno de los monumentos más populares de la capital francesa.</p>",
-          "normalizedtitle": "Catedral de Notre Dame de París"
-        }
-      ],
-      "year": 2024
-    },
-    {
-      "text": "en el distrito Tarwekamp de la ciudad de La Haya (Países Bajos) dos explosiones destruyen cinco apartamentos. Mueren seis personas y cuatro resultan heridas.",
-      "pages": [],
-      "year": 2024
-    },
-    {
-      "text": "en Río de Janeiro (Brasil), Bolivia es admitida como miembro pleno del Mercosur.",
-      "pages": [
-        {
-          "type": "standard",
-          "title": "Bolivia",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Bolivia</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q750",
-          "titles": {
-            "canonical": "Bolivia",
-            "normalized": "Bolivia",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Bolivia</span></span>"
-          },
-          "pageid": 110229,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Flag_of_Bolivia.svg/langes-330px-Flag_of_Bolivia.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 225
-          },
-          "originalimage": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Flag_of_Bolivia.svg/langes-1280px-Flag_of_Bolivia.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 1100,
-            "height": 750
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "176587275",
-          "tid": "e4d30b93-ef64-11f1-872c-6ad046b1e93a",
-          "timestamp": "2026-12-03T22:00:04Z",
-          "description": "país de América del Sur",
+          "revision": "176586990",
+          "tid": "6923936a-ef61-11f1-8689-3bd43f32d417",
+          "timestamp": "2026-12-03T21:35:08Z",
+          "description": "país insular de Europa del Norte con territorios de ultramar en Europa, América, África, Asia y Oceanía",
           "description_source": "central",
           "content_urls": {
             "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Bolivia",
-              "revisions": "https://es.wikipedia.org/wiki/Bolivia?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Bolivia?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Bolivia"
+              "page": "https://es.wikipedia.org/wiki/Reino_Unido",
+              "revisions": "https://es.wikipedia.org/wiki/Reino_Unido?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Reino_Unido?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Reino_Unido"
             },
             "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Bolivia",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Bolivia",
-              "edit": "https://es.wikipedia.org/wiki/Bolivia?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Bolivia"
+              "page": "https://es.wikipedia.org/wiki/Reino_Unido",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Reino_Unido",
+              "edit": "https://es.wikipedia.org/wiki/Reino_Unido?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Reino_Unido"
             }
           },
-          "extract": "Bolivia, oficialmente siendo Estado Plurinacional de Bolivia, es un país soberano ubicado en el oeste de América del Sur, miembro de la Comunidad Andina,constituido políticamente como un Estado social plurinacional, unitario, descentralizado y con autonomías. El país está organizado en nueve departamentos, ciento doce provincias. trescientos cuarenta municipios y tres regiones autónomas especiales.",
-          "extract_html": "<p><b>Bolivia</b>, oficialmente siendo <b>Estado Plurinacional de Bolivia</b>, es un país soberano ubicado en el oeste de América del Sur, miembro de la Comunidad Andina,constituido políticamente como un Estado social plurinacional, unitario, descentralizado y con autonomías. El país está organizado en nueve departamentos, ciento doce provincias. trescientos cuarenta municipios y tres regiones autónomas especiales.</p>",
-          "normalizedtitle": "Bolivia"
+          "extract": "El Reino Unido, oficialmente el Reino Unido de Gran Bretaña e Irlanda del Norte, es un país soberano e insular ubicado al noroeste de la Europa continental. Su territorio está formado geográficamente por la isla de Gran Bretaña, el noreste de la isla de Irlanda y pequeñas islas adyacentes. Su capital y ciudad más poblada es Londres. Desde la independencia de la República de Irlanda, Irlanda del Norte ha sido la única parte del país con una frontera terrestre, hasta la inauguración del Eurotúnel, que es conocido por unir por tierra a la isla de Gran Bretaña con Francia y las tierras continentales europeas. Gran Bretaña limita al norte y al oeste con el océano Atlántico, al este con el mar del Norte, al sur con el canal de la Mancha y al oeste con el mar de Irlanda. El inglés es el idioma de facto y como tal comprende una de las naciones centrales de la angloesfera.",
+          "extract_html": "<p>El <b>Reino Unido</b>, oficialmente el <b>Reino Unido de Gran Bretaña e Irlanda del Norte</b>, es un país soberano e insular ubicado al noroeste de la Europa continental. Su territorio está formado geográficamente por la isla de Gran Bretaña, el noreste de la isla de Irlanda y pequeñas islas adyacentes. Su capital y ciudad más poblada es Londres. Desde la independencia de la República de Irlanda, Irlanda del Norte ha sido la única parte del país con una frontera terrestre, hasta la inauguración del Eurotúnel, que es conocido por unir por tierra a la isla de Gran Bretaña con Francia y las tierras continentales europeas. Gran Bretaña limita al norte y al oeste con el océano Atlántico, al este con el mar del Norte, al sur con el canal de la Mancha y al oeste con el mar de Irlanda. El inglés es el idioma <i>de facto</i> y como tal comprende una de las naciones centrales de la angloesfera.</p>",
+          "normalizedtitle": "Reino Unido"
         },
         {
           "type": "standard",
-          "title": "Mercosur",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Mercosur</span></span>",
+          "title": "Pfizer",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Pfizer</span></span>",
           "namespace": {
             "id": 0,
             "text": ""
           },
-          "wikibase_item": "Q4264",
+          "wikibase_item": "Q206921",
           "titles": {
-            "canonical": "Mercosur",
-            "normalized": "Mercosur",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Mercosur</span></span>"
+            "canonical": "Pfizer",
+            "normalized": "Pfizer",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Pfizer</span></span>"
           },
-          "pageid": 33705,
+          "pageid": 37647,
           "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Flag_of_Mercosur_Mercosul.svg/langes-330px-Flag_of_Mercosur_Mercosul.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Pfizer_World_Headquarters_Entrance.jpg/330px-Pfizer_World_Headquarters_Entrance.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
             "width": 330,
-            "height": 127
+            "height": 224
           },
           "originalimage": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Flag_of_Mercosur_Mercosul.svg/langes-3840px-Flag_of_Mercosur_Mercosul.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 2600,
-            "height": 1000
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Pfizer_World_Headquarters_Entrance.jpg/3840px-Pfizer_World_Headquarters_Entrance.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 4908,
+            "height": 3330
           },
           "lang": "es",
           "dir": "ltr",
-          "revision": "176603209",
-          "tid": "bd4c7449-f036-11f1-8497-86a08fbf7c7a",
-          "timestamp": "2026-12-04T23:02:12Z",
-          "description": "bloque comercial sudamericano",
+          "revision": "175221789",
+          "tid": "9ca15c6f-a9f8-11f1-b37a-7515cd5649a9",
+          "timestamp": "2026-09-06T13:41:07Z",
+          "description": "empresa farmacéutica multinacional de Estados Unidos",
+          "description_source": "central",
+          "coordinates": {
+            "lat": 40.75027778,
+            "lon": -73.9725
+          },
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Pfizer",
+              "revisions": "https://es.wikipedia.org/wiki/Pfizer?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Pfizer?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Pfizer"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Pfizer",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Pfizer",
+              "edit": "https://es.wikipedia.org/wiki/Pfizer?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Pfizer"
+            }
+          },
+          "extract": "Pfizer, Inc. es una empresa farmacéutica estadounidense que, después de diversas fusiones llevadas a cabo con Pharmacia and Upjohn y Parke Davis, es el laboratorio líder a nivel mundial en el sector farmacéutico. La sociedad tiene su sede central en Nueva York.",
+          "extract_html": "<p><b>Pfizer, Inc.</b> es una empresa farmacéutica estadounidense que, después de diversas fusiones llevadas a cabo con Pharmacia and Upjohn y Parke Davis, es el laboratorio líder a nivel mundial en el sector farmacéutico. La sociedad tiene su sede central en Nueva York.</p>",
+          "normalizedtitle": "Pfizer"
+        }
+      ],
+      "year": 2020
+    },
+    {
+      "text": "en España, se juega el último partido de fútbol con carácter oficial entre Cristiano Ronaldo y Lionel Messi por la por la Champions League, concluyendo el encuentro con un resultado favorable para la Juventus, el equipo del jugador portugués en ese año.",
+      "pages": [
+        {
+          "type": "standard",
+          "title": "España",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">España</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q29",
+          "titles": {
+            "canonical": "España",
+            "normalized": "España",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">España</span></span>"
+          },
+          "pageid": 972,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Flag_of_the_Kingdom_of_Spain.svg/langes-330px-Flag_of_the_Kingdom_of_Spain.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 220
+          },
+          "originalimage": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Flag_of_the_Kingdom_of_Spain.svg/langes-960px-Flag_of_the_Kingdom_of_Spain.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 750,
+            "height": 500
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "176587989",
+          "tid": "4054c75b-ef6c-11f1-b7fe-b3485435e055",
+          "timestamp": "2026-12-03T22:52:44Z",
+          "description": "país del suroeste de Europa",
           "description_source": "central",
           "content_urls": {
             "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Mercosur",
-              "revisions": "https://es.wikipedia.org/wiki/Mercosur?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Mercosur?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Mercosur"
+              "page": "https://es.wikipedia.org/wiki/Espa%C3%B1a",
+              "revisions": "https://es.wikipedia.org/wiki/Espa%C3%B1a?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Espa%C3%B1a?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Espa%C3%B1a"
             },
             "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Mercosur",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Mercosur",
-              "edit": "https://es.wikipedia.org/wiki/Mercosur?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Mercosur"
+              "page": "https://es.wikipedia.org/wiki/Espa%C3%B1a",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Espa%C3%B1a",
+              "edit": "https://es.wikipedia.org/wiki/Espa%C3%B1a?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Espa%C3%B1a"
             }
           },
-          "extract": "El Mercado Común del Sur, más conocido como Mercosur, es el cuarto mayor bloque económico del mundo, fundado en 1991 en Asunción e integrado por Bolivia, Argentina, Brasil, Paraguay y Uruguay. En 2012, el Mercosur incorporó a Venezuela, miembro suspendido del bloque a partir de 2016. El Senado de Brasil ratificó el ingreso de Bolivia como miembro pleno del Mercosur el 28 de noviembre de 2023.",
-          "extract_html": "<p>El <b>Mercado Común del Sur</b>, más conocido como <b>Mercosur</b>, es el cuarto mayor bloque económico del mundo, fundado en 1991 en Asunción e integrado por Bolivia, Argentina, Brasil, Paraguay y Uruguay. En 2012, el Mercosur incorporó a Venezuela, miembro suspendido del bloque a partir de 2016. El Senado de Brasil ratificó el ingreso de Bolivia como miembro pleno del Mercosur el 28 de noviembre de 2023.</p>",
-          "normalizedtitle": "Mercosur"
+          "extract": "España, formalmente Reino de España, es un país soberano transcontinental situado principalmente en el suroeste de Europa, con territorios en el norte de África. Constituido en un Estado social y Estado de Derecho, su forma de gobierno es la monarquía parlamentaria. Es uno de los veintisiete Estados de la Unión Europea y su capital y ciudad más poblada es Madrid.",
+          "extract_html": "<p><b>España</b>, formalmente <b>Reino de España</b>, es un país soberano transcontinental situado principalmente en el suroeste de Europa, con territorios en el norte de África. Constituido en un Estado social y Estado de Derecho, su forma de gobierno es la monarquía parlamentaria. Es uno de los veintisiete Estados de la Unión Europea y su capital y ciudad más poblada es Madrid.</p>",
+          "normalizedtitle": "España"
+        },
+        {
+          "type": "no-extract",
+          "title": "Anexo:Grupo_G_de_la_Liga_de_Campeones_de_la_UEFA_2020-21",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-namespace\">Anexo</span><span class=\"mw-page-title-separator\">:</span><span class=\"mw-page-title-main\">Grupo G de la Liga de Campeones de la UEFA 2020-21</span></span>",
+          "namespace": {
+            "id": 104,
+            "text": "Anexo"
+          },
+          "titles": {
+            "canonical": "Anexo:Grupo_G_de_la_Liga_de_Campeones_de_la_UEFA_2020-21",
+            "normalized": "Anexo:Grupo G de la Liga de Campeones de la UEFA 2020-21",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-namespace\">Anexo</span><span class=\"mw-page-title-separator\">:</span><span class=\"mw-page-title-main\">Grupo G de la Liga de Campeones de la UEFA 2020-21</span></span>"
+          },
+          "pageid": 9604632,
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "172741719",
+          "tid": "fb59e35c-2bdb-11f1-8a99-39e7ce63ad67",
+          "timestamp": "2026-03-30T01:58:44Z",
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Anexo%3AGrupo_G_de_la_Liga_de_Campeones_de_la_UEFA_2020-21",
+              "revisions": "https://es.wikipedia.org/wiki/Anexo%3AGrupo_G_de_la_Liga_de_Campeones_de_la_UEFA_2020-21?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Anexo%3AGrupo_G_de_la_Liga_de_Campeones_de_la_UEFA_2020-21?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Anexo_discusi%C3%B3n:Grupo_G_de_la_Liga_de_Campeones_de_la_UEFA_2020-21"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Anexo%3AGrupo_G_de_la_Liga_de_Campeones_de_la_UEFA_2020-21",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Anexo%3AGrupo_G_de_la_Liga_de_Campeones_de_la_UEFA_2020-21",
+              "edit": "https://es.wikipedia.org/wiki/Anexo%3AGrupo_G_de_la_Liga_de_Campeones_de_la_UEFA_2020-21?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Anexo_discusi%C3%B3n:Grupo_G_de_la_Liga_de_Campeones_de_la_UEFA_2020-21"
+            }
+          },
+          "extract": "",
+          "extract_html": "",
+          "normalizedtitle": "Anexo:Grupo G de la Liga de Campeones de la UEFA 2020-21"
+        },
+        {
+          "type": "standard",
+          "title": "Cristiano_Ronaldo",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Cristiano Ronaldo</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q11571",
+          "titles": {
+            "canonical": "Cristiano_Ronaldo",
+            "normalized": "Cristiano Ronaldo",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Cristiano Ronaldo</span></span>"
+          },
+          "pageid": 210682,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Cristiano_Ronaldo_Croatia_v_Portugal_2_July_2026-075_%28cropped%29.jpg/330px-Cristiano_Ronaldo_Croatia_v_Portugal_2_July_2026-075_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 495
+          },
+          "originalimage": {
+            "source": "https://upload.wikimedia.org/wikipedia/commons/2/26/Cristiano_Ronaldo_Croatia_v_Portugal_2_July_2026-075_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "width": 2812,
+            "height": 4215
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "176635612",
+          "tid": "d005a9a9-f1e6-11f1-8412-c223a8c587be",
+          "timestamp": "2026-12-07T02:35:06Z",
+          "description": "futbolista portugués",
+          "description_source": "central",
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Cristiano_Ronaldo",
+              "revisions": "https://es.wikipedia.org/wiki/Cristiano_Ronaldo?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Cristiano_Ronaldo?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Cristiano_Ronaldo"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Cristiano_Ronaldo",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Cristiano_Ronaldo",
+              "edit": "https://es.wikipedia.org/wiki/Cristiano_Ronaldo?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Cristiano_Ronaldo"
+            }
+          },
+          "extract": "Cristiano Ronaldo dos Santos Aveiro es un futbolista y empresario portugués. Juega de delantero y su equipo actual es el Al-Nassr F. C. de la Liga Profesional Saudí. Fue internacional con la selección de Portugal desde 2003 hasta 2026, de la que fue capitán desde 2007, así como también su máximo goleador histórico.",
+          "extract_html": "<p><b>Cristiano Ronaldo dos Santos Aveiro</b> es un futbolista y empresario portugués. Juega de delantero y su equipo actual es el Al-Nassr F. C. de la Liga Profesional Saudí. Fue internacional con la selección de Portugal desde 2003 hasta 2026, de la que fue capitán desde 2007, así como también su máximo goleador histórico.</p>",
+          "normalizedtitle": "Cristiano Ronaldo"
+        },
+        {
+          "type": "standard",
+          "title": "Lionel_Messi",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Lionel Messi</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q615",
+          "titles": {
+            "canonical": "Lionel_Messi",
+            "normalized": "Lionel Messi",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Lionel Messi</span></span>"
+          },
+          "pageid": 185205,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Leo_Messi_Argentina_v_Egypt_7_July_2026-1.jpg/330px-Leo_Messi_Argentina_v_Egypt_7_July_2026-1.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 495
+          },
+          "originalimage": {
+            "source": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Leo_Messi_Argentina_v_Egypt_7_July_2026-1.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "width": 3333,
+            "height": 5000
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "176619978",
+          "tid": "d24c0474-f115-11f1-b809-66ac0434a0bd",
+          "timestamp": "2026-12-06T01:39:05Z",
+          "description": "futbolista argentino",
+          "description_source": "central",
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Lionel_Messi",
+              "revisions": "https://es.wikipedia.org/wiki/Lionel_Messi?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Lionel_Messi?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Lionel_Messi"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Lionel_Messi",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Lionel_Messi",
+              "edit": "https://es.wikipedia.org/wiki/Lionel_Messi?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Lionel_Messi"
+            }
+          },
+          "extract": "Lionel Andrés Messi Cuccittini, conocido como Leo Messi, es un futbolista argentino que juega como delantero o centrocampista. Desde 2023, integra el plantel del Inter Miami de la MLS canadoestadounidense. Entre 2005 y 2026, fue internacional con la selección de Argentina, de la que fue capitán desde 2011 hasta su retiro.",
+          "extract_html": "<p><b>Lionel Andrés Messi Cuccittini</b>, conocido como <b>Leo Messi</b>, es un futbolista argentino que juega como delantero o centrocampista. Desde 2023, integra el plantel del Inter Miami de la MLS canadoestadounidense. Entre 2005 y 2026, fue internacional con la selección de Argentina, de la que fue capitán desde 2011 hasta su retiro.</p>",
+          "normalizedtitle": "Lionel Messi"
+        },
+        {
+          "type": "standard",
+          "title": "Liga_de_Campeones_de_la_UEFA_2020-21",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Liga de Campeones de la UEFA 2020-21</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q63088790",
+          "titles": {
+            "canonical": "Liga_de_Campeones_de_la_UEFA_2020-21",
+            "normalized": "Liga de Campeones de la UEFA 2020-21",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Liga de Campeones de la UEFA 2020-21</span></span>"
+          },
+          "pageid": 9213076,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Porto_Est%C3%A1dio_do_Drag%C3%A3o_1.jpg/330px-Porto_Est%C3%A1dio_do_Drag%C3%A3o_1.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 220
+          },
+          "originalimage": {
+            "source": "https://upload.wikimedia.org/wikipedia/commons/4/40/Porto_Est%C3%A1dio_do_Drag%C3%A3o_1.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "width": 1300,
+            "height": 866
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "173726025",
+          "tid": "155e90cc-5d03-11f1-b3d1-ef74461ff3d0",
+          "timestamp": "2026-05-31T15:12:05Z",
+          "description": "66.º edición de la Liga de Campeones de la UEFA",
+          "description_source": "central",
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Liga_de_Campeones_de_la_UEFA_2020-21",
+              "revisions": "https://es.wikipedia.org/wiki/Liga_de_Campeones_de_la_UEFA_2020-21?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Liga_de_Campeones_de_la_UEFA_2020-21?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Liga_de_Campeones_de_la_UEFA_2020-21"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Liga_de_Campeones_de_la_UEFA_2020-21",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Liga_de_Campeones_de_la_UEFA_2020-21",
+              "edit": "https://es.wikipedia.org/wiki/Liga_de_Campeones_de_la_UEFA_2020-21?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Liga_de_Campeones_de_la_UEFA_2020-21"
+            }
+          },
+          "extract": "La Liga de Campeones de la UEFA 2020-21 fue la 66.ª edición de la competición y la 29.ª temporada desde que se renombró a Liga de Campeones de la UEFA.",
+          "extract_html": "<p>La <b>Liga de Campeones de la UEFA 2020-21</b> fue la 66.ª edición de la competición y la 29.ª temporada desde que se renombró a Liga de Campeones de la UEFA.</p>",
+          "normalizedtitle": "Liga de Campeones de la UEFA 2020-21"
+        },
+        {
+          "type": "standard",
+          "title": "Juventus_de_Turín",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Juventus de Turín</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q1422",
+          "titles": {
+            "canonical": "Juventus_de_Turín",
+            "normalized": "Juventus de Turín",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Juventus de Turín</span></span>"
+          },
+          "pageid": 79985,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Juventus_FC_-_logo_black_%28Italy%2C_2020%29.svg/langes-330px-Juventus_FC_-_logo_black_%28Italy%2C_2020%29.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 521
+          },
+          "originalimage": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Juventus_FC_-_logo_black_%28Italy%2C_2020%29.svg/langes-250px-Juventus_FC_-_logo_black_%28Italy%2C_2020%29.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 164,
+            "height": 259
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "176423131",
+          "tid": "96f312c7-e6d9-11f1-aba9-0138da9bbcc5",
+          "timestamp": "2026-11-23T01:02:44Z",
+          "description": "club de fútbol italiano",
+          "description_source": "central",
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Juventus_de_Tur%C3%ADn",
+              "revisions": "https://es.wikipedia.org/wiki/Juventus_de_Tur%C3%ADn?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Juventus_de_Tur%C3%ADn?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Juventus_de_Tur%C3%ADn"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Juventus_de_Tur%C3%ADn",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Juventus_de_Tur%C3%ADn",
+              "edit": "https://es.wikipedia.org/wiki/Juventus_de_Tur%C3%ADn?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Juventus_de_Tur%C3%ADn"
+            }
+          },
+          "extract": "La Juventus Football Club S. p. A., conocida simplemente como Juventus o simplificado en Juve, es un club de fútbol italiano con sede en la ciudad de Turín, capital de la región del Piamonte. La Ortografía de la lengua española recoge la forma Juventus de Turín como denominación recomendada en español, por emplear el exónimo tradicional del topónimo; dicha forma se documenta asimismo en medios hispanoamericanos. Fue fundado el 1 de noviembre de 1897 con el nombre de «Sport Club Juventus» por un grupo de estudiantes locales.",
+          "extract_html": "<p>La <b>Juventus Football Club S. p. A.</b>, conocida simplemente como <b>Juventus</b> o simplificado en <b>Juve</b>, es un club de fútbol italiano con sede en la ciudad de Turín, capital de la región del Piamonte. La <i>Ortografía de la lengua española</i> recoge la forma <b>Juventus de Turín</b> como denominación recomendada en español, por emplear el exónimo tradicional del topónimo; dicha forma se documenta asimismo en medios hispanoamericanos. Fue fundado el 1 de noviembre de 1897 con el nombre de «Sport Club Juventus» por un grupo de estudiantes locales.</p>",
+          "normalizedtitle": "Juventus de Turín"
         }
       ],
-      "year": 2023
+      "year": 2020
+    },
+    {
+      "text": "en Atlanta, Estados Unidos se llevó a cabo la 68° edición del certamen Miss Universo donde resultó ganadora Zozibini Tunzi de Sudáfrica.",
+      "pages": [
+        {
+          "type": "standard",
+          "title": "Atlanta",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Atlanta</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q23556",
+          "titles": {
+            "canonical": "Atlanta",
+            "normalized": "Atlanta",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Atlanta</span></span>"
+          },
+          "pageid": 13587,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/A2ATL20250614-0721_%28cropped%29.jpg/330px-A2ATL20250614-0721_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 182
+          },
+          "originalimage": {
+            "source": "https://upload.wikimedia.org/wikipedia/commons/c/c8/A2ATL20250614-0721_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "width": 2280,
+            "height": 1260
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "176523532",
+          "tid": "4d5b79f3-ec43-11f1-96a3-a18df2528ef4",
+          "timestamp": "2026-11-29T22:22:03Z",
+          "description": "capital del estado de Georgia, Estados Unidos",
+          "description_source": "central",
+          "coordinates": {
+            "lat": 33.75444444,
+            "lon": -84.38972222
+          },
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Atlanta",
+              "revisions": "https://es.wikipedia.org/wiki/Atlanta?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Atlanta?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Atlanta"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Atlanta",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Atlanta",
+              "edit": "https://es.wikipedia.org/wiki/Atlanta?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Atlanta"
+            }
+          },
+          "extract": "Atlanta es la capital y ciudad más extensa y poblada del estado de Georgia y la trigésimo tercera en Estados Unidos en cantidad de habitantes en 2008. Tiene una población estimada de 537 958 habitantes. Su área metropolitana, cuyo nombre oficial es Atlanta-Sandy Springs-Marietta, GA MSA, es la octava área metropolitana con mayor población del país, con aproximadamente 6,2 millones de habitantes. Como en la mayor parte del Cinturón del Sol, la región de Atlanta experimentó un importante crecimiento en los años 2000, ya que añadió más de un millón de habitantes entre 2000 y 2008. Este fue el mayor crecimiento de cualquier área estadounidense por detrás del Dallas-Fort Worth metroplex. Con un ingreso bruto de 270 000 millones de dólares, la economía de Atlanta está clasificada en el puesto número 15 entre las ciudades del mundo y en el sexto puesto en los Estados Unidos.",
+          "extract_html": "<p><b>Atlanta</b> es la capital y ciudad más extensa y poblada del estado de Georgia y la trigésimo tercera en Estados Unidos en cantidad de habitantes en 2008. Tiene una población estimada de 537 958 habitantes. Su área metropolitana, cuyo nombre oficial es Atlanta-Sandy Springs-Marietta, GA MSA, es la octava área metropolitana con mayor población del país, con aproximadamente 6,2 millones de habitantes. Como en la mayor parte del Cinturón del Sol, la región de Atlanta experimentó un importante crecimiento en los años 2000, ya que añadió más de un millón de habitantes entre 2000 y 2008. Este fue el mayor crecimiento de cualquier área estadounidense por detrás del Dallas-Fort Worth metroplex. Con un ingreso bruto de 270 000 millones de dólares, la economía de Atlanta está clasificada en el puesto número 15 entre las ciudades del mundo y en el sexto puesto en los Estados Unidos.</p>",
+          "normalizedtitle": "Atlanta"
+        },
+        {
+          "type": "standard",
+          "title": "Estados_Unidos",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Estados Unidos</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q30",
+          "titles": {
+            "canonical": "Estados_Unidos",
+            "normalized": "Estados Unidos",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Estados Unidos</span></span>"
+          },
+          "pageid": 2400722,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Flag_of_the_United_States_%28Pantone%29.svg/langes-330px-Flag_of_the_United_States_%28Pantone%29.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 174
+          },
+          "originalimage": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Flag_of_the_United_States_%28Pantone%29.svg/langes-1280px-Flag_of_the_United_States_%28Pantone%29.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 1235,
+            "height": 650
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "176587004",
+          "tid": "a851e0bb-ef61-11f1-ac2d-2bdaae7128f3",
+          "timestamp": "2026-12-03T21:36:54Z",
+          "description": "país ubicado principalmente en América del Norte",
+          "description_source": "central",
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Estados_Unidos",
+              "revisions": "https://es.wikipedia.org/wiki/Estados_Unidos?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Estados_Unidos?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Estados_Unidos"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Estados_Unidos",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Estados_Unidos",
+              "edit": "https://es.wikipedia.org/wiki/Estados_Unidos?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Estados_Unidos"
+            }
+          },
+          "extract": "Estados Unidos, oficialmente Estados Unidos de América, es una federación constituida en una república constitucional compuesta por cincuenta estados y un distrito federal. Su capital es Washington D. C. y su ciudad más poblada es Nueva York. La mayor parte del país se ubica en el medio de América del Norte ―donde se encuentran sus cuarenta y ocho estados contiguos y Washington D. C.―, entre los océanos Pacífico y Atlántico. Este territorio limita al norte con Canadá y al sur con México.",
+          "extract_html": "<p><b>Estados Unidos</b>, oficialmente <b>Estados Unidos de América</b>, es una federación constituida en una república constitucional compuesta por cincuenta estados y un distrito federal. Su capital es <span>Washington D. C.</span> y su ciudad más poblada es Nueva York. La mayor parte del país se ubica en el medio de América del Norte ―donde se encuentran sus cuarenta y ocho estados contiguos y <span>Washington D. C.</span>―, entre los océanos Pacífico y Atlántico. Este territorio limita al norte con Canadá y al sur con México.</p>",
+          "normalizedtitle": "Estados Unidos"
+        },
+        {
+          "type": "standard",
+          "title": "Miss_Universo",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Miss Universo</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q161376",
+          "titles": {
+            "canonical": "Miss_Universo",
+            "normalized": "Miss Universo",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Miss Universo</span></span>"
+          },
+          "pageid": 140862,
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "176552815",
+          "tid": "ff68820d-edb8-11f1-8098-9d316fd1e80f",
+          "timestamp": "2026-12-01T18:57:04Z",
+          "description": "concurso de belleza internacional",
+          "description_source": "central",
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Miss_Universo",
+              "revisions": "https://es.wikipedia.org/wiki/Miss_Universo?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Miss_Universo?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Miss_Universo"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Miss_Universo",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Miss_Universo",
+              "edit": "https://es.wikipedia.org/wiki/Miss_Universo?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Miss_Universo"
+            }
+          },
+          "extract": "Miss Universo es un concurso de belleza internacional anual dirigido por la Organización Miss Universo con sede en Tailandia, Estados Unidos y México.",
+          "extract_html": "<p><b>Miss Universo</b> es un concurso de belleza internacional anual dirigido por la Organización Miss Universo con sede en Tailandia, Estados Unidos y México.</p>",
+          "normalizedtitle": "Miss Universo"
+        },
+        {
+          "type": "standard",
+          "title": "Zozibini_Tunzi",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Zozibini Tunzi</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q66332051",
+          "titles": {
+            "canonical": "Zozibini_Tunzi",
+            "normalized": "Zozibini Tunzi",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Zozibini Tunzi</span></span>"
+          },
+          "pageid": 9204165,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Zozibini_Tunzi_Attending_Puteri_Indonesia_2020_%28potrait%29.jpg/330px-Zozibini_Tunzi_Attending_Puteri_Indonesia_2020_%28potrait%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 500
+          },
+          "originalimage": {
+            "source": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Zozibini_Tunzi_Attending_Puteri_Indonesia_2020_%28potrait%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "width": 563,
+            "height": 853
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "160117248",
+          "tid": "c7bc7b83-1240-11ef-a7fe-5e25ee0903bc",
+          "timestamp": "2024-05-14T22:24:51Z",
+          "description": "modelo y reina de belleza sudafricana",
+          "description_source": "central",
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Zozibini_Tunzi",
+              "revisions": "https://es.wikipedia.org/wiki/Zozibini_Tunzi?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Zozibini_Tunzi?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Zozibini_Tunzi"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Zozibini_Tunzi",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Zozibini_Tunzi",
+              "edit": "https://es.wikipedia.org/wiki/Zozibini_Tunzi?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Zozibini_Tunzi"
+            }
+          },
+          "extract": "Zozibini Tunzi es una modelo y ex reina de belleza sudafricana ganadora del concurso de belleza Miss Universo en 2019 convirtiéndose en la tercera mujer sudafricana que gana dicho título después de Margaret Gardiner, Miss Universo 1978 y Demi-Leigh Nel-Peters, Miss Universo 2017. Zozibini es la Miss Universo que más tiempo ha reinado en la historia del concurso con 525 días esto debido al aplazamiento de la edición 69 de Miss Universo por la pandemia de Covid-19. Zozibini coronó a su sucesora Andrea Meza de México el 16 de mayo de 2021 como Miss Universo 2020, quien curiosamente es la Miss Universo que menos tiempo ha reinado.",
+          "extract_html": "<p><b>Zozibini Tunzi</b> es una modelo y ex reina de belleza sudafricana ganadora del concurso de belleza Miss Universo en 2019 convirtiéndose en la tercera mujer sudafricana que gana dicho título después de Margaret Gardiner, Miss Universo 1978 y Demi-Leigh Nel-Peters, Miss Universo 2017. Zozibini es la Miss Universo que más tiempo ha reinado en la historia del concurso con 525 días esto debido al aplazamiento de la edición 69 de Miss Universo por la pandemia de Covid-19. Zozibini coronó a su sucesora Andrea Meza de México el 16 de mayo de 2021 como Miss Universo 2020, quien curiosamente es la Miss Universo que menos tiempo ha reinado.</p>",
+          "normalizedtitle": "Zozibini Tunzi"
+        },
+        {
+          "type": "standard",
+          "title": "Sudáfrica",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Sudáfrica</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q258",
+          "titles": {
+            "canonical": "Sudáfrica",
+            "normalized": "Sudáfrica",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Sudáfrica</span></span>"
+          },
+          "pageid": 7183,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Flag_of_South_Africa.svg/langes-330px-Flag_of_South_Africa.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 220
+          },
+          "originalimage": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Flag_of_South_Africa.svg/langes-960px-Flag_of_South_Africa.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 900,
+            "height": 600
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "176573269",
+          "tid": "fd83e779-eeb4-11f1-aa74-c128d8ef83dd",
+          "timestamp": "2026-12-03T01:00:54Z",
+          "description": "país de África del Sur",
+          "description_source": "central",
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Sud%C3%A1frica",
+              "revisions": "https://es.wikipedia.org/wiki/Sud%C3%A1frica?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Sud%C3%A1frica?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Sud%C3%A1frica"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Sud%C3%A1frica",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Sud%C3%A1frica",
+              "edit": "https://es.wikipedia.org/wiki/Sud%C3%A1frica?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Sud%C3%A1frica"
+            }
+          },
+          "extract": "Sudáfrica o, en uso minoritario, Suráfrica, y oficialmente la República de Sudáfrica, es un país soberano, situado en África austral y cuya forma de gobierno es la república parlamentaria. Su territorio está organizado en nueve provincias. Su capitalidad tiene un estatus especial, pues la componen tres ciudades: Pretoria, sede del poder ejecutivo; Bloemfontein, sede del poder judicial; y Ciudad del Cabo, sede del poder legislativo. Asimismo, la ciudad más poblada del país es Johannesburgo, siendo esta, además, una de las 40 áreas metropolitanas más grandes del mundo.",
+          "extract_html": "<p><b>Sudáfrica</b> o, en uso minoritario, <b>Suráfrica</b>, y oficialmente la <b>República de Sudáfrica</b>, es un país soberano, situado en África austral y cuya forma de gobierno es la república parlamentaria. Su territorio está organizado en nueve provincias. Su capitalidad tiene un estatus especial, pues la componen tres ciudades: Pretoria, sede del poder ejecutivo; Bloemfontein, sede del poder judicial; y Ciudad del Cabo, sede del poder legislativo. Asimismo, la ciudad más poblada del país es Johannesburgo, siendo esta, además, una de las 40 áreas metropolitanas más grandes del mundo.</p>",
+          "normalizedtitle": "Sudáfrica"
+        }
+      ],
+      "year": 2019
+    },
+    {
+      "text": "Jubileo de la Misericordia abre sus puertas.",
+      "pages": [
+        {
+          "type": "standard",
+          "title": "Jubileo_de_la_Misericordia",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Jubileo de la Misericordia</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q19610189",
+          "titles": {
+            "canonical": "Jubileo_de_la_Misericordia",
+            "normalized": "Jubileo de la Misericordia",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Jubileo de la Misericordia</span></span>"
+          },
+          "pageid": 6929229,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Opening_of_the_Holy_Door_2015.png/330px-Opening_of_the_Holy_Door_2015.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 340
+          },
+          "originalimage": {
+            "source": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Opening_of_the_Holy_Door_2015.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "width": 859,
+            "height": 885
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "174943374",
+          "tid": "651c7aef-9ca8-11f1-9822-c5231133f5bf",
+          "timestamp": "2026-08-20T15:04:09Z",
+          "description": "año jubilar",
+          "description_source": "central",
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Jubileo_de_la_Misericordia",
+              "revisions": "https://es.wikipedia.org/wiki/Jubileo_de_la_Misericordia?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Jubileo_de_la_Misericordia?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Jubileo_de_la_Misericordia"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Jubileo_de_la_Misericordia",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Jubileo_de_la_Misericordia",
+              "edit": "https://es.wikipedia.org/wiki/Jubileo_de_la_Misericordia?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Jubileo_de_la_Misericordia"
+            }
+          },
+          "extract": "El Jubileo de la misericordia, también llamado coloquialmente Año de la Misericordia, fue un jubileo que se celebró durante el Año Santo Extraordinario que comenzó el 8 de diciembre de 2015 y concluyó el 20 de noviembre de 2016, para celebrar el quincuagésimo aniversario de la clausura del Concilio Vaticano II, profundizar en su implantación y situar en un lugar central la Divina Misericordia, con el fortalecimiento de la confesión.",
+          "extract_html": "<p>El <b>Jubileo de la misericordia</b>, también llamado coloquialmente <b>Año de la Misericordia</b>, fue un jubileo que se celebró durante el Año Santo Extraordinario que comenzó el 8 de diciembre de 2015 y concluyó el 20 de noviembre de 2016, para celebrar el quincuagésimo aniversario de la clausura del Concilio Vaticano II, profundizar en su implantación y situar en un lugar central la Divina Misericordia, con el fortalecimiento de la confesión.</p>",
+          "normalizedtitle": "Jubileo de la Misericordia"
+        }
+      ],
+      "year": 2015
     }
   ]
 }
