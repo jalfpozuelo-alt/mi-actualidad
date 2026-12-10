@@ -1,1246 +1,733 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "source": "Wikimedia",
   "items": [
     {
-      "text": "en Perú se suscitan protestas en contra del gobierno de Dina Boluarte, por parte de un grupo de simpatizantes del destituido presidente Pedro Castillo.",
+      "text": "la UNESCO declara a la Pasión de Cristo de Iztapalapa como Patrimonio cultural inmaterial de la Humanidad.",
       "pages": [
         {
           "type": "standard",
-          "title": "Dina_Boluarte",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Dina Boluarte</span></span>",
+          "title": "Unesco",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Unesco</span></span>",
           "namespace": {
             "id": 0,
             "text": ""
           },
-          "wikibase_item": "Q106474688",
+          "wikibase_item": "Q7809",
           "titles": {
-            "canonical": "Dina_Boluarte",
-            "normalized": "Dina Boluarte",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Dina Boluarte</span></span>"
+            "canonical": "Unesco",
+            "normalized": "Unesco",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Unesco</span></span>"
           },
-          "pageid": 9862514,
+          "pageid": 2360508,
           "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Dina_Boluarte_Diciembre_2024.jpg/330px-Dina_Boluarte_Diciembre_2024.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Flag_of_UNESCO.svg/langes-330px-Flag_of_UNESCO.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
             "width": 330,
-            "height": 440
+            "height": 220
           },
           "originalimage": {
-            "source": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Dina_Boluarte_Diciembre_2024.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-            "width": 1013,
-            "height": 1352
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Flag_of_UNESCO.svg/langes-960px-Flag_of_UNESCO.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 900,
+            "height": 600
           },
           "lang": "es",
           "dir": "ltr",
-          "revision": "176480158",
-          "tid": "0ffcadd7-e9eb-11f1-9f44-988546c9503d",
-          "timestamp": "2026-11-26T22:45:22Z",
-          "description": "presidenta del Perú de 2022 a 2025",
+          "revision": "176579226",
+          "tid": "04d6e129-ef0d-11f1-bdc7-add293a63665",
+          "timestamp": "2026-12-03T11:31:02Z",
+          "description": "organismo especializado de las Naciones Unidas para la educación, la ciencia y la cultura",
           "description_source": "central",
+          "coordinates": {
+            "lat": 48.84972222,
+            "lon": 2.30611111
+          },
           "content_urls": {
             "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Dina_Boluarte",
-              "revisions": "https://es.wikipedia.org/wiki/Dina_Boluarte?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Dina_Boluarte?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Dina_Boluarte"
+              "page": "https://es.wikipedia.org/wiki/Unesco",
+              "revisions": "https://es.wikipedia.org/wiki/Unesco?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Unesco?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Unesco"
             },
             "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Dina_Boluarte",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Dina_Boluarte",
-              "edit": "https://es.wikipedia.org/wiki/Dina_Boluarte?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Dina_Boluarte"
+              "page": "https://es.wikipedia.org/wiki/Unesco",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Unesco",
+              "edit": "https://es.wikipedia.org/wiki/Unesco?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Unesco"
             }
           },
-          "extract": "Dina Ercilia Boluarte Zegarra es una abogada y política peruana que ejerció como presidenta de la República del Perú desde el 7 de diciembre de 2022 hasta su destitución el 10 de octubre de 2025. Su gobierno fue el de mayor duración en medio de las constantes crisis políticas que vivió el país durante los quinquenios 2016-2021 y 2021-2026.",
-          "extract_html": "<p><b>Dina Ercilia Boluarte Zegarra</b> es una abogada y política peruana que ejerció como presidenta de la República del Perú desde el 7 de diciembre de 2022 hasta su destitución el 10 de octubre de 2025. Su gobierno fue el de mayor duración en medio de las constantes crisis políticas que vivió el país durante los quinquenios 2016-2021 y 2021-2026.</p>",
-          "normalizedtitle": "Dina Boluarte"
+          "extract": "La Organización de las Naciones Unidas para la Educación, la Ciencia y la Cultura, conocida abreviadamente como Unesco, es un organismo especializado de las Naciones Unidas. Se fundó el 16 de noviembre de 1945 con el objetivo de contribuir a la paz y a la seguridad en el mundo mediante la educación, la ciencia, la cultura y las comunicaciones. Fue concebida para promover la paz y la solidaridad intelectual entre las naciones tras la Segunda Guerra Mundial. Francia y el Reino Unido fueron los impulsores clave. La constitución buscaba prevenir conflictos futuros mediante la cooperación en educación, ciencia y cultura. La constitución firmada ese día entró en vigor el 4 de noviembre de 1946, ratificada por veinte países. En 1958, se inauguró su sede principal, en el distrito VII de París. Su director general es Khaled El-Anany. En 2017 contaba con 195 Estados miembros y 10 miembros asociados.",
+          "extract_html": "<p>La <b>Organización de las Naciones Unidas para la Educación, la Ciencia y la Cultura</b>, conocida abreviadamente como <b>Unesco</b>, es un organismo especializado de las Naciones Unidas. Se fundó el 16 de noviembre de 1945 con el objetivo de contribuir a la paz y a la seguridad en el mundo mediante la educación, la ciencia, la cultura y las comunicaciones. Fue concebida para promover la paz y la solidaridad intelectual entre las naciones tras la Segunda Guerra Mundial. Francia y el Reino Unido fueron los impulsores clave. La constitución buscaba prevenir conflictos futuros mediante la cooperación en educación, ciencia y cultura. La constitución firmada ese día entró en vigor el 4 de noviembre de 1946, ratificada por veinte países. En 1958, se inauguró su sede principal, en el distrito VII de París. Su director general es Khaled El-Anany. En 2017 contaba con 195 Estados miembros y 10 miembros asociados.</p>",
+          "normalizedtitle": "Unesco"
         },
         {
           "type": "standard",
-          "title": "Pedro_Castillo",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Pedro Castillo</span></span>",
+          "title": "Pasión_de_Cristo_en_Iztapalapa",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Pasión de Cristo en Iztapalapa</span></span>",
           "namespace": {
             "id": 0,
             "text": ""
           },
-          "wikibase_item": "Q103838608",
+          "wikibase_item": "Q15265616",
           "titles": {
-            "canonical": "Pedro_Castillo",
-            "normalized": "Pedro Castillo",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Pedro Castillo</span></span>"
+            "canonical": "Pasión_de_Cristo_en_Iztapalapa",
+            "normalized": "Pasión de Cristo en Iztapalapa",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Pasión de Cristo en Iztapalapa</span></span>"
           },
-          "pageid": 9781360,
+          "pageid": 7876376,
           "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Pedro_Castillo_portrait.png/330px-Pedro_Castillo_portrait.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/170_Representaci%C3%B3n_del_V%C3%ADa_Crucis_en_Iztapalapa.jpg/330px-170_Representaci%C3%B3n_del_V%C3%ADa_Crucis_en_Iztapalapa.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
             "width": 330,
-            "height": 465
+            "height": 219
           },
           "originalimage": {
-            "source": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Pedro_Castillo_portrait.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-            "width": 510,
-            "height": 719
+            "source": "https://upload.wikimedia.org/wikipedia/commons/4/44/170_Representaci%C3%B3n_del_V%C3%ADa_Crucis_en_Iztapalapa.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "width": 3335,
+            "height": 2215
           },
           "lang": "es",
           "dir": "ltr",
-          "revision": "176648175",
-          "tid": "7a3b0baf-f293-11f1-8f9d-9d637bdf52fc",
-          "timestamp": "2026-12-07T23:11:05Z",
-          "description": "presidente del Perú de 2021 a 2022",
+          "revision": "176313670",
+          "tid": "85d364bf-e133-11f1-a499-69ede896de62",
+          "timestamp": "2026-11-15T20:31:23Z",
+          "description": "festividad religiosa de Semana Santa",
+          "description_source": "central",
+          "coordinates": {
+            "lat": 19.34426944,
+            "lon": -99.09178611
+          },
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Pasi%C3%B3n_de_Cristo_en_Iztapalapa",
+              "revisions": "https://es.wikipedia.org/wiki/Pasi%C3%B3n_de_Cristo_en_Iztapalapa?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Pasi%C3%B3n_de_Cristo_en_Iztapalapa?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Pasi%C3%B3n_de_Cristo_en_Iztapalapa"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Pasi%C3%B3n_de_Cristo_en_Iztapalapa",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Pasi%C3%B3n_de_Cristo_en_Iztapalapa",
+              "edit": "https://es.wikipedia.org/wiki/Pasi%C3%B3n_de_Cristo_en_Iztapalapa?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Pasi%C3%B3n_de_Cristo_en_Iztapalapa"
+            }
+          },
+          "extract": "La Pasión de Cristo en Iztapalapa es una obra teatral épica que se representa anualmente al aire libre en Iztapalapa, Ciudad de México, durante las celebraciones católicas de la Semana Santa. Recreándose la pasión de Cristo, su primera función fue en 1843.",
+          "extract_html": "<p>La <b>Pasión de Cristo en Iztapalapa</b> es una obra teatral épica que se representa anualmente al aire libre en Iztapalapa, Ciudad de México, durante las celebraciones católicas de la Semana Santa. Recreándose la pasión de Cristo, su primera función fue en 1843.</p>",
+          "normalizedtitle": "Pasión de Cristo en Iztapalapa"
+        },
+        {
+          "type": "standard",
+          "title": "Patrimonio_cultural_inmaterial_de_la_Humanidad",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Patrimonio cultural inmaterial de la Humanidad</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q84036549",
+          "titles": {
+            "canonical": "Patrimonio_cultural_inmaterial_de_la_Humanidad",
+            "normalized": "Patrimonio cultural inmaterial de la Humanidad",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Patrimonio cultural inmaterial de la Humanidad</span></span>"
+          },
+          "pageid": 2156789,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/UNESCO-ICH-blue.svg/langes-330px-UNESCO-ICH-blue.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 330
+          },
+          "originalimage": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/UNESCO-ICH-blue.svg/langes-60px-UNESCO-ICH-blue.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 50,
+            "height": 50
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "175265264",
+          "tid": "8ff952cf-ac14-11f1-b9f2-7865205d85ee",
+          "timestamp": "2026-09-09T06:06:14Z",
+          "description": "patrimonio reconocido y contemplado en el marco de la Convención de 2003",
           "description_source": "central",
           "content_urls": {
             "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Pedro_Castillo",
-              "revisions": "https://es.wikipedia.org/wiki/Pedro_Castillo?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Pedro_Castillo?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Pedro_Castillo"
+              "page": "https://es.wikipedia.org/wiki/Patrimonio_cultural_inmaterial_de_la_Humanidad",
+              "revisions": "https://es.wikipedia.org/wiki/Patrimonio_cultural_inmaterial_de_la_Humanidad?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Patrimonio_cultural_inmaterial_de_la_Humanidad?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Patrimonio_cultural_inmaterial_de_la_Humanidad"
             },
             "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Pedro_Castillo",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Pedro_Castillo",
-              "edit": "https://es.wikipedia.org/wiki/Pedro_Castillo?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Pedro_Castillo"
+              "page": "https://es.wikipedia.org/wiki/Patrimonio_cultural_inmaterial_de_la_Humanidad",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Patrimonio_cultural_inmaterial_de_la_Humanidad",
+              "edit": "https://es.wikipedia.org/wiki/Patrimonio_cultural_inmaterial_de_la_Humanidad?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Patrimonio_cultural_inmaterial_de_la_Humanidad"
             }
           },
-          "extract": "José Pedro Castillo Terrones es un maestro, sindicalista y político peruano que ejerció como presidente de la República del Perú desde el 28 de julio de 2021 hasta su vacancia el 7 de diciembre de 2022, tras intentar un autogolpe de Estado.",
-          "extract_html": "<p><b>José Pedro Castillo Terrones</b> es un maestro, sindicalista y político peruano que ejerció como presidente de la República del Perú desde el 28 de julio de 2021 hasta su vacancia el 7 de diciembre de 2022, tras intentar un autogolpe de Estado.</p>",
-          "normalizedtitle": "Pedro Castillo"
+          "extract": "El patrimonio cultural inmaterial o patrimonio cultural intangible (PCI) forma parte de las declaraciones de la Unesco para la salvaguardia del patrimonio cultural no tangible, conocido como «oral» o «inmaterial».",
+          "extract_html": "<p>El <b>patrimonio cultural inmaterial</b> o <b>patrimonio cultural intangible</b> (<b>PCI</b>) forma parte de las declaraciones de la Unesco para la salvaguardia del patrimonio cultural no tangible, conocido como «oral» o «inmaterial».</p>",
+          "normalizedtitle": "Patrimonio cultural inmaterial de la Humanidad"
         }
       ],
-      "year": 2022
+      "year": 2025
     },
     {
-      "text": "se hace pública a través de un tuit la vulnerabilidad Log4j, que afecta a sistemas Java como Cloudflare, iCloud, Minecraft (Java Edition), Steam, Tencent QQ o Twitter.",
+      "text": "En Australia, entra en vigor la Ley de Enmienda de Seguridad en Línea la cual prohíbe a los menores de 16 años de edad tener una cuenta en ciertas redes sociales siendo la primera ley en su tipo a nivel mundial.",
       "pages": [
         {
           "type": "standard",
-          "title": "Twitter",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Twitter</span></span>",
+          "title": "Australia",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Australia</span></span>",
           "namespace": {
             "id": 0,
             "text": ""
           },
-          "wikibase_item": "Q918",
+          "wikibase_item": "Q408",
           "titles": {
-            "canonical": "Twitter",
-            "normalized": "Twitter",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Twitter</span></span>"
+            "canonical": "Australia",
+            "normalized": "Australia",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Australia</span></span>"
           },
-          "pageid": 10220566,
+          "pageid": 2400700,
           "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/X_%28formerly_Twitter%29_logo_late_2025.svg/langes-330px-X_%28formerly_Twitter%29_logo_late_2025.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 330
-          },
-          "originalimage": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/X_%28formerly_Twitter%29_logo_late_2025.svg/langes-330px-X_%28formerly_Twitter%29_logo_late_2025.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 300,
-            "height": 300
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "176350623",
-          "tid": "183c5586-e328-11f1-bc6e-c422940fffd1",
-          "timestamp": "2026-11-18T08:14:37Z",
-          "description": "red social estadounidense",
-          "description_source": "central",
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Twitter",
-              "revisions": "https://es.wikipedia.org/wiki/Twitter?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Twitter?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Twitter"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Twitter",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Twitter",
-              "edit": "https://es.wikipedia.org/wiki/Twitter?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Twitter"
-            }
-          },
-          "extract": "X, anteriormente conocido como Twitter, es un servicio de microblogueo y red social que pertenece a la empresa X Corp.",
-          "extract_html": "<p><b>X</b>, anteriormente conocido como <b>Twitter</b>, es un servicio de microblogueo y red social que pertenece a la empresa X Corp.</p>",
-          "normalizedtitle": "Twitter"
-        },
-        {
-          "type": "standard",
-          "title": "Agujero_de_seguridad",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Agujero de seguridad</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q631425",
-          "titles": {
-            "canonical": "Agujero_de_seguridad",
-            "normalized": "Agujero de seguridad",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Agujero de seguridad</span></span>"
-          },
-          "pageid": 19134,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Vulnerability_timeline.png/330px-Vulnerability_timeline.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 181
-          },
-          "originalimage": {
-            "source": "https://upload.wikimedia.org/wikipedia/commons/5/58/Vulnerability_timeline.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-            "width": 2558,
-            "height": 1400
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "174472569",
-          "tid": "5f6725eb-84ad-11f1-a568-c639f5f516f9",
-          "timestamp": "2026-07-21T02:39:19Z",
-          "description": "vulnerabilidad de un sistema de información",
-          "description_source": "central",
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Agujero_de_seguridad",
-              "revisions": "https://es.wikipedia.org/wiki/Agujero_de_seguridad?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Agujero_de_seguridad?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Agujero_de_seguridad"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Agujero_de_seguridad",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Agujero_de_seguridad",
-              "edit": "https://es.wikipedia.org/wiki/Agujero_de_seguridad?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Agujero_de_seguridad"
-            }
-          },
-          "extract": "Un agujero de seguridad o vulnerabilidad es un fallo en un sistema de información que se puede explotar para violar la seguridad del sistema.",
-          "extract_html": "<p>Un <b>agujero de seguridad</b> o <b>vulnerabilidad</b> es un fallo en un sistema de información que se puede explotar para violar la seguridad del sistema.</p>",
-          "normalizedtitle": "Agujero de seguridad"
-        },
-        {
-          "type": "standard",
-          "title": "Log4j",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Log4j</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q286923",
-          "titles": {
-            "canonical": "Log4j",
-            "normalized": "Log4j",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Log4j</span></span>"
-          },
-          "pageid": 734194,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Apache_Log4j_Logo.png/330px-Apache_Log4j_Logo.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 136
-          },
-          "originalimage": {
-            "source": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Apache_Log4j_Logo.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-            "width": 1990,
-            "height": 823
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "174709460",
-          "tid": "0c60b854-90de-11f1-8417-dd47fd532050",
-          "timestamp": "2026-08-05T14:57:59Z",
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Log4j",
-              "revisions": "https://es.wikipedia.org/wiki/Log4j?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Log4j?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Log4j"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Log4j",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Log4j",
-              "edit": "https://es.wikipedia.org/wiki/Log4j?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Log4j"
-            }
-          },
-          "extract": "Log4j es una biblioteca de código abierto desarrollada en Java por la Apache Software Foundation que permite a los desarrolladores de software escribir mensajes de registro, cuyo propósito es dejar constancia de una determinada transacción en tiempo de ejecución. Log4j permite filtrar los mensajes en función de su importancia. La configuración de salida y granularidad de los mensajes es realizada en tiempo de ejecución mediante el uso de archivos de configuración externos. Log4J ha sido implementado en otros lenguajes como C, C++, C#, Perl, Python, Ruby y Eiffel.",
-          "extract_html": "<p><b>Log4j</b> es una biblioteca de código abierto desarrollada en Java por la Apache Software Foundation que permite a los desarrolladores de <i>software</i> escribir mensajes de registro, cuyo propósito es dejar constancia de una determinada transacción en tiempo de ejecución. Log4j permite filtrar los mensajes en función de su importancia. La configuración de salida y granularidad de los mensajes es realizada en tiempo de ejecución mediante el uso de archivos de configuración externos. Log4J ha sido implementado en otros lenguajes como C, C++, C#, Perl, Python, Ruby y Eiffel.</p>",
-          "normalizedtitle": "Log4j"
-        },
-        {
-          "type": "standard",
-          "title": "Plataforma_Java",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Plataforma Java</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q1713118",
-          "titles": {
-            "canonical": "Plataforma_Java",
-            "normalized": "Plataforma Java",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Plataforma Java</span></span>"
-          },
-          "pageid": 120276,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Java_Platforms.PNG/330px-Java_Platforms.PNG?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 294
-          },
-          "originalimage": {
-            "source": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Java_Platforms.PNG?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-            "width": 370,
-            "height": 330
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "176272748",
-          "tid": "9d69dd33-dee6-11f1-b6d5-511109f975b9",
-          "timestamp": "2026-11-12T22:15:49Z",
-          "description": "entorno o plataforma de computación",
-          "description_source": "central",
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Plataforma_Java",
-              "revisions": "https://es.wikipedia.org/wiki/Plataforma_Java?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Plataforma_Java?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Plataforma_Java"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Plataforma_Java",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Plataforma_Java",
-              "edit": "https://es.wikipedia.org/wiki/Plataforma_Java?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Plataforma_Java"
-            }
-          },
-          "extract": "La plataforma Java es el nombre de un entorno o plataforma de computación originaria de Sun Microsystems, capaz de ejecutar aplicaciones desarrolladas usando el lenguaje de programación Java u otros lenguajes que compilen a bytecode y un conjunto de herramientas de desarrollo. En este caso, la plataforma no es un hardware específico o un sistema operativo, sino más bien una máquina virtual encargada de la ejecución de las aplicaciones y un conjunto de bibliotecas estándar que ofrecen una funcionalidad común.",
-          "extract_html": "<p>La <b>plataforma Java</b> es el nombre de un entorno o plataforma de computación originaria de Sun Microsystems, capaz de ejecutar aplicaciones desarrolladas usando el lenguaje de programación Java u otros lenguajes que compilen a bytecode y un conjunto de herramientas de desarrollo. En este caso, la plataforma no es un hardware específico o un sistema operativo, sino más bien una máquina virtual encargada de la ejecución de las aplicaciones y un conjunto de bibliotecas estándar que ofrecen una funcionalidad común.</p>",
-          "normalizedtitle": "Plataforma Java"
-        },
-        {
-          "type": "standard",
-          "title": "Cloudflare",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Cloudflare</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q4778915",
-          "titles": {
-            "canonical": "Cloudflare",
-            "normalized": "Cloudflare",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Cloudflare</span></span>"
-          },
-          "pageid": 8008707,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Cloudflare_office_entrance_area.jpg/330px-Cloudflare_office_entrance_area.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 248
-          },
-          "originalimage": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Cloudflare_office_entrance_area.jpg/3840px-Cloudflare_office_entrance_area.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 4032,
-            "height": 3024
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "175580212",
-          "tid": "928a0dc9-bbf8-11f1-adc0-80c4e55ff040",
-          "timestamp": "2026-09-29T11:26:11Z",
-          "description": "empresa estadounidense de infraestructura web y seguridad de sitios web",
-          "description_source": "central",
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Cloudflare",
-              "revisions": "https://es.wikipedia.org/wiki/Cloudflare?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Cloudflare?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Cloudflare"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Cloudflare",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Cloudflare",
-              "edit": "https://es.wikipedia.org/wiki/Cloudflare?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Cloudflare"
-            }
-          },
-          "extract": "Cloudflare, Inc. es una empresa estadounidense que proporciona una red de entrega de contenido, servicios de seguridad de Internet y servicios de servidores de nombres de dominio distribuidos, localizados entre el visitante y el proveedor de alojamiento del usuario de Cloudflare, y que actúan como proxy inverso para sitios web. La sede de Cloudflare está en San Francisco, California y cuenta con otras oficinas en Londres, Singapur, Champaign, Austin, Boston y Washington D. C.",
-          "extract_html": "<p><b>Cloudflare, Inc.</b> es una empresa estadounidense que proporciona una red de entrega de contenido, servicios de seguridad de Internet y servicios de servidores de nombres de dominio distribuidos, localizados entre el visitante y el proveedor de alojamiento del usuario de Cloudflare, y que actúan como proxy inverso para sitios web. La sede de Cloudflare está en San Francisco, California y cuenta con otras oficinas en Londres, Singapur, Champaign, Austin, Boston y Washington D. C.</p>",
-          "normalizedtitle": "Cloudflare"
-        },
-        {
-          "type": "standard",
-          "title": "ICloud",
-          "displaytitle": "iCloud",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q283469",
-          "titles": {
-            "canonical": "ICloud",
-            "normalized": "ICloud",
-            "display": "iCloud"
-          },
-          "pageid": 4667739,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/ICloud_logo.svg/langes-330px-ICloud_logo.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 215
-          },
-          "originalimage": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/ICloud_logo.svg/langes-120px-ICloud_logo.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 100,
-            "height": 65
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "175932444",
-          "tid": "227d2a1b-cd4d-11f1-acaa-6f515d442d61",
-          "timestamp": "2026-10-21T12:44:20Z",
-          "description": "sistema de almacenamiento nube o cloud computing de Apple Inc.",
-          "description_source": "central",
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/ICloud",
-              "revisions": "https://es.wikipedia.org/wiki/ICloud?action=history",
-              "edit": "https://es.wikipedia.org/wiki/ICloud?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:ICloud"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/ICloud",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/ICloud",
-              "edit": "https://es.wikipedia.org/wiki/ICloud?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:ICloud"
-            }
-          },
-          "extract": "iCloud es un sistema de almacenamiento nube o cloud computing de Apple Inc. Fue lanzado el 12 de octubre de 2011. Desde julio de 2012, el servicio cuenta con más de 150 millones de usuarios.",
-          "extract_html": "<p><b>iCloud</b> es un sistema de almacenamiento nube o <i>cloud computing</i> de Apple Inc. Fue lanzado el 12 de octubre de 2011. Desde julio de 2012, el servicio cuenta con más de 150 millones de usuarios.</p>",
-          "normalizedtitle": "ICloud"
-        },
-        {
-          "type": "standard",
-          "title": "Minecraft",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Minecraft</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q49740",
-          "titles": {
-            "canonical": "Minecraft",
-            "normalized": "Minecraft",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Minecraft</span></span>"
-          },
-          "pageid": 4211249,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Minecraft-creeper-face.jpg/330px-Minecraft-creeper-face.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 330
-          },
-          "originalimage": {
-            "source": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Minecraft-creeper-face.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-            "width": 1080,
-            "height": 1080
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "176672812",
-          "tid": "d10c277c-f3f4-11f1-b50a-1adf88b684ab",
-          "timestamp": "2026-12-09T17:20:23Z",
-          "description": "videojuego de 2011",
-          "description_source": "central",
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Minecraft",
-              "revisions": "https://es.wikipedia.org/wiki/Minecraft?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Minecraft?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Minecraft"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Minecraft",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Minecraft",
-              "edit": "https://es.wikipedia.org/wiki/Minecraft?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Minecraft"
-            }
-          },
-          "extract": "Minecraft es un videojuego de mundo abierto de construcción, exploración y supervivencia de tipo sandbox, creado originalmente por el programador sueco Markus Persson, conocido comúnmente como «Notch», quien posteriormente fundó Mojang Studios, compañía que actualmente pertenece a Microsoft.",
-          "extract_html": "<p><i><b>Minecraft</b></i> es un videojuego de mundo abierto de construcción, exploración y supervivencia de tipo <i>sandbox</i>, creado originalmente por el programador sueco Markus Persson, conocido comúnmente como «Notch», quien posteriormente fundó Mojang Studios, compañía que actualmente pertenece a Microsoft.</p>",
-          "normalizedtitle": "Minecraft"
-        },
-        {
-          "type": "standard",
-          "title": "Steam",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Steam</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q337535",
-          "titles": {
-            "canonical": "Steam",
-            "normalized": "Steam",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Steam</span></span>"
-          },
-          "pageid": 569592,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Celeste_Steam_page_top.png/330px-Celeste_Steam_page_top.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Flag_of_Australia_%28converted%29.svg/langes-330px-Flag_of_Australia_%28converted%29.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
             "width": 330,
             "height": 165
           },
           "originalimage": {
-            "source": "https://upload.wikimedia.org/wikipedia/commons/4/47/Celeste_Steam_page_top.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Flag_of_Australia_%28converted%29.svg/langes-1280px-Flag_of_Australia_%28converted%29.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
             "width": 1280,
             "height": 640
           },
           "lang": "es",
           "dir": "ltr",
-          "revision": "176061819",
-          "tid": "06325e71-d3e9-11f1-bfe3-702e4150d8b8",
-          "timestamp": "2026-10-29T22:35:21Z",
-          "description": "plataforma de distribución y gestión digital de juegos para ordenador",
+          "revision": "176575842",
+          "tid": "c83ac645-eed3-11f1-9ebf-535b1ad9c4ef",
+          "timestamp": "2026-12-03T04:41:19Z",
+          "description": "país de Oceanía",
           "description_source": "central",
           "content_urls": {
             "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Steam",
-              "revisions": "https://es.wikipedia.org/wiki/Steam?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Steam?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Steam"
+              "page": "https://es.wikipedia.org/wiki/Australia",
+              "revisions": "https://es.wikipedia.org/wiki/Australia?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Australia?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Australia"
             },
             "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Steam",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Steam",
-              "edit": "https://es.wikipedia.org/wiki/Steam?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Steam"
+              "page": "https://es.wikipedia.org/wiki/Australia",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Australia",
+              "edit": "https://es.wikipedia.org/wiki/Australia?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Australia"
             }
           },
-          "extract": "Steam es una plataforma de distribución digital de videojuegos desarrollada por Valve Corporation. Fue lanzada el 12 de septiembre de 2003 como una forma para Valve de proveer actualizaciones automáticas a sus juegos, pero finalmente se amplió para incluir juegos de terceros. Steam ofrece protección contra piratería,servidores de emparejamiento, transmisiones de vídeo y servicios de redes sociales. También proporciona al usuario la instalación y la actualización automática de juegos y características de comunidad como grupos y listas de amigos, guardado en la nube, voz en el juego y funcionalidad de chat.",
-          "extract_html": "<p><b>Steam</b> es una plataforma de distribución digital de videojuegos desarrollada por Valve Corporation. Fue lanzada el 12 de septiembre de 2003 como una forma para Valve de proveer actualizaciones automáticas a sus juegos, pero finalmente se amplió para incluir juegos de terceros. Steam ofrece protección contra piratería,servidores de emparejamiento, transmisiones de vídeo y servicios de redes sociales. También proporciona al usuario la instalación y la actualización automática de juegos y características de comunidad como grupos y listas de amigos, guardado en la nube, voz en el juego y funcionalidad de chat.</p>",
-          "normalizedtitle": "Steam"
+          "extract": "Australia, oficialmente la Mancomunidad de Australia, es un país soberano que abarca la Australia continental, la isla de Tasmania y numerosas islas menores. Con una superficie de 7 741 220 km², Australia es el país más grande de Oceanía y el sexto más grande del mundo. Asimismo, es el continente habitado más plano y más seco, con los suelos menos fértiles. Es un país megadiverso, y su tamaño le confiere una gran variedad de paisajes y climas, con desiertos en el centro, selvas tropicales en el noreste y cordilleras en el sureste.",
+          "extract_html": "<p><b>Australia</b>, oficialmente la <b>Mancomunidad de Australia</b>, es un país soberano que abarca la Australia continental, la isla de Tasmania y numerosas islas menores. Con una superficie de <span>7 741 220 km²</span>, Australia es el país más grande de Oceanía y el sexto más grande del mundo. Asimismo, es el continente habitado más plano y más seco, con los suelos menos fértiles. Es un país megadiverso, y su tamaño le confiere una gran variedad de paisajes y climas, con desiertos en el centro, selvas tropicales en el noreste y cordilleras en el sureste.</p>",
+          "normalizedtitle": "Australia"
         },
         {
           "type": "standard",
-          "title": "QQ",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">QQ</span></span>",
+          "title": "Ley_de_Enmienda_de_Seguridad_en_Línea",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Ley de Enmienda de Seguridad en Línea</span></span>",
           "namespace": {
             "id": 0,
             "text": ""
           },
-          "wikibase_item": "Q857640",
+          "wikibase_item": "Q135491473",
           "titles": {
-            "canonical": "QQ",
-            "normalized": "QQ",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">QQ</span></span>"
+            "canonical": "Ley_de_Enmienda_de_Seguridad_en_Línea",
+            "normalized": "Ley de Enmienda de Seguridad en Línea",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Ley de Enmienda de Seguridad en Línea</span></span>"
           },
-          "pageid": 1796298,
+          "pageid": 11379307,
           "lang": "es",
           "dir": "ltr",
-          "revision": "174224019",
-          "tid": "debad354-7715-11f1-a12b-60f15a9e461d",
-          "timestamp": "2026-07-03T19:32:04Z",
-          "description": "red social",
+          "revision": "172859727",
+          "tid": "d66bfe9b-31e1-11f1-8429-fdb9443a67a3",
+          "timestamp": "2026-04-06T17:55:46Z",
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Ley_de_Enmienda_de_Seguridad_en_L%C3%ADnea",
+              "revisions": "https://es.wikipedia.org/wiki/Ley_de_Enmienda_de_Seguridad_en_L%C3%ADnea?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Ley_de_Enmienda_de_Seguridad_en_L%C3%ADnea?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Ley_de_Enmienda_de_Seguridad_en_L%C3%ADnea"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Ley_de_Enmienda_de_Seguridad_en_L%C3%ADnea",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Ley_de_Enmienda_de_Seguridad_en_L%C3%ADnea",
+              "edit": "https://es.wikipedia.org/wiki/Ley_de_Enmienda_de_Seguridad_en_L%C3%ADnea?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Ley_de_Enmienda_de_Seguridad_en_L%C3%ADnea"
+            }
+          },
+          "extract": "La Ley de enmienda de seguridad en línea de 2024 es una ley del Parlamento de Australia que prohíbe a los menores de 16 años tener una cuenta en ciertas redes sociales. Es una enmienda a la Ley de Seguridad en Línea 2021 y fue aprobada por el Parlamento de Australia el 29 de noviembre de 2024.",
+          "extract_html": "<p>La <b>Ley de enmienda de seguridad en línea de 2024</b> es una ley del Parlamento de Australia que prohíbe a los menores de 16 años tener una cuenta en ciertas redes sociales. Es una enmienda a la <i>Ley de Seguridad en Línea 2021</i> y fue aprobada por el Parlamento de Australia el 29 de noviembre de 2024.</p>",
+          "normalizedtitle": "Ley de Enmienda de Seguridad en Línea"
+        },
+        {
+          "type": "standard",
+          "title": "Servicio_de_red_social",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Servicio de red social</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q3220391",
+          "titles": {
+            "canonical": "Servicio_de_red_social",
+            "normalized": "Servicio de red social",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Servicio de red social</span></span>"
+          },
+          "pageid": 1513307,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Social_media_collection_2020s.png/330px-Social_media_collection_2020s.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 203
+          },
+          "originalimage": {
+            "source": "https://upload.wikimedia.org/wikipedia/commons/7/74/Social_media_collection_2020s.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "width": 1670,
+            "height": 1026
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "175929220",
+          "tid": "5e969a65-cd19-11f1-a4e5-8de63c2de9be",
+          "timestamp": "2026-10-21T06:33:47Z",
+          "description": "medio de comunicación social en línea",
           "description_source": "central",
           "content_urls": {
             "desktop": {
-              "page": "https://es.wikipedia.org/wiki/QQ",
-              "revisions": "https://es.wikipedia.org/wiki/QQ?action=history",
-              "edit": "https://es.wikipedia.org/wiki/QQ?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:QQ"
+              "page": "https://es.wikipedia.org/wiki/Servicio_de_red_social",
+              "revisions": "https://es.wikipedia.org/wiki/Servicio_de_red_social?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Servicio_de_red_social?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Servicio_de_red_social"
             },
             "mobile": {
-              "page": "https://es.wikipedia.org/wiki/QQ",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/QQ",
-              "edit": "https://es.wikipedia.org/wiki/QQ?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:QQ"
+              "page": "https://es.wikipedia.org/wiki/Servicio_de_red_social",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Servicio_de_red_social",
+              "edit": "https://es.wikipedia.org/wiki/Servicio_de_red_social?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Servicio_de_red_social"
             }
           },
-          "extract": "Tencent QQ, es un creciente servicio de software de mensajería instantánea y portal web desarrollado por la empresa tecnológica china Tencent. QQ ofrece servicios que proporcionan juegos en línea, música, compras, microblogging, películas y chat de voz. En marzo de 2023, había 597 millones de cuentas QQ activas mensualmente.",
-          "extract_html": "<p><b>Tencent QQ</b>, es un creciente servicio de software de mensajería instantánea y portal web desarrollado por la empresa tecnológica china Tencent. QQ ofrece servicios que proporcionan juegos en línea, música, compras, microblogging, películas y chat de voz. En marzo de 2023, había 597 millones de cuentas QQ activas mensualmente.</p>",
-          "normalizedtitle": "QQ"
+          "extract": "Un servicio de red social, también conocido simplemente como red social, es una plataforma digital que permite establecer contacto con otras personas por medio de un sitio web u otra aplicación informática. Está conformado por un conjunto de equipos, servidores, programas, conductores, transmisores, receptores, y sobre todo por personas que comparten alguna relación, principalmente de amistad y mantienen intereses y actividades en común o se encuentran interesados en explorar los intereses y las actividades de otros usuarios.",
+          "extract_html": "<p>Un <b>servicio de red social</b>, también conocido simplemente como <b>red social</b>, es una plataforma digital que permite establecer contacto con otras personas por medio de un sitio web u otra aplicación informática. Está conformado por un conjunto de equipos, servidores, programas, conductores, transmisores, receptores, y sobre todo por personas que comparten alguna relación, principalmente de amistad y mantienen intereses y actividades en común o se encuentran interesados en explorar los intereses y las actividades de otros usuarios.</p>",
+          "normalizedtitle": "Servicio de red social"
         }
       ],
-      "year": 2021
+      "year": 2025
     },
     {
-      "text": "en Chiapas (México) se registra la volcadura de un tractocamión que circulaba sobre la carretera Chiapa de Corzo-Tuxtla Gutiérrez (parte de la Carretera Panamericana) el cual transportaba a 160 migrantes centroamericanos hacinados que buscaban llegar a Estados Unidos. 55 personas fallecieron y 105 personas más resultaron heridas.",
+      "text": "Javier Milei asume la presidencia de la República Argentina.",
       "pages": [
         {
           "type": "standard",
-          "title": "Chiapas",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Chiapas</span></span>",
+          "title": "Javier_Milei",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Javier Milei</span></span>",
           "namespace": {
             "id": 0,
             "text": ""
           },
-          "wikibase_item": "Q60123",
+          "wikibase_item": "Q52395487",
           "titles": {
-            "canonical": "Chiapas",
-            "normalized": "Chiapas",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Chiapas</span></span>"
+            "canonical": "Javier_Milei",
+            "normalized": "Javier Milei",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Javier Milei</span></span>"
           },
-          "pageid": 813,
+          "pageid": 8834241,
           "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Ca%C3%B1%C3%B3n_del_Sumidero_2018_-_01.jpg/330px-Ca%C3%B1%C3%B3n_del_Sumidero_2018_-_01.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Retrato_oficial_Presidente_Milei.png/330px-Retrato_oficial_Presidente_Milei.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
             "width": 330,
-            "height": 248
+            "height": 473
           },
           "originalimage": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Ca%C3%B1%C3%B3n_del_Sumidero_2018_-_01.jpg/3840px-Ca%C3%B1%C3%B3n_del_Sumidero_2018_-_01.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 4000,
-            "height": 3000
+            "source": "https://upload.wikimedia.org/wikipedia/commons/2/25/Retrato_oficial_Presidente_Milei.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "width": 788,
+            "height": 1130
           },
           "lang": "es",
           "dir": "ltr",
-          "revision": "176564258",
-          "tid": "a4846aa3-ee54-11f1-96d6-b413b255f29e",
-          "timestamp": "2026-12-02T13:31:13Z",
-          "description": "estado de México",
+          "revision": "176652367",
+          "tid": "eafe19dc-f2cb-11f1-9259-3b05048d5203",
+          "timestamp": "2026-12-08T05:55:06Z",
+          "description": "presidente de Argentina desde 2023",
           "description_source": "central",
-          "coordinates": {
-            "lat": 16.53,
-            "lon": -92.45
-          },
           "content_urls": {
             "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Chiapas",
-              "revisions": "https://es.wikipedia.org/wiki/Chiapas?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Chiapas?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Chiapas"
+              "page": "https://es.wikipedia.org/wiki/Javier_Milei",
+              "revisions": "https://es.wikipedia.org/wiki/Javier_Milei?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Javier_Milei?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Javier_Milei"
             },
             "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Chiapas",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Chiapas",
-              "edit": "https://es.wikipedia.org/wiki/Chiapas?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Chiapas"
+              "page": "https://es.wikipedia.org/wiki/Javier_Milei",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Javier_Milei",
+              "edit": "https://es.wikipedia.org/wiki/Javier_Milei?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Javier_Milei"
             }
           },
-          "extract": "Chiapas, oficialmente Estado Libre y Soberano de Chiapas, es uno de los treinta y un estados que, junto con la Ciudad de México, conforman México. Su capital y ciudad más poblada es Tuxtla Gutiérrez. Está dividido en 124 municipios, agrupados en 15 regiones.",
-          "extract_html": "<p><b>Chiapas,</b> oficialmente <b>Estado Libre y Soberano de Chiapas</b>, es uno de los treinta y un estados que, junto con la Ciudad de México, conforman México. Su capital y ciudad más poblada es Tuxtla Gutiérrez. Está dividido en 124 municipios, agrupados en 15 regiones.</p>",
-          "normalizedtitle": "Chiapas"
+          "extract": "Javier Gerardo Milei es un economista y político argentino que ejerce como presidente de la Nación Argentina desde el 10 de diciembre de 2023. Anteriormente fue diputado nacional entre 2021 y 2023 representando a la Ciudad Autónoma de Buenos Aires, así como líder de su partido político La Libertad Avanza.",
+          "extract_html": "<p><b>Javier Gerardo Milei</b> es un economista y político argentino que ejerce como presidente de la Nación Argentina desde el 10 de diciembre de 2023. Anteriormente fue diputado nacional entre 2021 y 2023 representando a la Ciudad Autónoma de Buenos Aires, así como líder de su partido político La Libertad Avanza.</p>",
+          "normalizedtitle": "Javier Milei"
         },
         {
           "type": "standard",
-          "title": "Chiapa_de_Corzo",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Chiapa de Corzo</span></span>",
+          "title": "Argentina",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Argentina</span></span>",
           "namespace": {
             "id": 0,
             "text": ""
           },
-          "wikibase_item": "Q2085574",
+          "wikibase_item": "Q414",
           "titles": {
-            "canonical": "Chiapa_de_Corzo",
-            "normalized": "Chiapa de Corzo",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Chiapa de Corzo</span></span>"
+            "canonical": "Argentina",
+            "normalized": "Argentina",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Argentina</span></span>"
           },
-          "pageid": 187004,
+          "pageid": 10,
           "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/ChiapadeCorzoFuenteColonial.jpg/330px-ChiapadeCorzoFuenteColonial.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Flag_of_Argentina.svg/langes-330px-Flag_of_Argentina.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
             "width": 330,
-            "height": 248
+            "height": 206
           },
           "originalimage": {
-            "source": "https://upload.wikimedia.org/wikipedia/commons/0/07/ChiapadeCorzoFuenteColonial.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-            "width": 2592,
-            "height": 1944
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Flag_of_Argentina.svg/langes-960px-Flag_of_Argentina.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 800,
+            "height": 500
           },
           "lang": "es",
           "dir": "ltr",
-          "revision": "175728086",
-          "tid": "9da112cc-c343-11f1-938a-0f664d709994",
-          "timestamp": "2026-10-08T18:11:00Z",
-          "description": "cabecera del municipio de Chiapa de Corzo, Chiapas, México",
-          "description_source": "central",
-          "coordinates": {
-            "lat": 16.70795806,
-            "lon": -93.01595917
-          },
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Chiapa_de_Corzo",
-              "revisions": "https://es.wikipedia.org/wiki/Chiapa_de_Corzo?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Chiapa_de_Corzo?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Chiapa_de_Corzo"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Chiapa_de_Corzo",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Chiapa_de_Corzo",
-              "edit": "https://es.wikipedia.org/wiki/Chiapa_de_Corzo?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Chiapa_de_Corzo"
-            }
-          },
-          "extract": "Chiapa de Corzo es una ciudad mexicana ubicada a la orilla del río Grijalva y cabecera del municipio homónimo, el Municipio de Chiapa de Corzo, en la Región I o Zona Metropolitana del estado de Chiapas, al sureste de México.",
-          "extract_html": "<p><b>Chiapa de Corzo</b> es una ciudad mexicana ubicada a la orilla del río Grijalva y cabecera del municipio homónimo, el Municipio de Chiapa de Corzo, en la Región I o Zona Metropolitana del estado de Chiapas, al sureste de México.</p>",
-          "normalizedtitle": "Chiapa de Corzo"
-        },
-        {
-          "type": "standard",
-          "title": "Tuxtla_Gutiérrez",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Tuxtla Gutiérrez</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q207429",
-          "titles": {
-            "canonical": "Tuxtla_Gutiérrez",
-            "normalized": "Tuxtla Gutiérrez",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Tuxtla Gutiérrez</span></span>"
-          },
-          "pageid": 128710,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Mapping_en_la_Catedral_Metropolitana_de_Tuxtla_Guti%C3%A9rrez.jpg/330px-Mapping_en_la_Catedral_Metropolitana_de_Tuxtla_Guti%C3%A9rrez.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 247
-          },
-          "originalimage": {
-            "source": "https://upload.wikimedia.org/wikipedia/commons/2/28/Mapping_en_la_Catedral_Metropolitana_de_Tuxtla_Guti%C3%A9rrez.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-            "width": 2910,
-            "height": 2182
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "176548075",
-          "tid": "e98c984c-ed83-11f1-8aa0-8588e0e0492c",
-          "timestamp": "2026-12-01T12:37:04Z",
-          "description": "capital del estado de Chiapas, México",
-          "description_source": "central",
-          "coordinates": {
-            "lat": 16.75305556,
-            "lon": -93.11555556
-          },
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Tuxtla_Guti%C3%A9rrez",
-              "revisions": "https://es.wikipedia.org/wiki/Tuxtla_Guti%C3%A9rrez?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Tuxtla_Guti%C3%A9rrez?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Tuxtla_Guti%C3%A9rrez"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Tuxtla_Guti%C3%A9rrez",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Tuxtla_Guti%C3%A9rrez",
-              "edit": "https://es.wikipedia.org/wiki/Tuxtla_Guti%C3%A9rrez?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Tuxtla_Guti%C3%A9rrez"
-            }
-          },
-          "extract": "Tuxtla Gutiérrez, también conocida como Tuxtla, es la capital del estado mexicano de Chiapas y la ciudad más poblada de este. Aparte de ser la sede de los poderes políticos del estado, es también cabecera del municipio de Tuxtla Gutiérrez y núcleo de la Zona Metropolitana de Tuxtla Gutiérrez, conformada por los municipios de Berriozábal, Chiapa de Corzo, Ocozocoautla de Espinosa, Osumacinta, San Fernando, Suchiapa y Tuxtla Gutiérrez. Esta ciudad es el epicentro político, comercial, educativo y deportivo del estado.",
-          "extract_html": "<p><b>Tuxtla Gutiérrez,</b> también conocida como <b>Tuxtla</b>, es la capital del estado mexicano de Chiapas y la ciudad más poblada de este. Aparte de ser la sede de los poderes políticos del estado, es también cabecera del municipio de Tuxtla Gutiérrez y núcleo de la Zona Metropolitana de Tuxtla Gutiérrez, conformada por los municipios de Berriozábal, Chiapa de Corzo, Ocozocoautla de Espinosa, Osumacinta, San Fernando, Suchiapa y Tuxtla Gutiérrez. Esta ciudad es el epicentro político, comercial, educativo y deportivo del estado.</p>",
-          "normalizedtitle": "Tuxtla Gutiérrez"
-        },
-        {
-          "type": "standard",
-          "title": "Carretera_Panamericana",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Carretera Panamericana</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q271839",
-          "titles": {
-            "canonical": "Carretera_Panamericana",
-            "normalized": "Carretera Panamericana",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Carretera Panamericana</span></span>"
-          },
-          "pageid": 32976,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Carretera.png/330px-Carretera.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 455
-          },
-          "originalimage": {
-            "source": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Carretera.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-            "width": 1311,
-            "height": 1809
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "176259410",
-          "tid": "cc71432d-de2f-11f1-9427-600173b8c3b3",
-          "timestamp": "2026-11-12T00:27:10Z",
-          "description": "sistemas de vías nacionales que forma una sola red continental en América",
+          "revision": "176605092",
+          "tid": "7029cc6c-f051-11f1-ba1d-c778367003c4",
+          "timestamp": "2026-12-05T02:13:19Z",
+          "description": "país de América del Sur",
           "description_source": "central",
           "content_urls": {
             "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Carretera_Panamericana",
-              "revisions": "https://es.wikipedia.org/wiki/Carretera_Panamericana?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Carretera_Panamericana?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Carretera_Panamericana"
+              "page": "https://es.wikipedia.org/wiki/Argentina",
+              "revisions": "https://es.wikipedia.org/wiki/Argentina?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Argentina?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Argentina"
             },
             "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Carretera_Panamericana",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Carretera_Panamericana",
-              "edit": "https://es.wikipedia.org/wiki/Carretera_Panamericana?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Carretera_Panamericana"
+              "page": "https://es.wikipedia.org/wiki/Argentina",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Argentina",
+              "edit": "https://es.wikipedia.org/wiki/Argentina?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Argentina"
             }
           },
-          "extract": "La carretera Panamericana, también llamada ruta Panamericana o simplemente Panamericana, es un sistema de carreteras, de aproximadamente 17 848 km de largo, que vincula a casi todos los países del continente americano con un tramo unido de carretera, excepto de momento unos 130 km en la región del Darién entre Colombia y Panamá. Fue concebida en la V Conferencia Internacional de los Estados Americanos en 1923, celebrándose el Primer Congreso Panamericano de Carreteras en Buenos Aires en 1925, al que siguieron los de 1929 y 1939.",
-          "extract_html": "<p>La <b>carretera Panamericana</b>, también llamada <b>ruta Panamericana</b> o simplemente <b>Panamericana</b>, es un sistema de carreteras, de aproximadamente 17 848 km de largo, que vincula a casi todos los países del continente americano con un tramo unido de carretera, excepto de momento unos 130 km en la región del Darién entre Colombia y Panamá. Fue concebida en la V Conferencia Internacional de los Estados Americanos en 1923, celebrándose el Primer Congreso Panamericano de Carreteras en Buenos Aires en 1925, al que siguieron los de 1929 y 1939.</p>",
-          "normalizedtitle": "Carretera Panamericana"
+          "extract": "Argentina, oficialmente República Argentina, es un país soberano ubicado en el extremo sur y sudeste de América del Sur. Adopta la forma de gobierno democrática, federal, representativa y republicana. Se constituye como un país federal descentralizado, compuesto por veintitrés provincias más la Ciudad Autónoma de Buenos Aires, designada como capital federal.",
+          "extract_html": "<p><b>Argentina</b>, oficialmente <b>República Argentina</b>, es un país soberano ubicado en el extremo sur y sudeste de América del Sur. Adopta la forma de gobierno democrática, federal, representativa y republicana. Se constituye como un país federal descentralizado, compuesto por veintitrés provincias más la Ciudad Autónoma de Buenos Aires, designada como capital federal.</p>",
+          "normalizedtitle": "Argentina"
         }
       ],
-      "year": 2021
+      "year": 2023
     },
     {
-      "text": "en Internet, el sitio web Hidden Palace publica en forma de descarga en línea gratuita la ROM de la beta de Sonic the Hedgehog.",
+      "text": "en marco del Copa Mundial de Fútbol de 2022, la Selección de Fútbol de Marruecos se convierte en el primer seleccionado africano y árabe en acceder a semifinales de un mundial de fútbol.",
       "pages": [
         {
           "type": "standard",
-          "title": "Memoria_de_solo_lectura",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Memoria de solo lectura</span></span>",
+          "title": "Copa_Mundial_de_Fútbol_de_2022",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Copa Mundial de Fútbol de 2022</span></span>",
           "namespace": {
             "id": 0,
             "text": ""
           },
-          "wikibase_item": "Q160710",
+          "wikibase_item": "Q284163",
           "titles": {
-            "canonical": "Memoria_de_solo_lectura",
-            "normalized": "Memoria de solo lectura",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Memoria de solo lectura</span></span>"
+            "canonical": "Copa_Mundial_de_Fútbol_de_2022",
+            "normalized": "Copa Mundial de Fútbol de 2022",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Copa Mundial de Fútbol de 2022</span></span>"
           },
-          "pageid": 599607,
+          "pageid": 3180316,
           "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/4Mbit_EPROM_Texas_Instruments_TMS27C040_%281%29.jpg/330px-4Mbit_EPROM_Texas_Instruments_TMS27C040_%281%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Argentina_3-3_Francia_-_Copa_Mundial_2022_-_Argentina_campe%C3%B3n_%28cropped%29.jpg/330px-Argentina_3-3_Francia_-_Copa_Mundial_2022_-_Argentina_campe%C3%B3n_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
             "width": 330,
-            "height": 248
+            "height": 221
           },
           "originalimage": {
-            "source": "https://upload.wikimedia.org/wikipedia/commons/3/34/4Mbit_EPROM_Texas_Instruments_TMS27C040_%281%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-            "width": 2832,
-            "height": 2128
+            "source": "https://upload.wikimedia.org/wikipedia/commons/8/88/Argentina_3-3_Francia_-_Copa_Mundial_2022_-_Argentina_campe%C3%B3n_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "width": 745,
+            "height": 498
           },
           "lang": "es",
           "dir": "ltr",
-          "revision": "174666359",
-          "tid": "37b78d4a-8ebb-11f1-9f2b-166f52bf9f6b",
-          "timestamp": "2026-08-02T21:43:37Z",
-          "description": "tipo de almacenamiento utilizado en ordenadores y otros dispositivos electrónicos",
+          "revision": "176120346",
+          "tid": "f7b4afd0-d71e-11f1-9402-7c5826cc03ef",
+          "timestamp": "2026-11-03T00:39:03Z",
+          "description": "XXII edición de la Copa Mundial de la FIFA",
           "description_source": "central",
           "content_urls": {
             "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Memoria_de_solo_lectura",
-              "revisions": "https://es.wikipedia.org/wiki/Memoria_de_solo_lectura?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Memoria_de_solo_lectura?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Memoria_de_solo_lectura"
+              "page": "https://es.wikipedia.org/wiki/Copa_Mundial_de_F%C3%BAtbol_de_2022",
+              "revisions": "https://es.wikipedia.org/wiki/Copa_Mundial_de_F%C3%BAtbol_de_2022?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Copa_Mundial_de_F%C3%BAtbol_de_2022?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Copa_Mundial_de_F%C3%BAtbol_de_2022"
             },
             "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Memoria_de_solo_lectura",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Memoria_de_solo_lectura",
-              "edit": "https://es.wikipedia.org/wiki/Memoria_de_solo_lectura?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Memoria_de_solo_lectura"
+              "page": "https://es.wikipedia.org/wiki/Copa_Mundial_de_F%C3%BAtbol_de_2022",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Copa_Mundial_de_F%C3%BAtbol_de_2022",
+              "edit": "https://es.wikipedia.org/wiki/Copa_Mundial_de_F%C3%BAtbol_de_2022?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Copa_Mundial_de_F%C3%BAtbol_de_2022"
             }
           },
-          "extract": "La memoria de solo lectura, conocida también como ROM, es un medio de almacenamiento utilizado en ordenadores y dispositivos electrónicos, que permite solo la lectura de la información y no su escritura, independientemente de la presencia o no de una fuente de energía.",
-          "extract_html": "<p>La <b>memoria de solo lectura</b>, conocida también como <b>ROM</b>, es un medio de almacenamiento utilizado en ordenadores y dispositivos electrónicos, que permite solo la lectura de la información y no su escritura, independientemente de la presencia o no de una fuente de energía.</p>",
-          "normalizedtitle": "Memoria de solo lectura"
+          "extract": "La Copa Mundial de la FIFA Catar 2022 fue la vigésima segunda edición de la Copa Mundial de Fútbol masculino organizada por la FIFA. Esta edición del evento se desarrolló del 20 de noviembre al 18 de diciembre en el otoño de Catar, que consiguió los derechos de organización el 2 de diciembre de 2010.",
+          "extract_html": "<p>La <b>Copa Mundial de la FIFA Catar 2022</b> fue la vigésima segunda edición de la Copa Mundial de Fútbol masculino organizada por la FIFA. Esta edición del evento se desarrolló del 20 de noviembre al 18 de diciembre en el otoño de Catar, que consiguió los derechos de organización el 2 de diciembre de 2010.</p>",
+          "normalizedtitle": "Copa Mundial de Fútbol de 2022"
         },
         {
           "type": "standard",
-          "title": "Sonic_the_Hedgehog_(videojuego_de_1991)",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Sonic the Hedgehog (videojuego de 1991)</span></span>",
+          "title": "Selección_de_fútbol_de_Marruecos",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Selección de fútbol de Marruecos</span></span>",
           "namespace": {
             "id": 0,
             "text": ""
           },
-          "wikibase_item": "Q37123",
+          "wikibase_item": "Q207337",
           "titles": {
-            "canonical": "Sonic_the_Hedgehog_(videojuego_de_1991)",
-            "normalized": "Sonic the Hedgehog (videojuego de 1991)",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Sonic the Hedgehog (videojuego de 1991)</span></span>"
+            "canonical": "Selección_de_fútbol_de_Marruecos",
+            "normalized": "Selección de fútbol de Marruecos",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Selección de fútbol de Marruecos</span></span>"
           },
-          "pageid": 75156,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Sonic_the_Hedgehog_1991_logo.webp/330px-Sonic_the_Hedgehog_1991_logo.webp?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 158
-          },
-          "originalimage": {
-            "source": "https://upload.wikimedia.org/wikipedia/commons/9/91/Sonic_the_Hedgehog_1991_logo.webp?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-            "width": 640,
-            "height": 307
-          },
+          "pageid": 6422890,
           "lang": "es",
           "dir": "ltr",
-          "revision": "176259078",
-          "tid": "2bcd5659-de2c-11f1-9a5a-d7683e0ffa58",
-          "timestamp": "2026-11-12T00:01:12Z",
-          "description": "videojuego de 1991",
+          "revision": "176484584",
+          "tid": "984a76a9-ea22-11f1-b6d9-48715a9c2534",
+          "timestamp": "2026-11-27T05:22:53Z",
+          "description": "equipo de fútbol representativo de Marruecos",
           "description_source": "central",
           "content_urls": {
             "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Sonic_the_Hedgehog_(videojuego_de_1991)",
-              "revisions": "https://es.wikipedia.org/wiki/Sonic_the_Hedgehog_(videojuego_de_1991)?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Sonic_the_Hedgehog_(videojuego_de_1991)?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Sonic_the_Hedgehog_(videojuego_de_1991)"
+              "page": "https://es.wikipedia.org/wiki/Selecci%C3%B3n_de_f%C3%BAtbol_de_Marruecos",
+              "revisions": "https://es.wikipedia.org/wiki/Selecci%C3%B3n_de_f%C3%BAtbol_de_Marruecos?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Selecci%C3%B3n_de_f%C3%BAtbol_de_Marruecos?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Selecci%C3%B3n_de_f%C3%BAtbol_de_Marruecos"
             },
             "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Sonic_the_Hedgehog_(videojuego_de_1991)",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Sonic_the_Hedgehog_(videojuego_de_1991)",
-              "edit": "https://es.wikipedia.org/wiki/Sonic_the_Hedgehog_(videojuego_de_1991)?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Sonic_the_Hedgehog_(videojuego_de_1991)"
+              "page": "https://es.wikipedia.org/wiki/Selecci%C3%B3n_de_f%C3%BAtbol_de_Marruecos",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Selecci%C3%B3n_de_f%C3%BAtbol_de_Marruecos",
+              "edit": "https://es.wikipedia.org/wiki/Selecci%C3%B3n_de_f%C3%BAtbol_de_Marruecos?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Selecci%C3%B3n_de_f%C3%BAtbol_de_Marruecos"
             }
           },
-          "extract": "Sonic the Hedgehog es un videojuego de plataformas desarrollado y publicado por Sega para la consola Mega Drive. Salió a la venta en las regiones PAL el 21 de junio, en Norteamérica dos días después, el 23 de junio, y en Japón al mes siguiente. El jugador controla a Sonic, un erizo que puede correr a velocidades supersónicas. La historia lo sigue en su intento de frustrar los planes del científico loco Dr. Robotnik, que busca las poderosas Chaos Emeralds. El título consiste en recoger anillos como forma de salud y tiene un sencillo sistema de control, en el que se maneja el salto y el ataque con un solo botón.",
-          "extract_html": "<p><i><b>Sonic the Hedgehog</b></i> es un videojuego de plataformas desarrollado y publicado por Sega para la consola Mega Drive. Salió a la venta en las regiones PAL el 21 de junio, en Norteamérica dos días después, el 23 de junio, y en Japón al mes siguiente. El jugador controla a Sonic, un erizo que puede correr a velocidades supersónicas. La historia lo sigue en su intento de frustrar los planes del científico loco Dr. Robotnik, que busca las poderosas Chaos Emeralds. El título consiste en recoger anillos como forma de salud y tiene un sencillo sistema de control, en el que se maneja el salto y el ataque con un solo botón.</p>",
-          "normalizedtitle": "Sonic the Hedgehog (videojuego de 1991)"
+          "extract": "La selección de fútbol de Marruecos es el equipo representativo del país de Marruecos perteneciente a la Real Federación de Fútbol de Marruecos (FRMF), participa en las competiciones oficiales organizadas por la Federación Internacional de Fútbol Asociación (FIFA) y la Confederación Africana de Fútbol (CAF).",
+          "extract_html": "<p>La <b>selección de fútbol de Marruecos</b> es el equipo representativo del país de Marruecos perteneciente a la Real Federación de Fútbol de Marruecos (FRMF), participa en las competiciones oficiales organizadas por la Federación Internacional de Fútbol Asociación (FIFA) y la Confederación Africana de Fútbol (CAF).</p>",
+          "normalizedtitle": "Selección de fútbol de Marruecos"
+        }
+      ],
+      "year": 2022
+    },
+    {
+      "text": "La FDA se reúne para avalar el uso de la vacuna de Pfizer y BioNTech en Estados Unidos.",
+      "pages": [
+        {
+          "type": "standard",
+          "title": "Administración_de_Alimentos_y_Medicamentos",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Administración de Alimentos y Medicamentos</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q204711",
+          "titles": {
+            "canonical": "Administración_de_Alimentos_y_Medicamentos",
+            "normalized": "Administración de Alimentos y Medicamentos",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Administración de Alimentos y Medicamentos</span></span>"
+          },
+          "pageid": 388904,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Seal_of_the_U.S._Food_and_Drug_Administration.png/330px-Seal_of_the_U.S._Food_and_Drug_Administration.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 330
+          },
+          "originalimage": {
+            "source": "https://upload.wikimedia.org/wikipedia/commons/2/20/Seal_of_the_U.S._Food_and_Drug_Administration.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "width": 2256,
+            "height": 2256
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "176287322",
+          "tid": "02d7cd78-dfb4-11f1-a0e1-28fdcb5aa7dc",
+          "timestamp": "2026-11-13T22:46:06Z",
+          "description": "agencia del gobierno de los Estados Unidos",
+          "description_source": "central",
+          "coordinates": {
+            "lat": 39.03527778,
+            "lon": -76.98305556
+          },
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Administraci%C3%B3n_de_Alimentos_y_Medicamentos",
+              "revisions": "https://es.wikipedia.org/wiki/Administraci%C3%B3n_de_Alimentos_y_Medicamentos?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Administraci%C3%B3n_de_Alimentos_y_Medicamentos?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Administraci%C3%B3n_de_Alimentos_y_Medicamentos"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Administraci%C3%B3n_de_Alimentos_y_Medicamentos",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Administraci%C3%B3n_de_Alimentos_y_Medicamentos",
+              "edit": "https://es.wikipedia.org/wiki/Administraci%C3%B3n_de_Alimentos_y_Medicamentos?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Administraci%C3%B3n_de_Alimentos_y_Medicamentos"
+            }
+          },
+          "extract": "La Administración de Alimentos y Medicamentos (o Administración de Medicamentos y Alimentos)es la agencia del Gobierno de los Estados Unidos responsable de la regulación de alimentos, medicamentos, cosméticos, aparatos médicos, productos biológicos y derivados sanguíneos.",
+          "extract_html": "<p>La <b>Administración de Alimentos y Medicamentos</b> (o <b>Administración de Medicamentos y Alimentos</b>)es la agencia del Gobierno de los Estados Unidos responsable de la regulación de alimentos, medicamentos, cosméticos, aparatos médicos, productos biológicos y derivados sanguíneos.</p>",
+          "normalizedtitle": "Administración de Alimentos y Medicamentos"
+        },
+        {
+          "type": "standard",
+          "title": "Estados_Unidos",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Estados Unidos</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q30",
+          "titles": {
+            "canonical": "Estados_Unidos",
+            "normalized": "Estados Unidos",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Estados Unidos</span></span>"
+          },
+          "pageid": 2400722,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Flag_of_the_United_States_%28Pantone%29.svg/langes-330px-Flag_of_the_United_States_%28Pantone%29.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 174
+          },
+          "originalimage": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Flag_of_the_United_States_%28Pantone%29.svg/langes-1280px-Flag_of_the_United_States_%28Pantone%29.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 1235,
+            "height": 650
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "176677527",
+          "tid": "df743845-f428-11f1-b206-720fcc96821c",
+          "timestamp": "2026-12-09T23:33:01Z",
+          "description": "país ubicado principalmente en América del Norte",
+          "description_source": "central",
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Estados_Unidos",
+              "revisions": "https://es.wikipedia.org/wiki/Estados_Unidos?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Estados_Unidos?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Estados_Unidos"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Estados_Unidos",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Estados_Unidos",
+              "edit": "https://es.wikipedia.org/wiki/Estados_Unidos?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Estados_Unidos"
+            }
+          },
+          "extract": "Estados Unidos, oficialmente Estados Unidos de América, es una federación constituida en una república constitucional compuesta por cincuenta estados y un distrito federal. Su capital es Washington D. C. y su ciudad más poblada es Nueva York. La mayor parte del país se ubica en el medio de América del Norte ―donde se encuentran sus cuarenta y ocho estados contiguos y Washington D. C.―, entre los océanos Pacífico y Atlántico. Este territorio limita al norte con Canadá y al sur con México.",
+          "extract_html": "<p><b>Estados Unidos</b>, oficialmente <b>Estados Unidos de América</b>, es una federación constituida en una república constitucional compuesta por cincuenta estados y un distrito federal. Su capital es <span>Washington D. C.</span> y su ciudad más poblada es Nueva York. La mayor parte del país se ubica en el medio de América del Norte ―donde se encuentran sus cuarenta y ocho estados contiguos y <span>Washington D. C.</span>―, entre los océanos Pacífico y Atlántico. Este territorio limita al norte con Canadá y al sur con México.</p>",
+          "normalizedtitle": "Estados Unidos"
         }
       ],
       "year": 2020
     },
     {
-      "text": "en el Estadio Santiago Bernabéu, el equipo de fútbol River Plate consigue el título de la Copa Libertadores 2018 al derrotar 3-1 e imponerse por un marcador global de 5-3 a Boca Juniors, con goles de Lucas Pratto, Juan Fernando Quintero y Gonzalo Nicolás Martínez.",
+      "text": "Alberto Fernández asume la presidencia de la República Argentina.",
       "pages": [
         {
           "type": "standard",
-          "title": "Estadio_Santiago_Bernabéu",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Estadio Santiago Bernabéu</span></span>",
+          "title": "Alberto_Fernández",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Alberto Fernández</span></span>",
           "namespace": {
             "id": 0,
             "text": ""
           },
-          "wikibase_item": "Q164027",
+          "wikibase_item": "Q2642828",
           "titles": {
-            "canonical": "Estadio_Santiago_Bernabéu",
-            "normalized": "Estadio Santiago Bernabéu",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Estadio Santiago Bernabéu</span></span>"
+            "canonical": "Alberto_Fernández",
+            "normalized": "Alberto Fernández",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Alberto Fernández</span></span>"
           },
-          "pageid": 182803,
+          "pageid": 388318,
           "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Location_map_Madrid.png/330px-Location_map_Madrid.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Alberto_fernandez_presidente_%28cropped%29.jpg/330px-Alberto_fernandez_presidente_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
             "width": 330,
-            "height": 295
+            "height": 429
           },
           "originalimage": {
-            "source": "https://upload.wikimedia.org/wikipedia/commons/9/98/Location_map_Madrid.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-            "width": 901,
-            "height": 805
+            "source": "https://upload.wikimedia.org/wikipedia/commons/d/db/Alberto_fernandez_presidente_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "width": 720,
+            "height": 936
           },
           "lang": "es",
           "dir": "ltr",
-          "revision": "176673614",
-          "tid": "20eeeccc-f3fd-11f1-b847-c8dd1c37adaa",
-          "timestamp": "2026-12-09T18:19:53Z",
-          "description": "estadio de fútbol en Madrid, España",
+          "revision": "175232262",
+          "tid": "a7430fc3-aa5f-11f1-8366-1ea7719268a0",
+          "timestamp": "2026-09-07T01:58:43Z",
+          "description": "presidente de Argentina de 2019 a 2023",
           "description_source": "central",
-          "coordinates": {
-            "lat": 40.45306,
-            "lon": -3.68835
-          },
           "content_urls": {
             "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Estadio_Santiago_Bernab%C3%A9u",
-              "revisions": "https://es.wikipedia.org/wiki/Estadio_Santiago_Bernab%C3%A9u?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Estadio_Santiago_Bernab%C3%A9u?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Estadio_Santiago_Bernab%C3%A9u"
+              "page": "https://es.wikipedia.org/wiki/Alberto_Fern%C3%A1ndez",
+              "revisions": "https://es.wikipedia.org/wiki/Alberto_Fern%C3%A1ndez?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Alberto_Fern%C3%A1ndez?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Alberto_Fern%C3%A1ndez"
             },
             "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Estadio_Santiago_Bernab%C3%A9u",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Estadio_Santiago_Bernab%C3%A9u",
-              "edit": "https://es.wikipedia.org/wiki/Estadio_Santiago_Bernab%C3%A9u?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Estadio_Santiago_Bernab%C3%A9u"
+              "page": "https://es.wikipedia.org/wiki/Alberto_Fern%C3%A1ndez",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Alberto_Fern%C3%A1ndez",
+              "edit": "https://es.wikipedia.org/wiki/Alberto_Fern%C3%A1ndez?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Alberto_Fern%C3%A1ndez"
             }
           },
-          "extract": "El estadio Santiago Bernabéu es un recinto deportivo propiedad del Real Madrid Club de Fútbol, ubicado en el paseo de la Castellana de Madrid, España, concretamente en el distrito de Chamartín. Se inauguró el 14 de diciembre de 1947 y su aforo actualmente es de 83 186 espectadores. El estadio está catalogado por la UEFA con la máxima distinción, «estadio de élite».",
-          "extract_html": "<p>El <b>estadio Santiago Bernabéu</b> es un recinto deportivo propiedad del Real Madrid Club de Fútbol, ubicado en el paseo de la Castellana de Madrid, España, concretamente en el distrito de Chamartín. Se inauguró el 14 de diciembre de 1947 y su aforo actualmente es de <span>83 186 espectadores</span>. El estadio está catalogado por la UEFA con la máxima distinción, «estadio de élite».</p>",
-          "normalizedtitle": "Estadio Santiago Bernabéu"
+          "extract": "Alberto Ángel Fernández es un abogado, profesor universitario y político argentino que ejerció el cargo de presidente de la Nación Argentina desde el 10 de diciembre de 2019 hasta el 10 de diciembre de 2023 y el cargo de jefe de Gabinete de Ministros entre 2003 y 2008. Es miembro de la coalición política Unión por la Patria.",
+          "extract_html": "<p><b>Alberto Ángel Fernández</b> es un abogado, profesor universitario y político argentino que ejerció el cargo de presidente de la Nación Argentina desde el 10 de diciembre de 2019 hasta el 10 de diciembre de 2023 y el cargo de jefe de Gabinete de Ministros entre 2003 y 2008. Es miembro de la coalición política Unión por la Patria.</p>",
+          "normalizedtitle": "Alberto Fernández"
         },
         {
           "type": "standard",
-          "title": "Club_Atlético_River_Plate",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Club Atlético River Plate</span></span>",
+          "title": "Argentina",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Argentina</span></span>",
           "namespace": {
             "id": 0,
             "text": ""
           },
-          "wikibase_item": "Q15799",
+          "wikibase_item": "Q414",
           "titles": {
-            "canonical": "Club_Atlético_River_Plate",
-            "normalized": "Club Atlético River Plate",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Club Atlético River Plate</span></span>"
+            "canonical": "Argentina",
+            "normalized": "Argentina",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Argentina</span></span>"
           },
-          "pageid": 48495,
+          "pageid": 10,
           "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Club_Atl%C3%A9tico_River_Plate_logo.svg/langes-330px-Club_Atl%C3%A9tico_River_Plate_logo.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Flag_of_Argentina.svg/langes-330px-Flag_of_Argentina.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
             "width": 330,
-            "height": 409
+            "height": 206
           },
           "originalimage": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Club_Atl%C3%A9tico_River_Plate_logo.svg/langes-960px-Club_Atl%C3%A9tico_River_Plate_logo.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 565,
-            "height": 700
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "176588093",
-          "tid": "9ece781e-ef6d-11f1-b84b-873ef0fa3104",
-          "timestamp": "2026-12-03T23:02:32Z",
-          "description": "club deportivo de Buenos Aires, Argentina",
-          "description_source": "central",
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_River_Plate",
-              "revisions": "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_River_Plate?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_River_Plate?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Club_Atl%C3%A9tico_River_Plate"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_River_Plate",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Club_Atl%C3%A9tico_River_Plate",
-              "edit": "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_River_Plate?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Club_Atl%C3%A9tico_River_Plate"
-            }
-          },
-          "extract": "El Club Atlético River Plate es una entidad polideportiva de Argentina. Fue fundado el 25 de mayo de 1901 en el barrio de La Boca, tras la fusión de los clubes Santa Rosa y La Rosales, y su nombre proviene de la antigua denominación que se le daba en el inglés británico al Río de la Plata. Su principal actividad es el fútbol masculino profesional, el cual participa en la Primera División de Argentina. Disputa sus partidos en el estadio Mâs Monumental, el de mayor capacidad del continente con un aforo para 85 018 espectadores.",
-          "extract_html": "<p>El <b>Club Atlético River Plate</b> es una entidad polideportiva de Argentina. Fue fundado el 25 de mayo de 1901 en el barrio de La Boca, tras la fusión de los clubes Santa Rosa y La Rosales, y su nombre proviene de la antigua denominación que se le daba en el inglés británico al Río de la Plata. Su principal actividad es el fútbol masculino profesional, el cual participa en la Primera División de Argentina. Disputa sus partidos en el estadio Mâs Monumental, el de mayor capacidad del continente con un aforo para 85 018 espectadores.</p>",
-          "normalizedtitle": "Club Atlético River Plate"
-        },
-        {
-          "type": "standard",
-          "title": "Copa_Libertadores_2018",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Copa Libertadores 2018</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q26159444",
-          "titles": {
-            "canonical": "Copa_Libertadores_2018",
-            "normalized": "Copa Libertadores 2018",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Copa Libertadores 2018</span></span>"
-          },
-          "pageid": 7783400,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Estudio_Lamela_SantiagoBernabeu.jpg/330px-Estudio_Lamela_SantiagoBernabeu.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 259
-          },
-          "originalimage": {
-            "source": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Estudio_Lamela_SantiagoBernabeu.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Flag_of_Argentina.svg/langes-960px-Flag_of_Argentina.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
             "width": 800,
-            "height": 627
+            "height": 500
           },
           "lang": "es",
           "dir": "ltr",
-          "revision": "176102718",
-          "tid": "3ffa9f92-d63b-11f1-b430-807b3fe4f440",
-          "timestamp": "2026-11-01T21:28:59Z",
-          "description": "59.ª edición de la Copa Conmebol Libertadores",
+          "revision": "176605092",
+          "tid": "7029cc6c-f051-11f1-ba1d-c778367003c4",
+          "timestamp": "2026-12-05T02:13:19Z",
+          "description": "país de América del Sur",
           "description_source": "central",
           "content_urls": {
             "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Copa_Libertadores_2018",
-              "revisions": "https://es.wikipedia.org/wiki/Copa_Libertadores_2018?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Copa_Libertadores_2018?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Copa_Libertadores_2018"
+              "page": "https://es.wikipedia.org/wiki/Argentina",
+              "revisions": "https://es.wikipedia.org/wiki/Argentina?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Argentina?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Argentina"
             },
             "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Copa_Libertadores_2018",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Copa_Libertadores_2018",
-              "edit": "https://es.wikipedia.org/wiki/Copa_Libertadores_2018?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Copa_Libertadores_2018"
+              "page": "https://es.wikipedia.org/wiki/Argentina",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Argentina",
+              "edit": "https://es.wikipedia.org/wiki/Argentina?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Argentina"
             }
           },
-          "extract": "La Copa Libertadores 2018, denominada oficialmente Copa Conmebol Libertadores 2018, fue la quincuagésima novena edición del torneo de clubes más importante de América del Sur, organizado por la Confederación Sudamericana de Fútbol, en la que participaron equipos de diez países sudamericanos: Argentina, Bolivia, Brasil, Chile, Colombia, Ecuador, Paraguay, Perú, Uruguay y Venezuela. El torneo tuvo un receso entre la fase de grupos y los octavos de final, debido a la realización de la Copa Mundial de Fútbol de 2018 en Rusia.",
-          "extract_html": "<p>La <b>Copa Libertadores 2018</b>, denominada oficialmente <b>Copa Conmebol Libertadores 2018</b>, fue la quincuagésima novena edición del torneo de clubes más importante de América del Sur, organizado por la Confederación Sudamericana de Fútbol, en la que participaron equipos de diez países sudamericanos: Argentina, Bolivia, Brasil, Chile, Colombia, Ecuador, Paraguay, Perú, Uruguay y Venezuela. El torneo tuvo un receso entre la fase de grupos y los octavos de final, debido a la realización de la Copa Mundial de Fútbol de 2018 en Rusia.</p>",
-          "normalizedtitle": "Copa Libertadores 2018"
-        },
-        {
-          "type": "standard",
-          "title": "Club_Atlético_Boca_Juniors",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Club Atlético Boca Juniors</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q170703",
-          "titles": {
-            "canonical": "Club_Atlético_Boca_Juniors",
-            "normalized": "Club Atlético Boca Juniors",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Club Atlético Boca Juniors</span></span>"
-          },
-          "pageid": 27443,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Boca_Juniors_logo_2026.svg/langes-330px-Boca_Juniors_logo_2026.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 391
-          },
-          "originalimage": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Boca_Juniors_logo_2026.svg/langes-960px-Boca_Juniors_logo_2026.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 512,
-            "height": 606
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "176583068",
-          "tid": "a8d68271-ef39-11f1-825f-89d44a4306c1",
-          "timestamp": "2026-12-03T16:50:35Z",
-          "description": "club deportivo de Buenos Aires, Argentina",
-          "description_source": "central",
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Boca_Juniors",
-              "revisions": "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Boca_Juniors?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Boca_Juniors?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Club_Atl%C3%A9tico_Boca_Juniors"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Boca_Juniors",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Club_Atl%C3%A9tico_Boca_Juniors",
-              "edit": "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Boca_Juniors?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Club_Atl%C3%A9tico_Boca_Juniors"
-            }
-          },
-          "extract": "El Club Atlético Boca Juniors es una entidad deportiva argentina con sede en el barrio de La Boca, Ciudad Autónoma de Buenos Aires. Fue fundado el 3 de abril de 1905 por seis vecinos adolescentes hijos de inmigrantes italianos.Su principal disciplina es el fútbol masculino, cuyo primer equipo participa en la Primera División de Argentina. Además, el club compite de forma profesional, tanto a nivel nacional como internacional, en baloncesto, voleibol, futsal, fútbol femenino y balonmano mientras que deportes como el boxeo, judo, karate, taekwondo, gimnasia rítmica, gimnasia artística y hockey se practican a nivel amateur.",
-          "extract_html": "<p>El <b>Club Atlético Boca Juniors</b> es una entidad deportiva argentina con sede en el barrio de La Boca, Ciudad Autónoma de Buenos Aires. Fue fundado el 3 de abril de 1905 por seis vecinos adolescentes hijos de inmigrantes italianos.Su principal disciplina es el fútbol masculino, cuyo primer equipo participa en la Primera División de Argentina. Además, el club compite de forma profesional, tanto a nivel nacional como internacional, en baloncesto, voleibol, futsal, fútbol femenino y balonmano mientras que deportes como el boxeo, judo, karate, taekwondo, gimnasia rítmica, gimnasia artística y hockey se practican a nivel amateur.</p>",
-          "normalizedtitle": "Club Atlético Boca Juniors"
-        },
-        {
-          "type": "standard",
-          "title": "Lucas_Pratto",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Lucas Pratto</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q1845684",
-          "titles": {
-            "canonical": "Lucas_Pratto",
-            "normalized": "Lucas Pratto",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Lucas Pratto</span></span>"
-          },
-          "pageid": 1437271,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Palestino_-_River_Plate_20190424_24.jpg/330px-Palestino_-_River_Plate_20190424_24.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 546
-          },
-          "originalimage": {
-            "source": "https://upload.wikimedia.org/wikipedia/commons/8/86/Palestino_-_River_Plate_20190424_24.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-            "width": 2067,
-            "height": 3417
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "176587375",
-          "tid": "11d3ee29-ef66-11f1-86b3-47c35f639a28",
-          "timestamp": "2026-12-03T22:08:29Z",
-          "description": "futbolista argentino",
-          "description_source": "central",
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Lucas_Pratto",
-              "revisions": "https://es.wikipedia.org/wiki/Lucas_Pratto?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Lucas_Pratto?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Lucas_Pratto"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Lucas_Pratto",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Lucas_Pratto",
-              "edit": "https://es.wikipedia.org/wiki/Lucas_Pratto?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Lucas_Pratto"
-            }
-          },
-          "extract": "Lucas David Pratto es un futbolista argentino. Juega como delantero y su equipo actual es Coquimbo Unido de la Liga de Primera.",
-          "extract_html": "<p><b>Lucas David Pratto</b> es un futbolista argentino. Juega como delantero y su equipo actual es Coquimbo Unido de la Liga de Primera.</p>",
-          "normalizedtitle": "Lucas Pratto"
-        },
-        {
-          "type": "standard",
-          "title": "Juan_Fernando_Quintero",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Juan Fernando Quintero</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q2092409",
-          "titles": {
-            "canonical": "Juan_Fernando_Quintero",
-            "normalized": "Juan Fernando Quintero",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Juan Fernando Quintero</span></span>"
-          },
-          "pageid": 5016725,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Juan_Quintero_%28cropped%29.jpg/330px-Juan_Quintero_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 440
-          },
-          "originalimage": {
-            "source": "https://upload.wikimedia.org/wikipedia/commons/3/31/Juan_Quintero_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-            "width": 600,
-            "height": 800
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "176411327",
-          "tid": "2ac5d0bd-e643-11f1-9ffa-eeec85950584",
-          "timestamp": "2026-11-22T07:05:58Z",
-          "description": "futbolista colombiano",
-          "description_source": "central",
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Juan_Fernando_Quintero",
-              "revisions": "https://es.wikipedia.org/wiki/Juan_Fernando_Quintero?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Juan_Fernando_Quintero?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Juan_Fernando_Quintero"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Juan_Fernando_Quintero",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Juan_Fernando_Quintero",
-              "edit": "https://es.wikipedia.org/wiki/Juan_Fernando_Quintero?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Juan_Fernando_Quintero"
-            }
-          },
-          "extract": "Juan Fernando Quintero Paniagua es un futbolista colombiano. Juega como mediocampista ofensivo en el Independiente Medellín de la Primera División de Colombia.Fue Internacional absoluto con la Selección de Colombia.",
-          "extract_html": "<p><b>Juan Fernando Quintero Paniagua</b> es un futbolista colombiano. Juega como mediocampista ofensivo en el Independiente Medellín de la Primera División de Colombia.Fue Internacional absoluto con la Selección de Colombia.</p>",
-          "normalizedtitle": "Juan Fernando Quintero"
-        },
-        {
-          "type": "standard",
-          "title": "Pity_Martínez",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Pity Martínez</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q5883075",
-          "titles": {
-            "canonical": "Pity_Martínez",
-            "normalized": "Pity Martínez",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Pity Martínez</span></span>"
-          },
-          "pageid": 4870409,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Gonzalo_%22Pity%22_Martinez_in_2025.png/330px-Gonzalo_%22Pity%22_Martinez_in_2025.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 419
-          },
-          "originalimage": {
-            "source": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Gonzalo_%22Pity%22_Martinez_in_2025.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-            "width": 1020,
-            "height": 1296
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "175950260",
-          "tid": "0e652591-ce3e-11f1-950b-b5ecb49aa077",
-          "timestamp": "2026-10-22T17:28:55Z",
-          "description": "futbolista argentino",
-          "description_source": "central",
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Pity_Mart%C3%ADnez",
-              "revisions": "https://es.wikipedia.org/wiki/Pity_Mart%C3%ADnez?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Pity_Mart%C3%ADnez?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Pity_Mart%C3%ADnez"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Pity_Mart%C3%ADnez",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Pity_Mart%C3%ADnez",
-              "edit": "https://es.wikipedia.org/wiki/Pity_Mart%C3%ADnez?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Pity_Mart%C3%ADnez"
-            }
-          },
-          "extract": "Gonzalo Nicolás Martínez;, mayormente conocido como Pity Martínez, es un futbolista argentino que juega de extremo o volante ofensivo y actualmente juega en C.A. Tigre de la Primera División de Argentina.",
-          "extract_html": "<p><b>Gonzalo Nicolás</b> <b>Martínez</b>;, mayormente conocido como <b><i>Pity</i> Martínez</b>, es un futbolista argentino que juega de extremo o volante ofensivo y actualmente juega en C.A. Tigre de la Primera División de Argentina.</p>",
-          "normalizedtitle": "Pity Martínez"
+          "extract": "Argentina, oficialmente República Argentina, es un país soberano ubicado en el extremo sur y sudeste de América del Sur. Adopta la forma de gobierno democrática, federal, representativa y republicana. Se constituye como un país federal descentralizado, compuesto por veintitrés provincias más la Ciudad Autónoma de Buenos Aires, designada como capital federal.",
+          "extract_html": "<p><b>Argentina</b>, oficialmente <b>República Argentina</b>, es un país soberano ubicado en el extremo sur y sudeste de América del Sur. Adopta la forma de gobierno democrática, federal, representativa y republicana. Se constituye como un país federal descentralizado, compuesto por veintitrés provincias más la Ciudad Autónoma de Buenos Aires, designada como capital federal.</p>",
+          "normalizedtitle": "Argentina"
         }
       ],
-      "year": 2018
-    },
-    {
-      "text": "Se celebra en Argentina la Redbull internacional 2018 donde se consagra campeón Wos después de vencer a Aczino en una réplica reñida",
-      "pages": [],
-      "year": 2018
+      "year": 2019
     }
   ]
 }
