@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T08:45:59.621Z",
+  "generatedAt": "2026-12-11T22:27:02.102Z",
   "stats": {
     "googleAttempts": 0,
     "googleSuccess": 0,
@@ -12,7 +12,7 @@
     "myMemoryHttpErrors": 0,
     "myMemoryInvalidResponses": 12,
     "skippedNoProvider": 0,
-    "fallbackOriginal": 83,
+    "fallbackOriginal": 70,
     "diagnostics": [
       {
         "provider": "mymemory",
@@ -52,6 +52,6 @@
       }
     ]
   },
-  "publishedStories": 24,
+  "publishedStories": 28,
   "untranslated": []
 }
