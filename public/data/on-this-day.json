@@ -1,733 +1,894 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "source": "Wikimedia",
   "items": [
     {
-      "text": "la UNESCO declara a la Pasión de Cristo de Iztapalapa como Patrimonio cultural inmaterial de la Humanidad.",
+      "text": "en México, el general Juan Álvarez deja la presidencia interina de la República al general Ignacio Comonfort.",
       "pages": [
         {
           "type": "standard",
-          "title": "Unesco",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Unesco</span></span>",
+          "title": "México",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">México</span></span>",
           "namespace": {
             "id": 0,
             "text": ""
           },
-          "wikibase_item": "Q7809",
+          "wikibase_item": "Q96",
           "titles": {
-            "canonical": "Unesco",
-            "normalized": "Unesco",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Unesco</span></span>"
+            "canonical": "México",
+            "normalized": "México",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">México</span></span>"
           },
-          "pageid": 2360508,
+          "pageid": 1830,
           "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Flag_of_UNESCO.svg/langes-330px-Flag_of_UNESCO.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Flag_of_Mexico.svg/langes-330px-Flag_of_Mexico.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
             "width": 330,
-            "height": 220
+            "height": 189
           },
           "originalimage": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Flag_of_UNESCO.svg/langes-960px-Flag_of_UNESCO.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 900,
-            "height": 600
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Flag_of_Mexico.svg/langes-1280px-Flag_of_Mexico.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 980,
+            "height": 560
           },
           "lang": "es",
           "dir": "ltr",
-          "revision": "176579226",
-          "tid": "04d6e129-ef0d-11f1-bdc7-add293a63665",
-          "timestamp": "2026-12-03T11:31:02Z",
-          "description": "organismo especializado de las Naciones Unidas para la educación, la ciencia y la cultura",
+          "revision": "176664400",
+          "tid": "95c71537-f36e-11f1-a9c0-ab9eba4d8cb0",
+          "timestamp": "2026-12-09T01:19:31Z",
+          "description": "país de América del Norte",
           "description_source": "central",
-          "coordinates": {
-            "lat": 48.84972222,
-            "lon": 2.30611111
-          },
           "content_urls": {
             "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Unesco",
-              "revisions": "https://es.wikipedia.org/wiki/Unesco?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Unesco?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Unesco"
+              "page": "https://es.wikipedia.org/wiki/M%C3%A9xico",
+              "revisions": "https://es.wikipedia.org/wiki/M%C3%A9xico?action=history",
+              "edit": "https://es.wikipedia.org/wiki/M%C3%A9xico?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:M%C3%A9xico"
             },
             "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Unesco",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Unesco",
-              "edit": "https://es.wikipedia.org/wiki/Unesco?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Unesco"
+              "page": "https://es.wikipedia.org/wiki/M%C3%A9xico",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/M%C3%A9xico",
+              "edit": "https://es.wikipedia.org/wiki/M%C3%A9xico?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:M%C3%A9xico"
             }
           },
-          "extract": "La Organización de las Naciones Unidas para la Educación, la Ciencia y la Cultura, conocida abreviadamente como Unesco, es un organismo especializado de las Naciones Unidas. Se fundó el 16 de noviembre de 1945 con el objetivo de contribuir a la paz y a la seguridad en el mundo mediante la educación, la ciencia, la cultura y las comunicaciones. Fue concebida para promover la paz y la solidaridad intelectual entre las naciones tras la Segunda Guerra Mundial. Francia y el Reino Unido fueron los impulsores clave. La constitución buscaba prevenir conflictos futuros mediante la cooperación en educación, ciencia y cultura. La constitución firmada ese día entró en vigor el 4 de noviembre de 1946, ratificada por veinte países. En 1958, se inauguró su sede principal, en el distrito VII de París. Su director general es Khaled El-Anany. En 2017 contaba con 195 Estados miembros y 10 miembros asociados.",
-          "extract_html": "<p>La <b>Organización de las Naciones Unidas para la Educación, la Ciencia y la Cultura</b>, conocida abreviadamente como <b>Unesco</b>, es un organismo especializado de las Naciones Unidas. Se fundó el 16 de noviembre de 1945 con el objetivo de contribuir a la paz y a la seguridad en el mundo mediante la educación, la ciencia, la cultura y las comunicaciones. Fue concebida para promover la paz y la solidaridad intelectual entre las naciones tras la Segunda Guerra Mundial. Francia y el Reino Unido fueron los impulsores clave. La constitución buscaba prevenir conflictos futuros mediante la cooperación en educación, ciencia y cultura. La constitución firmada ese día entró en vigor el 4 de noviembre de 1946, ratificada por veinte países. En 1958, se inauguró su sede principal, en el distrito VII de París. Su director general es Khaled El-Anany. En 2017 contaba con 195 Estados miembros y 10 miembros asociados.</p>",
-          "normalizedtitle": "Unesco"
+          "extract": "México, oficialmente Estados Unidos Mexicanos, es un país soberano ubicado en la parte meridional de América del Norte; su capital y ciudad más poblada es la Ciudad de México. De acuerdo con la constitución vigente, su forma de gobierno consiste en una república representativa, democrática, laica y federal, compuesta por 32 entidades federativas.",
+          "extract_html": "<p><b>México</b>, oficialmente <b>Estados Unidos Mexicanos</b>, es un país soberano ubicado en la parte meridional de América del Norte; su capital y ciudad más poblada es la Ciudad de México. De acuerdo con la constitución vigente, su forma de gobierno consiste en una república representativa, democrática, laica y federal, compuesta por 32 entidades federativas.</p>",
+          "normalizedtitle": "México"
         },
         {
           "type": "standard",
-          "title": "Pasión_de_Cristo_en_Iztapalapa",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Pasión de Cristo en Iztapalapa</span></span>",
+          "title": "Juan_Álvarez_Hurtado",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Juan Álvarez Hurtado</span></span>",
           "namespace": {
             "id": 0,
             "text": ""
           },
-          "wikibase_item": "Q15265616",
+          "wikibase_item": "Q460776",
           "titles": {
-            "canonical": "Pasión_de_Cristo_en_Iztapalapa",
-            "normalized": "Pasión de Cristo en Iztapalapa",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Pasión de Cristo en Iztapalapa</span></span>"
+            "canonical": "Juan_Álvarez_Hurtado",
+            "normalized": "Juan Álvarez Hurtado",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Juan Álvarez Hurtado</span></span>"
           },
-          "pageid": 7876376,
+          "pageid": 134167,
           "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/170_Representaci%C3%B3n_del_V%C3%ADa_Crucis_en_Iztapalapa.jpg/330px-170_Representaci%C3%B3n_del_V%C3%ADa_Crucis_en_Iztapalapa.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/General_Juan_%C3%81lvarez.jpg/330px-General_Juan_%C3%81lvarez.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
             "width": 330,
-            "height": 219
+            "height": 416
           },
           "originalimage": {
-            "source": "https://upload.wikimedia.org/wikipedia/commons/4/44/170_Representaci%C3%B3n_del_V%C3%ADa_Crucis_en_Iztapalapa.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-            "width": 3335,
-            "height": 2215
+            "source": "https://upload.wikimedia.org/wikipedia/commons/9/94/General_Juan_%C3%81lvarez.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "width": 634,
+            "height": 800
           },
           "lang": "es",
           "dir": "ltr",
-          "revision": "176313670",
-          "tid": "85d364bf-e133-11f1-a499-69ede896de62",
-          "timestamp": "2026-11-15T20:31:23Z",
-          "description": "festividad religiosa de Semana Santa",
+          "revision": "176451292",
+          "tid": "2aefe685-e862-11f1-a8bd-18d776faa79e",
+          "timestamp": "2026-11-24T23:52:55Z",
+          "description": "político y militar mexicano; 24.º presidente de México",
           "description_source": "central",
-          "coordinates": {
-            "lat": 19.34426944,
-            "lon": -99.09178611
-          },
           "content_urls": {
             "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Pasi%C3%B3n_de_Cristo_en_Iztapalapa",
-              "revisions": "https://es.wikipedia.org/wiki/Pasi%C3%B3n_de_Cristo_en_Iztapalapa?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Pasi%C3%B3n_de_Cristo_en_Iztapalapa?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Pasi%C3%B3n_de_Cristo_en_Iztapalapa"
+              "page": "https://es.wikipedia.org/wiki/Juan_%C3%81lvarez_Hurtado",
+              "revisions": "https://es.wikipedia.org/wiki/Juan_%C3%81lvarez_Hurtado?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Juan_%C3%81lvarez_Hurtado?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Juan_%C3%81lvarez_Hurtado"
             },
             "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Pasi%C3%B3n_de_Cristo_en_Iztapalapa",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Pasi%C3%B3n_de_Cristo_en_Iztapalapa",
-              "edit": "https://es.wikipedia.org/wiki/Pasi%C3%B3n_de_Cristo_en_Iztapalapa?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Pasi%C3%B3n_de_Cristo_en_Iztapalapa"
+              "page": "https://es.wikipedia.org/wiki/Juan_%C3%81lvarez_Hurtado",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Juan_%C3%81lvarez_Hurtado",
+              "edit": "https://es.wikipedia.org/wiki/Juan_%C3%81lvarez_Hurtado?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Juan_%C3%81lvarez_Hurtado"
             }
           },
-          "extract": "La Pasión de Cristo en Iztapalapa es una obra teatral épica que se representa anualmente al aire libre en Iztapalapa, Ciudad de México, durante las celebraciones católicas de la Semana Santa. Recreándose la pasión de Cristo, su primera función fue en 1843.",
-          "extract_html": "<p>La <b>Pasión de Cristo en Iztapalapa</b> es una obra teatral épica que se representa anualmente al aire libre en Iztapalapa, Ciudad de México, durante las celebraciones católicas de la Semana Santa. Recreándose la pasión de Cristo, su primera función fue en 1843.</p>",
-          "normalizedtitle": "Pasión de Cristo en Iztapalapa"
+          "extract": "Juan Nepomuceno Álvarez Hurtado fue un político y militar mexicano que se desempeñó como presidente de México del 4 de octubre al 11 de diciembre de 1855, después de derrocar la dictadura de Antonio López de Santa Anna, al encabezar la Revolución de Ayutla. Fue una pieza clave durante la mayoría de los conflictos armados del México independiente, desde la guerra de independencia hasta el derrocamiento del Maximiliano de Habsburgo durante la Segunda Intervención Francesa.",
+          "extract_html": "<p><b>Juan Nepomuceno Álvarez Hurtado</b> fue un político y militar mexicano que se desempeñó como presidente de México del 4 de octubre al 11 de diciembre de 1855, después de derrocar la dictadura de Antonio López de Santa Anna, al encabezar la Revolución de Ayutla. Fue una pieza clave durante la mayoría de los conflictos armados del México independiente, desde la guerra de independencia hasta el derrocamiento del Maximiliano de Habsburgo durante la Segunda Intervención Francesa.</p>",
+          "normalizedtitle": "Juan Álvarez Hurtado"
         },
         {
           "type": "standard",
-          "title": "Patrimonio_cultural_inmaterial_de_la_Humanidad",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Patrimonio cultural inmaterial de la Humanidad</span></span>",
+          "title": "Ignacio_Comonfort",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Ignacio Comonfort</span></span>",
           "namespace": {
             "id": 0,
             "text": ""
           },
-          "wikibase_item": "Q84036549",
+          "wikibase_item": "Q449399",
           "titles": {
-            "canonical": "Patrimonio_cultural_inmaterial_de_la_Humanidad",
-            "normalized": "Patrimonio cultural inmaterial de la Humanidad",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Patrimonio cultural inmaterial de la Humanidad</span></span>"
+            "canonical": "Ignacio_Comonfort",
+            "normalized": "Ignacio Comonfort",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Ignacio Comonfort</span></span>"
           },
-          "pageid": 2156789,
+          "pageid": 204776,
           "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/UNESCO-ICH-blue.svg/langes-330px-UNESCO-ICH-blue.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Comonfort.png/330px-Comonfort.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
             "width": 330,
-            "height": 330
+            "height": 430
           },
           "originalimage": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/UNESCO-ICH-blue.svg/langes-60px-UNESCO-ICH-blue.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 50,
-            "height": 50
+            "source": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Comonfort.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "width": 920,
+            "height": 1200
           },
           "lang": "es",
           "dir": "ltr",
-          "revision": "175265264",
-          "tid": "8ff952cf-ac14-11f1-b9f2-7865205d85ee",
-          "timestamp": "2026-09-09T06:06:14Z",
-          "description": "patrimonio reconocido y contemplado en el marco de la Convención de 2003",
+          "revision": "175672605",
+          "tid": "99fb5d11-c0bb-11f1-b9d2-6fe2fe97d520",
+          "timestamp": "2026-10-05T12:52:20Z",
+          "description": "político y militar mexicano; 25.º presidente de México",
           "description_source": "central",
           "content_urls": {
             "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Patrimonio_cultural_inmaterial_de_la_Humanidad",
-              "revisions": "https://es.wikipedia.org/wiki/Patrimonio_cultural_inmaterial_de_la_Humanidad?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Patrimonio_cultural_inmaterial_de_la_Humanidad?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Patrimonio_cultural_inmaterial_de_la_Humanidad"
+              "page": "https://es.wikipedia.org/wiki/Ignacio_Comonfort",
+              "revisions": "https://es.wikipedia.org/wiki/Ignacio_Comonfort?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Ignacio_Comonfort?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Ignacio_Comonfort"
             },
             "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Patrimonio_cultural_inmaterial_de_la_Humanidad",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Patrimonio_cultural_inmaterial_de_la_Humanidad",
-              "edit": "https://es.wikipedia.org/wiki/Patrimonio_cultural_inmaterial_de_la_Humanidad?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Patrimonio_cultural_inmaterial_de_la_Humanidad"
+              "page": "https://es.wikipedia.org/wiki/Ignacio_Comonfort",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Ignacio_Comonfort",
+              "edit": "https://es.wikipedia.org/wiki/Ignacio_Comonfort?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Ignacio_Comonfort"
             }
           },
-          "extract": "El patrimonio cultural inmaterial o patrimonio cultural intangible (PCI) forma parte de las declaraciones de la Unesco para la salvaguardia del patrimonio cultural no tangible, conocido como «oral» o «inmaterial».",
-          "extract_html": "<p>El <b>patrimonio cultural inmaterial</b> o <b>patrimonio cultural intangible</b> (<b>PCI</b>) forma parte de las declaraciones de la Unesco para la salvaguardia del patrimonio cultural no tangible, conocido como «oral» o «inmaterial».</p>",
-          "normalizedtitle": "Patrimonio cultural inmaterial de la Humanidad"
+          "extract": "José Ignacio Gregorio Comonfort de los Ríos, fue un político y militar mexicano que se desempeñó como presidente de México, en calidad de interino, del 11 de diciembre de 1855 al 30 de noviembre de 1857, y constitucional, del 1 de diciembre de 1857 al 21 de enero de 1858. Su gobierno es criticado por ser el preludio de la Guerra de Reforma y por haber dado un autogolpe de Estado, al traicionar a la Constitución al adherirse al Plan de Tacubaya.",
+          "extract_html": "<p><b>José Ignacio Gregorio Comonfort de los Ríos</b>, fue un político y militar mexicano que se desempeñó como presidente de México, en calidad de interino, del 11 de diciembre de 1855 al 30 de noviembre de 1857, y constitucional, del 1 de diciembre de 1857 al 21 de enero de 1858. Su gobierno es criticado por ser el preludio de la Guerra de Reforma y por haber dado un autogolpe de Estado, al traicionar a la Constitución al adherirse al Plan de Tacubaya.</p>",
+          "normalizedtitle": "Ignacio Comonfort"
         }
       ],
-      "year": 2025
+      "year": 1855
     },
     {
-      "text": "En Australia, entra en vigor la Ley de Enmienda de Seguridad en Línea la cual prohíbe a los menores de 16 años de edad tener una cuenta en ciertas redes sociales siendo la primera ley en su tipo a nivel mundial.",
-      "pages": [
-        {
-          "type": "standard",
-          "title": "Australia",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Australia</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q408",
-          "titles": {
-            "canonical": "Australia",
-            "normalized": "Australia",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Australia</span></span>"
-          },
-          "pageid": 2400700,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Flag_of_Australia_%28converted%29.svg/langes-330px-Flag_of_Australia_%28converted%29.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 165
-          },
-          "originalimage": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Flag_of_Australia_%28converted%29.svg/langes-1280px-Flag_of_Australia_%28converted%29.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 1280,
-            "height": 640
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "176575842",
-          "tid": "c83ac645-eed3-11f1-9ebf-535b1ad9c4ef",
-          "timestamp": "2026-12-03T04:41:19Z",
-          "description": "país de Oceanía",
-          "description_source": "central",
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Australia",
-              "revisions": "https://es.wikipedia.org/wiki/Australia?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Australia?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Australia"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Australia",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Australia",
-              "edit": "https://es.wikipedia.org/wiki/Australia?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Australia"
-            }
-          },
-          "extract": "Australia, oficialmente la Mancomunidad de Australia, es un país soberano que abarca la Australia continental, la isla de Tasmania y numerosas islas menores. Con una superficie de 7 741 220 km², Australia es el país más grande de Oceanía y el sexto más grande del mundo. Asimismo, es el continente habitado más plano y más seco, con los suelos menos fértiles. Es un país megadiverso, y su tamaño le confiere una gran variedad de paisajes y climas, con desiertos en el centro, selvas tropicales en el noreste y cordilleras en el sureste.",
-          "extract_html": "<p><b>Australia</b>, oficialmente la <b>Mancomunidad de Australia</b>, es un país soberano que abarca la Australia continental, la isla de Tasmania y numerosas islas menores. Con una superficie de <span>7 741 220 km²</span>, Australia es el país más grande de Oceanía y el sexto más grande del mundo. Asimismo, es el continente habitado más plano y más seco, con los suelos menos fértiles. Es un país megadiverso, y su tamaño le confiere una gran variedad de paisajes y climas, con desiertos en el centro, selvas tropicales en el noreste y cordilleras en el sureste.</p>",
-          "normalizedtitle": "Australia"
-        },
-        {
-          "type": "standard",
-          "title": "Ley_de_Enmienda_de_Seguridad_en_Línea",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Ley de Enmienda de Seguridad en Línea</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q135491473",
-          "titles": {
-            "canonical": "Ley_de_Enmienda_de_Seguridad_en_Línea",
-            "normalized": "Ley de Enmienda de Seguridad en Línea",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Ley de Enmienda de Seguridad en Línea</span></span>"
-          },
-          "pageid": 11379307,
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "172859727",
-          "tid": "d66bfe9b-31e1-11f1-8429-fdb9443a67a3",
-          "timestamp": "2026-04-06T17:55:46Z",
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Ley_de_Enmienda_de_Seguridad_en_L%C3%ADnea",
-              "revisions": "https://es.wikipedia.org/wiki/Ley_de_Enmienda_de_Seguridad_en_L%C3%ADnea?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Ley_de_Enmienda_de_Seguridad_en_L%C3%ADnea?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Ley_de_Enmienda_de_Seguridad_en_L%C3%ADnea"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Ley_de_Enmienda_de_Seguridad_en_L%C3%ADnea",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Ley_de_Enmienda_de_Seguridad_en_L%C3%ADnea",
-              "edit": "https://es.wikipedia.org/wiki/Ley_de_Enmienda_de_Seguridad_en_L%C3%ADnea?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Ley_de_Enmienda_de_Seguridad_en_L%C3%ADnea"
-            }
-          },
-          "extract": "La Ley de enmienda de seguridad en línea de 2024 es una ley del Parlamento de Australia que prohíbe a los menores de 16 años tener una cuenta en ciertas redes sociales. Es una enmienda a la Ley de Seguridad en Línea 2021 y fue aprobada por el Parlamento de Australia el 29 de noviembre de 2024.",
-          "extract_html": "<p>La <b>Ley de enmienda de seguridad en línea de 2024</b> es una ley del Parlamento de Australia que prohíbe a los menores de 16 años tener una cuenta en ciertas redes sociales. Es una enmienda a la <i>Ley de Seguridad en Línea 2021</i> y fue aprobada por el Parlamento de Australia el 29 de noviembre de 2024.</p>",
-          "normalizedtitle": "Ley de Enmienda de Seguridad en Línea"
-        },
-        {
-          "type": "standard",
-          "title": "Servicio_de_red_social",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Servicio de red social</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q3220391",
-          "titles": {
-            "canonical": "Servicio_de_red_social",
-            "normalized": "Servicio de red social",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Servicio de red social</span></span>"
-          },
-          "pageid": 1513307,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Social_media_collection_2020s.png/330px-Social_media_collection_2020s.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 203
-          },
-          "originalimage": {
-            "source": "https://upload.wikimedia.org/wikipedia/commons/7/74/Social_media_collection_2020s.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-            "width": 1670,
-            "height": 1026
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "175929220",
-          "tid": "5e969a65-cd19-11f1-a4e5-8de63c2de9be",
-          "timestamp": "2026-10-21T06:33:47Z",
-          "description": "medio de comunicación social en línea",
-          "description_source": "central",
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Servicio_de_red_social",
-              "revisions": "https://es.wikipedia.org/wiki/Servicio_de_red_social?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Servicio_de_red_social?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Servicio_de_red_social"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Servicio_de_red_social",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Servicio_de_red_social",
-              "edit": "https://es.wikipedia.org/wiki/Servicio_de_red_social?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Servicio_de_red_social"
-            }
-          },
-          "extract": "Un servicio de red social, también conocido simplemente como red social, es una plataforma digital que permite establecer contacto con otras personas por medio de un sitio web u otra aplicación informática. Está conformado por un conjunto de equipos, servidores, programas, conductores, transmisores, receptores, y sobre todo por personas que comparten alguna relación, principalmente de amistad y mantienen intereses y actividades en común o se encuentran interesados en explorar los intereses y las actividades de otros usuarios.",
-          "extract_html": "<p>Un <b>servicio de red social</b>, también conocido simplemente como <b>red social</b>, es una plataforma digital que permite establecer contacto con otras personas por medio de un sitio web u otra aplicación informática. Está conformado por un conjunto de equipos, servidores, programas, conductores, transmisores, receptores, y sobre todo por personas que comparten alguna relación, principalmente de amistad y mantienen intereses y actividades en común o se encuentran interesados en explorar los intereses y las actividades de otros usuarios.</p>",
-          "normalizedtitle": "Servicio de red social"
-        }
-      ],
-      "year": 2025
-    },
-    {
-      "text": "Javier Milei asume la presidencia de la República Argentina.",
-      "pages": [
-        {
-          "type": "standard",
-          "title": "Javier_Milei",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Javier Milei</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q52395487",
-          "titles": {
-            "canonical": "Javier_Milei",
-            "normalized": "Javier Milei",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Javier Milei</span></span>"
-          },
-          "pageid": 8834241,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Retrato_oficial_Presidente_Milei.png/330px-Retrato_oficial_Presidente_Milei.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 473
-          },
-          "originalimage": {
-            "source": "https://upload.wikimedia.org/wikipedia/commons/2/25/Retrato_oficial_Presidente_Milei.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-            "width": 788,
-            "height": 1130
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "176652367",
-          "tid": "eafe19dc-f2cb-11f1-9259-3b05048d5203",
-          "timestamp": "2026-12-08T05:55:06Z",
-          "description": "presidente de Argentina desde 2023",
-          "description_source": "central",
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Javier_Milei",
-              "revisions": "https://es.wikipedia.org/wiki/Javier_Milei?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Javier_Milei?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Javier_Milei"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Javier_Milei",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Javier_Milei",
-              "edit": "https://es.wikipedia.org/wiki/Javier_Milei?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Javier_Milei"
-            }
-          },
-          "extract": "Javier Gerardo Milei es un economista y político argentino que ejerce como presidente de la Nación Argentina desde el 10 de diciembre de 2023. Anteriormente fue diputado nacional entre 2021 y 2023 representando a la Ciudad Autónoma de Buenos Aires, así como líder de su partido político La Libertad Avanza.",
-          "extract_html": "<p><b>Javier Gerardo Milei</b> es un economista y político argentino que ejerce como presidente de la Nación Argentina desde el 10 de diciembre de 2023. Anteriormente fue diputado nacional entre 2021 y 2023 representando a la Ciudad Autónoma de Buenos Aires, así como líder de su partido político La Libertad Avanza.</p>",
-          "normalizedtitle": "Javier Milei"
-        },
-        {
-          "type": "standard",
-          "title": "Argentina",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Argentina</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q414",
-          "titles": {
-            "canonical": "Argentina",
-            "normalized": "Argentina",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Argentina</span></span>"
-          },
-          "pageid": 10,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Flag_of_Argentina.svg/langes-330px-Flag_of_Argentina.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 206
-          },
-          "originalimage": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Flag_of_Argentina.svg/langes-960px-Flag_of_Argentina.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 800,
-            "height": 500
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "176605092",
-          "tid": "7029cc6c-f051-11f1-ba1d-c778367003c4",
-          "timestamp": "2026-12-05T02:13:19Z",
-          "description": "país de América del Sur",
-          "description_source": "central",
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Argentina",
-              "revisions": "https://es.wikipedia.org/wiki/Argentina?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Argentina?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Argentina"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Argentina",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Argentina",
-              "edit": "https://es.wikipedia.org/wiki/Argentina?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Argentina"
-            }
-          },
-          "extract": "Argentina, oficialmente República Argentina, es un país soberano ubicado en el extremo sur y sudeste de América del Sur. Adopta la forma de gobierno democrática, federal, representativa y republicana. Se constituye como un país federal descentralizado, compuesto por veintitrés provincias más la Ciudad Autónoma de Buenos Aires, designada como capital federal.",
-          "extract_html": "<p><b>Argentina</b>, oficialmente <b>República Argentina</b>, es un país soberano ubicado en el extremo sur y sudeste de América del Sur. Adopta la forma de gobierno democrática, federal, representativa y republicana. Se constituye como un país federal descentralizado, compuesto por veintitrés provincias más la Ciudad Autónoma de Buenos Aires, designada como capital federal.</p>",
-          "normalizedtitle": "Argentina"
-        }
-      ],
-      "year": 2023
-    },
-    {
-      "text": "en marco del Copa Mundial de Fútbol de 2022, la Selección de Fútbol de Marruecos se convierte en el primer seleccionado africano y árabe en acceder a semifinales de un mundial de fútbol.",
-      "pages": [
-        {
-          "type": "standard",
-          "title": "Copa_Mundial_de_Fútbol_de_2022",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Copa Mundial de Fútbol de 2022</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q284163",
-          "titles": {
-            "canonical": "Copa_Mundial_de_Fútbol_de_2022",
-            "normalized": "Copa Mundial de Fútbol de 2022",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Copa Mundial de Fútbol de 2022</span></span>"
-          },
-          "pageid": 3180316,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Argentina_3-3_Francia_-_Copa_Mundial_2022_-_Argentina_campe%C3%B3n_%28cropped%29.jpg/330px-Argentina_3-3_Francia_-_Copa_Mundial_2022_-_Argentina_campe%C3%B3n_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 221
-          },
-          "originalimage": {
-            "source": "https://upload.wikimedia.org/wikipedia/commons/8/88/Argentina_3-3_Francia_-_Copa_Mundial_2022_-_Argentina_campe%C3%B3n_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-            "width": 745,
-            "height": 498
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "176120346",
-          "tid": "f7b4afd0-d71e-11f1-9402-7c5826cc03ef",
-          "timestamp": "2026-11-03T00:39:03Z",
-          "description": "XXII edición de la Copa Mundial de la FIFA",
-          "description_source": "central",
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Copa_Mundial_de_F%C3%BAtbol_de_2022",
-              "revisions": "https://es.wikipedia.org/wiki/Copa_Mundial_de_F%C3%BAtbol_de_2022?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Copa_Mundial_de_F%C3%BAtbol_de_2022?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Copa_Mundial_de_F%C3%BAtbol_de_2022"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Copa_Mundial_de_F%C3%BAtbol_de_2022",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Copa_Mundial_de_F%C3%BAtbol_de_2022",
-              "edit": "https://es.wikipedia.org/wiki/Copa_Mundial_de_F%C3%BAtbol_de_2022?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Copa_Mundial_de_F%C3%BAtbol_de_2022"
-            }
-          },
-          "extract": "La Copa Mundial de la FIFA Catar 2022 fue la vigésima segunda edición de la Copa Mundial de Fútbol masculino organizada por la FIFA. Esta edición del evento se desarrolló del 20 de noviembre al 18 de diciembre en el otoño de Catar, que consiguió los derechos de organización el 2 de diciembre de 2010.",
-          "extract_html": "<p>La <b>Copa Mundial de la FIFA Catar 2022</b> fue la vigésima segunda edición de la Copa Mundial de Fútbol masculino organizada por la FIFA. Esta edición del evento se desarrolló del 20 de noviembre al 18 de diciembre en el otoño de Catar, que consiguió los derechos de organización el 2 de diciembre de 2010.</p>",
-          "normalizedtitle": "Copa Mundial de Fútbol de 2022"
-        },
-        {
-          "type": "standard",
-          "title": "Selección_de_fútbol_de_Marruecos",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Selección de fútbol de Marruecos</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q207337",
-          "titles": {
-            "canonical": "Selección_de_fútbol_de_Marruecos",
-            "normalized": "Selección de fútbol de Marruecos",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Selección de fútbol de Marruecos</span></span>"
-          },
-          "pageid": 6422890,
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "176484584",
-          "tid": "984a76a9-ea22-11f1-b6d9-48715a9c2534",
-          "timestamp": "2026-11-27T05:22:53Z",
-          "description": "equipo de fútbol representativo de Marruecos",
-          "description_source": "central",
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Selecci%C3%B3n_de_f%C3%BAtbol_de_Marruecos",
-              "revisions": "https://es.wikipedia.org/wiki/Selecci%C3%B3n_de_f%C3%BAtbol_de_Marruecos?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Selecci%C3%B3n_de_f%C3%BAtbol_de_Marruecos?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Selecci%C3%B3n_de_f%C3%BAtbol_de_Marruecos"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Selecci%C3%B3n_de_f%C3%BAtbol_de_Marruecos",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Selecci%C3%B3n_de_f%C3%BAtbol_de_Marruecos",
-              "edit": "https://es.wikipedia.org/wiki/Selecci%C3%B3n_de_f%C3%BAtbol_de_Marruecos?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Selecci%C3%B3n_de_f%C3%BAtbol_de_Marruecos"
-            }
-          },
-          "extract": "La selección de fútbol de Marruecos es el equipo representativo del país de Marruecos perteneciente a la Real Federación de Fútbol de Marruecos (FRMF), participa en las competiciones oficiales organizadas por la Federación Internacional de Fútbol Asociación (FIFA) y la Confederación Africana de Fútbol (CAF).",
-          "extract_html": "<p>La <b>selección de fútbol de Marruecos</b> es el equipo representativo del país de Marruecos perteneciente a la Real Federación de Fútbol de Marruecos (FRMF), participa en las competiciones oficiales organizadas por la Federación Internacional de Fútbol Asociación (FIFA) y la Confederación Africana de Fútbol (CAF).</p>",
-          "normalizedtitle": "Selección de fútbol de Marruecos"
-        }
-      ],
+      "text": "Se lleva a cabo el Festival de la canción de Eurovisión Junior en Ereván, capital de Armenia, con el triunfo de Francia siendo representada por Lisandro y su canción \"Oh Maman!\".",
+      "pages": [],
       "year": 2022
     },
     {
-      "text": "La FDA se reúne para avalar el uso de la vacuna de Pfizer y BioNTech en Estados Unidos.",
+      "text": "la cantante Taylor Swift lanza su noveno álbum de estudio evermore.",
       "pages": [
         {
           "type": "standard",
-          "title": "Administración_de_Alimentos_y_Medicamentos",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Administración de Alimentos y Medicamentos</span></span>",
+          "title": "Taylor_Swift",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Taylor Swift</span></span>",
           "namespace": {
             "id": 0,
             "text": ""
           },
-          "wikibase_item": "Q204711",
+          "wikibase_item": "Q26876",
           "titles": {
-            "canonical": "Administración_de_Alimentos_y_Medicamentos",
-            "normalized": "Administración de Alimentos y Medicamentos",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Administración de Alimentos y Medicamentos</span></span>"
+            "canonical": "Taylor_Swift",
+            "normalized": "Taylor Swift",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Taylor Swift</span></span>"
           },
-          "pageid": 388904,
+          "pageid": 1831879,
           "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Seal_of_the_U.S._Food_and_Drug_Administration.png/330px-Seal_of_the_U.S._Food_and_Drug_Administration.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Taylor_Swift_at_the_2023_MTV_Video_Music_Awards_4.png/330px-Taylor_Swift_at_the_2023_MTV_Video_Music_Awards_4.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
             "width": 330,
-            "height": 330
+            "height": 440
           },
           "originalimage": {
-            "source": "https://upload.wikimedia.org/wikipedia/commons/2/20/Seal_of_the_U.S._Food_and_Drug_Administration.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-            "width": 2256,
-            "height": 2256
+            "source": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Taylor_Swift_at_the_2023_MTV_Video_Music_Awards_4.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "width": 1703,
+            "height": 2270
           },
           "lang": "es",
           "dir": "ltr",
-          "revision": "176287322",
-          "tid": "02d7cd78-dfb4-11f1-a0e1-28fdcb5aa7dc",
-          "timestamp": "2026-11-13T22:46:06Z",
-          "description": "agencia del gobierno de los Estados Unidos",
+          "revision": "176663328",
+          "tid": "2a2b7928-f363-11f1-acd0-7dfdaaef1b4e",
+          "timestamp": "2026-12-08T23:57:46Z",
+          "description": "cantautora estadounidense",
           "description_source": "central",
-          "coordinates": {
-            "lat": 39.03527778,
-            "lon": -76.98305556
-          },
           "content_urls": {
             "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Administraci%C3%B3n_de_Alimentos_y_Medicamentos",
-              "revisions": "https://es.wikipedia.org/wiki/Administraci%C3%B3n_de_Alimentos_y_Medicamentos?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Administraci%C3%B3n_de_Alimentos_y_Medicamentos?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Administraci%C3%B3n_de_Alimentos_y_Medicamentos"
+              "page": "https://es.wikipedia.org/wiki/Taylor_Swift",
+              "revisions": "https://es.wikipedia.org/wiki/Taylor_Swift?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Taylor_Swift?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Taylor_Swift"
             },
             "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Administraci%C3%B3n_de_Alimentos_y_Medicamentos",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Administraci%C3%B3n_de_Alimentos_y_Medicamentos",
-              "edit": "https://es.wikipedia.org/wiki/Administraci%C3%B3n_de_Alimentos_y_Medicamentos?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Administraci%C3%B3n_de_Alimentos_y_Medicamentos"
+              "page": "https://es.wikipedia.org/wiki/Taylor_Swift",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Taylor_Swift",
+              "edit": "https://es.wikipedia.org/wiki/Taylor_Swift?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Taylor_Swift"
             }
           },
-          "extract": "La Administración de Alimentos y Medicamentos (o Administración de Medicamentos y Alimentos)es la agencia del Gobierno de los Estados Unidos responsable de la regulación de alimentos, medicamentos, cosméticos, aparatos médicos, productos biológicos y derivados sanguíneos.",
-          "extract_html": "<p>La <b>Administración de Alimentos y Medicamentos</b> (o <b>Administración de Medicamentos y Alimentos</b>)es la agencia del Gobierno de los Estados Unidos responsable de la regulación de alimentos, medicamentos, cosméticos, aparatos médicos, productos biológicos y derivados sanguíneos.</p>",
-          "normalizedtitle": "Administración de Alimentos y Medicamentos"
+          "extract": "Taylor Alison Swift es una cantautora estadounidense. Sus composiciones y sus reinvenciones artísticas la han convertido en un icono cultural del siglo XXI. Es la artista musical con mayores ingresos por conciertos en directo, la mujer más rica del mundo de la música y una de las artistas musicales con más ventas de todos los tiempos.",
+          "extract_html": "<p><b>Taylor Alison Swift</b> es una cantautora estadounidense. Sus composiciones y sus reinvenciones artísticas la han convertido en un icono cultural del siglo <span style=\"text-transform:lowercase\">XXI</span>. Es la artista musical con mayores ingresos por conciertos en directo, la mujer más rica del mundo de la música y una de las artistas musicales con más ventas de todos los tiempos.</p>",
+          "normalizedtitle": "Taylor Swift"
         },
         {
           "type": "standard",
-          "title": "Estados_Unidos",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Estados Unidos</span></span>",
+          "title": "Evermore_(álbum_de_Taylor_Swift)",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Evermore (álbum de Taylor Swift)</span></span>",
           "namespace": {
             "id": 0,
             "text": ""
           },
-          "wikibase_item": "Q30",
+          "wikibase_item": "Q104092260",
           "titles": {
-            "canonical": "Estados_Unidos",
-            "normalized": "Estados Unidos",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Estados Unidos</span></span>"
+            "canonical": "Evermore_(álbum_de_Taylor_Swift)",
+            "normalized": "Evermore (álbum de Taylor Swift)",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Evermore (álbum de Taylor Swift)</span></span>"
           },
-          "pageid": 2400722,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Flag_of_the_United_States_%28Pantone%29.svg/langes-330px-Flag_of_the_United_States_%28Pantone%29.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 174
-          },
-          "originalimage": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Flag_of_the_United_States_%28Pantone%29.svg/langes-1280px-Flag_of_the_United_States_%28Pantone%29.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 1235,
-            "height": 650
-          },
+          "pageid": 9711433,
           "lang": "es",
           "dir": "ltr",
-          "revision": "176677527",
-          "tid": "df743845-f428-11f1-b206-720fcc96821c",
-          "timestamp": "2026-12-09T23:33:01Z",
-          "description": "país ubicado principalmente en América del Norte",
+          "revision": "176285832",
+          "tid": "02cfd33f-dfa4-11f1-a366-a86a71f45f5a",
+          "timestamp": "2026-11-13T20:51:34Z",
+          "description": "noveno álbum de Taylor Swift de 2020",
           "description_source": "central",
           "content_urls": {
             "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Estados_Unidos",
-              "revisions": "https://es.wikipedia.org/wiki/Estados_Unidos?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Estados_Unidos?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Estados_Unidos"
+              "page": "https://es.wikipedia.org/wiki/Evermore_(%C3%A1lbum_de_Taylor_Swift)",
+              "revisions": "https://es.wikipedia.org/wiki/Evermore_(%C3%A1lbum_de_Taylor_Swift)?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Evermore_(%C3%A1lbum_de_Taylor_Swift)?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Evermore_(%C3%A1lbum_de_Taylor_Swift)"
             },
             "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Estados_Unidos",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Estados_Unidos",
-              "edit": "https://es.wikipedia.org/wiki/Estados_Unidos?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Estados_Unidos"
+              "page": "https://es.wikipedia.org/wiki/Evermore_(%C3%A1lbum_de_Taylor_Swift)",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Evermore_(%C3%A1lbum_de_Taylor_Swift)",
+              "edit": "https://es.wikipedia.org/wiki/Evermore_(%C3%A1lbum_de_Taylor_Swift)?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Evermore_(%C3%A1lbum_de_Taylor_Swift)"
             }
           },
-          "extract": "Estados Unidos, oficialmente Estados Unidos de América, es una federación constituida en una república constitucional compuesta por cincuenta estados y un distrito federal. Su capital es Washington D. C. y su ciudad más poblada es Nueva York. La mayor parte del país se ubica en el medio de América del Norte ―donde se encuentran sus cuarenta y ocho estados contiguos y Washington D. C.―, entre los océanos Pacífico y Atlántico. Este territorio limita al norte con Canadá y al sur con México.",
-          "extract_html": "<p><b>Estados Unidos</b>, oficialmente <b>Estados Unidos de América</b>, es una federación constituida en una república constitucional compuesta por cincuenta estados y un distrito federal. Su capital es <span>Washington D. C.</span> y su ciudad más poblada es Nueva York. La mayor parte del país se ubica en el medio de América del Norte ―donde se encuentran sus cuarenta y ocho estados contiguos y <span>Washington D. C.</span>―, entre los océanos Pacífico y Atlántico. Este territorio limita al norte con Canadá y al sur con México.</p>",
-          "normalizedtitle": "Estados Unidos"
+          "extract": "Evermore es el noveno álbum de estudio de la cantautora estadounidense Taylor Swift. Fue lanzado el 11 de diciembre de 2020, a través de Republic Records, menos de cinco meses después del octavo álbum de estudio de Swift, Folklore (2020). Producto de la extensa colaboración de Swift con su productor de Folklore, Aaron Dessner, Evermore es una secuela conceptual de su predecesor, siendo ambos álbumes sorpresa anunciados horas antes de su lanzamiento. Swift describió Evermore como un \"disco hermano\" de Folklore.",
+          "extract_html": "<p><i><b>Evermore</b></i> es el noveno álbum de estudio de la cantautora estadounidense Taylor Swift. Fue lanzado el 11 de diciembre de 2020, a través de Republic Records, menos de cinco meses después del octavo álbum de estudio de Swift, <i>Folklore</i> (2020). Producto de la extensa colaboración de Swift con su productor de <i>Folklore</i>, Aaron Dessner, <i>Evermore</i> es una secuela conceptual de su predecesor, siendo ambos álbumes sorpresa anunciados horas antes de su lanzamiento. Swift describió <i>Evermore</i> como un \"disco hermano\" de <i>Folklore</i>.</p>",
+          "normalizedtitle": "Evermore (álbum de Taylor Swift)"
         }
       ],
       "year": 2020
     },
     {
-      "text": "Alberto Fernández asume la presidencia de la República Argentina.",
+      "text": "en la provincia de Buenos Aires, asume el gobernador Axel Kicillof junto a Verónica Magario como vicegobernadora.",
       "pages": [
         {
           "type": "standard",
-          "title": "Alberto_Fernández",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Alberto Fernández</span></span>",
+          "title": "Provincia_de_Buenos_Aires",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Provincia de Buenos Aires</span></span>",
           "namespace": {
             "id": 0,
             "text": ""
           },
-          "wikibase_item": "Q2642828",
+          "wikibase_item": "Q44754",
           "titles": {
-            "canonical": "Alberto_Fernández",
-            "normalized": "Alberto Fernández",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Alberto Fernández</span></span>"
+            "canonical": "Provincia_de_Buenos_Aires",
+            "normalized": "Provincia de Buenos Aires",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Provincia de Buenos Aires</span></span>"
           },
-          "pageid": 388318,
+          "pageid": 16363,
           "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Alberto_fernandez_presidente_%28cropped%29.jpg/330px-Alberto_fernandez_presidente_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Cnel_Suar%C3%A9z%2C_Buenos_Aires%2C_Argentina_-_panoramio_%283%29.jpg/330px-Cnel_Suar%C3%A9z%2C_Buenos_Aires%2C_Argentina_-_panoramio_%283%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 248
+          },
+          "originalimage": {
+            "source": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Cnel_Suar%C3%A9z%2C_Buenos_Aires%2C_Argentina_-_panoramio_%283%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "width": 3648,
+            "height": 2736
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "176683706",
+          "tid": "75d74339-f487-11f1-b4c9-6f4279911c30",
+          "timestamp": "2026-12-10T10:50:06Z",
+          "description": "provincia de Argentina",
+          "description_source": "central",
+          "coordinates": {
+            "lat": -37,
+            "lon": -60
+          },
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Provincia_de_Buenos_Aires",
+              "revisions": "https://es.wikipedia.org/wiki/Provincia_de_Buenos_Aires?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Provincia_de_Buenos_Aires?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Provincia_de_Buenos_Aires"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Provincia_de_Buenos_Aires",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Provincia_de_Buenos_Aires",
+              "edit": "https://es.wikipedia.org/wiki/Provincia_de_Buenos_Aires?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Provincia_de_Buenos_Aires"
+            }
+          },
+          "extract": "Buenos Aires, en el texto de la Constitución provincial: Provincia de Buenos Aires, es una de las veinticuatro jurisdicciones de primer orden o «estados autogobernados» que conforman la República Argentina, uno de los veinticuatro distritos electorales legislativos nacionales y una de las veintitrés provincias que integran el país. Su capital es La Plata y su ciudad más poblada es Mar del Plata.",
+          "extract_html": "<p><b>Buenos Aires</b>, en el texto de la Constitución provincial: <b>Provincia de Buenos Aires</b>, es una de las veinticuatro jurisdicciones de primer orden o «estados autogobernados» que conforman la República Argentina, uno de los veinticuatro distritos electorales legislativos nacionales y una de las veintitrés provincias que integran el país. Su capital es La Plata y su ciudad más poblada es Mar del Plata.</p>",
+          "normalizedtitle": "Provincia de Buenos Aires"
+        },
+        {
+          "type": "standard",
+          "title": "Axel_Kicillof",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Axel Kicillof</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q3754443",
+          "titles": {
+            "canonical": "Axel_Kicillof",
+            "normalized": "Axel Kicillof",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Axel Kicillof</span></span>"
+          },
+          "pageid": 4986092,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/20260417_Barcelona_Reuni%C3%B3n_Petro_Kicillof_1_%28cropped%29.jpg/330px-20260417_Barcelona_Reuni%C3%B3n_Petro_Kicillof_1_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
             "width": 330,
             "height": 429
           },
           "originalimage": {
-            "source": "https://upload.wikimedia.org/wikipedia/commons/d/db/Alberto_fernandez_presidente_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-            "width": 720,
-            "height": 936
+            "source": "https://upload.wikimedia.org/wikipedia/commons/8/8e/20260417_Barcelona_Reuni%C3%B3n_Petro_Kicillof_1_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "width": 1068,
+            "height": 1390
           },
           "lang": "es",
           "dir": "ltr",
-          "revision": "175232262",
-          "tid": "a7430fc3-aa5f-11f1-8366-1ea7719268a0",
-          "timestamp": "2026-09-07T01:58:43Z",
-          "description": "presidente de Argentina de 2019 a 2023",
+          "revision": "176287602",
+          "tid": "5ac407b3-dfb7-11f1-92c0-48645218707b",
+          "timestamp": "2026-11-13T23:10:02Z",
+          "description": "economista y político argentino",
           "description_source": "central",
           "content_urls": {
             "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Alberto_Fern%C3%A1ndez",
-              "revisions": "https://es.wikipedia.org/wiki/Alberto_Fern%C3%A1ndez?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Alberto_Fern%C3%A1ndez?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Alberto_Fern%C3%A1ndez"
+              "page": "https://es.wikipedia.org/wiki/Axel_Kicillof",
+              "revisions": "https://es.wikipedia.org/wiki/Axel_Kicillof?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Axel_Kicillof?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Axel_Kicillof"
             },
             "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Alberto_Fern%C3%A1ndez",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Alberto_Fern%C3%A1ndez",
-              "edit": "https://es.wikipedia.org/wiki/Alberto_Fern%C3%A1ndez?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Alberto_Fern%C3%A1ndez"
+              "page": "https://es.wikipedia.org/wiki/Axel_Kicillof",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Axel_Kicillof",
+              "edit": "https://es.wikipedia.org/wiki/Axel_Kicillof?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Axel_Kicillof"
             }
           },
-          "extract": "Alberto Ángel Fernández es un abogado, profesor universitario y político argentino que ejerció el cargo de presidente de la Nación Argentina desde el 10 de diciembre de 2019 hasta el 10 de diciembre de 2023 y el cargo de jefe de Gabinete de Ministros entre 2003 y 2008. Es miembro de la coalición política Unión por la Patria.",
-          "extract_html": "<p><b>Alberto Ángel Fernández</b> es un abogado, profesor universitario y político argentino que ejerció el cargo de presidente de la Nación Argentina desde el 10 de diciembre de 2019 hasta el 10 de diciembre de 2023 y el cargo de jefe de Gabinete de Ministros entre 2003 y 2008. Es miembro de la coalición política Unión por la Patria.</p>",
-          "normalizedtitle": "Alberto Fernández"
+          "extract": "Axel Kicillof es un economista, político, docente e investigador argentino. Desde el 11 de diciembre de 2019 se desempeña como gobernador de la provincia de Buenos Aires, cargo para el que fue reelecto en 2023. Es miembro de Fuerza Patria, coalición de tendencia peronista y progresista.",
+          "extract_html": "<p><b>Axel Kicillof</b> es un economista, político, docente e investigador argentino. Desde el 11 de diciembre de 2019 se desempeña como gobernador de la provincia de Buenos Aires, cargo para el que fue reelecto en 2023. Es miembro de Fuerza Patria, coalición de tendencia peronista y progresista.</p>",
+          "normalizedtitle": "Axel Kicillof"
         },
         {
           "type": "standard",
-          "title": "Argentina",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Argentina</span></span>",
+          "title": "Verónica_Magario",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Verónica Magario</span></span>",
           "namespace": {
             "id": 0,
             "text": ""
           },
-          "wikibase_item": "Q414",
+          "wikibase_item": "Q21480801",
           "titles": {
-            "canonical": "Argentina",
-            "normalized": "Argentina",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Argentina</span></span>"
+            "canonical": "Verónica_Magario",
+            "normalized": "Verónica Magario",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Verónica Magario</span></span>"
           },
-          "pageid": 10,
+          "pageid": 7134452,
           "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Flag_of_Argentina.svg/langes-330px-Flag_of_Argentina.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Marc_Stanley_y_Ver%C3%B3nica_Magario_%28cropped%29.jpg/330px-Marc_Stanley_y_Ver%C3%B3nica_Magario_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
             "width": 330,
-            "height": 206
+            "height": 448
           },
           "originalimage": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Flag_of_Argentina.svg/langes-960px-Flag_of_Argentina.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 800,
+            "source": "https://upload.wikimedia.org/wikipedia/commons/3/33/Marc_Stanley_y_Ver%C3%B3nica_Magario_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "width": 342,
+            "height": 464
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "176602168",
+          "tid": "49f037a2-f029-11f1-8da3-56cedb39bc04",
+          "timestamp": "2026-12-04T21:25:55Z",
+          "description": "política argentina",
+          "description_source": "central",
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Ver%C3%B3nica_Magario",
+              "revisions": "https://es.wikipedia.org/wiki/Ver%C3%B3nica_Magario?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Ver%C3%B3nica_Magario?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Ver%C3%B3nica_Magario"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Ver%C3%B3nica_Magario",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Ver%C3%B3nica_Magario",
+              "edit": "https://es.wikipedia.org/wiki/Ver%C3%B3nica_Magario?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Ver%C3%B3nica_Magario"
+            }
+          },
+          "extract": "Verónica María Magario es una política y docente argentina, integrante del Partido Justicialista.",
+          "extract_html": "<p><b>Verónica María Magario</b> es una política y docente argentina, integrante del Partido Justicialista.</p>",
+          "normalizedtitle": "Verónica Magario"
+        }
+      ],
+      "year": 2019
+    },
+    {
+      "text": "en Ecuador, Otto Sonnenholzner se convierte en el tercer vicepresidente del gobierno de Lenín Moreno, tras el arresto de Jorge Glas y la renuncia de María Alejandra Vicuña.",
+      "pages": [
+        {
+          "type": "standard",
+          "title": "Ecuador",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Ecuador</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q736",
+          "titles": {
+            "canonical": "Ecuador",
+            "normalized": "Ecuador",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Ecuador</span></span>"
+          },
+          "pageid": 3311,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Flag_of_Ecuador.svg/langes-330px-Flag_of_Ecuador.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 220
+          },
+          "originalimage": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Flag_of_Ecuador.svg/langes-1920px-Flag_of_Ecuador.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 1440,
+            "height": 960
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "176674117",
+          "tid": "7fb762ca-f403-11f1-95e8-ab7d7e4fe8bf",
+          "timestamp": "2026-12-09T19:05:29Z",
+          "description": "país de América del Sur desde 1830",
+          "description_source": "central",
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Ecuador",
+              "revisions": "https://es.wikipedia.org/wiki/Ecuador?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Ecuador?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Ecuador"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Ecuador",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Ecuador",
+              "edit": "https://es.wikipedia.org/wiki/Ecuador?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Ecuador"
+            }
+          },
+          "extract": "Ecuador, oficialmente República del Ecuador, es un país soberano ubicado en la región noroccidental de América del Sur. Está constituido como un Estado social, democrático, de derecho y plurinacional, cuya forma de gobierno es la de una república presidencialista, unitaria y descentralizada. Su capital es Quito, y su ciudad más poblada es Guayaquil. Es miembro de la Comunidad Andina y está organizado en veinticuatro provincias que a su vez se subdividen en cantones. Limita al norte con Colombia, al este y sur con Perú, y al oeste con el océano Pacífico, el cual lo separa del archipiélago de Colón o islas Galápagos por aproximadamente mil kilómetros de la costa continental, entre la península de Santa Elena y la isla San Cristóbal. Limita, así mismo, con Costa Rica por la frontera marítima de la región insular. La línea equinoccial o paralelo 0° atraviesa el país y divide los territorios continental e insular en dos, quedando así la mayor parte del territorio ecuatoriano en el hemisferio sur.",
+          "extract_html": "<p><b>Ecuador</b>, oficialmente <b>República del Ecuador</b>, es un país soberano ubicado en la región noroccidental de América del Sur. Está constituido como un Estado social, democrático, de derecho y plurinacional, cuya forma de gobierno es la de una república presidencialista, unitaria y descentralizada. Su capital es Quito, y su ciudad más poblada es Guayaquil. Es miembro de la Comunidad Andina y está organizado en veinticuatro provincias que a su vez se subdividen en cantones. Limita al norte con Colombia, al este y sur con Perú, y al oeste con el océano Pacífico, el cual lo separa del archipiélago de Colón o islas Galápagos por aproximadamente mil kilómetros de la costa continental, entre la península de Santa Elena y la isla San Cristóbal. Limita, así mismo, con Costa Rica por la frontera marítima de la región insular. La línea equinoccial o paralelo 0° atraviesa el país y divide los territorios continental e insular en dos, quedando así la mayor parte del territorio ecuatoriano en el hemisferio sur.</p>",
+          "normalizedtitle": "Ecuador"
+        },
+        {
+          "type": "standard",
+          "title": "Otto_Sonnenholzner",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Otto Sonnenholzner</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q59510424",
+          "titles": {
+            "canonical": "Otto_Sonnenholzner",
+            "normalized": "Otto Sonnenholzner",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Otto Sonnenholzner</span></span>"
+          },
+          "pageid": 8751910,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/2019_02_25_ecuador-2_%2846296160975%29_%28cropped%29.jpg/330px-2019_02_25_ecuador-2_%2846296160975%29_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 462
+          },
+          "originalimage": {
+            "source": "https://upload.wikimedia.org/wikipedia/commons/8/83/2019_02_25_ecuador-2_%2846296160975%29_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "width": 1419,
+            "height": 1986
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "175423421",
+          "tid": "67f4b322-b3ad-11f1-a0c4-622a3cf4bfec",
+          "timestamp": "2026-09-18T22:07:58Z",
+          "description": "empresario, radiodifusor y economista ecuatoriano",
+          "description_source": "central",
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Otto_Sonnenholzner",
+              "revisions": "https://es.wikipedia.org/wiki/Otto_Sonnenholzner?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Otto_Sonnenholzner?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Otto_Sonnenholzner"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Otto_Sonnenholzner",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Otto_Sonnenholzner",
+              "edit": "https://es.wikipedia.org/wiki/Otto_Sonnenholzner?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Otto_Sonnenholzner"
+            }
+          },
+          "extract": "Otto Ramón Sonnenholzner Sper es un empresario, radiodifusor y economista ecuatoriano. Durante el gobierno de Lenín Moreno, tras la renuncia de María Alejandra Vicuña, fue electo vicepresidente del Ecuador por la Asamblea Nacional, el 11 de diciembre de 2018; desempeñándose en el cargo hasta su renuncia, el 10 de julio de 2020. Fue candidato presidencial de la coalición Actuemos, conformada por Avanza y el Partido SUMA, en las elecciones extraordinarias de 2023.",
+          "extract_html": "<p><b>Otto Ramón Sonnenholzner Sper</b> es un empresario, radiodifusor y economista ecuatoriano. Durante el gobierno de Lenín Moreno, tras la renuncia de María Alejandra Vicuña, fue electo vicepresidente del Ecuador por la Asamblea Nacional, el 11 de diciembre de 2018; desempeñándose en el cargo hasta su renuncia, el 10 de julio de 2020. Fue candidato presidencial de la coalición Actuemos, conformada por Avanza y el Partido SUMA, en las elecciones extraordinarias de 2023.</p>",
+          "normalizedtitle": "Otto Sonnenholzner"
+        },
+        {
+          "type": "standard",
+          "title": "Gobierno_de_Lenín_Moreno",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Gobierno de Lenín Moreno</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q29477814",
+          "titles": {
+            "canonical": "Gobierno_de_Lenín_Moreno",
+            "normalized": "Gobierno de Lenín Moreno",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Gobierno de Lenín Moreno</span></span>"
+          },
+          "pageid": 7881692,
+          "thumbnail": {
+            "source": "https://upload.wikimedia.org/wikipedia/commons/a/ac/A_Len%C3%ADn_Moreno_%28Transmisi%C3%B3n_del_Mando_Presidencial_Ecuador_2017%29_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "width": 316,
+            "height": 434
+          },
+          "originalimage": {
+            "source": "https://upload.wikimedia.org/wikipedia/commons/a/ac/A_Len%C3%ADn_Moreno_%28Transmisi%C3%B3n_del_Mando_Presidencial_Ecuador_2017%29_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "width": 316,
+            "height": 434
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "176579049",
+          "tid": "ab6db26a-ef0a-11f1-93dd-8e5d0fadfb16",
+          "timestamp": "2026-12-03T11:14:13Z",
+          "description": "gobierno ecuatoriano",
+          "description_source": "central",
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Gobierno_de_Len%C3%ADn_Moreno",
+              "revisions": "https://es.wikipedia.org/wiki/Gobierno_de_Len%C3%ADn_Moreno?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Gobierno_de_Len%C3%ADn_Moreno?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Gobierno_de_Len%C3%ADn_Moreno"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Gobierno_de_Len%C3%ADn_Moreno",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Gobierno_de_Len%C3%ADn_Moreno",
+              "edit": "https://es.wikipedia.org/wiki/Gobierno_de_Len%C3%ADn_Moreno?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Gobierno_de_Len%C3%ADn_Moreno"
+            }
+          },
+          "extract": "El Gobierno de Lenín Moreno y su movimiento Alianza PAIS fue el régimen político que gobernó la República del Ecuador desde el 24 de mayo de 2017 hasta el 24 de mayo de 2021, en un inicio fue la continuación del proyecto político denominado «Revolución Ciudadana» iniciado por el gobierno de Rafael Correa desde el año 2007, el cual tuvo como objetivos la implementación del autodenominado socialismo del siglo XXI.",
+          "extract_html": "<p>El <b>Gobierno de Lenín Moreno</b> y su movimiento Alianza PAIS fue el régimen político que gobernó la República del Ecuador desde el 24 de mayo de 2017 hasta el 24 de mayo de 2021, en un inicio fue la continuación del proyecto político denominado «Revolución Ciudadana» iniciado por el gobierno de Rafael Correa desde el año 2007, el cual tuvo como objetivos la implementación del autodenominado socialismo del siglo XXI.</p>",
+          "normalizedtitle": "Gobierno de Lenín Moreno"
+        },
+        {
+          "type": "standard",
+          "title": "Jorge_Glas",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Jorge Glas</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q5935179",
+          "titles": {
+            "canonical": "Jorge_Glas",
+            "normalized": "Jorge Glas",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Jorge Glas</span></span>"
+          },
+          "pageid": 5544614,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Nueva_Embajadora_en_Ecuador_present%C3%B3_Cartas_Credenciales_%2810594293813%29.jpg/330px-Nueva_Embajadora_en_Ecuador_present%C3%B3_Cartas_Credenciales_%2810594293813%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 401
+          },
+          "originalimage": {
+            "source": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Nueva_Embajadora_en_Ecuador_present%C3%B3_Cartas_Credenciales_%2810594293813%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "width": 700,
+            "height": 850
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "173342703",
+          "tid": "da5a9002-49e2-11f1-9473-811ab1602990",
+          "timestamp": "2026-05-07T07:03:30Z",
+          "description": "político ecuatoriano",
+          "description_source": "central",
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Jorge_Glas",
+              "revisions": "https://es.wikipedia.org/wiki/Jorge_Glas?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Jorge_Glas?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Jorge_Glas"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Jorge_Glas",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Jorge_Glas",
+              "edit": "https://es.wikipedia.org/wiki/Jorge_Glas?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Jorge_Glas"
+            }
+          },
+          "extract": "Jorge David Glas Espinel es un ingeniero eléctrico y político ecuatoriano, con doble nacionalidad ecuatoriana y alemana. Fue vicepresidente de la República del Ecuador desde el 24 de mayo de 2013 hasta el 6 de enero de 2018.",
+          "extract_html": "<p><b>Jorge David Glas Espinel</b> es un ingeniero eléctrico y político ecuatoriano, con doble nacionalidad ecuatoriana y alemana. Fue vicepresidente de la República del Ecuador desde el 24 de mayo de 2013 hasta el 6 de enero de 2018.</p>",
+          "normalizedtitle": "Jorge Glas"
+        },
+        {
+          "type": "standard",
+          "title": "María_Alejandra_Vicuña",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">María Alejandra Vicuña</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q41603596",
+          "titles": {
+            "canonical": "María_Alejandra_Vicuña",
+            "normalized": "María Alejandra Vicuña",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">María Alejandra Vicuña</span></span>"
+          },
+          "pageid": 8120708,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/SESI%C3%93N_SOLEMNE_INFORME_A_LA_NACI%C3%93N%2C_QUITO_24_DE_MAYO_2018._%2828454543258%29_%28cropped%29_%28cropped%29.jpg/330px-SESI%C3%93N_SOLEMNE_INFORME_A_LA_NACI%C3%93N%2C_QUITO_24_DE_MAYO_2018._%2828454543258%29_%28cropped%29_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 426
+          },
+          "originalimage": {
+            "source": "https://upload.wikimedia.org/wikipedia/commons/7/7b/SESI%C3%93N_SOLEMNE_INFORME_A_LA_NACI%C3%93N%2C_QUITO_24_DE_MAYO_2018._%2828454543258%29_%28cropped%29_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "width": 633,
+            "height": 818
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "175113666",
+          "tid": "f1e2e7c1-a4a3-11f1-8eb1-f7ed1faaecf5",
+          "timestamp": "2026-08-30T18:52:27Z",
+          "description": "política ecuatoriana",
+          "description_source": "central",
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Mar%C3%ADa_Alejandra_Vicu%C3%B1a",
+              "revisions": "https://es.wikipedia.org/wiki/Mar%C3%ADa_Alejandra_Vicu%C3%B1a?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Mar%C3%ADa_Alejandra_Vicu%C3%B1a?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Mar%C3%ADa_Alejandra_Vicu%C3%B1a"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Mar%C3%ADa_Alejandra_Vicu%C3%B1a",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Mar%C3%ADa_Alejandra_Vicu%C3%B1a",
+              "edit": "https://es.wikipedia.org/wiki/Mar%C3%ADa_Alejandra_Vicu%C3%B1a?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Mar%C3%ADa_Alejandra_Vicu%C3%B1a"
+            }
+          },
+          "extract": "María Alejandra Vicuña Muñoz es una política ecuatoriana que ejerció como Vicepresidenta Constitucional de Ecuador en el gobierno de Lenín Moreno de manera interina entre octubre de 2017 y enero de 2018, y como titular oficial del cargo entre enero y diciembre de 2018.",
+          "extract_html": "<p><b>María Alejandra Vicuña Muñoz</b> es una política ecuatoriana que ejerció como Vicepresidenta Constitucional de Ecuador en el gobierno de Lenín Moreno de manera interina entre octubre de 2017 y enero de 2018, y como titular oficial del cargo entre enero y diciembre de 2018.</p>",
+          "normalizedtitle": "María Alejandra Vicuña"
+        }
+      ],
+      "year": 2018
+    },
+    {
+      "text": "en España, la banda terrorista ETA realiza un atentado en la casa cuartel de la Guardia Civil en Zaragoza, matando a 11 personas (entre ellos 5 niños) e hiriendo a más de 88.",
+      "pages": [
+        {
+          "type": "standard",
+          "title": "España",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">España</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q29",
+          "titles": {
+            "canonical": "España",
+            "normalized": "España",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">España</span></span>"
+          },
+          "pageid": 972,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Flag_of_the_Kingdom_of_Spain.svg/langes-330px-Flag_of_the_Kingdom_of_Spain.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 220
+          },
+          "originalimage": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Flag_of_the_Kingdom_of_Spain.svg/langes-960px-Flag_of_the_Kingdom_of_Spain.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 750,
             "height": 500
           },
           "lang": "es",
           "dir": "ltr",
-          "revision": "176605092",
-          "tid": "7029cc6c-f051-11f1-ba1d-c778367003c4",
-          "timestamp": "2026-12-05T02:13:19Z",
-          "description": "país de América del Sur",
+          "revision": "176587989",
+          "tid": "4054cc94-ef6c-11f1-8bf4-091cb48606a8",
+          "timestamp": "2026-12-03T22:52:44Z",
+          "description": "país del suroeste de Europa",
           "description_source": "central",
           "content_urls": {
             "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Argentina",
-              "revisions": "https://es.wikipedia.org/wiki/Argentina?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Argentina?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Argentina"
+              "page": "https://es.wikipedia.org/wiki/Espa%C3%B1a",
+              "revisions": "https://es.wikipedia.org/wiki/Espa%C3%B1a?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Espa%C3%B1a?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Espa%C3%B1a"
             },
             "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Argentina",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Argentina",
-              "edit": "https://es.wikipedia.org/wiki/Argentina?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Argentina"
+              "page": "https://es.wikipedia.org/wiki/Espa%C3%B1a",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Espa%C3%B1a",
+              "edit": "https://es.wikipedia.org/wiki/Espa%C3%B1a?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Espa%C3%B1a"
             }
           },
-          "extract": "Argentina, oficialmente República Argentina, es un país soberano ubicado en el extremo sur y sudeste de América del Sur. Adopta la forma de gobierno democrática, federal, representativa y republicana. Se constituye como un país federal descentralizado, compuesto por veintitrés provincias más la Ciudad Autónoma de Buenos Aires, designada como capital federal.",
-          "extract_html": "<p><b>Argentina</b>, oficialmente <b>República Argentina</b>, es un país soberano ubicado en el extremo sur y sudeste de América del Sur. Adopta la forma de gobierno democrática, federal, representativa y republicana. Se constituye como un país federal descentralizado, compuesto por veintitrés provincias más la Ciudad Autónoma de Buenos Aires, designada como capital federal.</p>",
-          "normalizedtitle": "Argentina"
+          "extract": "España, formalmente Reino de España, es un país soberano transcontinental situado principalmente en el suroeste de Europa, con territorios en el norte de África. Constituido en un Estado social y Estado de Derecho, su forma de gobierno es la monarquía parlamentaria. Es uno de los veintisiete Estados de la Unión Europea y su capital y ciudad más poblada es Madrid.",
+          "extract_html": "<p><b>España</b>, formalmente <b>Reino de España</b>, es un país soberano transcontinental situado principalmente en el suroeste de Europa, con territorios en el norte de África. Constituido en un Estado social y Estado de Derecho, su forma de gobierno es la monarquía parlamentaria. Es uno de los veintisiete Estados de la Unión Europea y su capital y ciudad más poblada es Madrid.</p>",
+          "normalizedtitle": "España"
+        },
+        {
+          "type": "standard",
+          "title": "Euskadi_Ta_Askatasuna",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Euskadi Ta Askatasuna</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q42814",
+          "titles": {
+            "canonical": "Euskadi_Ta_Askatasuna",
+            "normalized": "Euskadi Ta Askatasuna",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Euskadi Ta Askatasuna</span></span>"
+          },
+          "pageid": 7261,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/ETA_Symbol.svg/langes-330px-ETA_Symbol.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 348
+          },
+          "originalimage": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/ETA_Symbol.svg/langes-250px-ETA_Symbol.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 236,
+            "height": 249
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "176599009",
+          "tid": "0a1b53cd-f00d-11f1-ba4b-7589b2edd6ff",
+          "timestamp": "2026-12-04T18:03:42Z",
+          "description": "organización armada y separatista vasca",
+          "description_source": "central",
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Euskadi_Ta_Askatasuna",
+              "revisions": "https://es.wikipedia.org/wiki/Euskadi_Ta_Askatasuna?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Euskadi_Ta_Askatasuna?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Euskadi_Ta_Askatasuna"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Euskadi_Ta_Askatasuna",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Euskadi_Ta_Askatasuna",
+              "edit": "https://es.wikipedia.org/wiki/Euskadi_Ta_Askatasuna?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Euskadi_Ta_Askatasuna"
+            }
+          },
+          "extract": "Euskadi Ta Askatasuna fue una organización terrorista nacionalista vasca que se proclamaba independentista, abertzale, socialista y revolucionaria. Durante sus sesenta años de historia, entre 1958 y 2018, surgieron diferentes organizaciones con el mismo nombre como resultado de diversas escisiones, coexistiendo en varias ocasiones algunas de ellas, de las cuales solo sobreviviría la conocida como ETA militar.",
+          "extract_html": "<p><b>Euskadi Ta Askatasuna</b> fue una organización terrorista nacionalista vasca que se proclamaba independentista, <i>abertzale</i>, socialista y revolucionaria. Durante sus sesenta años de historia, entre 1958 y 2018, surgieron diferentes organizaciones con el mismo nombre como resultado de diversas escisiones, coexistiendo en varias ocasiones algunas de ellas, de las cuales solo sobreviviría la conocida como <b>ETA militar</b>.</p>",
+          "normalizedtitle": "Euskadi Ta Askatasuna"
+        },
+        {
+          "type": "standard",
+          "title": "Atentado_contra_la_casa_cuartel_de_Zaragoza",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Atentado contra la casa cuartel de Zaragoza</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q80213",
+          "titles": {
+            "canonical": "Atentado_contra_la_casa_cuartel_de_Zaragoza",
+            "normalized": "Atentado contra la casa cuartel de Zaragoza",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Atentado contra la casa cuartel de Zaragoza</span></span>"
+          },
+          "pageid": 2809890,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Atentado_contra_la_Casa_Cuartel_de_Zaragoza.jpg/330px-Atentado_contra_la_Casa_Cuartel_de_Zaragoza.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 413
+          },
+          "originalimage": {
+            "source": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Atentado_contra_la_Casa_Cuartel_de_Zaragoza.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "width": 1280,
+            "height": 1600
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "176230290",
+          "tid": "a883f6c6-dca9-11f1-a164-1a5187e25d5b",
+          "timestamp": "2026-11-10T01:54:26Z",
+          "description": "ataque terrorista perpetrado por la banda terrorista ETA en Zaragoza",
+          "description_source": "central",
+          "coordinates": {
+            "lat": 41.6614,
+            "lon": -0.865556
+          },
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Atentado_contra_la_casa_cuartel_de_Zaragoza",
+              "revisions": "https://es.wikipedia.org/wiki/Atentado_contra_la_casa_cuartel_de_Zaragoza?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Atentado_contra_la_casa_cuartel_de_Zaragoza?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Atentado_contra_la_casa_cuartel_de_Zaragoza"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Atentado_contra_la_casa_cuartel_de_Zaragoza",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Atentado_contra_la_casa_cuartel_de_Zaragoza",
+              "edit": "https://es.wikipedia.org/wiki/Atentado_contra_la_casa_cuartel_de_Zaragoza?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Atentado_contra_la_casa_cuartel_de_Zaragoza"
+            }
+          },
+          "extract": "El atentado contra la casa cuartel de Zaragoza se produjo el 11 de diciembre de 1987 en la ciudad de Zaragoza (España) y fue perpetrado por la organización terrorista ETA. Consistió en la explosión de un coche bomba con unos 250 kg de amonal estacionado junto a la casa cuartel de la Guardia Civil de la ciudad, ocasionando 11 muertos y 88 heridos, la mayoría de ellos civiles.",
+          "extract_html": "<p>El <b>atentado contra la casa cuartel de Zaragoza</b> se produjo el 11 de diciembre de 1987 en la ciudad de Zaragoza (España) y fue perpetrado por la organización terrorista ETA. Consistió en la explosión de un coche bomba con unos 250 kg de amonal estacionado junto a la casa cuartel de la Guardia Civil de la ciudad, ocasionando 11 muertos y 88 heridos, la mayoría de ellos civiles.</p>",
+          "normalizedtitle": "Atentado contra la casa cuartel de Zaragoza"
+        },
+        {
+          "type": "standard",
+          "title": "Zaragoza",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Zaragoza</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q10305",
+          "titles": {
+            "canonical": "Zaragoza",
+            "normalized": "Zaragoza",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Zaragoza</span></span>"
+          },
+          "pageid": 3008,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Flag_of_Zaragoza.svg/langes-330px-Flag_of_Zaragoza.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 220
+          },
+          "originalimage": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Flag_of_Zaragoza.svg/langes-1280px-Flag_of_Zaragoza.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 1200,
+            "height": 800
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "176602598",
+          "tid": "03053cfc-f02f-11f1-a47a-e58d6ffdedd2",
+          "timestamp": "2026-12-04T22:06:53Z",
+          "description": "municipio capital de la Comunidad Autónoma de Aragón, España",
+          "description_source": "central",
+          "coordinates": {
+            "lat": 41.65,
+            "lon": -0.88333333
+          },
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Zaragoza",
+              "revisions": "https://es.wikipedia.org/wiki/Zaragoza?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Zaragoza?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Zaragoza"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Zaragoza",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Zaragoza",
+              "edit": "https://es.wikipedia.org/wiki/Zaragoza?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Zaragoza"
+            }
+          },
+          "extract": "Zaragoza es un municipio y ciudad de España, capital de la provincia homónima y de la comunidad autónoma de Aragón. Perteneciente a la Comarca Central, tiene un régimen legal especial como capital de Aragón. Es el cuarto municipio más poblado de España, con una población de 702 435 habitantes, por detrás de Madrid, Barcelona y Valencia.",
+          "extract_html": "<p><b>Zaragoza</b> es un municipio y ciudad de España, capital de la provincia homónima y de la comunidad autónoma de Aragón. Perteneciente a la Comarca Central, tiene un régimen legal especial como capital de Aragón. Es el cuarto municipio más poblado de España, con una población de <span>702 435 habitantes</span>, por detrás de Madrid, Barcelona y Valencia.</p>",
+          "normalizedtitle": "Zaragoza"
         }
       ],
-      "year": 2019
+      "year": 1987
     }
   ]
 }
