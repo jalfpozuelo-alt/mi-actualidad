@@ -1,894 +1,557 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "source": "Wikimedia",
   "items": [
     {
-      "text": "en México, el general Juan Álvarez deja la presidencia interina de la República al general Ignacio Comonfort.",
+      "text": "en Perú, la presidenta Dina Boluarte declara estado de emergencia a nivel nacional, debido a las protestas en su contra. Asimismo, propuso el adelanto de elecciones para el 2024.",
       "pages": [
         {
           "type": "standard",
-          "title": "México",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">México</span></span>",
+          "title": "Dina_Boluarte",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Dina Boluarte</span></span>",
           "namespace": {
             "id": 0,
             "text": ""
           },
-          "wikibase_item": "Q96",
+          "wikibase_item": "Q106474688",
           "titles": {
-            "canonical": "México",
-            "normalized": "México",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">México</span></span>"
+            "canonical": "Dina_Boluarte",
+            "normalized": "Dina Boluarte",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Dina Boluarte</span></span>"
           },
-          "pageid": 1830,
+          "pageid": 9862514,
           "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Flag_of_Mexico.svg/langes-330px-Flag_of_Mexico.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 189
-          },
-          "originalimage": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Flag_of_Mexico.svg/langes-1280px-Flag_of_Mexico.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 980,
-            "height": 560
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "176664400",
-          "tid": "95c71537-f36e-11f1-a9c0-ab9eba4d8cb0",
-          "timestamp": "2026-12-09T01:19:31Z",
-          "description": "país de América del Norte",
-          "description_source": "central",
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/M%C3%A9xico",
-              "revisions": "https://es.wikipedia.org/wiki/M%C3%A9xico?action=history",
-              "edit": "https://es.wikipedia.org/wiki/M%C3%A9xico?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:M%C3%A9xico"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/M%C3%A9xico",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/M%C3%A9xico",
-              "edit": "https://es.wikipedia.org/wiki/M%C3%A9xico?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:M%C3%A9xico"
-            }
-          },
-          "extract": "México, oficialmente Estados Unidos Mexicanos, es un país soberano ubicado en la parte meridional de América del Norte; su capital y ciudad más poblada es la Ciudad de México. De acuerdo con la constitución vigente, su forma de gobierno consiste en una república representativa, democrática, laica y federal, compuesta por 32 entidades federativas.",
-          "extract_html": "<p><b>México</b>, oficialmente <b>Estados Unidos Mexicanos</b>, es un país soberano ubicado en la parte meridional de América del Norte; su capital y ciudad más poblada es la Ciudad de México. De acuerdo con la constitución vigente, su forma de gobierno consiste en una república representativa, democrática, laica y federal, compuesta por 32 entidades federativas.</p>",
-          "normalizedtitle": "México"
-        },
-        {
-          "type": "standard",
-          "title": "Juan_Álvarez_Hurtado",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Juan Álvarez Hurtado</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q460776",
-          "titles": {
-            "canonical": "Juan_Álvarez_Hurtado",
-            "normalized": "Juan Álvarez Hurtado",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Juan Álvarez Hurtado</span></span>"
-          },
-          "pageid": 134167,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/General_Juan_%C3%81lvarez.jpg/330px-General_Juan_%C3%81lvarez.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 416
-          },
-          "originalimage": {
-            "source": "https://upload.wikimedia.org/wikipedia/commons/9/94/General_Juan_%C3%81lvarez.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-            "width": 634,
-            "height": 800
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "176451292",
-          "tid": "2aefe685-e862-11f1-a8bd-18d776faa79e",
-          "timestamp": "2026-11-24T23:52:55Z",
-          "description": "político y militar mexicano; 24.º presidente de México",
-          "description_source": "central",
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Juan_%C3%81lvarez_Hurtado",
-              "revisions": "https://es.wikipedia.org/wiki/Juan_%C3%81lvarez_Hurtado?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Juan_%C3%81lvarez_Hurtado?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Juan_%C3%81lvarez_Hurtado"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Juan_%C3%81lvarez_Hurtado",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Juan_%C3%81lvarez_Hurtado",
-              "edit": "https://es.wikipedia.org/wiki/Juan_%C3%81lvarez_Hurtado?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Juan_%C3%81lvarez_Hurtado"
-            }
-          },
-          "extract": "Juan Nepomuceno Álvarez Hurtado fue un político y militar mexicano que se desempeñó como presidente de México del 4 de octubre al 11 de diciembre de 1855, después de derrocar la dictadura de Antonio López de Santa Anna, al encabezar la Revolución de Ayutla. Fue una pieza clave durante la mayoría de los conflictos armados del México independiente, desde la guerra de independencia hasta el derrocamiento del Maximiliano de Habsburgo durante la Segunda Intervención Francesa.",
-          "extract_html": "<p><b>Juan Nepomuceno Álvarez Hurtado</b> fue un político y militar mexicano que se desempeñó como presidente de México del 4 de octubre al 11 de diciembre de 1855, después de derrocar la dictadura de Antonio López de Santa Anna, al encabezar la Revolución de Ayutla. Fue una pieza clave durante la mayoría de los conflictos armados del México independiente, desde la guerra de independencia hasta el derrocamiento del Maximiliano de Habsburgo durante la Segunda Intervención Francesa.</p>",
-          "normalizedtitle": "Juan Álvarez Hurtado"
-        },
-        {
-          "type": "standard",
-          "title": "Ignacio_Comonfort",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Ignacio Comonfort</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q449399",
-          "titles": {
-            "canonical": "Ignacio_Comonfort",
-            "normalized": "Ignacio Comonfort",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Ignacio Comonfort</span></span>"
-          },
-          "pageid": 204776,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Comonfort.png/330px-Comonfort.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 430
-          },
-          "originalimage": {
-            "source": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Comonfort.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-            "width": 920,
-            "height": 1200
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "175672605",
-          "tid": "99fb5d11-c0bb-11f1-b9d2-6fe2fe97d520",
-          "timestamp": "2026-10-05T12:52:20Z",
-          "description": "político y militar mexicano; 25.º presidente de México",
-          "description_source": "central",
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Ignacio_Comonfort",
-              "revisions": "https://es.wikipedia.org/wiki/Ignacio_Comonfort?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Ignacio_Comonfort?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Ignacio_Comonfort"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Ignacio_Comonfort",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Ignacio_Comonfort",
-              "edit": "https://es.wikipedia.org/wiki/Ignacio_Comonfort?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Ignacio_Comonfort"
-            }
-          },
-          "extract": "José Ignacio Gregorio Comonfort de los Ríos, fue un político y militar mexicano que se desempeñó como presidente de México, en calidad de interino, del 11 de diciembre de 1855 al 30 de noviembre de 1857, y constitucional, del 1 de diciembre de 1857 al 21 de enero de 1858. Su gobierno es criticado por ser el preludio de la Guerra de Reforma y por haber dado un autogolpe de Estado, al traicionar a la Constitución al adherirse al Plan de Tacubaya.",
-          "extract_html": "<p><b>José Ignacio Gregorio Comonfort de los Ríos</b>, fue un político y militar mexicano que se desempeñó como presidente de México, en calidad de interino, del 11 de diciembre de 1855 al 30 de noviembre de 1857, y constitucional, del 1 de diciembre de 1857 al 21 de enero de 1858. Su gobierno es criticado por ser el preludio de la Guerra de Reforma y por haber dado un autogolpe de Estado, al traicionar a la Constitución al adherirse al Plan de Tacubaya.</p>",
-          "normalizedtitle": "Ignacio Comonfort"
-        }
-      ],
-      "year": 1855
-    },
-    {
-      "text": "Se lleva a cabo el Festival de la canción de Eurovisión Junior en Ereván, capital de Armenia, con el triunfo de Francia siendo representada por Lisandro y su canción \"Oh Maman!\".",
-      "pages": [],
-      "year": 2022
-    },
-    {
-      "text": "la cantante Taylor Swift lanza su noveno álbum de estudio evermore.",
-      "pages": [
-        {
-          "type": "standard",
-          "title": "Taylor_Swift",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Taylor Swift</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q26876",
-          "titles": {
-            "canonical": "Taylor_Swift",
-            "normalized": "Taylor Swift",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Taylor Swift</span></span>"
-          },
-          "pageid": 1831879,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Taylor_Swift_at_the_2023_MTV_Video_Music_Awards_4.png/330px-Taylor_Swift_at_the_2023_MTV_Video_Music_Awards_4.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Dina_Boluarte_Diciembre_2024.jpg/330px-Dina_Boluarte_Diciembre_2024.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
             "width": 330,
             "height": 440
           },
           "originalimage": {
-            "source": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Taylor_Swift_at_the_2023_MTV_Video_Music_Awards_4.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-            "width": 1703,
-            "height": 2270
+            "source": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Dina_Boluarte_Diciembre_2024.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "width": 1013,
+            "height": 1352
           },
           "lang": "es",
           "dir": "ltr",
-          "revision": "176663328",
-          "tid": "2a2b7928-f363-11f1-acd0-7dfdaaef1b4e",
-          "timestamp": "2026-12-08T23:57:46Z",
-          "description": "cantautora estadounidense",
+          "revision": "176694914",
+          "tid": "b1bee684-f521-11f1-a1a5-ecb5841a6669",
+          "timestamp": "2026-12-11T05:14:09Z",
+          "description": "presidenta del Perú de 2022 a 2025",
           "description_source": "central",
           "content_urls": {
             "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Taylor_Swift",
-              "revisions": "https://es.wikipedia.org/wiki/Taylor_Swift?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Taylor_Swift?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Taylor_Swift"
+              "page": "https://es.wikipedia.org/wiki/Dina_Boluarte",
+              "revisions": "https://es.wikipedia.org/wiki/Dina_Boluarte?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Dina_Boluarte?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Dina_Boluarte"
             },
             "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Taylor_Swift",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Taylor_Swift",
-              "edit": "https://es.wikipedia.org/wiki/Taylor_Swift?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Taylor_Swift"
+              "page": "https://es.wikipedia.org/wiki/Dina_Boluarte",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Dina_Boluarte",
+              "edit": "https://es.wikipedia.org/wiki/Dina_Boluarte?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Dina_Boluarte"
             }
           },
-          "extract": "Taylor Alison Swift es una cantautora estadounidense. Sus composiciones y sus reinvenciones artísticas la han convertido en un icono cultural del siglo XXI. Es la artista musical con mayores ingresos por conciertos en directo, la mujer más rica del mundo de la música y una de las artistas musicales con más ventas de todos los tiempos.",
-          "extract_html": "<p><b>Taylor Alison Swift</b> es una cantautora estadounidense. Sus composiciones y sus reinvenciones artísticas la han convertido en un icono cultural del siglo <span style=\"text-transform:lowercase\">XXI</span>. Es la artista musical con mayores ingresos por conciertos en directo, la mujer más rica del mundo de la música y una de las artistas musicales con más ventas de todos los tiempos.</p>",
-          "normalizedtitle": "Taylor Swift"
-        },
-        {
-          "type": "standard",
-          "title": "Evermore_(álbum_de_Taylor_Swift)",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Evermore (álbum de Taylor Swift)</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q104092260",
-          "titles": {
-            "canonical": "Evermore_(álbum_de_Taylor_Swift)",
-            "normalized": "Evermore (álbum de Taylor Swift)",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Evermore (álbum de Taylor Swift)</span></span>"
-          },
-          "pageid": 9711433,
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "176285832",
-          "tid": "02cfd33f-dfa4-11f1-a366-a86a71f45f5a",
-          "timestamp": "2026-11-13T20:51:34Z",
-          "description": "noveno álbum de Taylor Swift de 2020",
-          "description_source": "central",
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Evermore_(%C3%A1lbum_de_Taylor_Swift)",
-              "revisions": "https://es.wikipedia.org/wiki/Evermore_(%C3%A1lbum_de_Taylor_Swift)?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Evermore_(%C3%A1lbum_de_Taylor_Swift)?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Evermore_(%C3%A1lbum_de_Taylor_Swift)"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Evermore_(%C3%A1lbum_de_Taylor_Swift)",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Evermore_(%C3%A1lbum_de_Taylor_Swift)",
-              "edit": "https://es.wikipedia.org/wiki/Evermore_(%C3%A1lbum_de_Taylor_Swift)?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Evermore_(%C3%A1lbum_de_Taylor_Swift)"
-            }
-          },
-          "extract": "Evermore es el noveno álbum de estudio de la cantautora estadounidense Taylor Swift. Fue lanzado el 11 de diciembre de 2020, a través de Republic Records, menos de cinco meses después del octavo álbum de estudio de Swift, Folklore (2020). Producto de la extensa colaboración de Swift con su productor de Folklore, Aaron Dessner, Evermore es una secuela conceptual de su predecesor, siendo ambos álbumes sorpresa anunciados horas antes de su lanzamiento. Swift describió Evermore como un \"disco hermano\" de Folklore.",
-          "extract_html": "<p><i><b>Evermore</b></i> es el noveno álbum de estudio de la cantautora estadounidense Taylor Swift. Fue lanzado el 11 de diciembre de 2020, a través de Republic Records, menos de cinco meses después del octavo álbum de estudio de Swift, <i>Folklore</i> (2020). Producto de la extensa colaboración de Swift con su productor de <i>Folklore</i>, Aaron Dessner, <i>Evermore</i> es una secuela conceptual de su predecesor, siendo ambos álbumes sorpresa anunciados horas antes de su lanzamiento. Swift describió <i>Evermore</i> como un \"disco hermano\" de <i>Folklore</i>.</p>",
-          "normalizedtitle": "Evermore (álbum de Taylor Swift)"
+          "extract": "Dina Ercilia Boluarte Zegarra es una abogada y política peruana que ejerció como presidenta de la República del Perú desde el 7 de diciembre de 2022 hasta su destitución el 10 de octubre de 2025. Su gobierno fue el de mayor duración en medio de las constantes crisis políticas que vivió el país durante los quinquenios 2016-2021 y 2021-2026.",
+          "extract_html": "<p><b>Dina Ercilia Boluarte Zegarra</b> es una abogada y política peruana que ejerció como presidenta de la República del Perú desde el 7 de diciembre de 2022 hasta su destitución el 10 de octubre de 2025. Su gobierno fue el de mayor duración en medio de las constantes crisis políticas que vivió el país durante los quinquenios 2016-2021 y 2021-2026.</p>",
+          "normalizedtitle": "Dina Boluarte"
         }
       ],
-      "year": 2020
+      "year": 2022
     },
     {
-      "text": "en la provincia de Buenos Aires, asume el gobernador Axel Kicillof junto a Verónica Magario como vicegobernadora.",
+      "text": "se reabre la basílica de Guadalupe para la visita de peregrinos celebrando el 490 aniversario del milagro del Tepeyac siendo que en 2020 fue cerrada por la pandemia del covid‑19.",
       "pages": [
         {
           "type": "standard",
-          "title": "Provincia_de_Buenos_Aires",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Provincia de Buenos Aires</span></span>",
+          "title": "Basílica_de_Santa_María_de_Guadalupe",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Basílica de Santa María de Guadalupe</span></span>",
           "namespace": {
             "id": 0,
             "text": ""
           },
-          "wikibase_item": "Q44754",
+          "wikibase_item": "Q305419",
           "titles": {
-            "canonical": "Provincia_de_Buenos_Aires",
-            "normalized": "Provincia de Buenos Aires",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Provincia de Buenos Aires</span></span>"
+            "canonical": "Basílica_de_Santa_María_de_Guadalupe",
+            "normalized": "Basílica de Santa María de Guadalupe",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Basílica de Santa María de Guadalupe</span></span>"
           },
-          "pageid": 16363,
+          "pageid": 138774,
           "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Cnel_Suar%C3%A9z%2C_Buenos_Aires%2C_Argentina_-_panoramio_%283%29.jpg/330px-Cnel_Suar%C3%A9z%2C_Buenos_Aires%2C_Argentina_-_panoramio_%283%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Bas%C3%ADlica_de_Santa_Mar%C3%ADa_de_Guadalupe_2018.jpg/330px-Bas%C3%ADlica_de_Santa_Mar%C3%ADa_de_Guadalupe_2018.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
             "width": 330,
             "height": 248
           },
           "originalimage": {
-            "source": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Cnel_Suar%C3%A9z%2C_Buenos_Aires%2C_Argentina_-_panoramio_%283%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-            "width": 3648,
-            "height": 2736
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Bas%C3%ADlica_de_Santa_Mar%C3%ADa_de_Guadalupe_2018.jpg/3840px-Bas%C3%ADlica_de_Santa_Mar%C3%ADa_de_Guadalupe_2018.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 4032,
+            "height": 3024
           },
           "lang": "es",
           "dir": "ltr",
-          "revision": "176683706",
-          "tid": "75d74339-f487-11f1-b4c9-6f4279911c30",
-          "timestamp": "2026-12-10T10:50:06Z",
-          "description": "provincia de Argentina",
+          "revision": "176459341",
+          "tid": "bfe5f3b9-e8e1-11f1-b760-6f1f04c05b32",
+          "timestamp": "2026-11-25T15:06:11Z",
+          "description": "conjunto religioso en la Ciudad de México",
           "description_source": "central",
           "coordinates": {
-            "lat": -37,
-            "lon": -60
+            "lat": 19.484444,
+            "lon": -99.117222
           },
           "content_urls": {
             "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Provincia_de_Buenos_Aires",
-              "revisions": "https://es.wikipedia.org/wiki/Provincia_de_Buenos_Aires?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Provincia_de_Buenos_Aires?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Provincia_de_Buenos_Aires"
+              "page": "https://es.wikipedia.org/wiki/Bas%C3%ADlica_de_Santa_Mar%C3%ADa_de_Guadalupe",
+              "revisions": "https://es.wikipedia.org/wiki/Bas%C3%ADlica_de_Santa_Mar%C3%ADa_de_Guadalupe?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Bas%C3%ADlica_de_Santa_Mar%C3%ADa_de_Guadalupe?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Bas%C3%ADlica_de_Santa_Mar%C3%ADa_de_Guadalupe"
             },
             "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Provincia_de_Buenos_Aires",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Provincia_de_Buenos_Aires",
-              "edit": "https://es.wikipedia.org/wiki/Provincia_de_Buenos_Aires?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Provincia_de_Buenos_Aires"
+              "page": "https://es.wikipedia.org/wiki/Bas%C3%ADlica_de_Santa_Mar%C3%ADa_de_Guadalupe",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Bas%C3%ADlica_de_Santa_Mar%C3%ADa_de_Guadalupe",
+              "edit": "https://es.wikipedia.org/wiki/Bas%C3%ADlica_de_Santa_Mar%C3%ADa_de_Guadalupe?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Bas%C3%ADlica_de_Santa_Mar%C3%ADa_de_Guadalupe"
             }
           },
-          "extract": "Buenos Aires, en el texto de la Constitución provincial: Provincia de Buenos Aires, es una de las veinticuatro jurisdicciones de primer orden o «estados autogobernados» que conforman la República Argentina, uno de los veinticuatro distritos electorales legislativos nacionales y una de las veintitrés provincias que integran el país. Su capital es La Plata y su ciudad más poblada es Mar del Plata.",
-          "extract_html": "<p><b>Buenos Aires</b>, en el texto de la Constitución provincial: <b>Provincia de Buenos Aires</b>, es una de las veinticuatro jurisdicciones de primer orden o «estados autogobernados» que conforman la República Argentina, uno de los veinticuatro distritos electorales legislativos nacionales y una de las veintitrés provincias que integran el país. Su capital es La Plata y su ciudad más poblada es Mar del Plata.</p>",
-          "normalizedtitle": "Provincia de Buenos Aires"
+          "extract": "La basílica de Santa María de Guadalupe, llamada oficialmente Insigne y Nacional Basílica de Santa María de Guadalupe, es un santuario de la Iglesia católica, dedicado a la Virgen María en su advocación de Guadalupe, ubicado al pie del Cerro del Tepeyac en la alcaldía Gustavo A. Madero de la Ciudad de México. Pertenece a la arquidiócesis Primada de México por medio de la Vicaría Episcopal de Guadalupe que desde el 12 de julio de 2026 se encuentra al cuidado del canónigo Daniel Víctor Villalobos Ortiz quien tiene el título de vicario general y episcopal de Guadalupe y rector de la basílica.",
+          "extract_html": "<p>La <b>basílica de Santa María de Guadalupe</b>, llamada oficialmente <b>Insigne y Nacional Basílica de Santa María de Guadalupe</b>, es un santuario de la Iglesia católica, dedicado a la Virgen María en su advocación de Guadalupe, ubicado al pie del Cerro del Tepeyac en la alcaldía Gustavo A. Madero de la Ciudad de México. Pertenece a la arquidiócesis Primada de México por medio de la Vicaría Episcopal de Guadalupe que desde el 12 de julio de 2026 se encuentra al cuidado del canónigo Daniel Víctor Villalobos Ortiz quien tiene el título de vicario general y episcopal de Guadalupe y rector de la basílica.</p>",
+          "normalizedtitle": "Basílica de Santa María de Guadalupe"
         },
         {
           "type": "standard",
-          "title": "Axel_Kicillof",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Axel Kicillof</span></span>",
+          "title": "Pandemia_de_COVID-19",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Pandemia de COVID-19</span></span>",
           "namespace": {
             "id": 0,
             "text": ""
           },
-          "wikibase_item": "Q3754443",
+          "wikibase_item": "Q81068910",
           "titles": {
-            "canonical": "Axel_Kicillof",
-            "normalized": "Axel Kicillof",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Axel Kicillof</span></span>"
+            "canonical": "Pandemia_de_COVID-19",
+            "normalized": "Pandemia de COVID-19",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Pandemia de COVID-19</span></span>"
           },
-          "pageid": 4986092,
+          "pageid": 9259143,
           "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/20260417_Barcelona_Reuni%C3%B3n_Petro_Kicillof_1_%28cropped%29.jpg/330px-20260417_Barcelona_Reuni%C3%B3n_Petro_Kicillof_1_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/COVID-19_Outbreak_World_Map_per_Capita.svg/langes-330px-COVID-19_Outbreak_World_Map_per_Capita.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
             "width": 330,
-            "height": 429
+            "height": 169
           },
           "originalimage": {
-            "source": "https://upload.wikimedia.org/wikipedia/commons/8/8e/20260417_Barcelona_Reuni%C3%B3n_Petro_Kicillof_1_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-            "width": 1068,
-            "height": 1390
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/COVID-19_Outbreak_World_Map_per_Capita.svg/langes-3840px-COVID-19_Outbreak_World_Map_per_Capita.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 2921,
+            "height": 1500
           },
           "lang": "es",
           "dir": "ltr",
-          "revision": "176287602",
-          "tid": "5ac407b3-dfb7-11f1-92c0-48645218707b",
-          "timestamp": "2026-11-13T23:10:02Z",
-          "description": "economista y político argentino",
+          "revision": "175676157",
+          "tid": "8cf16571-c0e1-11f1-91a6-765278132d18",
+          "timestamp": "2026-10-05T17:23:59Z",
+          "description": "epidemia global de la enfermedad ocasionada por el virus SARS-CoV-2",
           "description_source": "central",
           "content_urls": {
             "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Axel_Kicillof",
-              "revisions": "https://es.wikipedia.org/wiki/Axel_Kicillof?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Axel_Kicillof?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Axel_Kicillof"
+              "page": "https://es.wikipedia.org/wiki/Pandemia_de_COVID-19",
+              "revisions": "https://es.wikipedia.org/wiki/Pandemia_de_COVID-19?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Pandemia_de_COVID-19?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Pandemia_de_COVID-19"
             },
             "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Axel_Kicillof",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Axel_Kicillof",
-              "edit": "https://es.wikipedia.org/wiki/Axel_Kicillof?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Axel_Kicillof"
+              "page": "https://es.wikipedia.org/wiki/Pandemia_de_COVID-19",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Pandemia_de_COVID-19",
+              "edit": "https://es.wikipedia.org/wiki/Pandemia_de_COVID-19?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Pandemia_de_COVID-19"
             }
           },
-          "extract": "Axel Kicillof es un economista, político, docente e investigador argentino. Desde el 11 de diciembre de 2019 se desempeña como gobernador de la provincia de Buenos Aires, cargo para el que fue reelecto en 2023. Es miembro de Fuerza Patria, coalición de tendencia peronista y progresista.",
-          "extract_html": "<p><b>Axel Kicillof</b> es un economista, político, docente e investigador argentino. Desde el 11 de diciembre de 2019 se desempeña como gobernador de la provincia de Buenos Aires, cargo para el que fue reelecto en 2023. Es miembro de Fuerza Patria, coalición de tendencia peronista y progresista.</p>",
-          "normalizedtitle": "Axel Kicillof"
-        },
-        {
-          "type": "standard",
-          "title": "Verónica_Magario",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Verónica Magario</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q21480801",
-          "titles": {
-            "canonical": "Verónica_Magario",
-            "normalized": "Verónica Magario",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Verónica Magario</span></span>"
-          },
-          "pageid": 7134452,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Marc_Stanley_y_Ver%C3%B3nica_Magario_%28cropped%29.jpg/330px-Marc_Stanley_y_Ver%C3%B3nica_Magario_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 448
-          },
-          "originalimage": {
-            "source": "https://upload.wikimedia.org/wikipedia/commons/3/33/Marc_Stanley_y_Ver%C3%B3nica_Magario_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-            "width": 342,
-            "height": 464
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "176602168",
-          "tid": "49f037a2-f029-11f1-8da3-56cedb39bc04",
-          "timestamp": "2026-12-04T21:25:55Z",
-          "description": "política argentina",
-          "description_source": "central",
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Ver%C3%B3nica_Magario",
-              "revisions": "https://es.wikipedia.org/wiki/Ver%C3%B3nica_Magario?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Ver%C3%B3nica_Magario?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Ver%C3%B3nica_Magario"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Ver%C3%B3nica_Magario",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Ver%C3%B3nica_Magario",
-              "edit": "https://es.wikipedia.org/wiki/Ver%C3%B3nica_Magario?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Ver%C3%B3nica_Magario"
-            }
-          },
-          "extract": "Verónica María Magario es una política y docente argentina, integrante del Partido Justicialista.",
-          "extract_html": "<p><b>Verónica María Magario</b> es una política y docente argentina, integrante del Partido Justicialista.</p>",
-          "normalizedtitle": "Verónica Magario"
+          "extract": "La pandemia de COVID-19, conocida también como pandemia de coronavirus, fue una pandemia derivada de la enfermedad causada por el virus SARS-CoV-2. Inicialmente fue llamada «neumonía de Wuhan», puesto que los primeros casos fueron identificados en diciembre de 2019 en la ciudad china de Wuhan, al reportarse casos de un grupo de personas enfermas con un tipo de neumonía desconocida. La mayoría de los afectados tenía vinculación con trabajadores del Mercado mayorista de mariscos de Huanan. La Organización Mundial de la Salud (OMS) la declaró una emergencia de salud pública de importancia internacional el 30 de enero de 2020, condición que mantuvo hasta el 5 de mayo de 2023, cuando la OMS decretó el fin de la emergencia sanitaria. El curso de la enfermedad se encuentra en endémico, debido a que ya no se reportan casos con tanta frecuencia como en sus primeros años.",
+          "extract_html": "<p>La <b>pandemia de COVID-19</b>, conocida también como <b>pandemia de coronavirus</b>, fue una pandemia derivada de la enfermedad causada por el virus SARS-CoV-2. Inicialmente fue llamada «neumonía de Wuhan», puesto que los primeros casos fueron identificados en diciembre de 2019 en la ciudad china de Wuhan, al reportarse casos de un grupo de personas enfermas con un tipo de neumonía desconocida. La mayoría de los afectados tenía vinculación con trabajadores del Mercado mayorista de mariscos de Huanan. La Organización Mundial de la Salud (OMS) la declaró una emergencia de salud pública de importancia internacional el 30 de enero de 2020, condición que mantuvo hasta el 5 de mayo de 2023, cuando la OMS decretó el fin de la emergencia sanitaria. El curso de la enfermedad se encuentra en endémico, debido a que ya no se reportan casos con tanta frecuencia como en sus primeros años.</p>",
+          "normalizedtitle": "Pandemia de COVID-19"
         }
       ],
-      "year": 2019
+      "year": 2021
     },
     {
-      "text": "en Ecuador, Otto Sonnenholzner se convierte en el tercer vicepresidente del gobierno de Lenín Moreno, tras el arresto de Jorge Glas y la renuncia de María Alejandra Vicuña.",
+      "text": "tras 70 años de «sequía», el equipo de futbol Atlas rompe la racha de no ser campeones del fútbol mexicano y una de las peores del fútbol mundial, al coronarse campeón de Grita México 2021, ante el Club León en tanda de penales.",
       "pages": [
         {
           "type": "standard",
-          "title": "Ecuador",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Ecuador</span></span>",
+          "title": "Atlas_Fútbol_Club",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Atlas Fútbol Club</span></span>",
           "namespace": {
             "id": 0,
             "text": ""
           },
-          "wikibase_item": "Q736",
+          "wikibase_item": "Q1023532",
           "titles": {
-            "canonical": "Ecuador",
-            "normalized": "Ecuador",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Ecuador</span></span>"
+            "canonical": "Atlas_Fútbol_Club",
+            "normalized": "Atlas Fútbol Club",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Atlas Fútbol Club</span></span>"
           },
-          "pageid": 3311,
+          "pageid": 117305,
           "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Flag_of_Ecuador.svg/langes-330px-Flag_of_Ecuador.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/F%C3%BAtbol_Club_Atlas.svg/langes-330px-F%C3%BAtbol_Club_Atlas.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
             "width": 330,
-            "height": 220
+            "height": 370
           },
           "originalimage": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Flag_of_Ecuador.svg/langes-1920px-Flag_of_Ecuador.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 1440,
-            "height": 960
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/F%C3%BAtbol_Club_Atlas.svg/langes-250px-F%C3%BAtbol_Club_Atlas.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 215,
+            "height": 241
           },
           "lang": "es",
           "dir": "ltr",
-          "revision": "176674117",
-          "tid": "7fb762ca-f403-11f1-95e8-ab7d7e4fe8bf",
-          "timestamp": "2026-12-09T19:05:29Z",
-          "description": "país de América del Sur desde 1830",
+          "revision": "176688263",
+          "tid": "d4bcad78-f4c7-11f1-8c0f-05c46a15820a",
+          "timestamp": "2026-12-10T18:30:53Z",
+          "description": "club de fútbol mexicano de Guadalajara, Jalisco",
           "description_source": "central",
           "content_urls": {
             "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Ecuador",
-              "revisions": "https://es.wikipedia.org/wiki/Ecuador?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Ecuador?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Ecuador"
+              "page": "https://es.wikipedia.org/wiki/Atlas_F%C3%BAtbol_Club",
+              "revisions": "https://es.wikipedia.org/wiki/Atlas_F%C3%BAtbol_Club?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Atlas_F%C3%BAtbol_Club?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Atlas_F%C3%BAtbol_Club"
             },
             "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Ecuador",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Ecuador",
-              "edit": "https://es.wikipedia.org/wiki/Ecuador?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Ecuador"
+              "page": "https://es.wikipedia.org/wiki/Atlas_F%C3%BAtbol_Club",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Atlas_F%C3%BAtbol_Club",
+              "edit": "https://es.wikipedia.org/wiki/Atlas_F%C3%BAtbol_Club?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Atlas_F%C3%BAtbol_Club"
             }
           },
-          "extract": "Ecuador, oficialmente República del Ecuador, es un país soberano ubicado en la región noroccidental de América del Sur. Está constituido como un Estado social, democrático, de derecho y plurinacional, cuya forma de gobierno es la de una república presidencialista, unitaria y descentralizada. Su capital es Quito, y su ciudad más poblada es Guayaquil. Es miembro de la Comunidad Andina y está organizado en veinticuatro provincias que a su vez se subdividen en cantones. Limita al norte con Colombia, al este y sur con Perú, y al oeste con el océano Pacífico, el cual lo separa del archipiélago de Colón o islas Galápagos por aproximadamente mil kilómetros de la costa continental, entre la península de Santa Elena y la isla San Cristóbal. Limita, así mismo, con Costa Rica por la frontera marítima de la región insular. La línea equinoccial o paralelo 0° atraviesa el país y divide los territorios continental e insular en dos, quedando así la mayor parte del territorio ecuatoriano en el hemisferio sur.",
-          "extract_html": "<p><b>Ecuador</b>, oficialmente <b>República del Ecuador</b>, es un país soberano ubicado en la región noroccidental de América del Sur. Está constituido como un Estado social, democrático, de derecho y plurinacional, cuya forma de gobierno es la de una república presidencialista, unitaria y descentralizada. Su capital es Quito, y su ciudad más poblada es Guayaquil. Es miembro de la Comunidad Andina y está organizado en veinticuatro provincias que a su vez se subdividen en cantones. Limita al norte con Colombia, al este y sur con Perú, y al oeste con el océano Pacífico, el cual lo separa del archipiélago de Colón o islas Galápagos por aproximadamente mil kilómetros de la costa continental, entre la península de Santa Elena y la isla San Cristóbal. Limita, así mismo, con Costa Rica por la frontera marítima de la región insular. La línea equinoccial o paralelo 0° atraviesa el país y divide los territorios continental e insular en dos, quedando así la mayor parte del territorio ecuatoriano en el hemisferio sur.</p>",
-          "normalizedtitle": "Ecuador"
+          "extract": "El Atlas Fútbol Club es un equipo de fútbol de la Primera División de México, originario de la ciudad de Guadalajara, Jalisco. Fundado el 15 de agosto de 1916, el equipo recibe su nombre en honor al titán de la mitología griega Atlas, ya que según comentó uno de los fundadores, Juan José \"Lico\" Cortina, «nos sentíamos el sostén del mundo».",
+          "extract_html": "<p>El <b>Atlas Fútbol Club</b> es un equipo de fútbol de la Primera División de México, originario de la ciudad de Guadalajara, Jalisco. Fundado el 15 de agosto de 1916, el equipo recibe su nombre en honor al titán de la mitología griega Atlas, ya que según comentó uno de los fundadores, Juan José \"Lico\" Cortina, «nos sentíamos el sostén del mundo».</p>",
+          "normalizedtitle": "Atlas Fútbol Club"
         },
         {
           "type": "standard",
-          "title": "Otto_Sonnenholzner",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Otto Sonnenholzner</span></span>",
+          "title": "Torneo_Apertura_2021_(México)",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Torneo Apertura 2021 (México)</span></span>",
           "namespace": {
             "id": 0,
             "text": ""
           },
-          "wikibase_item": "Q59510424",
+          "wikibase_item": "Q106602662",
           "titles": {
-            "canonical": "Otto_Sonnenholzner",
-            "normalized": "Otto Sonnenholzner",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Otto Sonnenholzner</span></span>"
+            "canonical": "Torneo_Apertura_2021_(México)",
+            "normalized": "Torneo Apertura 2021 (México)",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Torneo Apertura 2021 (México)</span></span>"
           },
-          "pageid": 8751910,
+          "pageid": 9872862,
           "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/2019_02_25_ecuador-2_%2846296160975%29_%28cropped%29.jpg/330px-2019_02_25_ecuador-2_%2846296160975%29_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Estadio_Jalisco_06022022.jpg/330px-Estadio_Jalisco_06022022.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
             "width": 330,
-            "height": 462
+            "height": 248
           },
           "originalimage": {
-            "source": "https://upload.wikimedia.org/wikipedia/commons/8/83/2019_02_25_ecuador-2_%2846296160975%29_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-            "width": 1419,
-            "height": 1986
+            "source": "https://upload.wikimedia.org/wikipedia/commons/8/82/Estadio_Jalisco_06022022.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "width": 3264,
+            "height": 2448
           },
           "lang": "es",
           "dir": "ltr",
-          "revision": "175423421",
-          "tid": "67f4b322-b3ad-11f1-a0c4-622a3cf4bfec",
-          "timestamp": "2026-09-18T22:07:58Z",
-          "description": "empresario, radiodifusor y economista ecuatoriano",
+          "revision": "173525462",
+          "tid": "435ad37d-530a-11f1-9901-454e358faede",
+          "timestamp": "2026-05-18T22:38:17Z",
+          "description": "Torneo Apertura 2021 de la Primera División de México",
           "description_source": "central",
           "content_urls": {
             "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Otto_Sonnenholzner",
-              "revisions": "https://es.wikipedia.org/wiki/Otto_Sonnenholzner?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Otto_Sonnenholzner?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Otto_Sonnenholzner"
+              "page": "https://es.wikipedia.org/wiki/Torneo_Apertura_2021_(M%C3%A9xico)",
+              "revisions": "https://es.wikipedia.org/wiki/Torneo_Apertura_2021_(M%C3%A9xico)?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Torneo_Apertura_2021_(M%C3%A9xico)?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Torneo_Apertura_2021_(M%C3%A9xico)"
             },
             "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Otto_Sonnenholzner",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Otto_Sonnenholzner",
-              "edit": "https://es.wikipedia.org/wiki/Otto_Sonnenholzner?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Otto_Sonnenholzner"
+              "page": "https://es.wikipedia.org/wiki/Torneo_Apertura_2021_(M%C3%A9xico)",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Torneo_Apertura_2021_(M%C3%A9xico)",
+              "edit": "https://es.wikipedia.org/wiki/Torneo_Apertura_2021_(M%C3%A9xico)?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Torneo_Apertura_2021_(M%C3%A9xico)"
             }
           },
-          "extract": "Otto Ramón Sonnenholzner Sper es un empresario, radiodifusor y economista ecuatoriano. Durante el gobierno de Lenín Moreno, tras la renuncia de María Alejandra Vicuña, fue electo vicepresidente del Ecuador por la Asamblea Nacional, el 11 de diciembre de 2018; desempeñándose en el cargo hasta su renuncia, el 10 de julio de 2020. Fue candidato presidencial de la coalición Actuemos, conformada por Avanza y el Partido SUMA, en las elecciones extraordinarias de 2023.",
-          "extract_html": "<p><b>Otto Ramón Sonnenholzner Sper</b> es un empresario, radiodifusor y economista ecuatoriano. Durante el gobierno de Lenín Moreno, tras la renuncia de María Alejandra Vicuña, fue electo vicepresidente del Ecuador por la Asamblea Nacional, el 11 de diciembre de 2018; desempeñándose en el cargo hasta su renuncia, el 10 de julio de 2020. Fue candidato presidencial de la coalición Actuemos, conformada por Avanza y el Partido SUMA, en las elecciones extraordinarias de 2023.</p>",
-          "normalizedtitle": "Otto Sonnenholzner"
+          "extract": "El Torneo Apertura 2021 o también llamado Torneo Grita México Apertura 2021 fue la centésima sexta edición del campeonato de liga de la Primera División del fútbol mexicano; se trató del 51.° torneo corto, luego del cambio en el formato de competencia, con el que se inauguró la temporada 2021-2022.",
+          "extract_html": "<p>El <b>Torneo Apertura 2021</b> o también llamado <b>Torneo Grita México Apertura 2021</b> fue la centésima sexta edición del campeonato de liga de la Primera División del fútbol mexicano; se trató del 51.° torneo corto, luego del cambio en el formato de competencia, con el que se inauguró la temporada 2021-2022.</p>",
+          "normalizedtitle": "Torneo Apertura 2021 (México)"
         },
         {
           "type": "standard",
-          "title": "Gobierno_de_Lenín_Moreno",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Gobierno de Lenín Moreno</span></span>",
+          "title": "Club_León",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Club León</span></span>",
           "namespace": {
             "id": 0,
             "text": ""
           },
-          "wikibase_item": "Q29477814",
+          "wikibase_item": "Q633223",
           "titles": {
-            "canonical": "Gobierno_de_Lenín_Moreno",
-            "normalized": "Gobierno de Lenín Moreno",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Gobierno de Lenín Moreno</span></span>"
+            "canonical": "Club_León",
+            "normalized": "Club León",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Club León</span></span>"
           },
-          "pageid": 7881692,
-          "thumbnail": {
-            "source": "https://upload.wikimedia.org/wikipedia/commons/a/ac/A_Len%C3%ADn_Moreno_%28Transmisi%C3%B3n_del_Mando_Presidencial_Ecuador_2017%29_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-            "width": 316,
-            "height": 434
-          },
-          "originalimage": {
-            "source": "https://upload.wikimedia.org/wikipedia/commons/a/ac/A_Len%C3%ADn_Moreno_%28Transmisi%C3%B3n_del_Mando_Presidencial_Ecuador_2017%29_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-            "width": 316,
-            "height": 434
-          },
+          "pageid": 469170,
           "lang": "es",
           "dir": "ltr",
-          "revision": "176579049",
-          "tid": "ab6db26a-ef0a-11f1-93dd-8e5d0fadfb16",
-          "timestamp": "2026-12-03T11:14:13Z",
-          "description": "gobierno ecuatoriano",
+          "revision": "176690581",
+          "tid": "9385c94f-f4e2-11f1-b880-ca5d39e901e5",
+          "timestamp": "2026-12-10T21:42:20Z",
+          "description": "equipo de fútbol mexicano",
           "description_source": "central",
           "content_urls": {
             "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Gobierno_de_Len%C3%ADn_Moreno",
-              "revisions": "https://es.wikipedia.org/wiki/Gobierno_de_Len%C3%ADn_Moreno?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Gobierno_de_Len%C3%ADn_Moreno?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Gobierno_de_Len%C3%ADn_Moreno"
+              "page": "https://es.wikipedia.org/wiki/Club_Le%C3%B3n",
+              "revisions": "https://es.wikipedia.org/wiki/Club_Le%C3%B3n?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Club_Le%C3%B3n?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Club_Le%C3%B3n"
             },
             "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Gobierno_de_Len%C3%ADn_Moreno",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Gobierno_de_Len%C3%ADn_Moreno",
-              "edit": "https://es.wikipedia.org/wiki/Gobierno_de_Len%C3%ADn_Moreno?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Gobierno_de_Len%C3%ADn_Moreno"
+              "page": "https://es.wikipedia.org/wiki/Club_Le%C3%B3n",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Club_Le%C3%B3n",
+              "edit": "https://es.wikipedia.org/wiki/Club_Le%C3%B3n?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Club_Le%C3%B3n"
             }
           },
-          "extract": "El Gobierno de Lenín Moreno y su movimiento Alianza PAIS fue el régimen político que gobernó la República del Ecuador desde el 24 de mayo de 2017 hasta el 24 de mayo de 2021, en un inicio fue la continuación del proyecto político denominado «Revolución Ciudadana» iniciado por el gobierno de Rafael Correa desde el año 2007, el cual tuvo como objetivos la implementación del autodenominado socialismo del siglo XXI.",
-          "extract_html": "<p>El <b>Gobierno de Lenín Moreno</b> y su movimiento Alianza PAIS fue el régimen político que gobernó la República del Ecuador desde el 24 de mayo de 2017 hasta el 24 de mayo de 2021, en un inicio fue la continuación del proyecto político denominado «Revolución Ciudadana» iniciado por el gobierno de Rafael Correa desde el año 2007, el cual tuvo como objetivos la implementación del autodenominado socialismo del siglo XXI.</p>",
-          "normalizedtitle": "Gobierno de Lenín Moreno"
+          "extract": "El Club León es un club de fútbol profesional de México de la ciudad de León, ubicada en la región del Bajío mexicano, específicamente en el estado de Guanajuato. Juega en la Primera División de México, en la cual ocupa la octava posición en su clasificación histórica.",
+          "extract_html": "<p>El <b>Club León</b> es un club de fútbol profesional de México de la ciudad de León, ubicada en la región del Bajío mexicano, específicamente en el estado de Guanajuato. Juega en la Primera División de México, en la cual ocupa la octava posición en su clasificación histórica.</p>",
+          "normalizedtitle": "Club León"
+        }
+      ],
+      "year": 2021
+    },
+    {
+      "text": "el piloto australiano de Fórmula 1 Jack Brabham, consiguió en el Gran Premio de Estados Unidos su primer título mundial.",
+      "pages": [
+        {
+          "type": "standard",
+          "title": "Fórmula_1",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Fórmula 1</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q1968",
+          "titles": {
+            "canonical": "Fórmula_1",
+            "normalized": "Fórmula 1",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Fórmula 1</span></span>"
+          },
+          "pageid": 51705,
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "176678053",
+          "tid": "1b11fd2f-f42f-11f1-90aa-0bdc4eacc920",
+          "timestamp": "2026-12-10T00:17:38Z",
+          "description": "campeonato mundial de automovilismo",
+          "description_source": "central",
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/F%C3%B3rmula_1",
+              "revisions": "https://es.wikipedia.org/wiki/F%C3%B3rmula_1?action=history",
+              "edit": "https://es.wikipedia.org/wiki/F%C3%B3rmula_1?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:F%C3%B3rmula_1"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/F%C3%B3rmula_1",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/F%C3%B3rmula_1",
+              "edit": "https://es.wikipedia.org/wiki/F%C3%B3rmula_1?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:F%C3%B3rmula_1"
+            }
+          },
+          "extract": "El Campeonato Mundial de Fórmula 1 de la FIA, más conocido como Fórmula 1, F1 o Fórmula Uno, es la principal competición de automovilismo internacional y el campeonato de deportes de motor más popular y prestigioso del mundo. La entidad que la dirige es la Federación Internacional del Automóvil (FIA). Desde septiembre de 2016, tras la adquisición de Formula One Group, la empresa estadounidense Liberty Media es la responsable de gestionar y operar el campeonato.",
+          "extract_html": "<p>El <b>Campeonato Mundial de Fórmula 1 de la FIA</b>, más conocido como <b>Fórmula 1</b>, <b>F1</b> o <b>Fórmula Uno</b>, es la principal competición de automovilismo internacional y el campeonato de deportes de motor más popular y prestigioso del mundo. La entidad que la dirige es la Federación Internacional del Automóvil (FIA). Desde septiembre de 2016, tras la adquisición de Formula One Group, la empresa estadounidense Liberty Media es la responsable de gestionar y operar el campeonato.</p>",
+          "normalizedtitle": "Fórmula 1"
         },
         {
           "type": "standard",
-          "title": "Jorge_Glas",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Jorge Glas</span></span>",
+          "title": "Jack_Brabham",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Jack Brabham</span></span>",
           "namespace": {
             "id": 0,
             "text": ""
           },
-          "wikibase_item": "Q5935179",
+          "wikibase_item": "Q2125",
           "titles": {
-            "canonical": "Jorge_Glas",
-            "normalized": "Jorge Glas",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Jorge Glas</span></span>"
+            "canonical": "Jack_Brabham",
+            "normalized": "Jack Brabham",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Jack Brabham</span></span>"
           },
-          "pageid": 5544614,
+          "pageid": 161962,
           "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Nueva_Embajadora_en_Ecuador_present%C3%B3_Cartas_Credenciales_%2810594293813%29.jpg/330px-Nueva_Embajadora_en_Ecuador_present%C3%B3_Cartas_Credenciales_%2810594293813%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/BrabhamJack1966B.jpg/330px-BrabhamJack1966B.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
             "width": 330,
-            "height": 401
+            "height": 465
           },
           "originalimage": {
-            "source": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Nueva_Embajadora_en_Ecuador_present%C3%B3_Cartas_Credenciales_%2810594293813%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-            "width": 700,
-            "height": 850
+            "source": "https://upload.wikimedia.org/wikipedia/commons/e/e7/BrabhamJack1966B.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "width": 774,
+            "height": 1090
           },
           "lang": "es",
           "dir": "ltr",
-          "revision": "173342703",
-          "tid": "da5a9002-49e2-11f1-9473-811ab1602990",
-          "timestamp": "2026-05-07T07:03:30Z",
-          "description": "político ecuatoriano",
+          "revision": "173722990",
+          "tid": "057a88c1-5cd2-11f1-970c-f05136171ba4",
+          "timestamp": "2026-05-31T09:20:53Z",
+          "description": "piloto de automovilismo australiano",
           "description_source": "central",
           "content_urls": {
             "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Jorge_Glas",
-              "revisions": "https://es.wikipedia.org/wiki/Jorge_Glas?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Jorge_Glas?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Jorge_Glas"
+              "page": "https://es.wikipedia.org/wiki/Jack_Brabham",
+              "revisions": "https://es.wikipedia.org/wiki/Jack_Brabham?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Jack_Brabham?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Jack_Brabham"
             },
             "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Jorge_Glas",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Jorge_Glas",
-              "edit": "https://es.wikipedia.org/wiki/Jorge_Glas?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Jorge_Glas"
+              "page": "https://es.wikipedia.org/wiki/Jack_Brabham",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Jack_Brabham",
+              "edit": "https://es.wikipedia.org/wiki/Jack_Brabham?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Jack_Brabham"
             }
           },
-          "extract": "Jorge David Glas Espinel es un ingeniero eléctrico y político ecuatoriano, con doble nacionalidad ecuatoriana y alemana. Fue vicepresidente de la República del Ecuador desde el 24 de mayo de 2013 hasta el 6 de enero de 2018.",
-          "extract_html": "<p><b>Jorge David Glas Espinel</b> es un ingeniero eléctrico y político ecuatoriano, con doble nacionalidad ecuatoriana y alemana. Fue vicepresidente de la República del Ecuador desde el 24 de mayo de 2013 hasta el 6 de enero de 2018.</p>",
-          "normalizedtitle": "Jorge Glas"
+          "extract": "John Arthur Brabham, más conocido como Jack Brabham, fue un piloto y dueño de equipo de automovilismo australiano. Fue campeón de pilotos de Fórmula 1 en 1959, 1960 y 1966, subcampeón en 1967 y quinto en 1970, logrando un total de 14 victorias, 31 podios y 13 pole positions.",
+          "extract_html": "<p><b>John Arthur Brabham</b>, más conocido como <b>Jack Brabham</b>, fue un piloto y dueño de equipo de automovilismo australiano. Fue campeón de pilotos de Fórmula 1 en 1959, 1960 y 1966, subcampeón en 1967 y quinto en 1970, logrando un total de 14 victorias, 31 podios y 13 <i>pole positions</i>.</p>",
+          "normalizedtitle": "Jack Brabham"
         },
         {
+          "type": "no-extract",
+          "title": "Anexo:Gran_Premio_de_los_Estados_Unidos_de_1959",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-namespace\">Anexo</span><span class=\"mw-page-title-separator\">:</span><span class=\"mw-page-title-main\">Gran Premio de los Estados Unidos de 1959</span></span>",
+          "namespace": {
+            "id": 104,
+            "text": "Anexo"
+          },
+          "wikibase_item": "Q595242",
+          "titles": {
+            "canonical": "Anexo:Gran_Premio_de_los_Estados_Unidos_de_1959",
+            "normalized": "Anexo:Gran Premio de los Estados Unidos de 1959",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-namespace\">Anexo</span><span class=\"mw-page-title-separator\">:</span><span class=\"mw-page-title-main\">Gran Premio de los Estados Unidos de 1959</span></span>"
+          },
+          "pageid": 104360,
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "172534314",
+          "tid": "fff9b1f3-216a-11f1-a0bc-b4bc468ea735",
+          "timestamp": "2026-03-16T19:04:47Z",
+          "description": "competencia automovilística de Fórmula 1",
+          "description_source": "central",
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Anexo%3AGran_Premio_de_los_Estados_Unidos_de_1959",
+              "revisions": "https://es.wikipedia.org/wiki/Anexo%3AGran_Premio_de_los_Estados_Unidos_de_1959?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Anexo%3AGran_Premio_de_los_Estados_Unidos_de_1959?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Anexo_discusi%C3%B3n:Gran_Premio_de_los_Estados_Unidos_de_1959"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Anexo%3AGran_Premio_de_los_Estados_Unidos_de_1959",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Anexo%3AGran_Premio_de_los_Estados_Unidos_de_1959",
+              "edit": "https://es.wikipedia.org/wiki/Anexo%3AGran_Premio_de_los_Estados_Unidos_de_1959?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Anexo_discusi%C3%B3n:Gran_Premio_de_los_Estados_Unidos_de_1959"
+            }
+          },
+          "extract": "",
+          "extract_html": "",
+          "normalizedtitle": "Anexo:Gran Premio de los Estados Unidos de 1959"
+        }
+      ],
+      "year": 1959
+    },
+    {
+      "text": "Vicente Fernández, actor y cantante mexicano (n. 1940).",
+      "pages": [
+        {
           "type": "standard",
-          "title": "María_Alejandra_Vicuña",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">María Alejandra Vicuña</span></span>",
+          "title": "Vicente_Fernández",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Vicente Fernández</span></span>",
           "namespace": {
             "id": 0,
             "text": ""
           },
-          "wikibase_item": "Q41603596",
+          "wikibase_item": "Q119069",
           "titles": {
-            "canonical": "María_Alejandra_Vicuña",
-            "normalized": "María Alejandra Vicuña",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">María Alejandra Vicuña</span></span>"
+            "canonical": "Vicente_Fernández",
+            "normalized": "Vicente Fernández",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Vicente Fernández</span></span>"
           },
-          "pageid": 8120708,
+          "pageid": 130608,
           "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/SESI%C3%93N_SOLEMNE_INFORME_A_LA_NACI%C3%93N%2C_QUITO_24_DE_MAYO_2018._%2828454543258%29_%28cropped%29_%28cropped%29.jpg/330px-SESI%C3%93N_SOLEMNE_INFORME_A_LA_NACI%C3%93N%2C_QUITO_24_DE_MAYO_2018._%2828454543258%29_%28cropped%29_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Vicente_Fern%C3%A1ndez_-_Pepsi_Center_-_06.11.11.jpg/330px-Vicente_Fern%C3%A1ndez_-_Pepsi_Center_-_06.11.11.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
             "width": 330,
-            "height": 426
+            "height": 495
           },
           "originalimage": {
-            "source": "https://upload.wikimedia.org/wikipedia/commons/7/7b/SESI%C3%93N_SOLEMNE_INFORME_A_LA_NACI%C3%93N%2C_QUITO_24_DE_MAYO_2018._%2828454543258%29_%28cropped%29_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-            "width": 633,
-            "height": 818
+            "source": "https://upload.wikimedia.org/wikipedia/commons/1/14/Vicente_Fern%C3%A1ndez_-_Pepsi_Center_-_06.11.11.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "width": 2592,
+            "height": 3888
           },
           "lang": "es",
           "dir": "ltr",
-          "revision": "175113666",
-          "tid": "f1e2e7c1-a4a3-11f1-8eb1-f7ed1faaecf5",
-          "timestamp": "2026-08-30T18:52:27Z",
-          "description": "política ecuatoriana",
+          "revision": "176688138",
+          "tid": "8064fe27-f4c6-11f1-a8da-cc5e46f0d190",
+          "timestamp": "2026-12-10T18:21:22Z",
+          "description": "cantante y actor mexicano (1940-2021)",
           "description_source": "central",
           "content_urls": {
             "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Mar%C3%ADa_Alejandra_Vicu%C3%B1a",
-              "revisions": "https://es.wikipedia.org/wiki/Mar%C3%ADa_Alejandra_Vicu%C3%B1a?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Mar%C3%ADa_Alejandra_Vicu%C3%B1a?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Mar%C3%ADa_Alejandra_Vicu%C3%B1a"
+              "page": "https://es.wikipedia.org/wiki/Vicente_Fern%C3%A1ndez",
+              "revisions": "https://es.wikipedia.org/wiki/Vicente_Fern%C3%A1ndez?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Vicente_Fern%C3%A1ndez?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Vicente_Fern%C3%A1ndez"
             },
             "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Mar%C3%ADa_Alejandra_Vicu%C3%B1a",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Mar%C3%ADa_Alejandra_Vicu%C3%B1a",
-              "edit": "https://es.wikipedia.org/wiki/Mar%C3%ADa_Alejandra_Vicu%C3%B1a?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Mar%C3%ADa_Alejandra_Vicu%C3%B1a"
+              "page": "https://es.wikipedia.org/wiki/Vicente_Fern%C3%A1ndez",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Vicente_Fern%C3%A1ndez",
+              "edit": "https://es.wikipedia.org/wiki/Vicente_Fern%C3%A1ndez?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Vicente_Fern%C3%A1ndez"
             }
           },
-          "extract": "María Alejandra Vicuña Muñoz es una política ecuatoriana que ejerció como Vicepresidenta Constitucional de Ecuador en el gobierno de Lenín Moreno de manera interina entre octubre de 2017 y enero de 2018, y como titular oficial del cargo entre enero y diciembre de 2018.",
-          "extract_html": "<p><b>María Alejandra Vicuña Muñoz</b> es una política ecuatoriana que ejerció como Vicepresidenta Constitucional de Ecuador en el gobierno de Lenín Moreno de manera interina entre octubre de 2017 y enero de 2018, y como titular oficial del cargo entre enero y diciembre de 2018.</p>",
-          "normalizedtitle": "María Alejandra Vicuña"
+          "extract": "Vicente Fernández Gómez, apodado Chente o el Charro de Huentitán, fue un cantante y actor mexicano. Poseía un Extenso Rango Vocal logrando cantar varios G2 en canciones como \"Puras mentiras\" y alcanzando un C5 en la canción \"Julia\" en presentaciones en vivo durante su juventud, Su trabajo en la música le valió varios reconocimientos como dos premios Grammy, ocho premios Grammy Latinos, catorce premios Lo Nuestro y una estrella en el paseo de la fama de Hollywood.",
+          "extract_html": "<p><b>Vicente Fernández Gómez</b>, apodado <b>Chente</b> o <b>el Charro de Huentitán</b>, fue un cantante y actor mexicano. Poseía un Extenso Rango Vocal logrando cantar varios G2 en canciones como \"Puras mentiras\" y alcanzando un C5 en la canción \"Julia\" en presentaciones en vivo durante su juventud, Su trabajo en la música le valió varios reconocimientos como dos premios Grammy, ocho premios Grammy Latinos, catorce premios Lo Nuestro y una estrella en el paseo de la fama de Hollywood.</p>",
+          "normalizedtitle": "Vicente Fernández"
+        }
+      ],
+      "year": 2021
+    },
+    {
+      "text": "se lanza globalmente el videojuego Brawl Stars",
+      "pages": [
+        {
+          "type": "standard",
+          "title": "Brawl_Stars",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Brawl Stars</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q30330493",
+          "titles": {
+            "canonical": "Brawl_Stars",
+            "normalized": "Brawl Stars",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Brawl Stars</span></span>"
+          },
+          "pageid": 8796262,
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "176717674",
+          "tid": "6280d195-f663-11f1-a26e-e911e768f68c",
+          "timestamp": "2026-12-12T19:36:54Z",
+          "description": "videojuego de 2018",
+          "description_source": "central",
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Brawl_Stars",
+              "revisions": "https://es.wikipedia.org/wiki/Brawl_Stars?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Brawl_Stars?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Brawl_Stars"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Brawl_Stars",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Brawl_Stars",
+              "edit": "https://es.wikipedia.org/wiki/Brawl_Stars?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Brawl_Stars"
+            }
+          },
+          "extract": "Brawl Stars es un videojuego multijugador para móviles disponible para sistemas Android e iOS, desarrollado por Supercell.El juego se distribuye bajo el modelo free-to-play con compras integradas, donde varios jugadores se enfrentan entre ellos en partidas de equipo o en solitario con los personajes jugables.",
+          "extract_html": "<p><i><b>Brawl Stars</b></i> es un videojuego multijugador para móviles disponible para sistemas Android e iOS, desarrollado por Supercell.El juego se distribuye bajo el modelo <i>free-to-play</i> con compras integradas, donde varios jugadores se enfrentan entre ellos en partidas de equipo o en solitario con los personajes jugables.</p>",
+          "normalizedtitle": "Brawl Stars"
         }
       ],
       "year": 2018
-    },
-    {
-      "text": "en España, la banda terrorista ETA realiza un atentado en la casa cuartel de la Guardia Civil en Zaragoza, matando a 11 personas (entre ellos 5 niños) e hiriendo a más de 88.",
-      "pages": [
-        {
-          "type": "standard",
-          "title": "España",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">España</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q29",
-          "titles": {
-            "canonical": "España",
-            "normalized": "España",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">España</span></span>"
-          },
-          "pageid": 972,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Flag_of_the_Kingdom_of_Spain.svg/langes-330px-Flag_of_the_Kingdom_of_Spain.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 220
-          },
-          "originalimage": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Flag_of_the_Kingdom_of_Spain.svg/langes-960px-Flag_of_the_Kingdom_of_Spain.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 750,
-            "height": 500
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "176587989",
-          "tid": "4054cc94-ef6c-11f1-8bf4-091cb48606a8",
-          "timestamp": "2026-12-03T22:52:44Z",
-          "description": "país del suroeste de Europa",
-          "description_source": "central",
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Espa%C3%B1a",
-              "revisions": "https://es.wikipedia.org/wiki/Espa%C3%B1a?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Espa%C3%B1a?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Espa%C3%B1a"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Espa%C3%B1a",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Espa%C3%B1a",
-              "edit": "https://es.wikipedia.org/wiki/Espa%C3%B1a?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Espa%C3%B1a"
-            }
-          },
-          "extract": "España, formalmente Reino de España, es un país soberano transcontinental situado principalmente en el suroeste de Europa, con territorios en el norte de África. Constituido en un Estado social y Estado de Derecho, su forma de gobierno es la monarquía parlamentaria. Es uno de los veintisiete Estados de la Unión Europea y su capital y ciudad más poblada es Madrid.",
-          "extract_html": "<p><b>España</b>, formalmente <b>Reino de España</b>, es un país soberano transcontinental situado principalmente en el suroeste de Europa, con territorios en el norte de África. Constituido en un Estado social y Estado de Derecho, su forma de gobierno es la monarquía parlamentaria. Es uno de los veintisiete Estados de la Unión Europea y su capital y ciudad más poblada es Madrid.</p>",
-          "normalizedtitle": "España"
-        },
-        {
-          "type": "standard",
-          "title": "Euskadi_Ta_Askatasuna",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Euskadi Ta Askatasuna</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q42814",
-          "titles": {
-            "canonical": "Euskadi_Ta_Askatasuna",
-            "normalized": "Euskadi Ta Askatasuna",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Euskadi Ta Askatasuna</span></span>"
-          },
-          "pageid": 7261,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/ETA_Symbol.svg/langes-330px-ETA_Symbol.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 348
-          },
-          "originalimage": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/ETA_Symbol.svg/langes-250px-ETA_Symbol.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 236,
-            "height": 249
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "176599009",
-          "tid": "0a1b53cd-f00d-11f1-ba4b-7589b2edd6ff",
-          "timestamp": "2026-12-04T18:03:42Z",
-          "description": "organización armada y separatista vasca",
-          "description_source": "central",
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Euskadi_Ta_Askatasuna",
-              "revisions": "https://es.wikipedia.org/wiki/Euskadi_Ta_Askatasuna?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Euskadi_Ta_Askatasuna?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Euskadi_Ta_Askatasuna"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Euskadi_Ta_Askatasuna",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Euskadi_Ta_Askatasuna",
-              "edit": "https://es.wikipedia.org/wiki/Euskadi_Ta_Askatasuna?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Euskadi_Ta_Askatasuna"
-            }
-          },
-          "extract": "Euskadi Ta Askatasuna fue una organización terrorista nacionalista vasca que se proclamaba independentista, abertzale, socialista y revolucionaria. Durante sus sesenta años de historia, entre 1958 y 2018, surgieron diferentes organizaciones con el mismo nombre como resultado de diversas escisiones, coexistiendo en varias ocasiones algunas de ellas, de las cuales solo sobreviviría la conocida como ETA militar.",
-          "extract_html": "<p><b>Euskadi Ta Askatasuna</b> fue una organización terrorista nacionalista vasca que se proclamaba independentista, <i>abertzale</i>, socialista y revolucionaria. Durante sus sesenta años de historia, entre 1958 y 2018, surgieron diferentes organizaciones con el mismo nombre como resultado de diversas escisiones, coexistiendo en varias ocasiones algunas de ellas, de las cuales solo sobreviviría la conocida como <b>ETA militar</b>.</p>",
-          "normalizedtitle": "Euskadi Ta Askatasuna"
-        },
-        {
-          "type": "standard",
-          "title": "Atentado_contra_la_casa_cuartel_de_Zaragoza",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Atentado contra la casa cuartel de Zaragoza</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q80213",
-          "titles": {
-            "canonical": "Atentado_contra_la_casa_cuartel_de_Zaragoza",
-            "normalized": "Atentado contra la casa cuartel de Zaragoza",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Atentado contra la casa cuartel de Zaragoza</span></span>"
-          },
-          "pageid": 2809890,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Atentado_contra_la_Casa_Cuartel_de_Zaragoza.jpg/330px-Atentado_contra_la_Casa_Cuartel_de_Zaragoza.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 413
-          },
-          "originalimage": {
-            "source": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Atentado_contra_la_Casa_Cuartel_de_Zaragoza.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-            "width": 1280,
-            "height": 1600
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "176230290",
-          "tid": "a883f6c6-dca9-11f1-a164-1a5187e25d5b",
-          "timestamp": "2026-11-10T01:54:26Z",
-          "description": "ataque terrorista perpetrado por la banda terrorista ETA en Zaragoza",
-          "description_source": "central",
-          "coordinates": {
-            "lat": 41.6614,
-            "lon": -0.865556
-          },
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Atentado_contra_la_casa_cuartel_de_Zaragoza",
-              "revisions": "https://es.wikipedia.org/wiki/Atentado_contra_la_casa_cuartel_de_Zaragoza?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Atentado_contra_la_casa_cuartel_de_Zaragoza?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Atentado_contra_la_casa_cuartel_de_Zaragoza"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Atentado_contra_la_casa_cuartel_de_Zaragoza",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Atentado_contra_la_casa_cuartel_de_Zaragoza",
-              "edit": "https://es.wikipedia.org/wiki/Atentado_contra_la_casa_cuartel_de_Zaragoza?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Atentado_contra_la_casa_cuartel_de_Zaragoza"
-            }
-          },
-          "extract": "El atentado contra la casa cuartel de Zaragoza se produjo el 11 de diciembre de 1987 en la ciudad de Zaragoza (España) y fue perpetrado por la organización terrorista ETA. Consistió en la explosión de un coche bomba con unos 250 kg de amonal estacionado junto a la casa cuartel de la Guardia Civil de la ciudad, ocasionando 11 muertos y 88 heridos, la mayoría de ellos civiles.",
-          "extract_html": "<p>El <b>atentado contra la casa cuartel de Zaragoza</b> se produjo el 11 de diciembre de 1987 en la ciudad de Zaragoza (España) y fue perpetrado por la organización terrorista ETA. Consistió en la explosión de un coche bomba con unos 250 kg de amonal estacionado junto a la casa cuartel de la Guardia Civil de la ciudad, ocasionando 11 muertos y 88 heridos, la mayoría de ellos civiles.</p>",
-          "normalizedtitle": "Atentado contra la casa cuartel de Zaragoza"
-        },
-        {
-          "type": "standard",
-          "title": "Zaragoza",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Zaragoza</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q10305",
-          "titles": {
-            "canonical": "Zaragoza",
-            "normalized": "Zaragoza",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Zaragoza</span></span>"
-          },
-          "pageid": 3008,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Flag_of_Zaragoza.svg/langes-330px-Flag_of_Zaragoza.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 220
-          },
-          "originalimage": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Flag_of_Zaragoza.svg/langes-1280px-Flag_of_Zaragoza.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 1200,
-            "height": 800
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "176602598",
-          "tid": "03053cfc-f02f-11f1-a47a-e58d6ffdedd2",
-          "timestamp": "2026-12-04T22:06:53Z",
-          "description": "municipio capital de la Comunidad Autónoma de Aragón, España",
-          "description_source": "central",
-          "coordinates": {
-            "lat": 41.65,
-            "lon": -0.88333333
-          },
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Zaragoza",
-              "revisions": "https://es.wikipedia.org/wiki/Zaragoza?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Zaragoza?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Zaragoza"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Zaragoza",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Zaragoza",
-              "edit": "https://es.wikipedia.org/wiki/Zaragoza?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Zaragoza"
-            }
-          },
-          "extract": "Zaragoza es un municipio y ciudad de España, capital de la provincia homónima y de la comunidad autónoma de Aragón. Perteneciente a la Comarca Central, tiene un régimen legal especial como capital de Aragón. Es el cuarto municipio más poblado de España, con una población de 702 435 habitantes, por detrás de Madrid, Barcelona y Valencia.",
-          "extract_html": "<p><b>Zaragoza</b> es un municipio y ciudad de España, capital de la provincia homónima y de la comunidad autónoma de Aragón. Perteneciente a la Comarca Central, tiene un régimen legal especial como capital de Aragón. Es el cuarto municipio más poblado de España, con una población de <span>702 435 habitantes</span>, por detrás de Madrid, Barcelona y Valencia.</p>",
-          "normalizedtitle": "Zaragoza"
-        }
-      ],
-      "year": 1987
     }
   ]
 }
