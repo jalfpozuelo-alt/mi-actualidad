@@ -119,3 +119,11 @@
 .dark .programmeBlocks .measureActions button:last-child{background:#6ea6e6!important;color:#10243b!important}
 .dark .indicatorToolbar button,.dark .indicatorCard>button{border-color:#6ea6e6!important;color:#a9cdf5!important;background:transparent!important}
 .dark .indicatorToolbar button:hover,.dark .indicatorCard>button:hover{background:#6ea6e6!important;color:#10243b!important}
+
+/* Los cuatro bloques principales del programa usan el azul institucional */
+.programmeBlocks .areaBlock .blockHeading>b,
+.programmeBlocks .areaBlock:nth-child(n) .blockHeading>b,
+.programmeBlocks .blockHeading>b{background:var(--accent)!important;color:#fff!important;box-shadow:0 8px 18px rgba(21,83,154,.25)!important}
+.dark .programmeBlocks .areaBlock .blockHeading>b,
+.dark .programmeBlocks .areaBlock:nth-child(n) .blockHeading>b,
+.dark .programmeBlocks .blockHeading>b{background:#6ea6e6!important;color:#10243b!important}
