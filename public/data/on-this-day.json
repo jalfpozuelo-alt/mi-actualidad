@@ -1,557 +1,909 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "source": "Wikimedia",
   "items": [
     {
-      "text": "en Perú, la presidenta Dina Boluarte declara estado de emergencia a nivel nacional, debido a las protestas en su contra. Asimismo, propuso el adelanto de elecciones para el 2024.",
+      "text": "en Venezuela, aproximadamente a las 7:30 a. m. (UTC -4), al menos 20 fallecidos y una docena de heridos en un fatal accidente, producto de un choque de vehículos con un camión de combustible, en la Autopista Gran Mariscal de Ayacucho, sentido Caracas - Guarenas.",
       "pages": [
         {
           "type": "standard",
-          "title": "Dina_Boluarte",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Dina Boluarte</span></span>",
+          "title": "Venezuela",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Venezuela</span></span>",
           "namespace": {
             "id": 0,
             "text": ""
           },
-          "wikibase_item": "Q106474688",
+          "wikibase_item": "Q717",
           "titles": {
-            "canonical": "Dina_Boluarte",
-            "normalized": "Dina Boluarte",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Dina Boluarte</span></span>"
+            "canonical": "Venezuela",
+            "normalized": "Venezuela",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Venezuela</span></span>"
           },
-          "pageid": 9862514,
+          "pageid": 1353806,
           "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Dina_Boluarte_Diciembre_2024.jpg/330px-Dina_Boluarte_Diciembre_2024.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Flag_of_Venezuela.svg/langes-330px-Flag_of_Venezuela.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 220
+          },
+          "originalimage": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Flag_of_Venezuela.svg/langes-960px-Flag_of_Venezuela.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 900,
+            "height": 600
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "176711953",
+          "tid": "c3d281a4-f61e-11f1-8858-8bb9430d0adc",
+          "timestamp": "2026-12-12T11:25:42Z",
+          "description": "país de América del Sur y el Caribe",
+          "description_source": "central",
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Venezuela",
+              "revisions": "https://es.wikipedia.org/wiki/Venezuela?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Venezuela?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Venezuela"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Venezuela",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Venezuela",
+              "edit": "https://es.wikipedia.org/wiki/Venezuela?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Venezuela"
+            }
+          },
+          "extract": "Venezuela, oficialmente República Bolivariana de Venezuela, es un país soberano de América, ubicado en el norte de América del Sur, en la región del Caribe. Está constituido por un territorio continental y por numerosas islas, islotes, cayos y archipiélagos en el mar Caribe. Su capital y ciudad más poblada es Caracas.",
+          "extract_html": "<p><b>Venezuela</b>, oficialmente <b>República Bolivariana de Venezuela</b>, es un país soberano de América, ubicado en el norte de América del Sur, en la región del Caribe. Está constituido por un territorio continental y por numerosas islas, islotes, cayos y archipiélagos en el mar Caribe. Su capital y ciudad más poblada es Caracas.</p>",
+          "normalizedtitle": "Venezuela"
+        },
+        {
+          "type": "standard",
+          "title": "Huso_horario",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Huso horario</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q12143",
+          "titles": {
+            "canonical": "Huso_horario",
+            "normalized": "Huso horario",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Huso horario</span></span>"
+          },
+          "pageid": 618462,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/World_Time_Zones_Map.svg/langes-330px-World_Time_Zones_Map.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 179
+          },
+          "originalimage": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/World_Time_Zones_Map.svg/langes-1920px-World_Time_Zones_Map.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 1789,
+            "height": 970
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "176530523",
+          "tid": "b9ba965d-eca4-11f1-91b7-d3b522c9560e",
+          "timestamp": "2026-11-30T09:59:26Z",
+          "description": "cada una de las áreas en que se divide la Tierra y en las que suele regir un mismo horario",
+          "description_source": "central",
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Huso_horario",
+              "revisions": "https://es.wikipedia.org/wiki/Huso_horario?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Huso_horario?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Huso_horario"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Huso_horario",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Huso_horario",
+              "edit": "https://es.wikipedia.org/wiki/Huso_horario?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Huso_horario"
+            }
+          },
+          "extract": "Un huso horario es cada una de las franjas geográficas virtuales, orientadas de norte a sur, limitadas por meridianos igualmente espaciados, en las que se divide un planeta y en las que suele regir una misma hora oficial. Esta hora se construye sumando o restando un número entero de horas respecto a un estándar de tiempo. En la Tierra, hay 24 husos con una amplitud de 15 grados medidos en el sentido de la longitud, que es el ángulo que la Tierra rota en una hora. La hora se calcula a partir del Tiempo Universal Coordinado (UTC).",
+          "extract_html": "<p>Un <b>huso horario</b> es cada una de las franjas geográficas virtuales, orientadas de norte a sur, limitadas por meridianos igualmente espaciados, en las que se divide un planeta y en las que suele regir una misma hora oficial. Esta hora se construye sumando o restando un número entero de horas respecto a un estándar de tiempo. En la Tierra, hay 24 husos con una amplitud de 15 grados medidos en el sentido de la longitud, que es el ángulo que la Tierra rota en una hora. La hora se calcula a partir del Tiempo Universal Coordinado (UTC).</p>",
+          "normalizedtitle": "Huso horario"
+        },
+        {
+          "type": "standard",
+          "title": "Autopista_Gran_Mariscal_de_Ayacucho",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Autopista Gran Mariscal de Ayacucho</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q6391179",
+          "titles": {
+            "canonical": "Autopista_Gran_Mariscal_de_Ayacucho",
+            "normalized": "Autopista Gran Mariscal de Ayacucho",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Autopista Gran Mariscal de Ayacucho</span></span>"
+          },
+          "pageid": 561867,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Autopista_Gran_Mariscal_de_Ayacucho_%28Venezuela%29.svg/langes-330px-Autopista_Gran_Mariscal_de_Ayacucho_%28Venezuela%29.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 269
+          },
+          "originalimage": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Autopista_Gran_Mariscal_de_Ayacucho_%28Venezuela%29.svg/langes-960px-Autopista_Gran_Mariscal_de_Ayacucho_%28Venezuela%29.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 919,
+            "height": 748
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "174889960",
+          "tid": "4eef906f-9a06-11f1-989e-f6141537fee3",
+          "timestamp": "2026-08-17T06:38:51Z",
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Autopista_Gran_Mariscal_de_Ayacucho",
+              "revisions": "https://es.wikipedia.org/wiki/Autopista_Gran_Mariscal_de_Ayacucho?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Autopista_Gran_Mariscal_de_Ayacucho?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Autopista_Gran_Mariscal_de_Ayacucho"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Autopista_Gran_Mariscal_de_Ayacucho",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Autopista_Gran_Mariscal_de_Ayacucho",
+              "edit": "https://es.wikipedia.org/wiki/Autopista_Gran_Mariscal_de_Ayacucho?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Autopista_Gran_Mariscal_de_Ayacucho"
+            }
+          },
+          "extract": "La Autopista Gran Mariscal de Ayacucho es una importante arteria vial que comunica a la ciudad de Caracas con la Región Nor-Oriental de Venezuela, aunque se encuentra parcialmente inconclusa. Actualmente se encuentran en servicio algunos tramos en los estados Miranda, estado Anzoátegui y el estado Sucre.",
+          "extract_html": "<p>La <b>Autopista Gran Mariscal de Ayacucho</b> es una importante arteria vial que comunica a la ciudad de Caracas con la Región Nor-Oriental de Venezuela, aunque se encuentra parcialmente inconclusa. Actualmente se encuentran en servicio algunos tramos en los estados Miranda, estado Anzoátegui y el estado Sucre.</p>",
+          "normalizedtitle": "Autopista Gran Mariscal de Ayacucho"
+        },
+        {
+          "type": "standard",
+          "title": "Caracas",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Caracas</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q1533",
+          "titles": {
+            "canonical": "Caracas",
+            "normalized": "Caracas",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Caracas</span></span>"
+          },
+          "pageid": 13704,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Collage_Caracas.jpg/330px-Collage_Caracas.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
             "width": 330,
             "height": 440
           },
           "originalimage": {
-            "source": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Dina_Boluarte_Diciembre_2024.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-            "width": 1013,
-            "height": 1352
+            "source": "https://upload.wikimedia.org/wikipedia/commons/d/df/Collage_Caracas.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "width": 2389,
+            "height": 3184
           },
           "lang": "es",
           "dir": "ltr",
-          "revision": "176694914",
-          "tid": "b1bee684-f521-11f1-a1a5-ecb5841a6669",
-          "timestamp": "2026-12-11T05:14:09Z",
-          "description": "presidenta del Perú de 2022 a 2025",
-          "description_source": "central",
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Dina_Boluarte",
-              "revisions": "https://es.wikipedia.org/wiki/Dina_Boluarte?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Dina_Boluarte?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Dina_Boluarte"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Dina_Boluarte",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Dina_Boluarte",
-              "edit": "https://es.wikipedia.org/wiki/Dina_Boluarte?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Dina_Boluarte"
-            }
-          },
-          "extract": "Dina Ercilia Boluarte Zegarra es una abogada y política peruana que ejerció como presidenta de la República del Perú desde el 7 de diciembre de 2022 hasta su destitución el 10 de octubre de 2025. Su gobierno fue el de mayor duración en medio de las constantes crisis políticas que vivió el país durante los quinquenios 2016-2021 y 2021-2026.",
-          "extract_html": "<p><b>Dina Ercilia Boluarte Zegarra</b> es una abogada y política peruana que ejerció como presidenta de la República del Perú desde el 7 de diciembre de 2022 hasta su destitución el 10 de octubre de 2025. Su gobierno fue el de mayor duración en medio de las constantes crisis políticas que vivió el país durante los quinquenios 2016-2021 y 2021-2026.</p>",
-          "normalizedtitle": "Dina Boluarte"
-        }
-      ],
-      "year": 2022
-    },
-    {
-      "text": "se reabre la basílica de Guadalupe para la visita de peregrinos celebrando el 490 aniversario del milagro del Tepeyac siendo que en 2020 fue cerrada por la pandemia del covid‑19.",
-      "pages": [
-        {
-          "type": "standard",
-          "title": "Basílica_de_Santa_María_de_Guadalupe",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Basílica de Santa María de Guadalupe</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q305419",
-          "titles": {
-            "canonical": "Basílica_de_Santa_María_de_Guadalupe",
-            "normalized": "Basílica de Santa María de Guadalupe",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Basílica de Santa María de Guadalupe</span></span>"
-          },
-          "pageid": 138774,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Bas%C3%ADlica_de_Santa_Mar%C3%ADa_de_Guadalupe_2018.jpg/330px-Bas%C3%ADlica_de_Santa_Mar%C3%ADa_de_Guadalupe_2018.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 248
-          },
-          "originalimage": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Bas%C3%ADlica_de_Santa_Mar%C3%ADa_de_Guadalupe_2018.jpg/3840px-Bas%C3%ADlica_de_Santa_Mar%C3%ADa_de_Guadalupe_2018.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 4032,
-            "height": 3024
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "176459341",
-          "tid": "bfe5f3b9-e8e1-11f1-b760-6f1f04c05b32",
-          "timestamp": "2026-11-25T15:06:11Z",
-          "description": "conjunto religioso en la Ciudad de México",
+          "revision": "176684446",
+          "tid": "edab6c5b-f493-11f1-bec2-54b865e56219",
+          "timestamp": "2026-12-10T12:19:21Z",
+          "description": "capital y ciudad más grande de Venezuela, situada a orillas del río Guaire en el Distrito Capital y el estado Miranda, con aproximadamente 3,2 millones de habitantes",
           "description_source": "central",
           "coordinates": {
-            "lat": 19.484444,
-            "lon": -99.117222
+            "lat": 10.50611111,
+            "lon": -66.91444444
           },
           "content_urls": {
             "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Bas%C3%ADlica_de_Santa_Mar%C3%ADa_de_Guadalupe",
-              "revisions": "https://es.wikipedia.org/wiki/Bas%C3%ADlica_de_Santa_Mar%C3%ADa_de_Guadalupe?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Bas%C3%ADlica_de_Santa_Mar%C3%ADa_de_Guadalupe?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Bas%C3%ADlica_de_Santa_Mar%C3%ADa_de_Guadalupe"
+              "page": "https://es.wikipedia.org/wiki/Caracas",
+              "revisions": "https://es.wikipedia.org/wiki/Caracas?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Caracas?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Caracas"
             },
             "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Bas%C3%ADlica_de_Santa_Mar%C3%ADa_de_Guadalupe",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Bas%C3%ADlica_de_Santa_Mar%C3%ADa_de_Guadalupe",
-              "edit": "https://es.wikipedia.org/wiki/Bas%C3%ADlica_de_Santa_Mar%C3%ADa_de_Guadalupe?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Bas%C3%ADlica_de_Santa_Mar%C3%ADa_de_Guadalupe"
+              "page": "https://es.wikipedia.org/wiki/Caracas",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Caracas",
+              "edit": "https://es.wikipedia.org/wiki/Caracas?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Caracas"
             }
           },
-          "extract": "La basílica de Santa María de Guadalupe, llamada oficialmente Insigne y Nacional Basílica de Santa María de Guadalupe, es un santuario de la Iglesia católica, dedicado a la Virgen María en su advocación de Guadalupe, ubicado al pie del Cerro del Tepeyac en la alcaldía Gustavo A. Madero de la Ciudad de México. Pertenece a la arquidiócesis Primada de México por medio de la Vicaría Episcopal de Guadalupe que desde el 12 de julio de 2026 se encuentra al cuidado del canónigo Daniel Víctor Villalobos Ortiz quien tiene el título de vicario general y episcopal de Guadalupe y rector de la basílica.",
-          "extract_html": "<p>La <b>basílica de Santa María de Guadalupe</b>, llamada oficialmente <b>Insigne y Nacional Basílica de Santa María de Guadalupe</b>, es un santuario de la Iglesia católica, dedicado a la Virgen María en su advocación de Guadalupe, ubicado al pie del Cerro del Tepeyac en la alcaldía Gustavo A. Madero de la Ciudad de México. Pertenece a la arquidiócesis Primada de México por medio de la Vicaría Episcopal de Guadalupe que desde el 12 de julio de 2026 se encuentra al cuidado del canónigo Daniel Víctor Villalobos Ortiz quien tiene el título de vicario general y episcopal de Guadalupe y rector de la basílica.</p>",
-          "normalizedtitle": "Basílica de Santa María de Guadalupe"
+          "extract": "Caracas, es la capital y ciudad más poblada de Venezuela. Desde el siglo XIX, ha sido el epicentro del poder político de la nación venezolana. Se encuentra en la Región Capital de Venezuela a 12 km del mar Caribe, dentro de un valle montañoso en el que cursa el río Guaire. A pesar de su proximidad a la costa de La Guaira, la ciudad se ubica a 900 m s. n. m., separada del Litoral Central por la Cordillera de la Costa, la cual, en su tramo urbano, conforma el Parque Nacional Guaraira Repano La autopista Caracas-La Guaira es la principal vía de comunicación entre la ciudad y el Estado La Guaira, además de conectar con el Aeropuerto Internacional de Maiquetía Simón Bolívar y el Puerto de La Guaira, uno de los más importantes del país.",
+          "extract_html": "<p><b>Caracas</b>, es la capital y ciudad más poblada de Venezuela. Desde el siglo <span style=\"text-transform:lowercase\">XIX</span>, ha sido el epicentro del poder político de la nación venezolana. Se encuentra en la Región Capital de Venezuela a 12 km del mar Caribe, dentro de un valle montañoso en el que cursa el río Guaire. A pesar de su proximidad a la costa de La Guaira, la ciudad se ubica a 900 <span>m s. n. m.</span>, separada del Litoral Central por la Cordillera de la Costa, la cual, en su tramo urbano, conforma el Parque Nacional Guaraira Repano La autopista Caracas-La Guaira es la principal vía de comunicación entre la ciudad y el Estado La Guaira, además de conectar con el Aeropuerto Internacional de Maiquetía Simón Bolívar y el Puerto de La Guaira, uno de los más importantes del país.</p>",
+          "normalizedtitle": "Caracas"
         },
         {
           "type": "standard",
-          "title": "Pandemia_de_COVID-19",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Pandemia de COVID-19</span></span>",
+          "title": "Guarenas",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Guarenas</span></span>",
           "namespace": {
             "id": 0,
             "text": ""
           },
-          "wikibase_item": "Q81068910",
+          "wikibase_item": "Q996478",
           "titles": {
-            "canonical": "Pandemia_de_COVID-19",
-            "normalized": "Pandemia de COVID-19",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Pandemia de COVID-19</span></span>"
+            "canonical": "Guarenas",
+            "normalized": "Guarenas",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Guarenas</span></span>"
           },
-          "pageid": 9259143,
+          "pageid": 948267,
           "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/COVID-19_Outbreak_World_Map_per_Capita.svg/langes-330px-COVID-19_Outbreak_World_Map_per_Capita.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 169
-          },
-          "originalimage": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/COVID-19_Outbreak_World_Map_per_Capita.svg/langes-3840px-COVID-19_Outbreak_World_Map_per_Capita.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 2921,
-            "height": 1500
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "175676157",
-          "tid": "8cf16571-c0e1-11f1-91a6-765278132d18",
-          "timestamp": "2026-10-05T17:23:59Z",
-          "description": "epidemia global de la enfermedad ocasionada por el virus SARS-CoV-2",
-          "description_source": "central",
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Pandemia_de_COVID-19",
-              "revisions": "https://es.wikipedia.org/wiki/Pandemia_de_COVID-19?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Pandemia_de_COVID-19?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Pandemia_de_COVID-19"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Pandemia_de_COVID-19",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Pandemia_de_COVID-19",
-              "edit": "https://es.wikipedia.org/wiki/Pandemia_de_COVID-19?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Pandemia_de_COVID-19"
-            }
-          },
-          "extract": "La pandemia de COVID-19, conocida también como pandemia de coronavirus, fue una pandemia derivada de la enfermedad causada por el virus SARS-CoV-2. Inicialmente fue llamada «neumonía de Wuhan», puesto que los primeros casos fueron identificados en diciembre de 2019 en la ciudad china de Wuhan, al reportarse casos de un grupo de personas enfermas con un tipo de neumonía desconocida. La mayoría de los afectados tenía vinculación con trabajadores del Mercado mayorista de mariscos de Huanan. La Organización Mundial de la Salud (OMS) la declaró una emergencia de salud pública de importancia internacional el 30 de enero de 2020, condición que mantuvo hasta el 5 de mayo de 2023, cuando la OMS decretó el fin de la emergencia sanitaria. El curso de la enfermedad se encuentra en endémico, debido a que ya no se reportan casos con tanta frecuencia como en sus primeros años.",
-          "extract_html": "<p>La <b>pandemia de COVID-19</b>, conocida también como <b>pandemia de coronavirus</b>, fue una pandemia derivada de la enfermedad causada por el virus SARS-CoV-2. Inicialmente fue llamada «neumonía de Wuhan», puesto que los primeros casos fueron identificados en diciembre de 2019 en la ciudad china de Wuhan, al reportarse casos de un grupo de personas enfermas con un tipo de neumonía desconocida. La mayoría de los afectados tenía vinculación con trabajadores del Mercado mayorista de mariscos de Huanan. La Organización Mundial de la Salud (OMS) la declaró una emergencia de salud pública de importancia internacional el 30 de enero de 2020, condición que mantuvo hasta el 5 de mayo de 2023, cuando la OMS decretó el fin de la emergencia sanitaria. El curso de la enfermedad se encuentra en endémico, debido a que ya no se reportan casos con tanta frecuencia como en sus primeros años.</p>",
-          "normalizedtitle": "Pandemia de COVID-19"
-        }
-      ],
-      "year": 2021
-    },
-    {
-      "text": "tras 70 años de «sequía», el equipo de futbol Atlas rompe la racha de no ser campeones del fútbol mexicano y una de las peores del fútbol mundial, al coronarse campeón de Grita México 2021, ante el Club León en tanda de penales.",
-      "pages": [
-        {
-          "type": "standard",
-          "title": "Atlas_Fútbol_Club",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Atlas Fútbol Club</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q1023532",
-          "titles": {
-            "canonical": "Atlas_Fútbol_Club",
-            "normalized": "Atlas Fútbol Club",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Atlas Fútbol Club</span></span>"
-          },
-          "pageid": 117305,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/F%C3%BAtbol_Club_Atlas.svg/langes-330px-F%C3%BAtbol_Club_Atlas.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 370
-          },
-          "originalimage": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/F%C3%BAtbol_Club_Atlas.svg/langes-250px-F%C3%BAtbol_Club_Atlas.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 215,
-            "height": 241
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "176688263",
-          "tid": "d4bcad78-f4c7-11f1-8c0f-05c46a15820a",
-          "timestamp": "2026-12-10T18:30:53Z",
-          "description": "club de fútbol mexicano de Guadalajara, Jalisco",
-          "description_source": "central",
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Atlas_F%C3%BAtbol_Club",
-              "revisions": "https://es.wikipedia.org/wiki/Atlas_F%C3%BAtbol_Club?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Atlas_F%C3%BAtbol_Club?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Atlas_F%C3%BAtbol_Club"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Atlas_F%C3%BAtbol_Club",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Atlas_F%C3%BAtbol_Club",
-              "edit": "https://es.wikipedia.org/wiki/Atlas_F%C3%BAtbol_Club?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Atlas_F%C3%BAtbol_Club"
-            }
-          },
-          "extract": "El Atlas Fútbol Club es un equipo de fútbol de la Primera División de México, originario de la ciudad de Guadalajara, Jalisco. Fundado el 15 de agosto de 1916, el equipo recibe su nombre en honor al titán de la mitología griega Atlas, ya que según comentó uno de los fundadores, Juan José \"Lico\" Cortina, «nos sentíamos el sostén del mundo».",
-          "extract_html": "<p>El <b>Atlas Fútbol Club</b> es un equipo de fútbol de la Primera División de México, originario de la ciudad de Guadalajara, Jalisco. Fundado el 15 de agosto de 1916, el equipo recibe su nombre en honor al titán de la mitología griega Atlas, ya que según comentó uno de los fundadores, Juan José \"Lico\" Cortina, «nos sentíamos el sostén del mundo».</p>",
-          "normalizedtitle": "Atlas Fútbol Club"
-        },
-        {
-          "type": "standard",
-          "title": "Torneo_Apertura_2021_(México)",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Torneo Apertura 2021 (México)</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q106602662",
-          "titles": {
-            "canonical": "Torneo_Apertura_2021_(México)",
-            "normalized": "Torneo Apertura 2021 (México)",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Torneo Apertura 2021 (México)</span></span>"
-          },
-          "pageid": 9872862,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Estadio_Jalisco_06022022.jpg/330px-Estadio_Jalisco_06022022.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Guarenas.jpg/330px-Guarenas.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
             "width": 330,
             "height": 248
           },
           "originalimage": {
-            "source": "https://upload.wikimedia.org/wikipedia/commons/8/82/Estadio_Jalisco_06022022.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-            "width": 3264,
-            "height": 2448
+            "source": "https://upload.wikimedia.org/wikipedia/commons/3/37/Guarenas.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "width": 3072,
+            "height": 2304
           },
           "lang": "es",
           "dir": "ltr",
-          "revision": "173525462",
-          "tid": "435ad37d-530a-11f1-9901-454e358faede",
-          "timestamp": "2026-05-18T22:38:17Z",
-          "description": "Torneo Apertura 2021 de la Primera División de México",
+          "revision": "172608395",
+          "tid": "964e1e86-2541-11f1-9409-42aea69aeaca",
+          "timestamp": "2026-03-21T16:18:25Z",
+          "description": "ciudad de Venezuela",
           "description_source": "central",
+          "coordinates": {
+            "lat": 10.47388889,
+            "lon": -66.53833333
+          },
           "content_urls": {
             "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Torneo_Apertura_2021_(M%C3%A9xico)",
-              "revisions": "https://es.wikipedia.org/wiki/Torneo_Apertura_2021_(M%C3%A9xico)?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Torneo_Apertura_2021_(M%C3%A9xico)?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Torneo_Apertura_2021_(M%C3%A9xico)"
+              "page": "https://es.wikipedia.org/wiki/Guarenas",
+              "revisions": "https://es.wikipedia.org/wiki/Guarenas?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Guarenas?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Guarenas"
             },
             "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Torneo_Apertura_2021_(M%C3%A9xico)",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Torneo_Apertura_2021_(M%C3%A9xico)",
-              "edit": "https://es.wikipedia.org/wiki/Torneo_Apertura_2021_(M%C3%A9xico)?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Torneo_Apertura_2021_(M%C3%A9xico)"
+              "page": "https://es.wikipedia.org/wiki/Guarenas",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Guarenas",
+              "edit": "https://es.wikipedia.org/wiki/Guarenas?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Guarenas"
             }
           },
-          "extract": "El Torneo Apertura 2021 o también llamado Torneo Grita México Apertura 2021 fue la centésima sexta edición del campeonato de liga de la Primera División del fútbol mexicano; se trató del 51.° torneo corto, luego del cambio en el formato de competencia, con el que se inauguró la temporada 2021-2022.",
-          "extract_html": "<p>El <b>Torneo Apertura 2021</b> o también llamado <b>Torneo Grita México Apertura 2021</b> fue la centésima sexta edición del campeonato de liga de la Primera División del fútbol mexicano; se trató del 51.° torneo corto, luego del cambio en el formato de competencia, con el que se inauguró la temporada 2021-2022.</p>",
-          "normalizedtitle": "Torneo Apertura 2021 (México)"
-        },
-        {
-          "type": "standard",
-          "title": "Club_León",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Club León</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q633223",
-          "titles": {
-            "canonical": "Club_León",
-            "normalized": "Club León",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Club León</span></span>"
-          },
-          "pageid": 469170,
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "176690581",
-          "tid": "9385c94f-f4e2-11f1-b880-ca5d39e901e5",
-          "timestamp": "2026-12-10T21:42:20Z",
-          "description": "equipo de fútbol mexicano",
-          "description_source": "central",
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Club_Le%C3%B3n",
-              "revisions": "https://es.wikipedia.org/wiki/Club_Le%C3%B3n?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Club_Le%C3%B3n?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Club_Le%C3%B3n"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Club_Le%C3%B3n",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Club_Le%C3%B3n",
-              "edit": "https://es.wikipedia.org/wiki/Club_Le%C3%B3n?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Club_Le%C3%B3n"
-            }
-          },
-          "extract": "El Club León es un club de fútbol profesional de México de la ciudad de León, ubicada en la región del Bajío mexicano, específicamente en el estado de Guanajuato. Juega en la Primera División de México, en la cual ocupa la octava posición en su clasificación histórica.",
-          "extract_html": "<p>El <b>Club León</b> es un club de fútbol profesional de México de la ciudad de León, ubicada en la región del Bajío mexicano, específicamente en el estado de Guanajuato. Juega en la Primera División de México, en la cual ocupa la octava posición en su clasificación histórica.</p>",
-          "normalizedtitle": "Club León"
+          "extract": "Guarenas es una ciudad venezolana, capital del municipio autónomo de Plaza del Estado Miranda, dentro de la parroquia civil Guarenas. Con una población de 309 987 habitantes en 2023. Es la tercera ciudad con más población de Miranda, después de Los Teques y Caracas, y la primera del municipio Plaza. Conforma la conurbación Guarenas-Guatire que tiene 554 430 (2023) y al área metropolitana de la Gran Caracas 7 800 000 (2023), siendo así la vigésima octava ciudad con más población de Venezuela, después de El Tigre, Carora, Acarigua, San Felipe, Tocuyito, Guanare, Los Teques, Turmero, Coro, Punto Fijo, Ciudad Ojeda, Guatire, Puerto La Cruz, Mérida, Cabimas, Cumaná, Barcelona, Ciudad Bolívar, San Cristóbal, Barinas, Maturín, Ciudad Guayana, Maracay, Barquisimeto, Valencia, Maracaibo y Caracas.",
+          "extract_html": "<p><b>Guarenas</b> es una ciudad venezolana, capital del municipio autónomo de Plaza del Estado Miranda, dentro de la parroquia civil Guarenas. Con una población de 309 987 habitantes en 2023. Es la tercera ciudad con más población de Miranda, después de Los Teques y Caracas, y la primera del municipio Plaza. Conforma la conurbación Guarenas-Guatire que tiene 554 430 (2023) y al área metropolitana de la Gran Caracas 7 800 000 (2023), siendo así la vigésima octava ciudad con más población de Venezuela, después de El Tigre, Carora, Acarigua, San Felipe, Tocuyito, Guanare, Los Teques, Turmero, Coro, Punto Fijo, Ciudad Ojeda, Guatire, Puerto La Cruz, Mérida, Cabimas, Cumaná, Barcelona, Ciudad Bolívar, San Cristóbal, Barinas, Maturín, Ciudad Guayana, Maracay, Barquisimeto, Valencia, Maracaibo y Caracas.</p>",
+          "normalizedtitle": "Guarenas"
         }
       ],
-      "year": 2021
+      "year": 2023
     },
     {
-      "text": "el piloto australiano de Fórmula 1 Jack Brabham, consiguió en el Gran Premio de Estados Unidos su primer título mundial.",
+      "text": "en México se crea la Audiencia, cuyo primer presidente fue Nuño Beltrán de Guzmán.",
       "pages": [
         {
           "type": "standard",
-          "title": "Fórmula_1",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Fórmula 1</span></span>",
+          "title": "México",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">México</span></span>",
           "namespace": {
             "id": 0,
             "text": ""
           },
-          "wikibase_item": "Q1968",
+          "wikibase_item": "Q96",
           "titles": {
-            "canonical": "Fórmula_1",
-            "normalized": "Fórmula 1",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Fórmula 1</span></span>"
+            "canonical": "México",
+            "normalized": "México",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">México</span></span>"
           },
-          "pageid": 51705,
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "176678053",
-          "tid": "1b11fd2f-f42f-11f1-90aa-0bdc4eacc920",
-          "timestamp": "2026-12-10T00:17:38Z",
-          "description": "campeonato mundial de automovilismo",
-          "description_source": "central",
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/F%C3%B3rmula_1",
-              "revisions": "https://es.wikipedia.org/wiki/F%C3%B3rmula_1?action=history",
-              "edit": "https://es.wikipedia.org/wiki/F%C3%B3rmula_1?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:F%C3%B3rmula_1"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/F%C3%B3rmula_1",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/F%C3%B3rmula_1",
-              "edit": "https://es.wikipedia.org/wiki/F%C3%B3rmula_1?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:F%C3%B3rmula_1"
-            }
-          },
-          "extract": "El Campeonato Mundial de Fórmula 1 de la FIA, más conocido como Fórmula 1, F1 o Fórmula Uno, es la principal competición de automovilismo internacional y el campeonato de deportes de motor más popular y prestigioso del mundo. La entidad que la dirige es la Federación Internacional del Automóvil (FIA). Desde septiembre de 2016, tras la adquisición de Formula One Group, la empresa estadounidense Liberty Media es la responsable de gestionar y operar el campeonato.",
-          "extract_html": "<p>El <b>Campeonato Mundial de Fórmula 1 de la FIA</b>, más conocido como <b>Fórmula 1</b>, <b>F1</b> o <b>Fórmula Uno</b>, es la principal competición de automovilismo internacional y el campeonato de deportes de motor más popular y prestigioso del mundo. La entidad que la dirige es la Federación Internacional del Automóvil (FIA). Desde septiembre de 2016, tras la adquisición de Formula One Group, la empresa estadounidense Liberty Media es la responsable de gestionar y operar el campeonato.</p>",
-          "normalizedtitle": "Fórmula 1"
-        },
-        {
-          "type": "standard",
-          "title": "Jack_Brabham",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Jack Brabham</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q2125",
-          "titles": {
-            "canonical": "Jack_Brabham",
-            "normalized": "Jack Brabham",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Jack Brabham</span></span>"
-          },
-          "pageid": 161962,
+          "pageid": 1830,
           "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/BrabhamJack1966B.jpg/330px-BrabhamJack1966B.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Flag_of_Mexico.svg/langes-330px-Flag_of_Mexico.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
             "width": 330,
-            "height": 465
+            "height": 189
           },
           "originalimage": {
-            "source": "https://upload.wikimedia.org/wikipedia/commons/e/e7/BrabhamJack1966B.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-            "width": 774,
-            "height": 1090
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Flag_of_Mexico.svg/langes-1280px-Flag_of_Mexico.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 980,
+            "height": 560
           },
           "lang": "es",
           "dir": "ltr",
-          "revision": "173722990",
-          "tid": "057a88c1-5cd2-11f1-970c-f05136171ba4",
-          "timestamp": "2026-05-31T09:20:53Z",
-          "description": "piloto de automovilismo australiano",
+          "revision": "176664400",
+          "tid": "95c71537-f36e-11f1-a9c0-ab9eba4d8cb0",
+          "timestamp": "2026-12-09T01:19:31Z",
+          "description": "país de América del Norte",
           "description_source": "central",
           "content_urls": {
             "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Jack_Brabham",
-              "revisions": "https://es.wikipedia.org/wiki/Jack_Brabham?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Jack_Brabham?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Jack_Brabham"
+              "page": "https://es.wikipedia.org/wiki/M%C3%A9xico",
+              "revisions": "https://es.wikipedia.org/wiki/M%C3%A9xico?action=history",
+              "edit": "https://es.wikipedia.org/wiki/M%C3%A9xico?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:M%C3%A9xico"
             },
             "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Jack_Brabham",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Jack_Brabham",
-              "edit": "https://es.wikipedia.org/wiki/Jack_Brabham?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Jack_Brabham"
+              "page": "https://es.wikipedia.org/wiki/M%C3%A9xico",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/M%C3%A9xico",
+              "edit": "https://es.wikipedia.org/wiki/M%C3%A9xico?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:M%C3%A9xico"
             }
           },
-          "extract": "John Arthur Brabham, más conocido como Jack Brabham, fue un piloto y dueño de equipo de automovilismo australiano. Fue campeón de pilotos de Fórmula 1 en 1959, 1960 y 1966, subcampeón en 1967 y quinto en 1970, logrando un total de 14 victorias, 31 podios y 13 pole positions.",
-          "extract_html": "<p><b>John Arthur Brabham</b>, más conocido como <b>Jack Brabham</b>, fue un piloto y dueño de equipo de automovilismo australiano. Fue campeón de pilotos de Fórmula 1 en 1959, 1960 y 1966, subcampeón en 1967 y quinto en 1970, logrando un total de 14 victorias, 31 podios y 13 <i>pole positions</i>.</p>",
-          "normalizedtitle": "Jack Brabham"
+          "extract": "México, oficialmente Estados Unidos Mexicanos, es un país soberano ubicado en la parte meridional de América del Norte; su capital y ciudad más poblada es la Ciudad de México. De acuerdo con la constitución vigente, su forma de gobierno consiste en una república representativa, democrática, laica y federal, compuesta por 32 entidades federativas.",
+          "extract_html": "<p><b>México</b>, oficialmente <b>Estados Unidos Mexicanos</b>, es un país soberano ubicado en la parte meridional de América del Norte; su capital y ciudad más poblada es la Ciudad de México. De acuerdo con la constitución vigente, su forma de gobierno consiste en una república representativa, democrática, laica y federal, compuesta por 32 entidades federativas.</p>",
+          "normalizedtitle": "México"
         },
         {
-          "type": "no-extract",
-          "title": "Anexo:Gran_Premio_de_los_Estados_Unidos_de_1959",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-namespace\">Anexo</span><span class=\"mw-page-title-separator\">:</span><span class=\"mw-page-title-main\">Gran Premio de los Estados Unidos de 1959</span></span>",
-          "namespace": {
-            "id": 104,
-            "text": "Anexo"
-          },
-          "wikibase_item": "Q595242",
-          "titles": {
-            "canonical": "Anexo:Gran_Premio_de_los_Estados_Unidos_de_1959",
-            "normalized": "Anexo:Gran Premio de los Estados Unidos de 1959",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-namespace\">Anexo</span><span class=\"mw-page-title-separator\">:</span><span class=\"mw-page-title-main\">Gran Premio de los Estados Unidos de 1959</span></span>"
-          },
-          "pageid": 104360,
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "172534314",
-          "tid": "fff9b1f3-216a-11f1-a0bc-b4bc468ea735",
-          "timestamp": "2026-03-16T19:04:47Z",
-          "description": "competencia automovilística de Fórmula 1",
-          "description_source": "central",
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Anexo%3AGran_Premio_de_los_Estados_Unidos_de_1959",
-              "revisions": "https://es.wikipedia.org/wiki/Anexo%3AGran_Premio_de_los_Estados_Unidos_de_1959?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Anexo%3AGran_Premio_de_los_Estados_Unidos_de_1959?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Anexo_discusi%C3%B3n:Gran_Premio_de_los_Estados_Unidos_de_1959"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Anexo%3AGran_Premio_de_los_Estados_Unidos_de_1959",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Anexo%3AGran_Premio_de_los_Estados_Unidos_de_1959",
-              "edit": "https://es.wikipedia.org/wiki/Anexo%3AGran_Premio_de_los_Estados_Unidos_de_1959?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Anexo_discusi%C3%B3n:Gran_Premio_de_los_Estados_Unidos_de_1959"
-            }
-          },
-          "extract": "",
-          "extract_html": "",
-          "normalizedtitle": "Anexo:Gran Premio de los Estados Unidos de 1959"
-        }
-      ],
-      "year": 1959
-    },
-    {
-      "text": "Vicente Fernández, actor y cantante mexicano (n. 1940).",
-      "pages": [
-        {
           "type": "standard",
-          "title": "Vicente_Fernández",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Vicente Fernández</span></span>",
+          "title": "Nuño_de_Guzmán",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Nuño de Guzmán</span></span>",
           "namespace": {
             "id": 0,
             "text": ""
           },
-          "wikibase_item": "Q119069",
+          "wikibase_item": "Q1333486",
           "titles": {
-            "canonical": "Vicente_Fernández",
-            "normalized": "Vicente Fernández",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Vicente Fernández</span></span>"
+            "canonical": "Nuño_de_Guzmán",
+            "normalized": "Nuño de Guzmán",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Nuño de Guzmán</span></span>"
           },
-          "pageid": 130608,
+          "pageid": 99487,
           "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Vicente_Fern%C3%A1ndez_-_Pepsi_Center_-_06.11.11.jpg/330px-Vicente_Fern%C3%A1ndez_-_Pepsi_Center_-_06.11.11.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/NunoBeltranGuzman-1.jpg/330px-NunoBeltranGuzman-1.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
             "width": 330,
-            "height": 495
+            "height": 695
           },
           "originalimage": {
-            "source": "https://upload.wikimedia.org/wikipedia/commons/1/14/Vicente_Fern%C3%A1ndez_-_Pepsi_Center_-_06.11.11.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-            "width": 2592,
-            "height": 3888
+            "source": "https://upload.wikimedia.org/wikipedia/commons/1/17/NunoBeltranGuzman-1.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "width": 824,
+            "height": 1736
           },
           "lang": "es",
           "dir": "ltr",
-          "revision": "176688138",
-          "tid": "8064fe27-f4c6-11f1-a8da-cc5e46f0d190",
-          "timestamp": "2026-12-10T18:21:22Z",
-          "description": "cantante y actor mexicano (1940-2021)",
+          "revision": "176530403",
+          "tid": "baeac105-eca2-11f1-8a37-c89faa83b67d",
+          "timestamp": "2026-11-30T09:45:09Z",
+          "description": "conquistador español",
           "description_source": "central",
           "content_urls": {
             "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Vicente_Fern%C3%A1ndez",
-              "revisions": "https://es.wikipedia.org/wiki/Vicente_Fern%C3%A1ndez?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Vicente_Fern%C3%A1ndez?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Vicente_Fern%C3%A1ndez"
+              "page": "https://es.wikipedia.org/wiki/Nu%C3%B1o_de_Guzm%C3%A1n",
+              "revisions": "https://es.wikipedia.org/wiki/Nu%C3%B1o_de_Guzm%C3%A1n?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Nu%C3%B1o_de_Guzm%C3%A1n?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Nu%C3%B1o_de_Guzm%C3%A1n"
             },
             "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Vicente_Fern%C3%A1ndez",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Vicente_Fern%C3%A1ndez",
-              "edit": "https://es.wikipedia.org/wiki/Vicente_Fern%C3%A1ndez?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Vicente_Fern%C3%A1ndez"
+              "page": "https://es.wikipedia.org/wiki/Nu%C3%B1o_de_Guzm%C3%A1n",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Nu%C3%B1o_de_Guzm%C3%A1n",
+              "edit": "https://es.wikipedia.org/wiki/Nu%C3%B1o_de_Guzm%C3%A1n?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Nu%C3%B1o_de_Guzm%C3%A1n"
             }
           },
-          "extract": "Vicente Fernández Gómez, apodado Chente o el Charro de Huentitán, fue un cantante y actor mexicano. Poseía un Extenso Rango Vocal logrando cantar varios G2 en canciones como \"Puras mentiras\" y alcanzando un C5 en la canción \"Julia\" en presentaciones en vivo durante su juventud, Su trabajo en la música le valió varios reconocimientos como dos premios Grammy, ocho premios Grammy Latinos, catorce premios Lo Nuestro y una estrella en el paseo de la fama de Hollywood.",
-          "extract_html": "<p><b>Vicente Fernández Gómez</b>, apodado <b>Chente</b> o <b>el Charro de Huentitán</b>, fue un cantante y actor mexicano. Poseía un Extenso Rango Vocal logrando cantar varios G2 en canciones como \"Puras mentiras\" y alcanzando un C5 en la canción \"Julia\" en presentaciones en vivo durante su juventud, Su trabajo en la música le valió varios reconocimientos como dos premios Grammy, ocho premios Grammy Latinos, catorce premios Lo Nuestro y una estrella en el paseo de la fama de Hollywood.</p>",
-          "normalizedtitle": "Vicente Fernández"
+          "extract": "Nuño Beltrán de Guzmán fue un militar, traficante de esclavos y gobernante español, que desempeñó un papel importante durante la conquista de México, en la etapa inmediatamente posterior a la caída de Tenochtitlan.",
+          "extract_html": "<p><b>Nuño Beltrán de Guzmán</b> fue un militar, traficante de esclavos y gobernante español, que desempeñó un papel importante durante la conquista de México, en la etapa inmediatamente posterior a la caída de Tenochtitlan.</p>",
+          "normalizedtitle": "Nuño de Guzmán"
         }
       ],
-      "year": 2021
+      "year": 1527
     },
     {
-      "text": "se lanza globalmente el videojuego Brawl Stars",
+      "text": "en Lieja, tiene lugar un ataque suicida indiscriminado en el que mueren 5 personas.",
       "pages": [
         {
           "type": "standard",
-          "title": "Brawl_Stars",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Brawl Stars</span></span>",
+          "title": "Lieja",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Lieja</span></span>",
           "namespace": {
             "id": 0,
             "text": ""
           },
-          "wikibase_item": "Q30330493",
+          "wikibase_item": "Q3992",
           "titles": {
-            "canonical": "Brawl_Stars",
-            "normalized": "Brawl Stars",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Brawl Stars</span></span>"
+            "canonical": "Lieja",
+            "normalized": "Lieja",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Lieja</span></span>"
           },
-          "pageid": 8796262,
+          "pageid": 5732,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Liege_View_03.jpg/330px-Liege_View_03.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 220
+          },
+          "originalimage": {
+            "source": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Liege_View_03.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "width": 3456,
+            "height": 2304
+          },
           "lang": "es",
           "dir": "ltr",
-          "revision": "176717674",
-          "tid": "6280d195-f663-11f1-a26e-e911e768f68c",
-          "timestamp": "2026-12-12T19:36:54Z",
-          "description": "videojuego de 2018",
+          "revision": "174745729",
+          "tid": "91d797a1-928f-11f1-a5bf-9a127f7aad4d",
+          "timestamp": "2026-08-07T18:41:15Z",
+          "description": "ciudad de Bélgica",
+          "description_source": "central",
+          "coordinates": {
+            "lat": 50.63972222,
+            "lon": 5.57055556
+          },
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Lieja",
+              "revisions": "https://es.wikipedia.org/wiki/Lieja?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Lieja?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Lieja"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Lieja",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Lieja",
+              "edit": "https://es.wikipedia.org/wiki/Lieja?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Lieja"
+            }
+          },
+          "extract": "Lieja es una ciudad belga de 192 711 habitantes, situada en la parte francófona del país, cerca de las fronteras con Alemania y Países Bajos. Es la quinta ciudad del país después de Bruselas, Amberes, Gante y Charleroi, y su área metropolitana, de más de 600 000 habitantes, la tercera después de las de Bruselas y Amberes. Es la tercera ciudad francófona más poblada del país tras Bruselas y Charleroi. Está situada en el valle del río Mosa, cerca del límite oriental de Bélgica con los Países Bajos y Alemania, donde el Mosa se encuentra con el río Ourthe. Está en una antigua zona industrial, la espina dorsal industrial de Valonia. El municipio de Lieja incluye los antiguos poblados de Angleur, Bressoux, Chênée, Glain, Grivegnée, Jupille-sur-Meuse, Rocourt y Wandre.",
+          "extract_html": "<p><b>Lieja</b> es una ciudad belga de 192 711 habitantes, situada en la parte francófona del país, cerca de las fronteras con Alemania y Países Bajos. Es la quinta ciudad del país después de Bruselas, Amberes, Gante y Charleroi, y su área metropolitana, de más de 600 000 habitantes, la tercera después de las de Bruselas y Amberes. Es la tercera ciudad francófona más poblada del país tras Bruselas y Charleroi. Está situada en el valle del río Mosa, cerca del límite oriental de Bélgica con los Países Bajos y Alemania, donde el Mosa se encuentra con el río Ourthe. Está en una antigua zona industrial, la espina dorsal industrial de Valonia. El municipio de Lieja incluye los antiguos poblados de Angleur, Bressoux, Chênée, Glain, Grivegnée, Jupille-sur-Meuse, Rocourt y Wandre.</p>",
+          "normalizedtitle": "Lieja"
+        },
+        {
+          "type": "standard",
+          "title": "Masacre_de_Lieja_de_2011",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Masacre de Lieja de 2011</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q473893",
+          "titles": {
+            "canonical": "Masacre_de_Lieja_de_2011",
+            "normalized": "Masacre de Lieja de 2011",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Masacre de Lieja de 2011</span></span>"
+          },
+          "pageid": 4989621,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/20100722_liege13.JPG/330px-20100722_liege13.JPG?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 221
+          },
+          "originalimage": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/20100722_liege13.JPG/3840px-20100722_liege13.JPG?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 3872,
+            "height": 2592
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "157679420",
+          "tid": "fed429be-bb92-11ee-963b-c9277479b8df",
+          "timestamp": "2024-01-25T15:04:11Z",
+          "coordinates": {
+            "lat": 50.645,
+            "lon": 5.57277778
+          },
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Masacre_de_Lieja_de_2011",
+              "revisions": "https://es.wikipedia.org/wiki/Masacre_de_Lieja_de_2011?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Masacre_de_Lieja_de_2011?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Masacre_de_Lieja_de_2011"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Masacre_de_Lieja_de_2011",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Masacre_de_Lieja_de_2011",
+              "edit": "https://es.wikipedia.org/wiki/Masacre_de_Lieja_de_2011?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Masacre_de_Lieja_de_2011"
+            }
+          },
+          "extract": "La masacre de Lieja de 2011 fue una acción suicida dirigida contra la población que tuvo lugar el 13 de diciembre de 2011 en la ciudad belga de Lieja.",
+          "extract_html": "<p>La <b>masacre de Lieja de 2011</b> fue una acción suicida dirigida contra la población que tuvo lugar el 13 de diciembre de 2011 en la ciudad belga de Lieja.</p>",
+          "normalizedtitle": "Masacre de Lieja de 2011"
+        }
+      ],
+      "year": 2011
+    },
+    {
+      "text": "en Barcelona (España) se inaugura la línea 9 del metro, primera línea totalmente automatizada en ese país.",
+      "pages": [
+        {
+          "type": "standard",
+          "title": "Barcelona",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Barcelona</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q1492",
+          "titles": {
+            "canonical": "Barcelona",
+            "normalized": "Barcelona",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Barcelona</span></span>"
+          },
+          "pageid": 387,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Flag_of_Barcelona.svg/langes-330px-Flag_of_Barcelona.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 220
+          },
+          "originalimage": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Flag_of_Barcelona.svg/langes-3840px-Flag_of_Barcelona.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 3000,
+            "height": 2000
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "176682407",
+          "tid": "428abb3e-f473-11f1-a884-4264c7310e37",
+          "timestamp": "2026-12-10T08:25:30Z",
+          "description": "capital de Cataluña, España",
+          "description_source": "central",
+          "coordinates": {
+            "lat": 41.3825,
+            "lon": 2.17694444
+          },
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Barcelona",
+              "revisions": "https://es.wikipedia.org/wiki/Barcelona?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Barcelona?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Barcelona"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Barcelona",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Barcelona",
+              "edit": "https://es.wikipedia.org/wiki/Barcelona?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Barcelona"
+            }
+          },
+          "extract": "Barcelona es una ciudad de España, capital de Cataluña, de la provincia de Barcelona y de la comarca del Barcelonés. Con una población de 1 717 247 habitantes, es la segunda ciudad más poblada de España y de la península ibérica después de Madrid, y la décima de la Unión Europea. Su ámbito metropolitano cuenta con una población de 5 797 356 habitantes según Eurostat, siendo así la tercera aglomeración urbana de mayor población y la más densamente poblada de la Unión Europea.",
+          "extract_html": "<p><b>Barcelona</b> es una ciudad de España, capital de Cataluña, de la provincia de Barcelona y de la comarca del Barcelonés. Con una población de <span>1 717 247 habitantes</span>, es la segunda ciudad más poblada de España y de la península ibérica después de Madrid, y la décima de la Unión Europea. Su ámbito metropolitano cuenta con una población de 5 797 356 habitantes según Eurostat, siendo así la tercera aglomeración urbana de mayor población y la más densamente poblada de la Unión Europea.</p>",
+          "normalizedtitle": "Barcelona"
+        },
+        {
+          "type": "standard",
+          "title": "Línea_9_(Metro_de_Barcelona)",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Línea 9 (Metro de Barcelona)</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q1577033",
+          "titles": {
+            "canonical": "Línea_9_(Metro_de_Barcelona)",
+            "normalized": "Línea 9 (Metro de Barcelona)",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Línea 9 (Metro de Barcelona)</span></span>"
+          },
+          "pageid": 3102092,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Estaci%C3%B3_Aeroport_T2.JPG/330px-Estaci%C3%B3_Aeroport_T2.JPG?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 248
+          },
+          "originalimage": {
+            "source": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Estaci%C3%B3_Aeroport_T2.JPG?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "width": 3648,
+            "height": 2736
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "175454388",
+          "tid": "16246a43-b528-11f1-afda-c4da18035f36",
+          "timestamp": "2026-09-20T19:18:40Z",
+          "description": "línea del metro de Barcelona (España)",
           "description_source": "central",
           "content_urls": {
             "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Brawl_Stars",
-              "revisions": "https://es.wikipedia.org/wiki/Brawl_Stars?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Brawl_Stars?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Brawl_Stars"
+              "page": "https://es.wikipedia.org/wiki/L%C3%ADnea_9_(Metro_de_Barcelona)",
+              "revisions": "https://es.wikipedia.org/wiki/L%C3%ADnea_9_(Metro_de_Barcelona)?action=history",
+              "edit": "https://es.wikipedia.org/wiki/L%C3%ADnea_9_(Metro_de_Barcelona)?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:L%C3%ADnea_9_(Metro_de_Barcelona)"
             },
             "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Brawl_Stars",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Brawl_Stars",
-              "edit": "https://es.wikipedia.org/wiki/Brawl_Stars?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Brawl_Stars"
+              "page": "https://es.wikipedia.org/wiki/L%C3%ADnea_9_(Metro_de_Barcelona)",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/L%C3%ADnea_9_(Metro_de_Barcelona)",
+              "edit": "https://es.wikipedia.org/wiki/L%C3%ADnea_9_(Metro_de_Barcelona)?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:L%C3%ADnea_9_(Metro_de_Barcelona)"
             }
           },
-          "extract": "Brawl Stars es un videojuego multijugador para móviles disponible para sistemas Android e iOS, desarrollado por Supercell.El juego se distribuye bajo el modelo free-to-play con compras integradas, donde varios jugadores se enfrentan entre ellos en partidas de equipo o en solitario con los personajes jugables.",
-          "extract_html": "<p><i><b>Brawl Stars</b></i> es un videojuego multijugador para móviles disponible para sistemas Android e iOS, desarrollado por Supercell.El juego se distribuye bajo el modelo <i>free-to-play</i> con compras integradas, donde varios jugadores se enfrentan entre ellos en partidas de equipo o en solitario con los personajes jugables.</p>",
-          "normalizedtitle": "Brawl Stars"
+          "extract": "La línea 9 del Metro de Barcelona es una línea automática de ferrocarril metropolitano subterráneo operado por TMB, que actualmente está sin terminar, teniendo 24 estaciones en funcionamiento: 9 en el tramo Norte, de 11,1 km en un ramal en Santa Coloma de Gramenet y el norte de Barcelona; y 15 en el tramo Sur, que recorre los distritos meridionales de la Ciudad Condal, además de Hospitalet de Llobregat y El Prat de Llobregat. La parte central del recorrido es compartida con la línea 10. En total tendrá 47,8 km y 52 estaciones, 20 de las cuales enlazarán con otros medios de transporte como Rodalies de Catalunya, FGC o Tram. En algunos puntos llegará a los 90 metros de profundidad para evitar el resto de líneas y salvar la compleja geología de la llanura de Barcelona, siendo una de las líneas de ferrocarril más profundas y largas del sur de Europa.",
+          "extract_html": "<p>La <b>línea 9</b> del Metro de Barcelona es una línea automática de ferrocarril metropolitano subterráneo operado por TMB, que actualmente está sin terminar, teniendo 24 estaciones en funcionamiento: 9 en el tramo Norte, de 11,1 km en un ramal en Santa Coloma de Gramenet y el norte de Barcelona; y 15 en el tramo Sur, que recorre los distritos meridionales de la Ciudad Condal, además de Hospitalet de Llobregat y El Prat de Llobregat. La parte central del recorrido es compartida con la línea 10. En total tendrá 47,8 km y 52 estaciones, 20 de las cuales enlazarán con otros medios de transporte como Rodalies de Catalunya, FGC o Tram. En algunos puntos llegará a los 90 metros de profundidad para evitar el resto de líneas y salvar la compleja geología de la llanura de Barcelona, siendo una de las líneas de ferrocarril más profundas y largas del sur de Europa.</p>",
+          "normalizedtitle": "Línea 9 (Metro de Barcelona)"
         }
       ],
-      "year": 2018
+      "year": 2009
+    },
+    {
+      "text": "en Estados Unidos, el informe Mitchell presenta la lista de 89 beisbolistas de las Grandes Ligas que supuestamente han consumido esteroides y hormonas para el crecimiento humano. Los más notables son Roger Clemens y Miguel Tejada.",
+      "pages": [
+        {
+          "type": "standard",
+          "title": "Grandes_Ligas_de_Béisbol",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Grandes Ligas de Béisbol</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q1163715",
+          "titles": {
+            "canonical": "Grandes_Ligas_de_Béisbol",
+            "normalized": "Grandes Ligas de Béisbol",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Grandes Ligas de Béisbol</span></span>"
+          },
+          "pageid": 163769,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Major_League_Baseball_logo.svg/langes-330px-Major_League_Baseball_logo.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 178
+          },
+          "originalimage": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Major_League_Baseball_logo.svg/langes-250px-Major_League_Baseball_logo.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 172,
+            "height": 93
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "176618580",
+          "tid": "fbb063df-f104-11f1-9ed7-024a950d4e52",
+          "timestamp": "2026-12-05T23:38:33Z",
+          "description": "liga de béisbol de mayor nivel en los Estados Unidos y Canadá",
+          "description_source": "central",
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Grandes_Ligas_de_B%C3%A9isbol",
+              "revisions": "https://es.wikipedia.org/wiki/Grandes_Ligas_de_B%C3%A9isbol?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Grandes_Ligas_de_B%C3%A9isbol?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Grandes_Ligas_de_B%C3%A9isbol"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Grandes_Ligas_de_B%C3%A9isbol",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Grandes_Ligas_de_B%C3%A9isbol",
+              "edit": "https://es.wikipedia.org/wiki/Grandes_Ligas_de_B%C3%A9isbol?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Grandes_Ligas_de_B%C3%A9isbol"
+            }
+          },
+          "extract": "Las Grandes Ligas de Béisbol conocida por sus siglas MLB, es una organización de béisbol profesional. La MLB, una de las ligas deportivas profesionales más importantes de Estados Unidos y Canadá, está compuesta por 30 equipos, divididos en partes iguales entre la Liga Nacional (NL) y la Liga Americana (AL), con 29 en Estados Unidos y 1 en Canadá. Formadas en 1876 y 1901, respectivamente, la Liga Nacional y la Liga Americana consolidaron su cooperación con el Acuerdo Nacional en 1903, convirtiendo a la MLB en la liga deportiva profesional más antigua del mundo. Siguieron siendo entidades legalmente separadas hasta el año 2000, cuando se fusionaron en una sola organización dirigida por el Comisionado de Béisbol. La MLB tiene su sede en Midtown Manhattan.",
+          "extract_html": "<p>Las <b>Grandes Ligas de Béisbol</b> conocida por sus siglas <b>MLB</b>, es una organización de béisbol profesional. La MLB, una de las ligas deportivas profesionales más importantes de Estados Unidos y Canadá, está compuesta por 30 equipos, divididos en partes iguales entre la Liga Nacional (NL) y la Liga Americana (AL), con 29 en Estados Unidos y 1 en Canadá. Formadas en 1876 y 1901, respectivamente, la Liga Nacional y la Liga Americana consolidaron su cooperación con el Acuerdo Nacional en 1903, convirtiendo a la MLB en la liga deportiva profesional más antigua del mundo. Siguieron siendo entidades legalmente separadas hasta el año 2000, cuando se fusionaron en una sola organización dirigida por el Comisionado de Béisbol. La MLB tiene su sede en Midtown Manhattan.</p>",
+          "normalizedtitle": "Grandes Ligas de Béisbol"
+        },
+        {
+          "type": "standard",
+          "title": "Esteroide_anabólico",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Esteroide anabólico</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q309438",
+          "titles": {
+            "canonical": "Esteroide_anabólico",
+            "normalized": "Esteroide anabólico",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Esteroide anabólico</span></span>"
+          },
+          "pageid": 10673,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Testosteron_Structural_Formula_V1.svg/langes-330px-Testosteron_Structural_Formula_V1.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 218
+          },
+          "originalimage": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Testosteron_Structural_Formula_V1.svg/langes-500px-Testosteron_Structural_Formula_V1.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 369,
+            "height": 244
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "167096386",
+          "tid": "f5022c9b-23b8-11f0-b0a2-52452b999b5b",
+          "timestamp": "2025-04-27T22:42:54Z",
+          "description": "esteroide derivados de la testosterona que disminuye los efectos androgénicos y virilizantes e incrementa las acciones anabólicas",
+          "description_source": "central",
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Esteroide_anab%C3%B3lico",
+              "revisions": "https://es.wikipedia.org/wiki/Esteroide_anab%C3%B3lico?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Esteroide_anab%C3%B3lico?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Esteroide_anab%C3%B3lico"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Esteroide_anab%C3%B3lico",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Esteroide_anab%C3%B3lico",
+              "edit": "https://es.wikipedia.org/wiki/Esteroide_anab%C3%B3lico?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Esteroide_anab%C3%B3lico"
+            }
+          },
+          "extract": "Los esteroides anabólicos, técnicamente conocidos como esteroides anabólicos androgénicos, son esteroides derivados del grupo andrógeno en los que se trata de disminuir químicamente los efectos androgénicos y virilizantes e incrementar las acciones anabólicas. Aunque se han logrado algunos avances, estas dos acciones fundamentales no han sido separadas completamente, y por eso los andrógenos anabólicos conservan sus efectos virilizantes, más evidentes en la mujer y con el uso prolongado.",
+          "extract_html": "<p>Los <b>esteroides anabólicos</b>, técnicamente conocidos como <b>esteroides anabólicos androgénicos</b>, son esteroides derivados del grupo andrógeno en los que se trata de disminuir químicamente los efectos androgénicos y virilizantes e incrementar las acciones anabólicas. Aunque se han logrado algunos avances, estas dos acciones fundamentales no han sido separadas completamente, y por eso los andrógenos anabólicos conservan sus efectos virilizantes, más evidentes en la mujer y con el uso prolongado.</p>",
+          "normalizedtitle": "Esteroide anabólico"
+        },
+        {
+          "type": "standard",
+          "title": "Hormona_del_crecimiento",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Hormona del crecimiento</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q29956617",
+          "titles": {
+            "canonical": "Hormona_del_crecimiento",
+            "normalized": "Hormona del crecimiento",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Hormona del crecimiento</span></span>"
+          },
+          "pageid": 96542,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Somatotropine.GIF/330px-Somatotropine.GIF?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 224
+          },
+          "originalimage": {
+            "source": "https://upload.wikimedia.org/wikipedia/commons/5/58/Somatotropine.GIF?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "width": 1008,
+            "height": 684
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "175132912",
+          "tid": "3644b7f2-a582-11f1-bc32-9c0b8504476c",
+          "timestamp": "2026-08-31T21:23:30Z",
+          "description": "hormona peptídica que estimula el crecimiento, reproducción y regeneración celular",
+          "description_source": "central",
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Hormona_del_crecimiento",
+              "revisions": "https://es.wikipedia.org/wiki/Hormona_del_crecimiento?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Hormona_del_crecimiento?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Hormona_del_crecimiento"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Hormona_del_crecimiento",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Hormona_del_crecimiento",
+              "edit": "https://es.wikipedia.org/wiki/Hormona_del_crecimiento?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Hormona_del_crecimiento"
+            }
+          },
+          "extract": "La hormona del crecimiento o somatotropina es una hormona proteica secretada por la adenohipófisis. Regula el crecimiento postnatal, el metabolismo y el balance electrolítico; aumenta la lipolisis y disminuye los depósitos de grasa; aumenta la captación de proteínas y mantiene la masa y fuerza muscular.",
+          "extract_html": "<p>La <b>hormona del crecimiento</b> o <b>somatotropina</b> es una hormona proteica secretada por la adenohipófisis. Regula el crecimiento postnatal, el metabolismo y el balance electrolítico; aumenta la lipolisis y disminuye los depósitos de grasa; aumenta la captación de proteínas y mantiene la masa y fuerza muscular.</p>",
+          "normalizedtitle": "Hormona del crecimiento"
+        },
+        {
+          "type": "standard",
+          "title": "Roger_Clemens",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Roger Clemens</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q473208",
+          "titles": {
+            "canonical": "Roger_Clemens",
+            "normalized": "Roger Clemens",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Roger Clemens</span></span>"
+          },
+          "pageid": 338838,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Roger_clemens_2004.jpg/330px-Roger_clemens_2004.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 429
+          },
+          "originalimage": {
+            "source": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Roger_clemens_2004.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "width": 418,
+            "height": 544
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "167681552",
+          "tid": "b62c028c-3ce5-11f0-aec2-e8f12aa52bfc",
+          "timestamp": "2025-05-29T23:36:15Z",
+          "description": "beisbolista estadounidense",
+          "description_source": "central",
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Roger_Clemens",
+              "revisions": "https://es.wikipedia.org/wiki/Roger_Clemens?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Roger_Clemens?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Roger_Clemens"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Roger_Clemens",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Roger_Clemens",
+              "edit": "https://es.wikipedia.org/wiki/Roger_Clemens?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Roger_Clemens"
+            }
+          },
+          "extract": "William Roger Clemens es un exbeisbolista profesional estadounidense que jugaba en la posición de lanzador.",
+          "extract_html": "<p><b>William Roger Clemens</b> es un exbeisbolista profesional estadounidense que jugaba en la posición de lanzador.</p>",
+          "normalizedtitle": "Roger Clemens"
+        },
+        {
+          "type": "standard",
+          "title": "Miguel_Tejada",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Miguel Tejada</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q1185158",
+          "titles": {
+            "canonical": "Miguel_Tejada",
+            "normalized": "Miguel Tejada",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Miguel Tejada</span></span>"
+          },
+          "pageid": 160910,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Miguel_Tejada_Practice.jpg/330px-Miguel_Tejada_Practice.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 497
+          },
+          "originalimage": {
+            "source": "https://upload.wikimedia.org/wikipedia/commons/2/23/Miguel_Tejada_Practice.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "width": 2848,
+            "height": 4288
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "176392140",
+          "tid": "46908233-e538-11f1-a897-3d6c79ea7ded",
+          "timestamp": "2026-11-20T23:15:29Z",
+          "description": "beisbolista estadounidense",
+          "description_source": "central",
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Miguel_Tejada",
+              "revisions": "https://es.wikipedia.org/wiki/Miguel_Tejada?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Miguel_Tejada?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Miguel_Tejada"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Miguel_Tejada",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Miguel_Tejada",
+              "edit": "https://es.wikipedia.org/wiki/Miguel_Tejada?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Miguel_Tejada"
+            }
+          },
+          "extract": "Miguel Odalis Tejada Martínez es un ex \ninfielder dominicano de béisbol profesional que jugó en las Grandes Ligas de Béisbol durante 17 temporadas para varios equipos.",
+          "extract_html": "<p><b>Miguel Odalis Tejada Martínez</b> es un ex \ninfielder dominicano de béisbol profesional que jugó en las Grandes Ligas de Béisbol durante 17 temporadas para varios equipos.</p>",
+          "normalizedtitle": "Miguel Tejada"
+        }
+      ],
+      "year": 2007
+    },
+    {
+      "text": "se adopta el Tratado de Lisboa.",
+      "pages": [
+        {
+          "type": "standard",
+          "title": "Tratado_de_Lisboa",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Tratado de Lisboa</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q52843",
+          "titles": {
+            "canonical": "Tratado_de_Lisboa",
+            "normalized": "Tratado de Lisboa",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Tratado de Lisboa</span></span>"
+          },
+          "pageid": 1015094,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Tratado_de_Lisboa_13_12_2007_%28081%29.jpg/330px-Tratado_de_Lisboa_13_12_2007_%28081%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 196
+          },
+          "originalimage": {
+            "source": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Tratado_de_Lisboa_13_12_2007_%28081%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "width": 521,
+            "height": 310
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "173565637",
+          "tid": "837babd3-54f0-11f1-b06a-2a31ece56444",
+          "timestamp": "2026-05-21T08:39:00Z",
+          "description": "Tratado que modifica la base constitucional de la Unión Europea, firmado por todos los Estados de la Unión en Lisboa el 13 de diciembre de 2007",
+          "description_source": "central",
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Tratado_de_Lisboa",
+              "revisions": "https://es.wikipedia.org/wiki/Tratado_de_Lisboa?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Tratado_de_Lisboa?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Tratado_de_Lisboa"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Tratado_de_Lisboa",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Tratado_de_Lisboa",
+              "edit": "https://es.wikipedia.org/wiki/Tratado_de_Lisboa?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Tratado_de_Lisboa"
+            }
+          },
+          "extract": "El Tratado de Lisboa es un acuerdo internacional que modifica los dos tratados que forman la base constitucional de la Unión Europea. Fue firmado por los Estados miembros el 13 de diciembre de 2007 y publicado en el DOUE el 17 de diciembre del mismo año, entró en vigor finalmente el 1 de diciembre de 2009. Modifica el Tratado de Maastricht (1992), conocido en forma actualizada como el Tratado de la Unión Europea (2007) o TUE, y el Tratado de Roma (1957), conocido en forma actualizada como el Tratado de Funcionamiento de la Unión Europea (2007) o TFUE. En consecuencia, el título formal del texto es Tratado de Lisboa por el que se modifican el Tratado de la Unión Europea y el Tratado constitutivo de la Comunidad Europea.",
+          "extract_html": "<p>El <b>Tratado de Lisboa</b> es un acuerdo internacional que modifica los dos tratados que forman la base constitucional de la Unión Europea. Fue firmado por los Estados miembros el 13 de diciembre de 2007 y publicado en el DOUE el 17 de diciembre del mismo año, entró en vigor finalmente el 1 de diciembre de 2009. Modifica el Tratado de Maastricht (1992), conocido en forma actualizada como el Tratado de la Unión Europea (2007) o TUE, y el Tratado de Roma (1957), conocido en forma actualizada como el Tratado de Funcionamiento de la Unión Europea (2007) o TFUE. En consecuencia, el título formal del texto es <b>Tratado de Lisboa por el que se modifican el Tratado de la Unión Europea y el Tratado constitutivo de la Comunidad Europea</b>.</p>",
+          "normalizedtitle": "Tratado de Lisboa"
+        }
+      ],
+      "year": 2007
     }
   ]
 }
