@@ -1,909 +1,1023 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "source": "Wikimedia",
   "items": [
     {
-      "text": "en Venezuela, aproximadamente a las 7:30 a. m. (UTC -4), al menos 20 fallecidos y una docena de heridos en un fatal accidente, producto de un choque de vehículos con un camión de combustible, en la Autopista Gran Mariscal de Ayacucho, sentido Caracas - Guarenas.",
+      "text": "en la playa de Bondi Beach, en Sídney (Australia), un tiroteo durante una celebración del Janucá deja 16 muertos y 40 heridos.",
       "pages": [
         {
           "type": "standard",
-          "title": "Venezuela",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Venezuela</span></span>",
+          "title": "Bondi_Beach",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Bondi Beach</span></span>",
           "namespace": {
             "id": 0,
             "text": ""
           },
-          "wikibase_item": "Q717",
+          "wikibase_item": "Q673418",
           "titles": {
-            "canonical": "Venezuela",
-            "normalized": "Venezuela",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Venezuela</span></span>"
+            "canonical": "Bondi_Beach",
+            "normalized": "Bondi Beach",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Bondi Beach</span></span>"
           },
-          "pageid": 1353806,
+          "pageid": 2461006,
           "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Flag_of_Venezuela.svg/langes-330px-Flag_of_Venezuela.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Bondi_beach_sunset.jpg/330px-Bondi_beach_sunset.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 248
+          },
+          "originalimage": {
+            "source": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Bondi_beach_sunset.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "width": 1280,
+            "height": 960
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "174476362",
+          "tid": "48d8c867-84dd-11f1-ae59-33bafc2cac82",
+          "timestamp": "2026-07-21T08:22:17Z",
+          "description": "suburbio de la ciudad de Sídney, en el estado de Nueva Gales del Sur, Australia",
+          "description_source": "central",
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Bondi_Beach",
+              "revisions": "https://es.wikipedia.org/wiki/Bondi_Beach?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Bondi_Beach?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Bondi_Beach"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Bondi_Beach",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Bondi_Beach",
+              "edit": "https://es.wikipedia.org/wiki/Bondi_Beach?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Bondi_Beach"
+            }
+          },
+          "extract": "Bondi Beach es una popular playa y el nombre del suburbio que la rodea en Sídney, Australia. En el censo de 2006 la población se calculaba en 10.373 habitantes. Bondi Beach se encuentra 7 kilómetros al este del distrito de negocios del centro de Sídney, en la región de gobierno local de Waverley Council, en los Suburbios Orientales. Bondi, North Bondi y Bondi Junction son suburbios vecinos.",
+          "extract_html": "<p><b>Bondi Beach</b> es una popular playa y el nombre del suburbio que la rodea en Sídney, Australia. En el censo de 2006 la población se calculaba en 10.373 habitantes. Bondi Beach se encuentra 7 kilómetros al este del distrito de negocios del centro de Sídney, en la región de gobierno local de Waverley Council, en los Suburbios Orientales. Bondi, North Bondi y Bondi Junction son suburbios vecinos.</p>",
+          "normalizedtitle": "Bondi Beach"
+        },
+        {
+          "type": "standard",
+          "title": "Sídney",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Sídney</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q3130",
+          "titles": {
+            "canonical": "Sídney",
+            "normalized": "Sídney",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Sídney</span></span>"
+          },
+          "pageid": 5595571,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Sydney_Opera_House_and_Harbour_Bridge_Dusk_%282%29_2019-06-21.jpg/330px-Sydney_Opera_House_and_Harbour_Bridge_Dusk_%282%29_2019-06-21.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 165
+          },
+          "originalimage": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Sydney_Opera_House_and_Harbour_Bridge_Dusk_%282%29_2019-06-21.jpg/3840px-Sydney_Opera_House_and_Harbour_Bridge_Dusk_%282%29_2019-06-21.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 6173,
+            "height": 3087
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "175862847",
+          "tid": "32e67ef9-c9c2-11f1-a166-902ed5e4d104",
+          "timestamp": "2026-10-17T00:32:14Z",
+          "description": "capital del estado de Nueva Gales del Sur, Australia",
+          "description_source": "central",
+          "coordinates": {
+            "lat": -33.86777778,
+            "lon": 151.21
+          },
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/S%C3%ADdney",
+              "revisions": "https://es.wikipedia.org/wiki/S%C3%ADdney?action=history",
+              "edit": "https://es.wikipedia.org/wiki/S%C3%ADdney?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:S%C3%ADdney"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/S%C3%ADdney",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/S%C3%ADdney",
+              "edit": "https://es.wikipedia.org/wiki/S%C3%ADdney?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:S%C3%ADdney"
+            }
+          },
+          "extract": "Sídney es la ciudad más grande y poblada de Australia y Oceanía. En junio de 2020, la población metropolitana estimada de Sídney era de 5 361 466 habitantes. Es la capital del estado de Nueva Gales del Sur y fue el asentamiento de la primera colonia británica en Australia. Fue fundada en 1788 en la cala de Sídney por Arthur Phillip, almirante de la Primera Flota de Gran Bretaña, y es la ciudad más antigua del país.",
+          "extract_html": "<p><b>Sídney</b> es la ciudad más grande y poblada de Australia y Oceanía. En junio de 2020, la población metropolitana estimada de Sídney era de 5 361 466 habitantes. Es la capital del estado de Nueva Gales del Sur y fue el asentamiento de la primera colonia británica en Australia. Fue fundada en 1788 en la cala de Sídney por Arthur Phillip, almirante de la Primera Flota de Gran Bretaña, y es la ciudad más antigua del país.</p>",
+          "normalizedtitle": "Sídney"
+        },
+        {
+          "type": "standard",
+          "title": "Tiroteo_de_Bondi_Beach",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Tiroteo de Bondi Beach</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q137383251",
+          "titles": {
+            "canonical": "Tiroteo_de_Bondi_Beach",
+            "normalized": "Tiroteo de Bondi Beach",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Tiroteo de Bondi Beach</span></span>"
+          },
+          "pageid": 11380538,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Bondi_Beach_shooters%2C_Campsie.gif/330px-Bondi_Beach_shooters%2C_Campsie.gif?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
             "width": 330,
             "height": 220
           },
           "originalimage": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Flag_of_Venezuela.svg/langes-960px-Flag_of_Venezuela.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "source": "https://upload.wikimedia.org/wikipedia/commons/6/63/Bondi_Beach_shooters%2C_Campsie.gif?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "width": 1024,
+            "height": 683
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "175994360",
+          "tid": "2ed4f0f4-d089-11f1-906a-a9a452a849ce",
+          "timestamp": "2026-10-25T15:31:44Z",
+          "description": "tiroteo masivo en la playa de Bondi Beach, en Sídney, Australia",
+          "description_source": "central",
+          "coordinates": {
+            "lat": -33.88930556,
+            "lon": 151.27825
+          },
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Tiroteo_de_Bondi_Beach",
+              "revisions": "https://es.wikipedia.org/wiki/Tiroteo_de_Bondi_Beach?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Tiroteo_de_Bondi_Beach?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Tiroteo_de_Bondi_Beach"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Tiroteo_de_Bondi_Beach",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Tiroteo_de_Bondi_Beach",
+              "edit": "https://es.wikipedia.org/wiki/Tiroteo_de_Bondi_Beach?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Tiroteo_de_Bondi_Beach"
+            }
+          },
+          "extract": "El tiroteo de Bondi Beach, calificado oficialmente por el gobierno australiano como el «ataque terrorista en Australia de 2025» fue un tiroteo masivo antisemita ocurrido el 14 de diciembre de 2025 en la playa de Bondi Beach ubicada en Sídney, estado de Nueva Gales del Sur, Australia.",
+          "extract_html": "<p>El <b>tiroteo de Bondi Beach</b>, calificado oficialmente por el gobierno australiano como el «<b>ataque terrorista en Australia de 2025</b>» fue un tiroteo masivo antisemita ocurrido el 14 de diciembre de 2025 en la playa de Bondi Beach ubicada en Sídney, estado de Nueva Gales del Sur, Australia.</p>",
+          "normalizedtitle": "Tiroteo de Bondi Beach"
+        },
+        {
+          "type": "standard",
+          "title": "Janucá",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Janucá</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q130881",
+          "titles": {
+            "canonical": "Janucá",
+            "normalized": "Janucá",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Janucá</span></span>"
+          },
+          "pageid": 232952,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Hanuka-Menorah.jpg/330px-Hanuka-Menorah.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 430
+          },
+          "originalimage": {
+            "source": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Hanuka-Menorah.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "width": 800,
+            "height": 1043
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "176634020",
+          "tid": "44375713-f1d5-11f1-8f2c-b45579102120",
+          "timestamp": "2026-12-07T00:29:30Z",
+          "description": "festividad judaica",
+          "description_source": "central",
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Januc%C3%A1",
+              "revisions": "https://es.wikipedia.org/wiki/Januc%C3%A1?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Januc%C3%A1?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Januc%C3%A1"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Januc%C3%A1",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Januc%C3%A1",
+              "edit": "https://es.wikipedia.org/wiki/Januc%C3%A1?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Januc%C3%A1"
+            }
+          },
+          "extract": "Janucá o Jánuca, también conocida como la Fiesta de las Luces o Luminarias y antiguamente como la Fiesta de las Lámparas, es una festividad judía que conmemora la reedificación del Segundo Templo de Jerusalén y la rebelión de los macabeos contra el Imperio seléucida, batallas redactadas en los Libros de Macabeos.",
+          "extract_html": "<p><b>Janucá</b> o <b>Jánuca</b>, también conocida como la <b>Fiesta de las Luces</b> o <b>Luminarias</b> y antiguamente como la <b>Fiesta de las Lámparas</b>, es una festividad judía que conmemora la reedificación del Segundo Templo de Jerusalén y la rebelión de los macabeos contra el Imperio seléucida, batallas redactadas en los Libros de Macabeos.</p>",
+          "normalizedtitle": "Janucá"
+        }
+      ],
+      "year": 2025
+    },
+    {
+      "text": "en el barrio de Samari de Cap-Haïtien, la capital del departamento de Nord (Haití) explota un camión cisterna de combustible. Al menos 90 personas murieron y más de 100 resultaron heridas.",
+      "pages": [
+        {
+          "type": "standard",
+          "title": "Cabo_Haitiano",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Cabo Haitiano</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q216835",
+          "titles": {
+            "canonical": "Cabo_Haitiano",
+            "normalized": "Cabo Haitiano",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Cabo Haitiano</span></span>"
+          },
+          "pageid": 31108,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/View_of_Cap-Haitien.jpg/330px-View_of_Cap-Haitien.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 248
+          },
+          "originalimage": {
+            "source": "https://upload.wikimedia.org/wikipedia/commons/9/9f/View_of_Cap-Haitien.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "width": 2592,
+            "height": 1944
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "176126524",
+          "tid": "e0a4aa12-d77c-11f1-8b9c-f8e624210224",
+          "timestamp": "2026-11-03T11:51:17Z",
+          "description": "localidad de Haití, capital del departamento Norte",
+          "description_source": "central",
+          "coordinates": {
+            "lat": 19.75,
+            "lon": -72.2
+          },
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Cabo_Haitiano",
+              "revisions": "https://es.wikipedia.org/wiki/Cabo_Haitiano?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Cabo_Haitiano?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Cabo_Haitiano"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Cabo_Haitiano",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Cabo_Haitiano",
+              "edit": "https://es.wikipedia.org/wiki/Cabo_Haitiano?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Cabo_Haitiano"
+            }
+          },
+          "extract": "Cabo Haitiano, conocida en español por su topónimo taíno como Guárico, es una comuna de Haití que está situada en el distrito de Cabo Haitiano,\ndentro del departamento Norte.",
+          "extract_html": "<p><b>Cabo Haitiano</b>, conocida en español por su topónimo taíno como <b>Guárico</b>, es una comuna de Haití que está situada en el distrito de Cabo Haitiano,\ndentro del departamento Norte.</p>",
+          "normalizedtitle": "Cabo Haitiano"
+        }
+      ],
+      "year": 2021
+    },
+    {
+      "text": "ocurrió el último eclipse total de sol del año, llamado El eclipse del siglo, que oscureció por completo a gran parte de la Patagonia de Argentina y Chile, y se miró parcialmente en el resto de los países mencionados, además de otros como Perú, Bolivia, Uruguay y Brasil. Este suceso volverá a ocurrir recién en el año 2048.",
+      "pages": [
+        {
+          "type": "standard",
+          "title": "Eclipse_solar_del_14_de_diciembre_de_2020",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Eclipse solar del 14 de diciembre de 2020</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q63210",
+          "titles": {
+            "canonical": "Eclipse_solar_del_14_de_diciembre_de_2020",
+            "normalized": "Eclipse solar del 14 de diciembre de 2020",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Eclipse solar del 14 de diciembre de 2020</span></span>"
+          },
+          "pageid": 3301134,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Eclipse_total_14_de_diciembre_de_2020%2C_Valcheta%2C_Argentina_-_Esteban_J_Andrada.png/330px-Eclipse_total_14_de_diciembre_de_2020%2C_Valcheta%2C_Argentina_-_Esteban_J_Andrada.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 316
+          },
+          "originalimage": {
+            "source": "https://upload.wikimedia.org/wikipedia/commons/6/68/Eclipse_total_14_de_diciembre_de_2020%2C_Valcheta%2C_Argentina_-_Esteban_J_Andrada.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "width": 2141,
+            "height": 2050
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "175352583",
+          "tid": "8165cf32-b050-11f1-a385-7ee7e0abee78",
+          "timestamp": "2026-09-14T15:25:24Z",
+          "description": "eclipse total de sol visible en el Pacífico, Chile y Argentina, y el Atlántico",
+          "description_source": "central",
+          "coordinates": {
+            "lat": -40.2569,
+            "lon": -67.9504
+          },
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Eclipse_solar_del_14_de_diciembre_de_2020",
+              "revisions": "https://es.wikipedia.org/wiki/Eclipse_solar_del_14_de_diciembre_de_2020?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Eclipse_solar_del_14_de_diciembre_de_2020?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Eclipse_solar_del_14_de_diciembre_de_2020"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Eclipse_solar_del_14_de_diciembre_de_2020",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Eclipse_solar_del_14_de_diciembre_de_2020",
+              "edit": "https://es.wikipedia.org/wiki/Eclipse_solar_del_14_de_diciembre_de_2020?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Eclipse_solar_del_14_de_diciembre_de_2020"
+            }
+          },
+          "extract": "El lunes 14 de diciembre de 2020, se produjo un eclipse solar en el nodo descendente de la órbita de la Luna, con un efecto total en una franja estrecha que pasa por Chile y Argentina, y un efecto parcial en gran parte de América del Sur. El inicio del eclipse total se vio en Saavedra (Chile) a las 16:00 UTC, y finalizó en Salina del Eje (Argentina) a las 16:25 UTC, con una duración de 2 minutos y 4 segundos.",
+          "extract_html": "<p>El lunes <b>14 de diciembre de 2020,</b> se produjo un <b>eclipse solar</b> en el nodo descendente de la órbita de la Luna, con un efecto total en una franja estrecha que pasa por Chile y Argentina, y un efecto parcial en gran parte de América del Sur. El inicio del eclipse total se vio en Saavedra (Chile) a las 16:00 UTC, y finalizó en Salina del Eje (Argentina) a las 16:25 UTC, con una duración de 2 minutos y 4 segundos.</p>",
+          "normalizedtitle": "Eclipse solar del 14 de diciembre de 2020"
+        },
+        {
+          "type": "standard",
+          "title": "Patagonia",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Patagonia</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q1507",
+          "titles": {
+            "canonical": "Patagonia",
+            "normalized": "Patagonia",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Patagonia</span></span>"
+          },
+          "pageid": 3651660,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Glaciar_Perito_Moreno22_-_Argentina.JPG/330px-Glaciar_Perito_Moreno22_-_Argentina.JPG?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 216
+          },
+          "originalimage": {
+            "source": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Glaciar_Perito_Moreno22_-_Argentina.JPG?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "width": 3817,
+            "height": 2503
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "176548955",
+          "tid": "c916100e-ed8e-11f1-853c-f441bc476b73",
+          "timestamp": "2026-12-01T13:54:54Z",
+          "description": "región ubicada en el sur de Argentina y Chile",
+          "description_source": "central",
+          "coordinates": {
+            "lat": -41.81015,
+            "lon": -68.90627
+          },
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Patagonia",
+              "revisions": "https://es.wikipedia.org/wiki/Patagonia?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Patagonia?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Patagonia"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Patagonia",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Patagonia",
+              "edit": "https://es.wikipedia.org/wiki/Patagonia?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Patagonia"
+            }
+          },
+          "extract": "La Patagonia es una región geográfica, histórica y cultural situada en el extremo sur del Cono Sur de América. En términos políticos, abarca territorios de Argentina y Chile, incorporados por ambos Estados a partir de la segunda mitad del siglo XIX.",
+          "extract_html": "<p>La <b>Patagonia</b> es una región geográfica, histórica y cultural situada en el extremo sur del Cono Sur de América. En términos políticos, abarca territorios de Argentina y Chile, incorporados por ambos Estados a partir de la segunda mitad del siglo <span style=\"text-transform:lowercase\">XIX</span>.</p>",
+          "normalizedtitle": "Patagonia"
+        },
+        {
+          "type": "standard",
+          "title": "Argentina",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Argentina</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q414",
+          "titles": {
+            "canonical": "Argentina",
+            "normalized": "Argentina",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Argentina</span></span>"
+          },
+          "pageid": 10,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Flag_of_Argentina.svg/langes-330px-Flag_of_Argentina.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 206
+          },
+          "originalimage": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Flag_of_Argentina.svg/langes-960px-Flag_of_Argentina.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 800,
+            "height": 500
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "176720455",
+          "tid": "6ff78572-f67e-11f1-822d-91ffdd31f3d1",
+          "timestamp": "2026-12-12T22:50:33Z",
+          "description": "país de América del Sur",
+          "description_source": "central",
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Argentina",
+              "revisions": "https://es.wikipedia.org/wiki/Argentina?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Argentina?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Argentina"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Argentina",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Argentina",
+              "edit": "https://es.wikipedia.org/wiki/Argentina?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Argentina"
+            }
+          },
+          "extract": "Argentina, oficialmente República Argentina, es un país soberano ubicado en el extremo sur y sudeste de América del Sur. Adopta la forma de gobierno democrática, federal, representativa y republicana. Se constituye como un país federal descentralizado, compuesto por veintitrés provincias más la Ciudad Autónoma de Buenos Aires, designada como capital federal.",
+          "extract_html": "<p><b>Argentina</b>, oficialmente <b>República Argentina</b>, es un país soberano ubicado en el extremo sur y sudeste de América del Sur. Adopta la forma de gobierno democrática, federal, representativa y republicana. Se constituye como un país federal descentralizado, compuesto por veintitrés provincias más la Ciudad Autónoma de Buenos Aires, designada como capital federal.</p>",
+          "normalizedtitle": "Argentina"
+        },
+        {
+          "type": "standard",
+          "title": "Chile",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Chile</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q298",
+          "titles": {
+            "canonical": "Chile",
+            "normalized": "Chile",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Chile</span></span>"
+          },
+          "pageid": 276780,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Flag_of_Chile.svg/langes-330px-Flag_of_Chile.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 220
+          },
+          "originalimage": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Flag_of_Chile.svg/langes-960px-Flag_of_Chile.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
             "width": 900,
             "height": 600
           },
           "lang": "es",
           "dir": "ltr",
-          "revision": "176730666",
-          "tid": "d1baf9df-f71d-11f1-aa90-6776ceda54c1",
-          "timestamp": "2026-12-13T17:51:27Z",
-          "description": "país de América del Sur y el Caribe",
+          "revision": "176719620",
+          "tid": "95808ee0-f676-11f1-bf1f-4888ade6963e",
+          "timestamp": "2026-12-12T21:54:20Z",
+          "description": "país de América del Sur",
           "description_source": "central",
           "content_urls": {
             "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Venezuela",
-              "revisions": "https://es.wikipedia.org/wiki/Venezuela?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Venezuela?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Venezuela"
+              "page": "https://es.wikipedia.org/wiki/Chile",
+              "revisions": "https://es.wikipedia.org/wiki/Chile?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Chile?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Chile"
             },
             "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Venezuela",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Venezuela",
-              "edit": "https://es.wikipedia.org/wiki/Venezuela?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Venezuela"
+              "page": "https://es.wikipedia.org/wiki/Chile",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Chile",
+              "edit": "https://es.wikipedia.org/wiki/Chile?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Chile"
             }
           },
-          "extract": "Venezuela, oficialmente República Bolivariana de Venezuela, es un país soberano de América, ubicado en el norte de América del Sur, en la región del Caribe. Está constituido por un territorio continental y por numerosas islas, islotes, cayos y archipiélagos en el mar Caribe. Su capital y ciudad más poblada es Caracas.",
-          "extract_html": "<p><b>Venezuela</b>, oficialmente <b>República Bolivariana de Venezuela</b>, es un país soberano de América, ubicado en el norte de América del Sur, en la región del Caribe. Está constituido por un territorio continental y por numerosas islas, islotes, cayos y archipiélagos en el mar Caribe. Su capital y ciudad más poblada es Caracas.</p>",
-          "normalizedtitle": "Venezuela"
+          "extract": "Chile, oficialmente República de Chile, es un país soberano ubicado en el extremo sudoeste de América del Sur. Adopta la forma de gobierno republicana, democrática, presidencialista y unitaria. Su capital y ciudad más poblada es Santiago.",
+          "extract_html": "<p><b>Chile</b>, oficialmente <b>República de Chile</b>, es un país soberano ubicado en el extremo sudoeste de América del Sur. Adopta la forma de gobierno republicana, democrática, presidencialista y unitaria. Su capital y ciudad más poblada es Santiago.</p>",
+          "normalizedtitle": "Chile"
         },
         {
           "type": "standard",
-          "title": "Huso_horario",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Huso horario</span></span>",
+          "title": "Perú",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Perú</span></span>",
           "namespace": {
             "id": 0,
             "text": ""
           },
-          "wikibase_item": "Q12143",
+          "wikibase_item": "Q419",
           "titles": {
-            "canonical": "Huso_horario",
-            "normalized": "Huso horario",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Huso horario</span></span>"
+            "canonical": "Perú",
+            "normalized": "Perú",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Perú</span></span>"
           },
-          "pageid": 618462,
+          "pageid": 2145,
           "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/World_Time_Zones_Map.svg/langes-330px-World_Time_Zones_Map.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 179
-          },
-          "originalimage": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/World_Time_Zones_Map.svg/langes-1920px-World_Time_Zones_Map.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 1789,
-            "height": 970
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "176530523",
-          "tid": "b9ba965d-eca4-11f1-91b7-d3b522c9560e",
-          "timestamp": "2026-11-30T09:59:26Z",
-          "description": "cada una de las áreas en que se divide la Tierra y en las que suele regir un mismo horario",
-          "description_source": "central",
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Huso_horario",
-              "revisions": "https://es.wikipedia.org/wiki/Huso_horario?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Huso_horario?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Huso_horario"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Huso_horario",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Huso_horario",
-              "edit": "https://es.wikipedia.org/wiki/Huso_horario?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Huso_horario"
-            }
-          },
-          "extract": "Un huso horario es cada una de las franjas geográficas virtuales, orientadas de norte a sur, limitadas por meridianos igualmente espaciados, en las que se divide un planeta y en las que suele regir una misma hora oficial. Esta hora se construye sumando o restando un número entero de horas respecto a un estándar de tiempo. En la Tierra, hay 24 husos con una amplitud de 15 grados medidos en el sentido de la longitud, que es el ángulo que la Tierra rota en una hora. La hora se calcula a partir del Tiempo Universal Coordinado (UTC).",
-          "extract_html": "<p>Un <b>huso horario</b> es cada una de las franjas geográficas virtuales, orientadas de norte a sur, limitadas por meridianos igualmente espaciados, en las que se divide un planeta y en las que suele regir una misma hora oficial. Esta hora se construye sumando o restando un número entero de horas respecto a un estándar de tiempo. En la Tierra, hay 24 husos con una amplitud de 15 grados medidos en el sentido de la longitud, que es el ángulo que la Tierra rota en una hora. La hora se calcula a partir del Tiempo Universal Coordinado (UTC).</p>",
-          "normalizedtitle": "Huso horario"
-        },
-        {
-          "type": "standard",
-          "title": "Autopista_Gran_Mariscal_de_Ayacucho",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Autopista Gran Mariscal de Ayacucho</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q6391179",
-          "titles": {
-            "canonical": "Autopista_Gran_Mariscal_de_Ayacucho",
-            "normalized": "Autopista Gran Mariscal de Ayacucho",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Autopista Gran Mariscal de Ayacucho</span></span>"
-          },
-          "pageid": 561867,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Autopista_Gran_Mariscal_de_Ayacucho_%28Venezuela%29.svg/langes-330px-Autopista_Gran_Mariscal_de_Ayacucho_%28Venezuela%29.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 269
-          },
-          "originalimage": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Autopista_Gran_Mariscal_de_Ayacucho_%28Venezuela%29.svg/langes-960px-Autopista_Gran_Mariscal_de_Ayacucho_%28Venezuela%29.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 919,
-            "height": 748
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "174889960",
-          "tid": "4eef906f-9a06-11f1-989e-f6141537fee3",
-          "timestamp": "2026-08-17T06:38:51Z",
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Autopista_Gran_Mariscal_de_Ayacucho",
-              "revisions": "https://es.wikipedia.org/wiki/Autopista_Gran_Mariscal_de_Ayacucho?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Autopista_Gran_Mariscal_de_Ayacucho?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Autopista_Gran_Mariscal_de_Ayacucho"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Autopista_Gran_Mariscal_de_Ayacucho",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Autopista_Gran_Mariscal_de_Ayacucho",
-              "edit": "https://es.wikipedia.org/wiki/Autopista_Gran_Mariscal_de_Ayacucho?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Autopista_Gran_Mariscal_de_Ayacucho"
-            }
-          },
-          "extract": "La Autopista Gran Mariscal de Ayacucho es una importante arteria vial que comunica a la ciudad de Caracas con la Región Nor-Oriental de Venezuela, aunque se encuentra parcialmente inconclusa. Actualmente se encuentran en servicio algunos tramos en los estados Miranda, estado Anzoátegui y el estado Sucre.",
-          "extract_html": "<p>La <b>Autopista Gran Mariscal de Ayacucho</b> es una importante arteria vial que comunica a la ciudad de Caracas con la Región Nor-Oriental de Venezuela, aunque se encuentra parcialmente inconclusa. Actualmente se encuentran en servicio algunos tramos en los estados Miranda, estado Anzoátegui y el estado Sucre.</p>",
-          "normalizedtitle": "Autopista Gran Mariscal de Ayacucho"
-        },
-        {
-          "type": "standard",
-          "title": "Caracas",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Caracas</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q1533",
-          "titles": {
-            "canonical": "Caracas",
-            "normalized": "Caracas",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Caracas</span></span>"
-          },
-          "pageid": 13704,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Collage_Caracas.jpg/330px-Collage_Caracas.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 440
-          },
-          "originalimage": {
-            "source": "https://upload.wikimedia.org/wikipedia/commons/d/df/Collage_Caracas.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-            "width": 2389,
-            "height": 3184
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "176684446",
-          "tid": "edab6bd5-f493-11f1-b2c9-024422d57d7b",
-          "timestamp": "2026-12-10T12:19:21Z",
-          "description": "capital y ciudad más grande de Venezuela, situada a orillas del río Guaire en el Distrito Capital y el estado Miranda, con aproximadamente 3,2 millones de habitantes",
-          "description_source": "central",
-          "coordinates": {
-            "lat": 10.50611111,
-            "lon": -66.91444444
-          },
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Caracas",
-              "revisions": "https://es.wikipedia.org/wiki/Caracas?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Caracas?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Caracas"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Caracas",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Caracas",
-              "edit": "https://es.wikipedia.org/wiki/Caracas?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Caracas"
-            }
-          },
-          "extract": "Caracas, es la capital y ciudad más poblada de Venezuela. Desde el siglo XIX, ha sido el epicentro del poder político de la nación venezolana. Se encuentra en la Región Capital de Venezuela a 12 km del mar Caribe, dentro de un valle montañoso en el que cursa el río Guaire. A pesar de su proximidad a la costa de La Guaira, la ciudad se ubica a 900 m s. n. m., separada del Litoral Central por la Cordillera de la Costa, la cual, en su tramo urbano, conforma el Parque Nacional Guaraira Repano La autopista Caracas-La Guaira es la principal vía de comunicación entre la ciudad y el Estado La Guaira, además de conectar con el Aeropuerto Internacional de Maiquetía Simón Bolívar y el Puerto de La Guaira, uno de los más importantes del país.",
-          "extract_html": "<p><b>Caracas</b>, es la capital y ciudad más poblada de Venezuela. Desde el siglo <span style=\"text-transform:lowercase\">XIX</span>, ha sido el epicentro del poder político de la nación venezolana. Se encuentra en la Región Capital de Venezuela a 12 km del mar Caribe, dentro de un valle montañoso en el que cursa el río Guaire. A pesar de su proximidad a la costa de La Guaira, la ciudad se ubica a 900 <span>m s. n. m.</span>, separada del Litoral Central por la Cordillera de la Costa, la cual, en su tramo urbano, conforma el Parque Nacional Guaraira Repano La autopista Caracas-La Guaira es la principal vía de comunicación entre la ciudad y el Estado La Guaira, además de conectar con el Aeropuerto Internacional de Maiquetía Simón Bolívar y el Puerto de La Guaira, uno de los más importantes del país.</p>",
-          "normalizedtitle": "Caracas"
-        },
-        {
-          "type": "standard",
-          "title": "Guarenas",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Guarenas</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q996478",
-          "titles": {
-            "canonical": "Guarenas",
-            "normalized": "Guarenas",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Guarenas</span></span>"
-          },
-          "pageid": 948267,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Guarenas.jpg/330px-Guarenas.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 248
-          },
-          "originalimage": {
-            "source": "https://upload.wikimedia.org/wikipedia/commons/3/37/Guarenas.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-            "width": 3072,
-            "height": 2304
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "172608395",
-          "tid": "964e1e86-2541-11f1-9409-42aea69aeaca",
-          "timestamp": "2026-03-21T16:18:25Z",
-          "description": "ciudad de Venezuela",
-          "description_source": "central",
-          "coordinates": {
-            "lat": 10.47388889,
-            "lon": -66.53833333
-          },
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Guarenas",
-              "revisions": "https://es.wikipedia.org/wiki/Guarenas?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Guarenas?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Guarenas"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Guarenas",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Guarenas",
-              "edit": "https://es.wikipedia.org/wiki/Guarenas?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Guarenas"
-            }
-          },
-          "extract": "Guarenas es una ciudad venezolana, capital del municipio autónomo de Plaza del Estado Miranda, dentro de la parroquia civil Guarenas. Con una población de 309 987 habitantes en 2023. Es la tercera ciudad con más población de Miranda, después de Los Teques y Caracas, y la primera del municipio Plaza. Conforma la conurbación Guarenas-Guatire que tiene 554 430 (2023) y al área metropolitana de la Gran Caracas 7 800 000 (2023), siendo así la vigésima octava ciudad con más población de Venezuela, después de El Tigre, Carora, Acarigua, San Felipe, Tocuyito, Guanare, Los Teques, Turmero, Coro, Punto Fijo, Ciudad Ojeda, Guatire, Puerto La Cruz, Mérida, Cabimas, Cumaná, Barcelona, Ciudad Bolívar, San Cristóbal, Barinas, Maturín, Ciudad Guayana, Maracay, Barquisimeto, Valencia, Maracaibo y Caracas.",
-          "extract_html": "<p><b>Guarenas</b> es una ciudad venezolana, capital del municipio autónomo de Plaza del Estado Miranda, dentro de la parroquia civil Guarenas. Con una población de 309 987 habitantes en 2023. Es la tercera ciudad con más población de Miranda, después de Los Teques y Caracas, y la primera del municipio Plaza. Conforma la conurbación Guarenas-Guatire que tiene 554 430 (2023) y al área metropolitana de la Gran Caracas 7 800 000 (2023), siendo así la vigésima octava ciudad con más población de Venezuela, después de El Tigre, Carora, Acarigua, San Felipe, Tocuyito, Guanare, Los Teques, Turmero, Coro, Punto Fijo, Ciudad Ojeda, Guatire, Puerto La Cruz, Mérida, Cabimas, Cumaná, Barcelona, Ciudad Bolívar, San Cristóbal, Barinas, Maturín, Ciudad Guayana, Maracay, Barquisimeto, Valencia, Maracaibo y Caracas.</p>",
-          "normalizedtitle": "Guarenas"
-        }
-      ],
-      "year": 2023
-    },
-    {
-      "text": "en México se crea la Audiencia, cuyo primer presidente fue Nuño Beltrán de Guzmán.",
-      "pages": [
-        {
-          "type": "standard",
-          "title": "México",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">México</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q96",
-          "titles": {
-            "canonical": "México",
-            "normalized": "México",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">México</span></span>"
-          },
-          "pageid": 1830,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Flag_of_Mexico.svg/langes-330px-Flag_of_Mexico.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 189
-          },
-          "originalimage": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Flag_of_Mexico.svg/langes-1280px-Flag_of_Mexico.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 980,
-            "height": 560
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "176664400",
-          "tid": "95c7181a-f36e-11f1-a8c3-2f766ecbb37e",
-          "timestamp": "2026-12-09T01:19:31Z",
-          "description": "país de América del Norte",
-          "description_source": "central",
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/M%C3%A9xico",
-              "revisions": "https://es.wikipedia.org/wiki/M%C3%A9xico?action=history",
-              "edit": "https://es.wikipedia.org/wiki/M%C3%A9xico?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:M%C3%A9xico"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/M%C3%A9xico",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/M%C3%A9xico",
-              "edit": "https://es.wikipedia.org/wiki/M%C3%A9xico?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:M%C3%A9xico"
-            }
-          },
-          "extract": "México, oficialmente Estados Unidos Mexicanos, es un país soberano ubicado en la parte meridional de América del Norte; su capital y ciudad más poblada es la Ciudad de México. De acuerdo con la constitución vigente, su forma de gobierno consiste en una república representativa, democrática, laica y federal, compuesta por 32 entidades federativas.",
-          "extract_html": "<p><b>México</b>, oficialmente <b>Estados Unidos Mexicanos</b>, es un país soberano ubicado en la parte meridional de América del Norte; su capital y ciudad más poblada es la Ciudad de México. De acuerdo con la constitución vigente, su forma de gobierno consiste en una república representativa, democrática, laica y federal, compuesta por 32 entidades federativas.</p>",
-          "normalizedtitle": "México"
-        },
-        {
-          "type": "standard",
-          "title": "Nuño_de_Guzmán",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Nuño de Guzmán</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q1333486",
-          "titles": {
-            "canonical": "Nuño_de_Guzmán",
-            "normalized": "Nuño de Guzmán",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Nuño de Guzmán</span></span>"
-          },
-          "pageid": 99487,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/NunoBeltranGuzman-1.jpg/330px-NunoBeltranGuzman-1.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 695
-          },
-          "originalimage": {
-            "source": "https://upload.wikimedia.org/wikipedia/commons/1/17/NunoBeltranGuzman-1.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-            "width": 824,
-            "height": 1736
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "176530403",
-          "tid": "baeac105-eca2-11f1-8a37-c89faa83b67d",
-          "timestamp": "2026-11-30T09:45:09Z",
-          "description": "conquistador español",
-          "description_source": "central",
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Nu%C3%B1o_de_Guzm%C3%A1n",
-              "revisions": "https://es.wikipedia.org/wiki/Nu%C3%B1o_de_Guzm%C3%A1n?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Nu%C3%B1o_de_Guzm%C3%A1n?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Nu%C3%B1o_de_Guzm%C3%A1n"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Nu%C3%B1o_de_Guzm%C3%A1n",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Nu%C3%B1o_de_Guzm%C3%A1n",
-              "edit": "https://es.wikipedia.org/wiki/Nu%C3%B1o_de_Guzm%C3%A1n?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Nu%C3%B1o_de_Guzm%C3%A1n"
-            }
-          },
-          "extract": "Nuño Beltrán de Guzmán fue un militar, traficante de esclavos y gobernante español, que desempeñó un papel importante durante la conquista de México, en la etapa inmediatamente posterior a la caída de Tenochtitlan.",
-          "extract_html": "<p><b>Nuño Beltrán de Guzmán</b> fue un militar, traficante de esclavos y gobernante español, que desempeñó un papel importante durante la conquista de México, en la etapa inmediatamente posterior a la caída de Tenochtitlan.</p>",
-          "normalizedtitle": "Nuño de Guzmán"
-        }
-      ],
-      "year": 1527
-    },
-    {
-      "text": "en Lieja, tiene lugar un ataque suicida indiscriminado en el que mueren 5 personas.",
-      "pages": [
-        {
-          "type": "standard",
-          "title": "Lieja",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Lieja</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q3992",
-          "titles": {
-            "canonical": "Lieja",
-            "normalized": "Lieja",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Lieja</span></span>"
-          },
-          "pageid": 5732,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Liege_View_03.jpg/330px-Liege_View_03.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Flag_of_Peru.svg/langes-330px-Flag_of_Peru.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
             "width": 330,
             "height": 220
           },
           "originalimage": {
-            "source": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Liege_View_03.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-            "width": 3456,
-            "height": 2304
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Flag_of_Peru.svg/langes-960px-Flag_of_Peru.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 900,
+            "height": 600
           },
           "lang": "es",
           "dir": "ltr",
-          "revision": "174745729",
-          "tid": "91d797a1-928f-11f1-a5bf-9a127f7aad4d",
-          "timestamp": "2026-08-07T18:41:15Z",
-          "description": "ciudad de Bélgica",
+          "revision": "176650380",
+          "tid": "8b444788-f2ac-11f1-8316-e1aaede6f655",
+          "timestamp": "2026-12-08T02:10:31Z",
+          "description": "país de América del Sur",
           "description_source": "central",
-          "coordinates": {
-            "lat": 50.63972222,
-            "lon": 5.57055556
-          },
           "content_urls": {
             "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Lieja",
-              "revisions": "https://es.wikipedia.org/wiki/Lieja?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Lieja?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Lieja"
+              "page": "https://es.wikipedia.org/wiki/Per%C3%BA",
+              "revisions": "https://es.wikipedia.org/wiki/Per%C3%BA?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Per%C3%BA?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Per%C3%BA"
             },
             "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Lieja",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Lieja",
-              "edit": "https://es.wikipedia.org/wiki/Lieja?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Lieja"
+              "page": "https://es.wikipedia.org/wiki/Per%C3%BA",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Per%C3%BA",
+              "edit": "https://es.wikipedia.org/wiki/Per%C3%BA?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Per%C3%BA"
             }
           },
-          "extract": "Lieja es una ciudad belga de 192 711 habitantes, situada en la parte francófona del país, cerca de las fronteras con Alemania y Países Bajos. Es la quinta ciudad del país después de Bruselas, Amberes, Gante y Charleroi, y su área metropolitana, de más de 600 000 habitantes, la tercera después de las de Bruselas y Amberes. Es la tercera ciudad francófona más poblada del país tras Bruselas y Charleroi. Está situada en el valle del río Mosa, cerca del límite oriental de Bélgica con los Países Bajos y Alemania, donde el Mosa se encuentra con el río Ourthe. Está en una antigua zona industrial, la espina dorsal industrial de Valonia. El municipio de Lieja incluye los antiguos poblados de Angleur, Bressoux, Chênée, Glain, Grivegnée, Jupille-sur-Meuse, Rocourt y Wandre.",
-          "extract_html": "<p><b>Lieja</b> es una ciudad belga de 192 711 habitantes, situada en la parte francófona del país, cerca de las fronteras con Alemania y Países Bajos. Es la quinta ciudad del país después de Bruselas, Amberes, Gante y Charleroi, y su área metropolitana, de más de 600 000 habitantes, la tercera después de las de Bruselas y Amberes. Es la tercera ciudad francófona más poblada del país tras Bruselas y Charleroi. Está situada en el valle del río Mosa, cerca del límite oriental de Bélgica con los Países Bajos y Alemania, donde el Mosa se encuentra con el río Ourthe. Está en una antigua zona industrial, la espina dorsal industrial de Valonia. El municipio de Lieja incluye los antiguos poblados de Angleur, Bressoux, Chênée, Glain, Grivegnée, Jupille-sur-Meuse, Rocourt y Wandre.</p>",
-          "normalizedtitle": "Lieja"
+          "extract": "El Perú, oficialmente República del Perú, es un Estado soberano ubicado en el oeste de América del Sur. Limita al norte, con Ecuador y Colombia; al este, con Brasil y Bolivia; al sur, con Chile; y al oeste, con el océano Pacífico, que bordea sus 2250 km de costa. Su territorio se compone de diversos paisajes: los valles, las mesetas y las altas cumbres de los Andes se despliegan al oeste hacia la costa desértica y el este hacia la Amazonia. Es uno de los países con mayor diversidad biológica y mayores recursos minerales del mundo.",
+          "extract_html": "<p>El <b>Perú</b>, oficialmente <b>República del Perú</b>, es un Estado soberano ubicado en el oeste de América del Sur. Limita al norte, con Ecuador y Colombia; al este, con Brasil y Bolivia; al sur, con Chile; y al oeste, con el océano Pacífico, que bordea sus 2250 km de costa. Su territorio se compone de diversos paisajes: los valles, las mesetas y las altas cumbres de los Andes se despliegan al oeste hacia la costa desértica y el este hacia la Amazonia. Es uno de los países con mayor diversidad biológica y mayores recursos minerales del mundo.</p>",
+          "normalizedtitle": "Perú"
         },
         {
           "type": "standard",
-          "title": "Masacre_de_Lieja_de_2011",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Masacre de Lieja de 2011</span></span>",
+          "title": "Bolivia",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Bolivia</span></span>",
           "namespace": {
             "id": 0,
             "text": ""
           },
-          "wikibase_item": "Q473893",
+          "wikibase_item": "Q750",
           "titles": {
-            "canonical": "Masacre_de_Lieja_de_2011",
-            "normalized": "Masacre de Lieja de 2011",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Masacre de Lieja de 2011</span></span>"
+            "canonical": "Bolivia",
+            "normalized": "Bolivia",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Bolivia</span></span>"
           },
-          "pageid": 4989621,
+          "pageid": 110229,
           "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/20100722_liege13.JPG/330px-20100722_liege13.JPG?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Flag_of_Bolivia.svg/langes-330px-Flag_of_Bolivia.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
             "width": 330,
-            "height": 221
+            "height": 225
           },
           "originalimage": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/20100722_liege13.JPG/3840px-20100722_liege13.JPG?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 3872,
-            "height": 2592
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Flag_of_Bolivia.svg/langes-1280px-Flag_of_Bolivia.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 1100,
+            "height": 750
           },
           "lang": "es",
           "dir": "ltr",
-          "revision": "176732289",
-          "tid": "cfab678c-f72a-11f1-be63-68c7f4ef97c4",
-          "timestamp": "2026-12-13T19:24:27Z",
-          "coordinates": {
-            "lat": 50.645,
-            "lon": 5.57277778
-          },
+          "revision": "176675817",
+          "tid": "8f40a803-f417-11f1-86e6-88b593c6ce5c",
+          "timestamp": "2026-12-09T21:29:05Z",
+          "description": "país de América del Sur",
+          "description_source": "central",
           "content_urls": {
             "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Masacre_de_Lieja_de_2011",
-              "revisions": "https://es.wikipedia.org/wiki/Masacre_de_Lieja_de_2011?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Masacre_de_Lieja_de_2011?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Masacre_de_Lieja_de_2011"
+              "page": "https://es.wikipedia.org/wiki/Bolivia",
+              "revisions": "https://es.wikipedia.org/wiki/Bolivia?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Bolivia?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Bolivia"
             },
             "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Masacre_de_Lieja_de_2011",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Masacre_de_Lieja_de_2011",
-              "edit": "https://es.wikipedia.org/wiki/Masacre_de_Lieja_de_2011?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Masacre_de_Lieja_de_2011"
+              "page": "https://es.wikipedia.org/wiki/Bolivia",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Bolivia",
+              "edit": "https://es.wikipedia.org/wiki/Bolivia?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Bolivia"
             }
           },
-          "extract": "La masacre de Lieja de 2011 fue una acción suicida dirigida contra la población que tuvo lugar el 13 de diciembre de 2011 en la ciudad belga de Lieja.",
-          "extract_html": "<p>La <b>masacre de Lieja de 2011</b> fue una acción suicida dirigida contra la población que tuvo lugar el 13 de diciembre de 2011 en la ciudad belga de Lieja.</p>",
-          "normalizedtitle": "Masacre de Lieja de 2011"
-        }
-      ],
-      "year": 2011
-    },
-    {
-      "text": "en Barcelona (España) se inaugura la línea 9 del metro, primera línea totalmente automatizada en ese país.",
-      "pages": [
+          "extract": "Bolivia, oficialmente siendo Estado Plurinacional de Bolivia, es un país soberano ubicado en el oeste de América del Sur, miembro de la Comunidad Andina,constituido políticamente como un Estado social plurinacional, unitario, descentralizado y con autonomías. El país está organizado en nueve departamentos, ciento doce provincias. trescientos cuarenta municipios y tres regiones autónomas especiales.",
+          "extract_html": "<p><b>Bolivia</b>, oficialmente siendo <b>Estado Plurinacional de Bolivia</b>, es un país soberano ubicado en el oeste de América del Sur, miembro de la Comunidad Andina,constituido políticamente como un Estado social plurinacional, unitario, descentralizado y con autonomías. El país está organizado en nueve departamentos, ciento doce provincias. trescientos cuarenta municipios y tres regiones autónomas especiales.</p>",
+          "normalizedtitle": "Bolivia"
+        },
         {
           "type": "standard",
-          "title": "Barcelona",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Barcelona</span></span>",
+          "title": "Uruguay",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Uruguay</span></span>",
           "namespace": {
             "id": 0,
             "text": ""
           },
-          "wikibase_item": "Q1492",
+          "wikibase_item": "Q77",
           "titles": {
-            "canonical": "Barcelona",
-            "normalized": "Barcelona",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Barcelona</span></span>"
+            "canonical": "Uruguay",
+            "normalized": "Uruguay",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Uruguay</span></span>"
           },
-          "pageid": 387,
+          "pageid": 6216,
           "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Flag_of_Barcelona.svg/langes-330px-Flag_of_Barcelona.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Flag_of_Uruguay.svg/langes-330px-Flag_of_Uruguay.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
             "width": 330,
             "height": 220
           },
           "originalimage": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Flag_of_Barcelona.svg/langes-3840px-Flag_of_Barcelona.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 3000,
-            "height": 2000
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Flag_of_Uruguay.svg/langes-960px-Flag_of_Uruguay.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 512,
+            "height": 341
           },
           "lang": "es",
           "dir": "ltr",
-          "revision": "176733102",
-          "tid": "be198f63-f731-11f1-8323-23a89e95ec9b",
-          "timestamp": "2026-12-13T20:14:04Z",
-          "description": "capital de Cataluña, España",
+          "revision": "176666741",
+          "tid": "16990836-f395-11f1-a336-b09e6f0ba124",
+          "timestamp": "2026-12-09T05:55:08Z",
+          "description": "país de América del Sur",
           "description_source": "central",
-          "coordinates": {
-            "lat": 41.3825,
-            "lon": 2.17694444
-          },
           "content_urls": {
             "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Barcelona",
-              "revisions": "https://es.wikipedia.org/wiki/Barcelona?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Barcelona?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Barcelona"
+              "page": "https://es.wikipedia.org/wiki/Uruguay",
+              "revisions": "https://es.wikipedia.org/wiki/Uruguay?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Uruguay?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Uruguay"
             },
             "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Barcelona",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Barcelona",
-              "edit": "https://es.wikipedia.org/wiki/Barcelona?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Barcelona"
+              "page": "https://es.wikipedia.org/wiki/Uruguay",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Uruguay",
+              "edit": "https://es.wikipedia.org/wiki/Uruguay?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Uruguay"
             }
           },
-          "extract": "Barcelona es una ciudad de España, capital de Cataluña, de la provincia de Barcelona y de la comarca del Barcelonés. Con una población de 1 717 247 habitantes, es la segunda ciudad más poblada de España y de la península ibérica después de Madrid, y la décima de la Unión Europea. Su ámbito metropolitano cuenta con una población de 5 797 356 habitantes según Eurostat, siendo así la tercera aglomeración urbana de mayor población y la más densamente poblada de la Unión Europea.",
-          "extract_html": "<p><b>Barcelona</b> es una ciudad de España, capital de Cataluña, de la provincia de Barcelona y de la comarca del Barcelonés. Con una población de <span>1 717 247 habitantes</span>, es la segunda ciudad más poblada de España y de la península ibérica después de Madrid, y la décima de la Unión Europea. Su ámbito metropolitano cuenta con una población de 5 797 356 habitantes según Eurostat, siendo así la tercera aglomeración urbana de mayor población y la más densamente poblada de la Unión Europea.</p>",
-          "normalizedtitle": "Barcelona"
+          "extract": "Uruguay, oficialmente República Oriental del Uruguay, es un país soberano de América del Sur, situado en la parte oriental del Cono Sur. Su capital y ciudad más poblada es Montevideo. Limita al noreste con Brasil, al oeste y suroeste con Argentina, separada por el Río de la Plata; y al sur con el océano Atlántico. Abarca 176 215 km² y es el segundo país más pequeño de Sudamérica, después de Surinam. Según los datos del último censo del Instituto Nacional de Estadística en 2023, la población de Uruguay es de 3 499 451 habitantes, ubicándolo en la décima posición entre los doce países sudamericanos.",
+          "extract_html": "<p><b>Uruguay</b>, oficialmente <b>República Oriental del Uruguay</b>, es un país soberano de América del Sur, situado en la parte oriental del Cono Sur. Su capital y ciudad más poblada es Montevideo. Limita al noreste con Brasil, al oeste y suroeste con Argentina, separada por el Río de la Plata; y al sur con el océano Atlántico. Abarca <span>176 215 km²</span> y es el segundo país más pequeño de Sudamérica, después de Surinam. Según los datos del último censo del Instituto Nacional de Estadística en 2023, la población de Uruguay es de 3 499 451 habitantes, ubicándolo en la décima posición entre los doce países sudamericanos.</p>",
+          "normalizedtitle": "Uruguay"
         },
         {
           "type": "standard",
-          "title": "Línea_9_(Metro_de_Barcelona)",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Línea 9 (Metro de Barcelona)</span></span>",
+          "title": "Brasil",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Brasil</span></span>",
           "namespace": {
             "id": 0,
             "text": ""
           },
-          "wikibase_item": "Q1577033",
+          "wikibase_item": "Q155",
           "titles": {
-            "canonical": "Línea_9_(Metro_de_Barcelona)",
-            "normalized": "Línea 9 (Metro de Barcelona)",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Línea 9 (Metro de Barcelona)</span></span>"
+            "canonical": "Brasil",
+            "normalized": "Brasil",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Brasil</span></span>"
           },
-          "pageid": 3102092,
+          "pageid": 410,
           "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Estaci%C3%B3_Aeroport_T2.JPG/330px-Estaci%C3%B3_Aeroport_T2.JPG?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Flag_of_Brazil.svg/langes-330px-Flag_of_Brazil.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 231
+          },
+          "originalimage": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Flag_of_Brazil.svg/langes-1280px-Flag_of_Brazil.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 1000,
+            "height": 700
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "176591946",
+          "tid": "0e0e8d71-ef9b-11f1-9dbb-ce789dc7897f",
+          "timestamp": "2026-12-04T04:27:46Z",
+          "description": "país de América del Sur",
+          "description_source": "central",
+          "coordinates": {
+            "lat": -23.55,
+            "lon": -46.63333333
+          },
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Brasil",
+              "revisions": "https://es.wikipedia.org/wiki/Brasil?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Brasil?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Brasil"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Brasil",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Brasil",
+              "edit": "https://es.wikipedia.org/wiki/Brasil?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Brasil"
+            }
+          },
+          "extract": "Brasil, oficialmente República Federativa de Brasil, es un país soberano de América del Sur que comprende la mitad oriental del subcontinente y algunos grupos de pequeñas islas en el océano Atlántico. Su capital es Brasilia y su ciudad más poblada, São Paulo. Con una superficie estimada en más de 8 500 000 km², es el tercer mayor país de América y el quinto mayor del mundo en área total.",
+          "extract_html": "<p><b>Brasil</b>, oficialmente <b>República Federativa de Brasil</b>, es un país soberano de América del Sur que comprende la mitad oriental del subcontinente y algunos grupos de pequeñas islas en el océano Atlántico. Su capital es Brasilia y su ciudad más poblada, São Paulo. Con una superficie estimada en más de 8 500 000 km², es el tercer mayor país de América y el quinto mayor del mundo en área total.</p>",
+          "normalizedtitle": "Brasil"
+        },
+        {
+          "type": "standard",
+          "title": "2048",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">2048</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q49923",
+          "titles": {
+            "canonical": "2048",
+            "normalized": "2048",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">2048</span></span>"
+          },
+          "pageid": 21650,
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "175727261",
+          "tid": "662e69ee-c33b-11f1-9d30-5f5f90608198",
+          "timestamp": "2026-10-08T17:12:11Z",
+          "description": "año",
+          "description_source": "central",
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/2048",
+              "revisions": "https://es.wikipedia.org/wiki/2048?action=history",
+              "edit": "https://es.wikipedia.org/wiki/2048?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:2048"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/2048",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/2048",
+              "edit": "https://es.wikipedia.org/wiki/2048?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:2048"
+            }
+          },
+          "extract": "2048 será un año bisiesto comenzado en miércoles en calendario gregoriano. Será también el número 2048 anno Dómini o de la designación de Era Cristiana, además del cuadragésimo octavo del Siglo XXI y del tercer milenio. También será el octavo de la quinta década del Siglo XXI y el noveno y penúltimo del decenio de los 2040. Será designado como:El Año del Dragón, según el horóscopo chino.",
+          "extract_html": "<p><b>2048</b> será un año bisiesto comenzado en miércoles en calendario gregoriano. Será también el número 2048 anno Dómini o de la designación de Era Cristiana, además del cuadragésimo octavo del Siglo <span style=\"text-transform:lowercase\">XXI</span> y del tercer milenio. También será el octavo de la quinta década del Siglo <span style=\"text-transform:lowercase\">XXI</span> y el noveno y penúltimo del decenio de los 2040. Será designado como:</p><ul><li>El Año del Dragón, según el horóscopo chino.</li></ul>",
+          "normalizedtitle": "2048"
+        }
+      ],
+      "year": 2020
+    },
+    {
+      "text": "en Valencia (España) se celebra un acto de presentación nacional de la plataforma civil Movimiento Ciudadano.",
+      "pages": [
+        {
+          "type": "standard",
+          "title": "Valencia",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Valencia</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q8818",
+          "titles": {
+            "canonical": "Valencia",
+            "normalized": "Valencia",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Valencia</span></span>"
+          },
+          "pageid": 5695,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Flag_of_the_Valencian_Community_%282x3%29.svg/langes-330px-Flag_of_the_Valencian_Community_%282x3%29.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 219
+          },
+          "originalimage": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Flag_of_the_Valencian_Community_%282x3%29.svg/langes-960px-Flag_of_the_Valencian_Community_%282x3%29.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 512,
+            "height": 340
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "176659598",
+          "tid": "313c9274-f337-11f1-bdb1-59611e784251",
+          "timestamp": "2026-12-08T18:43:00Z",
+          "description": "ciudad y municipio de España, capital de la Comunidad Valenciana",
+          "description_source": "central",
+          "coordinates": {
+            "lat": 39.47,
+            "lon": -0.37638889
+          },
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Valencia",
+              "revisions": "https://es.wikipedia.org/wiki/Valencia?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Valencia?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Valencia"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Valencia",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Valencia",
+              "edit": "https://es.wikipedia.org/wiki/Valencia?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Valencia"
+            }
+          },
+          "extract": "Valencia es un municipio y una ciudad de España, capital de la provincia homónima y de la Comunidad Valenciana. Su población es de 840 792 habitantes, alcanzando los 1 679 125 habitantes si se incluye su área metropolitana. Es la tercera ciudad y área metropolitana más poblada de España, por detrás de Madrid y Barcelona.",
+          "extract_html": "<p><b>Valencia</b> es un municipio y una ciudad de España, capital de la provincia homónima y de la Comunidad Valenciana. Su población es de <span>840 792 habitantes</span>, alcanzando los 1 679 125 habitantes si se incluye su área metropolitana. Es la tercera ciudad y área metropolitana más poblada de España, por detrás de Madrid y Barcelona.</p>",
+          "normalizedtitle": "Valencia"
+        }
+      ],
+      "year": 2013
+    },
+    {
+      "text": "en China, se inicia la construcción de la presa de las Tres Gargantas.",
+      "pages": [
+        {
+          "type": "standard",
+          "title": "República_Popular_China",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">República Popular China</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q148",
+          "titles": {
+            "canonical": "República_Popular_China",
+            "normalized": "República Popular China",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">República Popular China</span></span>"
+          },
+          "pageid": 17801,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Flag_of_the_People%27s_Republic_of_China.svg/langes-330px-Flag_of_the_People%27s_Republic_of_China.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 220
+          },
+          "originalimage": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Flag_of_the_People%27s_Republic_of_China.svg/langes-960px-Flag_of_the_People%27s_Republic_of_China.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 900,
+            "height": 600
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "176598882",
+          "tid": "3da9b04f-f00c-11f1-98c1-d02971aced44",
+          "timestamp": "2026-12-04T17:57:59Z",
+          "description": "país de Asia Oriental",
+          "description_source": "central",
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Rep%C3%BAblica_Popular_China",
+              "revisions": "https://es.wikipedia.org/wiki/Rep%C3%BAblica_Popular_China?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Rep%C3%BAblica_Popular_China?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Rep%C3%BAblica_Popular_China"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Rep%C3%BAblica_Popular_China",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Rep%C3%BAblica_Popular_China",
+              "edit": "https://es.wikipedia.org/wiki/Rep%C3%BAblica_Popular_China?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Rep%C3%BAblica_Popular_China"
+            }
+          },
+          "extract": "La República Popular China, mayormente conocida como China, es un país soberano de Asia Oriental con capital en Pekín. Es el segundo país más poblado del mundo. Es la primera economía mundial en PIB por paridad de poder adquisitivo (PPA),y la segunda a precios corrientes (nominal), tras Estados Unidos. Se constituye como un Estado socialista de partido hegemónico gobernado por el Partido Comunista de China. \nEstá dividida en veintidós provincias, cinco regiones autónomas, cuatro municipios bajo jurisdicción central y dos regiones administrativas especiales, que son Hong Kong y Macao. Asimismo, reclama la provincia de Taiwán, que es controlada por la República de China con un estatus político de la isla controvertido después del fin de la guerra civil china, cuando sirvió de refugio a los nacionalistas del Kuomintang.",
+          "extract_html": "<p>La <b>República Popular China</b>, mayormente conocida como <b>China</b>, es un país soberano de Asia Oriental con capital en Pekín. Es el segundo país más poblado del mundo. Es la primera economía mundial en PIB por paridad de poder adquisitivo (PPA),y la segunda a precios corrientes (nominal), tras Estados Unidos. Se constituye como un Estado socialista de partido hegemónico gobernado por el Partido Comunista de China. \nEstá dividida en veintidós provincias, cinco regiones autónomas, cuatro municipios bajo jurisdicción central y dos regiones administrativas especiales, que son Hong Kong y Macao. Asimismo, reclama la provincia de Taiwán, que es controlada por la República de China con un estatus político de la isla controvertido después del fin de la guerra civil china, cuando sirvió de refugio a los nacionalistas del Kuomintang.</p>",
+          "normalizedtitle": "República Popular China"
+        },
+        {
+          "type": "standard",
+          "title": "Presa_de_las_Tres_Gargantas",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Presa de las Tres Gargantas</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q12514",
+          "titles": {
+            "canonical": "Presa_de_las_Tres_Gargantas",
+            "normalized": "Presa de las Tres Gargantas",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Presa de las Tres Gargantas</span></span>"
+          },
+          "pageid": 38126,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/ThreeGorgesDam-China2009.jpg/330px-ThreeGorgesDam-China2009.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 205
+          },
+          "originalimage": {
+            "source": "https://upload.wikimedia.org/wikipedia/commons/a/ab/ThreeGorgesDam-China2009.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "width": 2847,
+            "height": 1768
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "175470257",
+          "tid": "bc46a143-b606-11f1-98e4-c16f1a365b85",
+          "timestamp": "2026-09-21T21:52:27Z",
+          "description": "mayor obra hidráulica de China",
+          "description_source": "central",
+          "coordinates": {
+            "lat": 30.82386,
+            "lon": 111.00367
+          },
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Presa_de_las_Tres_Gargantas",
+              "revisions": "https://es.wikipedia.org/wiki/Presa_de_las_Tres_Gargantas?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Presa_de_las_Tres_Gargantas?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Presa_de_las_Tres_Gargantas"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Presa_de_las_Tres_Gargantas",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Presa_de_las_Tres_Gargantas",
+              "edit": "https://es.wikipedia.org/wiki/Presa_de_las_Tres_Gargantas?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Presa_de_las_Tres_Gargantas"
+            }
+          },
+          "extract": "La presa de las Tres Gargantas es una planta hidroeléctrica situada en el curso del río Yangtsé en China. Es la planta hidroeléctrica más grande del mundo en extensión y en capacidad instalada. El proyecto en su conjunto, que incluye la presa propiamente dicha, las centrales eléctricas, el transporte, los desvíos y la construcción de otros edificios relacionados, totaliza 27,47 millones de m³ de hormigón, según las cifras oficiales de 2012. La obra ha costado más que cualquier otro proyecto de construcción en la historia, con estimaciones no oficiales de hasta 75 000 millones de dólares.",
+          "extract_html": "<p>La <b>presa de las Tres Gargantas</b> es una planta hidroeléctrica situada en el curso del río Yangtsé en China. Es la planta hidroeléctrica más grande del mundo en extensión y en capacidad instalada. El proyecto en su conjunto, que incluye la presa propiamente dicha, las centrales eléctricas, el transporte, los desvíos y la construcción de otros edificios relacionados, totaliza <span>27,47 millones de m³</span> de hormigón, según las cifras oficiales de 2012. La obra ha costado más que cualquier otro proyecto de construcción en la historia, con estimaciones no oficiales de hasta 75 000 millones de dólares.</p>",
+          "normalizedtitle": "Presa de las Tres Gargantas"
+        }
+      ],
+      "year": 1994
+    },
+    {
+      "text": "en una escuela primaria en la localidad estadounidense de Newtown (Connecticut) sucede una masacre que deja 28 fallecidos, entre ellos 20 niños.",
+      "pages": [
+        {
+          "type": "standard",
+          "title": "Newtown_(Connecticut)",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Newtown (Connecticut)</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q738356",
+          "titles": {
+            "canonical": "Newtown_(Connecticut)",
+            "normalized": "Newtown (Connecticut)",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Newtown (Connecticut)</span></span>"
+          },
+          "pageid": 4407685,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/50_Main_Street%2C_Newtown_CT.jpg/330px-50_Main_Street%2C_Newtown_CT.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
             "width": 330,
             "height": 248
           },
           "originalimage": {
-            "source": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Estaci%C3%B3_Aeroport_T2.JPG?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-            "width": 3648,
-            "height": 2736
+            "source": "https://upload.wikimedia.org/wikipedia/commons/8/8a/50_Main_Street%2C_Newtown_CT.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "width": 3264,
+            "height": 2448
           },
           "lang": "es",
           "dir": "ltr",
-          "revision": "175454388",
-          "tid": "16246a43-b528-11f1-afda-c4da18035f36",
-          "timestamp": "2026-09-20T19:18:40Z",
-          "description": "línea del metro de Barcelona (España)",
+          "revision": "156892132",
+          "tid": "4cecf9be-af10-11ee-8c32-41a3c6710716",
+          "timestamp": "2024-01-09T16:58:24Z",
+          "description": "pueblo del condado de Fairfield, estado de Connecticut, Estados Unidos",
           "description_source": "central",
+          "coordinates": {
+            "lat": 41.41333333,
+            "lon": -73.30888889
+          },
           "content_urls": {
             "desktop": {
-              "page": "https://es.wikipedia.org/wiki/L%C3%ADnea_9_(Metro_de_Barcelona)",
-              "revisions": "https://es.wikipedia.org/wiki/L%C3%ADnea_9_(Metro_de_Barcelona)?action=history",
-              "edit": "https://es.wikipedia.org/wiki/L%C3%ADnea_9_(Metro_de_Barcelona)?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:L%C3%ADnea_9_(Metro_de_Barcelona)"
+              "page": "https://es.wikipedia.org/wiki/Newtown_(Connecticut)",
+              "revisions": "https://es.wikipedia.org/wiki/Newtown_(Connecticut)?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Newtown_(Connecticut)?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Newtown_(Connecticut)"
             },
             "mobile": {
-              "page": "https://es.wikipedia.org/wiki/L%C3%ADnea_9_(Metro_de_Barcelona)",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/L%C3%ADnea_9_(Metro_de_Barcelona)",
-              "edit": "https://es.wikipedia.org/wiki/L%C3%ADnea_9_(Metro_de_Barcelona)?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:L%C3%ADnea_9_(Metro_de_Barcelona)"
+              "page": "https://es.wikipedia.org/wiki/Newtown_(Connecticut)",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Newtown_(Connecticut)",
+              "edit": "https://es.wikipedia.org/wiki/Newtown_(Connecticut)?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Newtown_(Connecticut)"
             }
           },
-          "extract": "La línea 9 del Metro de Barcelona es una línea automática de ferrocarril metropolitano subterráneo operado por TMB, que actualmente está sin terminar, teniendo 24 estaciones en funcionamiento: 9 en el tramo Norte, de 11,1 km en un ramal en Santa Coloma de Gramenet y el norte de Barcelona; y 15 en el tramo Sur, que recorre los distritos meridionales de la Ciudad Condal, además de Hospitalet de Llobregat y El Prat de Llobregat. La parte central del recorrido es compartida con la línea 10. En total tendrá 47,8 km y 52 estaciones, 20 de las cuales enlazarán con otros medios de transporte como Rodalies de Catalunya, FGC o Tram. En algunos puntos llegará a los 90 metros de profundidad para evitar el resto de líneas y salvar la compleja geología de la llanura de Barcelona, siendo una de las líneas de ferrocarril más profundas y largas del sur de Europa.",
-          "extract_html": "<p>La <b>línea 9</b> del Metro de Barcelona es una línea automática de ferrocarril metropolitano subterráneo operado por TMB, que actualmente está sin terminar, teniendo 24 estaciones en funcionamiento: 9 en el tramo Norte, de 11,1 km en un ramal en Santa Coloma de Gramenet y el norte de Barcelona; y 15 en el tramo Sur, que recorre los distritos meridionales de la Ciudad Condal, además de Hospitalet de Llobregat y El Prat de Llobregat. La parte central del recorrido es compartida con la línea 10. En total tendrá 47,8 km y 52 estaciones, 20 de las cuales enlazarán con otros medios de transporte como Rodalies de Catalunya, FGC o Tram. En algunos puntos llegará a los 90 metros de profundidad para evitar el resto de líneas y salvar la compleja geología de la llanura de Barcelona, siendo una de las líneas de ferrocarril más profundas y largas del sur de Europa.</p>",
-          "normalizedtitle": "Línea 9 (Metro de Barcelona)"
+          "extract": "Newtown es un pueblo ubicado en el condado de Fairfield en el estado estadounidense de Connecticut. En el año 2005 tenía una población de 26.996 habitantes y una densidad poblacional de 180 personas por km².",
+          "extract_html": "<p><b>Newtown</b> es un pueblo ubicado en el condado de Fairfield en el estado estadounidense de Connecticut. En el año 2005 tenía una población de 26.996 habitantes y una densidad poblacional de 180 personas por km².</p>",
+          "normalizedtitle": "Newtown (Connecticut)"
+        },
+        {
+          "type": "standard",
+          "title": "Masacre_de_la_Escuela_Primaria_de_Sandy_Hook",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Masacre de la Escuela Primaria de Sandy Hook</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q906933",
+          "titles": {
+            "canonical": "Masacre_de_la_Escuela_Primaria_de_Sandy_Hook",
+            "normalized": "Masacre de la Escuela Primaria de Sandy Hook",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Masacre de la Escuela Primaria de Sandy Hook</span></span>"
+          },
+          "pageid": 5534953,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Police_at_Sandy_Hook.PNG/330px-Police_at_Sandy_Hook.PNG?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 222
+          },
+          "originalimage": {
+            "source": "https://upload.wikimedia.org/wikipedia/commons/4/46/Police_at_Sandy_Hook.PNG?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "width": 636,
+            "height": 427
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "176528411",
+          "tid": "b4971d9d-ec7f-11f1-b965-fb35d40a0a7a",
+          "timestamp": "2026-11-30T05:34:26Z",
+          "description": "masacre en una escuela primaria en Newtown, Connecticut, Estados Unidos",
+          "description_source": "central",
+          "coordinates": {
+            "lat": 41.42,
+            "lon": -73.2786
+          },
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Masacre_de_la_Escuela_Primaria_de_Sandy_Hook",
+              "revisions": "https://es.wikipedia.org/wiki/Masacre_de_la_Escuela_Primaria_de_Sandy_Hook?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Masacre_de_la_Escuela_Primaria_de_Sandy_Hook?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Masacre_de_la_Escuela_Primaria_de_Sandy_Hook"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Masacre_de_la_Escuela_Primaria_de_Sandy_Hook",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Masacre_de_la_Escuela_Primaria_de_Sandy_Hook",
+              "edit": "https://es.wikipedia.org/wiki/Masacre_de_la_Escuela_Primaria_de_Sandy_Hook?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Masacre_de_la_Escuela_Primaria_de_Sandy_Hook"
+            }
+          },
+          "extract": "La masacre de la Escuela Primaria de Sandy Hook fue un tiroteo escolar que ocurrió en la escuela primaria local Sandy Hook de Newtown, Connecticut, Estados Unidos el 14 de diciembre de 2012. El perpetrador, Adam Lanza, disparo y mató a 26 personas en total. Las víctimas fueron 20 niños y seis adultos del personal escolar. Ese mismo día, antes de conducir hacia la escuela, Lanza disparó fatalmente a su madre en su casa de Newtown. Cuando las primeras autoridades llegaron al recinto, Lanza se suicidó con un disparo en la cabeza.",
+          "extract_html": "<p>La <b>masacre de la Escuela Primaria de Sandy Hook</b> fue un tiroteo escolar que ocurrió en la escuela primaria local Sandy Hook de Newtown, Connecticut, Estados Unidos el 14 de diciembre de 2012. El perpetrador, Adam Lanza, disparo y mató a 26 personas en total. Las víctimas fueron 20 niños y seis adultos del personal escolar. Ese mismo día, antes de conducir hacia la escuela, Lanza disparó fatalmente a su madre en su casa de Newtown. Cuando las primeras autoridades llegaron al recinto, Lanza se suicidó con un disparo en la cabeza.</p>",
+          "normalizedtitle": "Masacre de la Escuela Primaria de Sandy Hook"
         }
       ],
-      "year": 2009
-    },
-    {
-      "text": "en Estados Unidos, el informe Mitchell presenta la lista de 89 beisbolistas de las Grandes Ligas que supuestamente han consumido esteroides y hormonas para el crecimiento humano. Los más notables son Roger Clemens y Miguel Tejada.",
-      "pages": [
-        {
-          "type": "standard",
-          "title": "Grandes_Ligas_de_Béisbol",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Grandes Ligas de Béisbol</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q1163715",
-          "titles": {
-            "canonical": "Grandes_Ligas_de_Béisbol",
-            "normalized": "Grandes Ligas de Béisbol",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Grandes Ligas de Béisbol</span></span>"
-          },
-          "pageid": 163769,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Major_League_Baseball_logo.svg/langes-330px-Major_League_Baseball_logo.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 178
-          },
-          "originalimage": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Major_League_Baseball_logo.svg/langes-250px-Major_League_Baseball_logo.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 172,
-            "height": 93
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "176618580",
-          "tid": "fbb063df-f104-11f1-9ed7-024a950d4e52",
-          "timestamp": "2026-12-05T23:38:33Z",
-          "description": "liga de béisbol de mayor nivel en los Estados Unidos y Canadá",
-          "description_source": "central",
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Grandes_Ligas_de_B%C3%A9isbol",
-              "revisions": "https://es.wikipedia.org/wiki/Grandes_Ligas_de_B%C3%A9isbol?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Grandes_Ligas_de_B%C3%A9isbol?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Grandes_Ligas_de_B%C3%A9isbol"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Grandes_Ligas_de_B%C3%A9isbol",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Grandes_Ligas_de_B%C3%A9isbol",
-              "edit": "https://es.wikipedia.org/wiki/Grandes_Ligas_de_B%C3%A9isbol?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Grandes_Ligas_de_B%C3%A9isbol"
-            }
-          },
-          "extract": "Las Grandes Ligas de Béisbol conocida por sus siglas MLB, es una organización de béisbol profesional. La MLB, una de las ligas deportivas profesionales más importantes de Estados Unidos y Canadá, está compuesta por 30 equipos, divididos en partes iguales entre la Liga Nacional (NL) y la Liga Americana (AL), con 29 en Estados Unidos y 1 en Canadá. Formadas en 1876 y 1901, respectivamente, la Liga Nacional y la Liga Americana consolidaron su cooperación con el Acuerdo Nacional en 1903, convirtiendo a la MLB en la liga deportiva profesional más antigua del mundo. Siguieron siendo entidades legalmente separadas hasta el año 2000, cuando se fusionaron en una sola organización dirigida por el Comisionado de Béisbol. La MLB tiene su sede en Midtown Manhattan.",
-          "extract_html": "<p>Las <b>Grandes Ligas de Béisbol</b> conocida por sus siglas <b>MLB</b>, es una organización de béisbol profesional. La MLB, una de las ligas deportivas profesionales más importantes de Estados Unidos y Canadá, está compuesta por 30 equipos, divididos en partes iguales entre la Liga Nacional (NL) y la Liga Americana (AL), con 29 en Estados Unidos y 1 en Canadá. Formadas en 1876 y 1901, respectivamente, la Liga Nacional y la Liga Americana consolidaron su cooperación con el Acuerdo Nacional en 1903, convirtiendo a la MLB en la liga deportiva profesional más antigua del mundo. Siguieron siendo entidades legalmente separadas hasta el año 2000, cuando se fusionaron en una sola organización dirigida por el Comisionado de Béisbol. La MLB tiene su sede en Midtown Manhattan.</p>",
-          "normalizedtitle": "Grandes Ligas de Béisbol"
-        },
-        {
-          "type": "standard",
-          "title": "Esteroide_anabólico",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Esteroide anabólico</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q309438",
-          "titles": {
-            "canonical": "Esteroide_anabólico",
-            "normalized": "Esteroide anabólico",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Esteroide anabólico</span></span>"
-          },
-          "pageid": 10673,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Testosteron_Structural_Formula_V1.svg/langes-330px-Testosteron_Structural_Formula_V1.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 218
-          },
-          "originalimage": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Testosteron_Structural_Formula_V1.svg/langes-500px-Testosteron_Structural_Formula_V1.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 369,
-            "height": 244
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "167096386",
-          "tid": "f5022c9b-23b8-11f0-b0a2-52452b999b5b",
-          "timestamp": "2025-04-27T22:42:54Z",
-          "description": "esteroide derivados de la testosterona que disminuye los efectos androgénicos y virilizantes e incrementa las acciones anabólicas",
-          "description_source": "central",
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Esteroide_anab%C3%B3lico",
-              "revisions": "https://es.wikipedia.org/wiki/Esteroide_anab%C3%B3lico?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Esteroide_anab%C3%B3lico?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Esteroide_anab%C3%B3lico"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Esteroide_anab%C3%B3lico",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Esteroide_anab%C3%B3lico",
-              "edit": "https://es.wikipedia.org/wiki/Esteroide_anab%C3%B3lico?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Esteroide_anab%C3%B3lico"
-            }
-          },
-          "extract": "Los esteroides anabólicos, técnicamente conocidos como esteroides anabólicos androgénicos, son esteroides derivados del grupo andrógeno en los que se trata de disminuir químicamente los efectos androgénicos y virilizantes e incrementar las acciones anabólicas. Aunque se han logrado algunos avances, estas dos acciones fundamentales no han sido separadas completamente, y por eso los andrógenos anabólicos conservan sus efectos virilizantes, más evidentes en la mujer y con el uso prolongado.",
-          "extract_html": "<p>Los <b>esteroides anabólicos</b>, técnicamente conocidos como <b>esteroides anabólicos androgénicos</b>, son esteroides derivados del grupo andrógeno en los que se trata de disminuir químicamente los efectos androgénicos y virilizantes e incrementar las acciones anabólicas. Aunque se han logrado algunos avances, estas dos acciones fundamentales no han sido separadas completamente, y por eso los andrógenos anabólicos conservan sus efectos virilizantes, más evidentes en la mujer y con el uso prolongado.</p>",
-          "normalizedtitle": "Esteroide anabólico"
-        },
-        {
-          "type": "standard",
-          "title": "Hormona_del_crecimiento",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Hormona del crecimiento</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q29956617",
-          "titles": {
-            "canonical": "Hormona_del_crecimiento",
-            "normalized": "Hormona del crecimiento",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Hormona del crecimiento</span></span>"
-          },
-          "pageid": 96542,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Somatotropine.GIF/330px-Somatotropine.GIF?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 224
-          },
-          "originalimage": {
-            "source": "https://upload.wikimedia.org/wikipedia/commons/5/58/Somatotropine.GIF?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-            "width": 1008,
-            "height": 684
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "175132912",
-          "tid": "3644b7f2-a582-11f1-bc32-9c0b8504476c",
-          "timestamp": "2026-08-31T21:23:30Z",
-          "description": "hormona peptídica que estimula el crecimiento, reproducción y regeneración celular",
-          "description_source": "central",
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Hormona_del_crecimiento",
-              "revisions": "https://es.wikipedia.org/wiki/Hormona_del_crecimiento?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Hormona_del_crecimiento?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Hormona_del_crecimiento"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Hormona_del_crecimiento",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Hormona_del_crecimiento",
-              "edit": "https://es.wikipedia.org/wiki/Hormona_del_crecimiento?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Hormona_del_crecimiento"
-            }
-          },
-          "extract": "La hormona del crecimiento o somatotropina es una hormona proteica secretada por la adenohipófisis. Regula el crecimiento postnatal, el metabolismo y el balance electrolítico; aumenta la lipolisis y disminuye los depósitos de grasa; aumenta la captación de proteínas y mantiene la masa y fuerza muscular.",
-          "extract_html": "<p>La <b>hormona del crecimiento</b> o <b>somatotropina</b> es una hormona proteica secretada por la adenohipófisis. Regula el crecimiento postnatal, el metabolismo y el balance electrolítico; aumenta la lipolisis y disminuye los depósitos de grasa; aumenta la captación de proteínas y mantiene la masa y fuerza muscular.</p>",
-          "normalizedtitle": "Hormona del crecimiento"
-        },
-        {
-          "type": "standard",
-          "title": "Roger_Clemens",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Roger Clemens</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q473208",
-          "titles": {
-            "canonical": "Roger_Clemens",
-            "normalized": "Roger Clemens",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Roger Clemens</span></span>"
-          },
-          "pageid": 338838,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Roger_clemens_2004.jpg/330px-Roger_clemens_2004.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 429
-          },
-          "originalimage": {
-            "source": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Roger_clemens_2004.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-            "width": 418,
-            "height": 544
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "167681552",
-          "tid": "b62c028c-3ce5-11f0-aec2-e8f12aa52bfc",
-          "timestamp": "2025-05-29T23:36:15Z",
-          "description": "beisbolista estadounidense",
-          "description_source": "central",
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Roger_Clemens",
-              "revisions": "https://es.wikipedia.org/wiki/Roger_Clemens?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Roger_Clemens?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Roger_Clemens"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Roger_Clemens",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Roger_Clemens",
-              "edit": "https://es.wikipedia.org/wiki/Roger_Clemens?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Roger_Clemens"
-            }
-          },
-          "extract": "William Roger Clemens es un exbeisbolista profesional estadounidense que jugaba en la posición de lanzador.",
-          "extract_html": "<p><b>William Roger Clemens</b> es un exbeisbolista profesional estadounidense que jugaba en la posición de lanzador.</p>",
-          "normalizedtitle": "Roger Clemens"
-        },
-        {
-          "type": "standard",
-          "title": "Miguel_Tejada",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Miguel Tejada</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q1185158",
-          "titles": {
-            "canonical": "Miguel_Tejada",
-            "normalized": "Miguel Tejada",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Miguel Tejada</span></span>"
-          },
-          "pageid": 160910,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Miguel_Tejada_Practice.jpg/330px-Miguel_Tejada_Practice.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 497
-          },
-          "originalimage": {
-            "source": "https://upload.wikimedia.org/wikipedia/commons/2/23/Miguel_Tejada_Practice.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-            "width": 2848,
-            "height": 4288
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "176392140",
-          "tid": "46908233-e538-11f1-a897-3d6c79ea7ded",
-          "timestamp": "2026-11-20T23:15:29Z",
-          "description": "beisbolista estadounidense",
-          "description_source": "central",
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Miguel_Tejada",
-              "revisions": "https://es.wikipedia.org/wiki/Miguel_Tejada?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Miguel_Tejada?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Miguel_Tejada"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Miguel_Tejada",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Miguel_Tejada",
-              "edit": "https://es.wikipedia.org/wiki/Miguel_Tejada?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Miguel_Tejada"
-            }
-          },
-          "extract": "Miguel Odalis Tejada Martínez es un ex \ninfielder dominicano de béisbol profesional que jugó en las Grandes Ligas de Béisbol durante 17 temporadas para varios equipos.",
-          "extract_html": "<p><b>Miguel Odalis Tejada Martínez</b> es un ex \ninfielder dominicano de béisbol profesional que jugó en las Grandes Ligas de Béisbol durante 17 temporadas para varios equipos.</p>",
-          "normalizedtitle": "Miguel Tejada"
-        }
-      ],
-      "year": 2007
-    },
-    {
-      "text": "se adopta el Tratado de Lisboa.",
-      "pages": [
-        {
-          "type": "standard",
-          "title": "Tratado_de_Lisboa",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Tratado de Lisboa</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q52843",
-          "titles": {
-            "canonical": "Tratado_de_Lisboa",
-            "normalized": "Tratado de Lisboa",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Tratado de Lisboa</span></span>"
-          },
-          "pageid": 1015094,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Tratado_de_Lisboa_13_12_2007_%28081%29.jpg/330px-Tratado_de_Lisboa_13_12_2007_%28081%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 196
-          },
-          "originalimage": {
-            "source": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Tratado_de_Lisboa_13_12_2007_%28081%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-            "width": 521,
-            "height": 310
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "173565637",
-          "tid": "837babd3-54f0-11f1-b06a-2a31ece56444",
-          "timestamp": "2026-05-21T08:39:00Z",
-          "description": "Tratado que modifica la base constitucional de la Unión Europea, firmado por todos los Estados de la Unión en Lisboa el 13 de diciembre de 2007",
-          "description_source": "central",
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Tratado_de_Lisboa",
-              "revisions": "https://es.wikipedia.org/wiki/Tratado_de_Lisboa?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Tratado_de_Lisboa?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Tratado_de_Lisboa"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Tratado_de_Lisboa",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Tratado_de_Lisboa",
-              "edit": "https://es.wikipedia.org/wiki/Tratado_de_Lisboa?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Tratado_de_Lisboa"
-            }
-          },
-          "extract": "El Tratado de Lisboa es un acuerdo internacional que modifica los dos tratados que forman la base constitucional de la Unión Europea. Fue firmado por los Estados miembros el 13 de diciembre de 2007 y publicado en el DOUE el 17 de diciembre del mismo año, entró en vigor finalmente el 1 de diciembre de 2009. Modifica el Tratado de Maastricht (1992), conocido en forma actualizada como el Tratado de la Unión Europea (2007) o TUE, y el Tratado de Roma (1957), conocido en forma actualizada como el Tratado de Funcionamiento de la Unión Europea (2007) o TFUE. En consecuencia, el título formal del texto es Tratado de Lisboa por el que se modifican el Tratado de la Unión Europea y el Tratado constitutivo de la Comunidad Europea.",
-          "extract_html": "<p>El <b>Tratado de Lisboa</b> es un acuerdo internacional que modifica los dos tratados que forman la base constitucional de la Unión Europea. Fue firmado por los Estados miembros el 13 de diciembre de 2007 y publicado en el DOUE el 17 de diciembre del mismo año, entró en vigor finalmente el 1 de diciembre de 2009. Modifica el Tratado de Maastricht (1992), conocido en forma actualizada como el Tratado de la Unión Europea (2007) o TUE, y el Tratado de Roma (1957), conocido en forma actualizada como el Tratado de Funcionamiento de la Unión Europea (2007) o TFUE. En consecuencia, el título formal del texto es <b>Tratado de Lisboa por el que se modifican el Tratado de la Unión Europea y el Tratado constitutivo de la Comunidad Europea</b>.</p>",
-          "normalizedtitle": "Tratado de Lisboa"
-        }
-      ],
-      "year": 2007
+      "year": 2012
     }
   ]
 }
