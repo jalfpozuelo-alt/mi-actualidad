@@ -1,5 +1,5 @@
 const PUBLIC_ORIGINS=['https://jalfpozuelo-alt.github.io','https://mi-actualidad.vercel.app'];
-export const APP_URL=process.env.PUBLIC_APP_URL||'https://jalfpozuelo-alt.github.io/mi-actualidad/';
+export const APP_URL=process.env.PUBLIC_APP_URL||'https://mi-actualidad.vercel.app/';
 export const CALLBACK_URL='https://mi-actualidad.vercel.app/api/auth/callback/google';
 export function cors(req:Request){const origin=req.headers.get('origin')||'';const allowed=PUBLIC_ORIGINS.includes(origin)||origin.startsWith('https://jalfpozuelo-alt.github.io');return {'Access-Control-Allow-Origin':allowed?origin:PUBLIC_ORIGINS[0],'Access-Control-Allow-Credentials':'true','Access-Control-Allow-Headers':'content-type','Access-Control-Allow-Methods':'GET,POST,OPTIONS','Vary':'Origin'};}
 export function cookie(req:Request,name:string){const raw=req.headers.get('cookie')||'';return raw.split(';').map(x=>x.trim()).find(x=>x.startsWith(name+'='))?.slice(name.length+1)||'';}
