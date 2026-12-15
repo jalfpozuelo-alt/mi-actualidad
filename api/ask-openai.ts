@@ -24,7 +24,8 @@ ${text}`;
       console.error('OpenAI request rejected',{status,code});
       return json(req,{ok:false,message:`OpenAI rechazó la consulta: ${kind}`},502);
     }
-    const answer=typeof payload.output_text==='string' ? payload.output_text : (Array.isArray(payload.output)?payload.output.flatMap((x:any)=>Array.isArray(x?.content)?x.content:[]).map((x:any)=>typeof x?.text==='string'?x.text:'').join('').trim():'') || 'Sin respuesta';
+    const collectText=(value:any):string=>{if(typeof value==='string')return value;if(Array.isArray(value))return value.map(collectText).filter(Boolean).join(' ');if(value&&typeof value==='object'){if(typeof value.text==='string')return value.text;return Object.values(value).map(collectText).filter(Boolean).join(' ')}return '';};
+    const answer=(typeof payload.output_text==='string'&&payload.output_text.trim())?payload.output_text.trim():collectText(payload.output).trim()||'Sin respuesta';
     return json(req,{ok:true,answer,usage:payload.usage||null});
   }catch(error){
     console.error('OpenAI handler error',error instanceof Error?error.name:'unknown');
