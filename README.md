@@ -135,3 +135,6 @@ GitHub conserva el historial de commits y sirve como copia versionada de recuper
 
 
 <!-- Auth and public-control deployment validated 2026-12-15. -->
+
+
+<!-- Pages publish checkpoint -->
