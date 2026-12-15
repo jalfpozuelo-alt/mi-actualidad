@@ -54,6 +54,8 @@ async function readCache() {
   return new Map();
 }
 const translationCache = await readCache();
+// Presupuesto amplio y controlado: el límite anterior de 40 dejaba fuera países enteros.
+const maxTranslationCalls = Number(process.env.MAX_TRANSLATION_CALLS || 120);
 let translationCalls = 0;
 const translationStats = { googleAttempts: 0, googleSuccess: 0, googleErrors: 0, googleHttpErrors: 0, googleInvalidResponses: 0, myMemoryAttempts: 0, myMemorySuccess: 0, myMemoryErrors: 0, myMemoryHttpErrors: 0, myMemoryInvalidResponses: 0, skippedNoProvider: 0, fallbackOriginal: 0, diagnostics: [] };
 
@@ -63,7 +65,7 @@ async function translateTitle(title) {
   const cached = translationCache.get(title);
   if (cached && !containsCjk(cached) && !looksUntranslated(cached, sourceLanguage)) return cached;
   if (cached) translationCache.delete(title);
-  if (translationCalls >= 40 || Date.now() > deadline) return null;
+  if (translationCalls >= maxTranslationCalls || Date.now() > deadline) return null;
   translationCalls++;
   const accept = translated => translated && !containsCjk(translated) && translated.toLowerCase() !== title.toLowerCase() && !looksUntranslated(translated, sourceLanguage);
   if (googleTranslateKey) {
@@ -127,7 +129,24 @@ const storyTopic = story => { const text = `${story.section} ${story.title}`.toL
 const technologyWords = /\b(ai|ia|inteligencia artificial|artificial intelligence|machine learning|aprendizaje automático|software|hardware|internet|app|aplicación|móvil|mobile|iphone|android|google|apple|microsoft|nvidia|tesla|chip|chips|ordenador|computer|tecnolog|technology|ciberseguridad|cybersecurity|robot|videojuego|gaming|pantalla|wifi|semiconductor|satélite|satellite|dron|drone|datos digitales|digital data|samsung|bixby|meta|openai|anthropic|chatgpt|cloud|nube|algoritmo|algorithm|modelo de lenguaje|language model|red social|social media|privacidad digital|digital privacy)\b/i;
 const isTechnologyTitle = title => technologyWords.test(title);
 
-for (const source of catalog.sources.filter(source => editorial.enabledSources.includes(source.id) && (!selectedCountries || selectedCountries.has(source.country)) && (!selectedProfiles || selectedProfiles.has(source.editorialProfile || 'generalist')))) {
+const eligibleSources = catalog.sources.filter(source => editorial.enabledSources.includes(source.id) && (!selectedCountries || selectedCountries.has(source.country)) && (!selectedProfiles || selectedProfiles.has(source.editorialProfile || 'generalist')));
+const sourcesByCountry = new Map();
+for (const source of eligibleSources) {
+  const list = sourcesByCountry.get(source.country) || [];
+  list.push(source);
+  sourcesByCountry.set(source.country, list);
+}
+// Ronda por países: cada país tiene oportunidad antes de volver a los más abundantes.
+const sourceQueue = [];
+let hasSources = true;
+while (hasSources) {
+  hasSources = false;
+  for (const list of sourcesByCountry.values()) {
+    const source = list.shift();
+    if (source) { sourceQueue.push(source); hasSources = true; }
+  }
+}
+for (const source of sourceQueue) {
   if (Date.now() > deadline) break;
   try {
     const feed = await withTimeout(fetchFeedText(source.url).then(xml => parser.parseString(xml)), 12_000, source.name);
