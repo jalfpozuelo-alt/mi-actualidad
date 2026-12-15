@@ -15,7 +15,7 @@ export async function POST(req:Request){
 
 ${title}
 ${text}`;
-    const response=await fetch('https://api.openai.com/v1/responses',{method:'POST',headers:{'content-type':'application/json','authorization':`Bearer ${process.env.OPENAI_API_KEY}`},body:JSON.stringify({model:process.env.OPENAI_MODEL||'gpt-4o-mini',input:prompt,max_output_tokens:700,temperature:0.1})});
+    const response=await fetch('https://api.openai.com/v1/responses',{method:'POST',headers:{'content-type':'application/json','authorization':`Bearer ${process.env.OPENAI_API_KEY}`},body:JSON.stringify({model:process.env.OPENAI_MODEL||'gpt-4o-mini',input:prompt,tools:[{type:'web_search',search_context_size:'low'}],max_tool_calls:2,max_output_tokens:700,temperature:0.1})});
     const payload=await response.json().catch(()=>({}));
     if(!response.ok){
       const status=response.status;
