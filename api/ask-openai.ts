@@ -1,7 +1,7 @@
 const ALLOWED=['https://jalfpozuelo-alt.github.io','https://mi-actualidad.vercel.app'];
 const cors=(req:Request)=>{const origin=req.headers.get('origin')||'';const allowed=ALLOWED.includes(origin)||origin.startsWith('https://jalfpozuelo-alt.github.io');return {'Access-Control-Allow-Origin':allowed?origin:ALLOWED[0],'Access-Control-Allow-Headers':'content-type,x-admin-password','Access-Control-Allow-Methods':'POST,OPTIONS','Access-Control-Max-Age':'600','Vary':'Origin'}};
 const json=(req:Request,body:unknown,status=200)=>new Response(JSON.stringify(body),{status,headers:{'content-type':'application/json',...cors(req)}});
-const auth=async(req:Request)=>{if((await import('./auth/_lib')).validSession(req))return true;return Boolean(process.env.ADMIN_PASSWORD)&&req.headers.get('x-admin-password')===process.env.ADMIN_PASSWORD;};
+const auth=async(req:Request)=>{if((await import('./auth/_lib.ts')).validSession(req))return true;return Boolean(process.env.ADMIN_PASSWORD)&&req.headers.get('x-admin-password')===process.env.ADMIN_PASSWORD;};
 export function OPTIONS(req:Request){return new Response(null,{status:204,headers:cors(req)})}
 export async function POST(req:Request){
   if(!(await auth(req))) return json(req,{ok:false,message:'No autorizado'},401);
