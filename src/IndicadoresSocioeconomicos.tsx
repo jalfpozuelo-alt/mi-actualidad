@@ -14,7 +14,8 @@ function changedInLatestUpdate(i:Indicator,snapshotDate:string){const obs=i.obse
 
 function LineChart({observations}:{observations:Observation[]}){if(!observations.length)return <p>Aún no hay observaciones históricas.</p>;const vals=observations.map(o=>o.value),min=Math.min(...vals),max=Math.max(...vals),span=max-min||1;const point=(v:number,i:number)=>[(i/Math.max(1,vals.length-1))*100,92-((v-min)/span)*78] as const;const pts=observations.map((o,i)=>point(o.value,i));const ticks=[0,.25,.5,.75,1];return <div className="indicatorChart"><div className="chartPlot"><svg viewBox="0 0 100 100" role="img" aria-label="Evolución histórica"><g className="chartGrid">{ticks.map(t=><line key={t} x1="0" x2="100" y1={92-t*78} y2={92-t*78}/>)}</g><polyline points={pts.map(p=>p.join(',')).join(' ')} fill="none" stroke="currentColor" strokeWidth="2.5" vectorEffect="non-scaling-stroke"/>{pts.map((p,i)=><circle key={observations[i].period+i} cx={p[0]} cy={p[1]} r="1.8" fill="currentColor"><title>{observations[i].period}: {formatNumber(observations[i].value)}</title></circle>)}</svg><div className="chartScale"><span>{formatNumber(max)}</span><span>{formatNumber((max+min)/2)}</span><span>{formatNumber(min)}</span></div></div><div className="chartLabels"><span>{observations[0].period}</span><span>{observations[Math.floor((observations.length-1)/2)].period}</span><span>{observations[observations.length-1].period}</span></div></div>}
 
-export default function IndicadoresSocioeconomicos(props:{authorized?:boolean}){\n const authorized=Boolean(props.authorized);
+export default function IndicadoresSocioeconomicos(props:{authorized?:boolean}){
+ const authorized=Boolean(props.authorized);
  const [data,setData]=useState<Dataset|null>(null);
  const [error,setError]=useState('');
  const [notice,setNotice]=useState('');
