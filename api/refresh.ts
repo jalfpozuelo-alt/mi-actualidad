@@ -7,7 +7,7 @@ function authorized(req){return Boolean(process.env.REFRESH_PASSWORD)&&req.heade
 async function github(path,options={}){return fetch(API+path,{...options,headers:{"Accept":"application/vnd.github+json","Authorization":`Bearer ${process.env.GITHUB_TOKEN}`,"X-GitHub-Api-Version":"2022-11-28",...(options.headers||{})}})}
 export function OPTIONS(req){return new Response(null,{headers:headers(req)})}
 export async function POST(req){
- if(!authorized(req))return json(req,{ok:false,message:"Contraseña incorrecta"},401);
+ if(!(await authorized(req)))return json(req,{ok:false,message:"Contraseña incorrecta"},401);
  let inputs={}; try { const body=await req.json(); inputs={countries:JSON.stringify(body.countries||[]),topics:JSON.stringify(body.topics||[]),profiles:JSON.stringify(body.profiles||[])}; } catch {}
  const r=await github(`/repos/${REPO}/actions/workflows/generate.yml/dispatches`,{method:"POST",body:JSON.stringify({ref:"main",inputs})});
  if(r.ok)return json(req,{ok:true,stage:"queued",label:"Actualización iniciada",requestedAt:new Date().toISOString()});
