@@ -1,0 +1,3 @@
+import {CALLBACK_URL,APP_URL,options} from './_lib';
+export function OPTIONS(req:Request){return options(req)}
+export async function GET(){if(!process.env.GOOGLE_CLIENT_ID)return new Response('Google OAuth no configurado',{status:503});const state=crypto.randomUUID();const url=new URL('https://accounts.google.com/o/oauth2/v2/auth');url.searchParams.set('client_id',process.env.GOOGLE_CLIENT_ID);url.searchParams.set('redirect_uri',CALLBACK_URL);url.searchParams.set('response_type','code');url.searchParams.set('scope','openid email profile');url.searchParams.set('state',state);return new Response(null,{status:302,headers:{Location:url.toString(),'Set-Cookie':`mi_oauth_state=${state}; HttpOnly; Secure; SameSite=Lax; Path=/api/auth; Max-Age=600`}})}
