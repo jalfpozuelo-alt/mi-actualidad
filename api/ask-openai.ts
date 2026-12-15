@@ -14,7 +14,7 @@ export async function POST(req:Request){
     const prompt=`Verifica de forma breve esta medida del programa electoral y responde en español. Usa fuentes oficiales cuando sea posible. Indica: estado probable (pendiente, en curso o cumplida), evidencias y enlaces si los conoces. No inventes datos.\n\n${title}\n${text}`;
     const response=await fetch('https://api.openai.com/v1/responses',{method:'POST',headers:{'content-type':'application/json','authorization':`Bearer ${process.env.OPENAI_API_KEY}`},body:JSON.stringify({model:process.env.OPENAI_MODEL||'gpt-4o-mini',input:prompt,max_output_tokens:700,temperature:0.1})});
     const payload=await response.json().catch(()=>({}));
-    if(!response.ok) return json(req,{ok:false,message:'OpenAI rechazó la consulta'},502);
+    if(!response.ok){\n      const status=response.status;\n      const code=String(payload?.error?.code||'');\n      const kind=status===401?'clave no válida o revocada':status===403?'permiso insuficiente para ese proyecto o modelo':status===429?'cuota, saldo o límite temporal agotado':(code==='model_not_found'?'modelo no disponible':'respuesta no aceptada por OpenAI');\n      console.error('OpenAI request rejected',{status,code});\n      return json(req,{ok:false,message:`OpenAI rechazó la consulta: ${kind}`},502);\n    }
     const answer=payload.output_text||payload.output?.flatMap((x:any)=>x.content||[]).map((x:any)=>x.text||'').join('').trim()||'Sin respuesta';
     return json(req,{ok:true,answer,usage:payload.usage||null});
   }catch{return json(req,{ok:false,message:'Solicitud inválida'},400)}
