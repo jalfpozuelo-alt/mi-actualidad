@@ -79,3 +79,5 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #b15f
 
 /* Ajuste final: reducir aproximadamente a la mitad el hueco antes de Seguimiento. */
 .app>header{padding-bottom:0}.tracking{margin-top:-12px}.tracking .sectionHead{padding-top:0!important;margin-top:0!important}
+
+.ownerAccess{font-size:.72rem;color:var(--ink,#17324d);text-decoration:none;border:1px solid currentColor;border-radius:999px;padding:.35rem .65rem;margin-left:.5rem;white-space:nowrap}.dark .ownerAccess{color:#f4f1ea}@media(max-width:700px){.ownerAccess{font-size:.65rem;padding:.28rem .5rem}}
