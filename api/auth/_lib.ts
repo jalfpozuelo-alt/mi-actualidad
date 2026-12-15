@@ -3,7 +3,7 @@ export const APP_URL=process.env.PUBLIC_APP_URL||'https://jalfpozuelo-alt.github
 export const CALLBACK_URL='https://mi-actualidad.vercel.app/api/auth/callback/google';
 export function cors(req:Request){const origin=req.headers.get('origin')||'';const allowed=PUBLIC_ORIGINS.includes(origin)||origin.startsWith('https://jalfpozuelo-alt.github.io');return {'Access-Control-Allow-Origin':allowed?origin:PUBLIC_ORIGINS[0],'Access-Control-Allow-Credentials':'true','Access-Control-Allow-Headers':'content-type','Access-Control-Allow-Methods':'GET,POST,OPTIONS','Vary':'Origin'};}
 export function cookie(req:Request,name:string){const raw=req.headers.get('cookie')||'';return raw.split(';').map(x=>x.trim()).find(x=>x.startsWith(name+'='))?.slice(name.length+1)||'';}
-function b64(data:string){return btoa(data).replace(/\\+/g,'-').replace(/\\//g,'_').replace(/=+$/,'');}
+function b64(data:string){return btoa(data).replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/,'');}
 function unb64(data:string){return atob(data.replace(/-/g,'+').replace(/_/g,'/'));}
 async function key(){return crypto.subtle.importKey('raw',new TextEncoder().encode(process.env.AUTH_SESSION_SECRET||''),{name:'HMAC',hash:'SHA-256'},false,['sign','verify']);}
 export async function signSession(email:string){const payload=b64(JSON.stringify({email,exp:Date.now()+1000*60*60*24*30}));const sig=b64(String.fromCharCode(...new Uint8Array(await crypto.subtle.sign('HMAC',await key(),new TextEncoder().encode(payload)))));return payload+'.'+sig;}
