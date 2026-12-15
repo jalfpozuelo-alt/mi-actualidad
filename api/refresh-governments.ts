@@ -10,7 +10,7 @@ async function github(path,options={}){
 export function OPTIONS(req){return new Response(null,{headers:headers(req)})}
 export async function POST(req){
   try{
-    if(!authorized(req))return json(req,{ok:false,message:"Contraseña incorrecta"},401);
+    if(!(await authorized(req)))return json(req,{ok:false,message:"Contraseña incorrecta"},401);
     if(!process.env.GITHUB_TOKEN)return json(req,{ok:false,message:"Falta la configuración del servicio"},500);
     const r=await github(`/repos/${REPO}/actions/workflows/governments.yml/dispatches`,{method:"POST",body:JSON.stringify({ref:"main"})});
     if(r.ok)return json(req,{ok:true,stage:"queued",label:"Comprobación de gobiernos iniciada",requestedAt:new Date().toISOString()});
