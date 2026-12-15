@@ -24,8 +24,7 @@ ${text}`;
       console.error('OpenAI request rejected',{status,code});
       return json(req,{ok:false,message:`OpenAI rechazó la consulta: ${kind}`},502);
     }
-    const collectText=(value:any):string=>{if(typeof value==='string')return value;if(Array.isArray(value))return value.map(collectText).filter(Boolean).join(' ');if(value&&typeof value==='object'){if(typeof value.text==='string')return value.text;return Object.values(value).map(collectText).filter(Boolean).join(' ')}return '';};
-    const answer=(typeof payload.output_text==='string'&&payload.output_text.trim())?payload.output_text.trim():collectText(payload.output).trim()||'Sin respuesta';
+    const answer=typeof payload.output_text==='string'&&payload.output_text.trim()?payload.output_text.trim():(Array.isArray(payload.output)?payload.output.filter((item:any)=>item?.type==='message').flatMap((item:any)=>Array.isArray(item.content)?item.content:[]).filter((part:any)=>part?.type==='output_text'&&typeof part.text==='string').map((part:any)=>part.text).join(' ').trim():'') || 'Sin respuesta';
     return json(req,{ok:true,answer,usage:payload.usage||null});
   }catch(error){
     console.error('OpenAI handler error',error instanceof Error?error.name:'unknown');
