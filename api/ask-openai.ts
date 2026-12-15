@@ -1,0 +1,21 @@
+const ALLOWED=['https://jalfpozuelo-alt.github.io','https://mi-actualidad.vercel.app'];
+const cors=(req:Request)=>{const origin=req.headers.get('origin')||'';return {'Access-Control-Allow-Origin':ALLOWED.includes(origin)?origin:ALLOWED[0],'Access-Control-Allow-Headers':'content-type,x-admin-password','Access-Control-Allow-Methods':'POST,OPTIONS','Vary':'Origin'}};
+const json=(req:Request,body:unknown,status=200)=>new Response(JSON.stringify(body),{status,headers:{'content-type':'application/json',...cors(req)}});
+const auth=(req:Request)=>Boolean(process.env.ADMIN_PASSWORD)&&req.headers.get('x-admin-password')===process.env.ADMIN_PASSWORD;
+export function OPTIONS(req:Request){return new Response(null,{status:204,headers:cors(req)})}
+export async function POST(req:Request){
+  if(!auth(req)) return json(req,{ok:false,message:'No autorizado'},401);
+  if(!process.env.OPENAI_API_KEY) return json(req,{ok:false,message:'OPENAI_API_KEY no está configurada'},503);
+  try{
+    const body=await req.json();
+    const text=String(body.text||'').trim().slice(0,8000);
+    const title=String(body.title||'').trim().slice(0,300);
+    if(!text) return json(req,{ok:false,message:'Medida vacía'},400);
+    const prompt=`Verifica de forma breve esta medida del programa electoral y responde en español. Usa fuentes oficiales cuando sea posible. Indica: estado probable (pendiente, en curso o cumplida), evidencias y enlaces si los conoces. No inventes datos.\n\n${title}\n${text}`;
+    const response=await fetch('https://api.openai.com/v1/responses',{method:'POST',headers:{'content-type':'application/json','authorization':`Bearer ${process.env.OPENAI_API_KEY}`},body:JSON.stringify({model:process.env.OPENAI_MODEL||'gpt-4o-mini',input:prompt,max_output_tokens:700,temperature:0.1})});
+    const payload=await response.json().catch(()=>({}));
+    if(!response.ok) return json(req,{ok:false,message:'OpenAI rechazó la consulta'},502);
+    const answer=payload.output_text||payload.output?.flatMap((x:any)=>x.content||[]).map((x:any)=>x.text||'').join('').trim()||'Sin respuesta';
+    return json(req,{ok:true,answer,usage:payload.usage||null});
+  }catch{return json(req,{ok:false,message:'Solicitud inválida'},400)}
+}
