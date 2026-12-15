@@ -1,7 +1,7 @@
 const REPO=process.env.PRIVATE_DATA_REPO||'jalfpozuelo-alt/mi-actualidad-private-data';
 const PATH='data/measure-admin.json';
 const ALLOWED=['https://jalfpozuelo-alt.github.io','https://mi-actualidad.vercel.app'];
-const cors=(req:Request)=>{const origin=req.headers.get('origin')||'';return {'Access-Control-Allow-Origin':ALLOWED.includes(origin)?origin:ALLOWED[0],'Access-Control-Allow-Headers':'content-type,x-admin-password','Access-Control-Allow-Methods':'GET,POST,OPTIONS','Vary':'Origin'}};
+const cors=(req:Request)=>{const origin=req.headers.get('origin')||'';return {'Access-Control-Allow-Credentials':'true','Access-Control-Allow-Origin':ALLOWED.includes(origin)?origin:ALLOWED[0],'Access-Control-Allow-Headers':'content-type,x-admin-password','Access-Control-Allow-Methods':'GET,POST,OPTIONS','Vary':'Origin'}};
 const json=(req:Request,body:unknown,status=200)=>new Response(JSON.stringify(body),{status,headers:{'content-type':'application/json',...cors(req)}});
 const auth=async(req:Request)=>{const session=await (await import('./auth/_lib')).validSession(req);return session||(Boolean(process.env.ADMIN_PASSWORD)&&req.headers.get('x-admin-password')===process.env.ADMIN_PASSWORD);};
 const gh=async(path:string,init:RequestInit={})=>fetch(`https://api.github.com${path}`,{...init,headers:{Accept:'application/vnd.github+json','Authorization':`Bearer ${process.env.PRIVATE_DATA_TOKEN||process.env.GITHUB_TOKEN}`,'X-GitHub-Api-Version':'2022-11-28','Content-Type':'application/json',...(init.headers||{})}});
