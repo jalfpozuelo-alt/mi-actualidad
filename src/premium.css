@@ -130,3 +130,6 @@
 
 /* Respuesta de la prueba OpenAI */
 .aiAnswer{margin:12px 0;padding:14px 16px;border:1px solid rgba(21,83,154,.3);border-left:4px solid var(--accent);border-radius:10px;background:var(--accent-soft);line-height:1.55}.aiAnswer strong{color:var(--accent-deep)}.aiAnswerHead{display:flex;align-items:center;justify-content:space-between;gap:12px}.aiAnswerHead button{border:1px solid currentColor;border-radius:999px;background:transparent;color:inherit;padding:4px 9px;font-size:.72rem;cursor:pointer}.aiAnswer p{white-space:pre-wrap;margin:.5rem 0}.aiAnswer small{opacity:.75}.dark .aiAnswer{background:#24384f;border-color:#6ea6e6}.dark .aiAnswer strong{color:#a9cdf5}
+
+.aiAnswer{box-sizing:border-box;max-width:100%;min-width:0;overflow:hidden;overflow-wrap:anywhere;word-break:break-word}.aiAnswer p{overflow-wrap:anywhere;word-break:break-word}
+@media(max-width:700px){.aiAnswer{font-size:16px;line-height:1.5;padding:12px;max-width:calc(100vw - 24px)}}
