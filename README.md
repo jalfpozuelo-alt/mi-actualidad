@@ -75,7 +75,7 @@ Los bloques se abren para mostrar apartados y después medidas. El diseño actua
 
 Las medidas conservan texto, estado, página, fuente y botones de detalle/verificación. El botón de verificación copia una consulta completa para ChatGPT; no consulta automáticamente.
 
-La administración usa api/admin-measure.ts; los secretos solo viven en Vercel/GitHub.
+La administración usa api/admin-measure.ts; los secretos solo viven en Vercel/GitHub.\n\nLa consulta opcional de OpenAI usa api/ask-openai.ts y la variable secreta OPENAI_API_KEY en Vercel. Solo aparece al activar Administración y enviar la contraseña; limita la medida a 8.000 caracteres, la respuesta a 700 tokens y devuelve el uso de la API para estimar el coste. El botón de copiar consulta sigue disponible sin coste.
 
 ## Gráficos políticos
 
