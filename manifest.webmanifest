@@ -1,13 +1,13 @@
 {
   "name": "Mi Actualidad",
   "short_name": "Actualidad",
-  "start_url": "/mi-actualidad/",
+  "start_url": "./",
   "display": "standalone",
   "background_color": "#f4f1ea",
   "theme_color": "#123e73",
   "icons": [
     {
-      "src": "/mi-actualidad/app-icon.svg",
+      "src": "./app-icon.svg",
       "sizes": "any",
       "type": "image/svg+xml",
       "purpose": "any maskable"
