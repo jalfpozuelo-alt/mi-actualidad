@@ -132,3 +132,6 @@ La copia local de trabajo está en `C:\Users\jalfp\Documents\ChatGPT\Web Noticia
 
 GitHub conserva el historial de commits y sirve como copia versionada de recuperación. La copia local no debe eliminarse ni sustituirse sin conservar antes una copia del estado vigente. Ante un fallo, primero se identifica el último commit estable y se revierte de forma controlada; no se usa un reset destructivo ni se borran históricos para “arreglar” la publicación. Antes de publicar una mejora se debe pasar la compilación y, si afecta a datos, comprobar también el JSON y el workflow correspondiente.
 
+
+
+<!-- Auth and public-control deployment validated 2026-12-15. -->
