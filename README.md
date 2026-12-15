@@ -44,6 +44,7 @@ Recolector: scripts/collect-feeds.mjs. Workflow: .github/workflows/generate.yml.
 - España e Internacional: máximo 24 horas.
 - Tecnología e IA: máximo 48 horas.
 - Solo se muestran imágenes proporcionadas por la fuente.
+- Se descartan titulares genéricos de páginas de directo, como «últimas noticias» o «aquí están las noticias más recientes», y se conservan los titulares concretos.
 - No se añade texto genérico de “titular traducido” o “fuente original”; el titular enlaza directamente.
 
 Google Cloud está desactivado temporalmente porque devolvió HTTP 403. El traductor actual es MyMemory: reintenta, decodifica HTML, valida respuestas, usa caché en generated/translation-cache.json y omite noticias extranjeras que no pueda traducir con fiabilidad. El diagnóstico no debe guardar claves ni datos sensibles.
