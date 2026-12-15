@@ -1,1023 +1,921 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "source": "Wikimedia",
   "items": [
     {
-      "text": "en la playa de Bondi Beach, en Sídney (Australia), un tiroteo durante una celebración del Janucá deja 16 muertos y 40 heridos.",
+      "text": "el Club América se corona campeón del Apertura 2024 del futbol mexicano, tras vencer 2-3 al Monterrey, significando su título 16 y el primer tricampeonato en la historia de los torneos cortos y el primero desde el torneo PRODE 1985 que se consigue dicha hazaña.",
       "pages": [
         {
           "type": "standard",
-          "title": "Bondi_Beach",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Bondi Beach</span></span>",
+          "title": "Club_América",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Club América</span></span>",
           "namespace": {
             "id": 0,
             "text": ""
           },
-          "wikibase_item": "Q673418",
+          "wikibase_item": "Q459090",
           "titles": {
-            "canonical": "Bondi_Beach",
-            "normalized": "Bondi Beach",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Bondi Beach</span></span>"
+            "canonical": "Club_América",
+            "normalized": "Club América",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Club América</span></span>"
           },
-          "pageid": 2461006,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Bondi_beach_sunset.jpg/330px-Bondi_beach_sunset.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 248
-          },
-          "originalimage": {
-            "source": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Bondi_beach_sunset.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-            "width": 1280,
-            "height": 960
-          },
+          "pageid": 117215,
           "lang": "es",
           "dir": "ltr",
-          "revision": "174476362",
-          "tid": "48d8c867-84dd-11f1-ae59-33bafc2cac82",
-          "timestamp": "2026-07-21T08:22:17Z",
-          "description": "suburbio de la ciudad de Sídney, en el estado de Nueva Gales del Sur, Australia",
+          "revision": "176754518",
+          "tid": "5e0a1177-f831-11f1-b287-c4a6b9140c35",
+          "timestamp": "2026-12-15T02:43:54Z",
+          "description": "club de fútbol de México",
           "description_source": "central",
           "content_urls": {
             "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Bondi_Beach",
-              "revisions": "https://es.wikipedia.org/wiki/Bondi_Beach?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Bondi_Beach?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Bondi_Beach"
+              "page": "https://es.wikipedia.org/wiki/Club_Am%C3%A9rica",
+              "revisions": "https://es.wikipedia.org/wiki/Club_Am%C3%A9rica?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Club_Am%C3%A9rica?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Club_Am%C3%A9rica"
             },
             "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Bondi_Beach",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Bondi_Beach",
-              "edit": "https://es.wikipedia.org/wiki/Bondi_Beach?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Bondi_Beach"
+              "page": "https://es.wikipedia.org/wiki/Club_Am%C3%A9rica",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Club_Am%C3%A9rica",
+              "edit": "https://es.wikipedia.org/wiki/Club_Am%C3%A9rica?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Club_Am%C3%A9rica"
             }
           },
-          "extract": "Bondi Beach es una popular playa y el nombre del suburbio que la rodea en Sídney, Australia. En el censo de 2006 la población se calculaba en 10.373 habitantes. Bondi Beach se encuentra 7 kilómetros al este del distrito de negocios del centro de Sídney, en la región de gobierno local de Waverley Council, en los Suburbios Orientales. Bondi, North Bondi y Bondi Junction son suburbios vecinos.",
-          "extract_html": "<p><b>Bondi Beach</b> es una popular playa y el nombre del suburbio que la rodea en Sídney, Australia. En el censo de 2006 la población se calculaba en 10.373 habitantes. Bondi Beach se encuentra 7 kilómetros al este del distrito de negocios del centro de Sídney, en la región de gobierno local de Waverley Council, en los Suburbios Orientales. Bondi, North Bondi y Bondi Junction son suburbios vecinos.</p>",
-          "normalizedtitle": "Bondi Beach"
+          "extract": "El Club de Fútbol América S. A. de C. V. es un equipo de fútbol profesional de la Primera División de México. Fue fundado el 12 de octubre de 1916 en la Ciudad de México, por un grupo de estudiantes encabezados por el jugador Rafael Garza Gutiérrez y el profesor y entrenador Eugenio Cenóz. Disputa sus partidos como local en el Estadio Banorte, y los colores tradicionales del uniforme americanista son el amarillo y el azul.",
+          "extract_html": "<p>El <b>Club de Fútbol América S. A. de C. V.</b> es un equipo de fútbol profesional de la Primera División de México. Fue fundado el 12 de octubre de 1916 en la Ciudad de México, por un grupo de estudiantes encabezados por el jugador Rafael Garza Gutiérrez y el profesor y entrenador Eugenio Cenóz. Disputa sus partidos como local en el Estadio Banorte, y los colores tradicionales del uniforme americanista son el amarillo y el azul.</p>",
+          "normalizedtitle": "Club América"
         },
         {
           "type": "standard",
-          "title": "Sídney",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Sídney</span></span>",
+          "title": "Torneo_Apertura_2024_(México)",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Torneo Apertura 2024 (México)</span></span>",
           "namespace": {
             "id": 0,
             "text": ""
           },
-          "wikibase_item": "Q3130",
+          "wikibase_item": "Q126393404",
           "titles": {
-            "canonical": "Sídney",
-            "normalized": "Sídney",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Sídney</span></span>"
+            "canonical": "Torneo_Apertura_2024_(México)",
+            "normalized": "Torneo Apertura 2024 (México)",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Torneo Apertura 2024 (México)</span></span>"
           },
-          "pageid": 5595571,
+          "pageid": 10911115,
           "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Sydney_Opera_House_and_Harbour_Bridge_Dusk_%282%29_2019-06-21.jpg/330px-Sydney_Opera_House_and_Harbour_Bridge_Dusk_%282%29_2019-06-21.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Estadio_BBVA_Bancomer_%281%29.jpg/330px-Estadio_BBVA_Bancomer_%281%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
             "width": 330,
-            "height": 165
+            "height": 209
           },
           "originalimage": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Sydney_Opera_House_and_Harbour_Bridge_Dusk_%282%29_2019-06-21.jpg/3840px-Sydney_Opera_House_and_Harbour_Bridge_Dusk_%282%29_2019-06-21.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 6173,
-            "height": 3087
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Estadio_BBVA_Bancomer_%281%29.jpg/3840px-Estadio_BBVA_Bancomer_%281%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 4440,
+            "height": 2808
           },
           "lang": "es",
           "dir": "ltr",
-          "revision": "175862847",
-          "tid": "32e67ef9-c9c2-11f1-a166-902ed5e4d104",
-          "timestamp": "2026-10-17T00:32:14Z",
-          "description": "capital del estado de Nueva Gales del Sur, Australia",
+          "revision": "176364147",
+          "tid": "b92a2320-e3bf-11f1-8403-43dd4369c0b8",
+          "timestamp": "2026-11-19T02:20:01Z",
+          "description": "Torneo Apertura 2024 de la Liga MX",
           "description_source": "central",
-          "coordinates": {
-            "lat": -33.86777778,
-            "lon": 151.21
-          },
           "content_urls": {
             "desktop": {
-              "page": "https://es.wikipedia.org/wiki/S%C3%ADdney",
-              "revisions": "https://es.wikipedia.org/wiki/S%C3%ADdney?action=history",
-              "edit": "https://es.wikipedia.org/wiki/S%C3%ADdney?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:S%C3%ADdney"
+              "page": "https://es.wikipedia.org/wiki/Torneo_Apertura_2024_(M%C3%A9xico)",
+              "revisions": "https://es.wikipedia.org/wiki/Torneo_Apertura_2024_(M%C3%A9xico)?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Torneo_Apertura_2024_(M%C3%A9xico)?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Torneo_Apertura_2024_(M%C3%A9xico)"
             },
             "mobile": {
-              "page": "https://es.wikipedia.org/wiki/S%C3%ADdney",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/S%C3%ADdney",
-              "edit": "https://es.wikipedia.org/wiki/S%C3%ADdney?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:S%C3%ADdney"
+              "page": "https://es.wikipedia.org/wiki/Torneo_Apertura_2024_(M%C3%A9xico)",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Torneo_Apertura_2024_(M%C3%A9xico)",
+              "edit": "https://es.wikipedia.org/wiki/Torneo_Apertura_2024_(M%C3%A9xico)?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Torneo_Apertura_2024_(M%C3%A9xico)"
             }
           },
-          "extract": "Sídney es la ciudad más grande y poblada de Australia y Oceanía. En junio de 2020, la población metropolitana estimada de Sídney era de 5 361 466 habitantes. Es la capital del estado de Nueva Gales del Sur y fue el asentamiento de la primera colonia británica en Australia. Fue fundada en 1788 en la cala de Sídney por Arthur Phillip, almirante de la Primera Flota de Gran Bretaña, y es la ciudad más antigua del país.",
-          "extract_html": "<p><b>Sídney</b> es la ciudad más grande y poblada de Australia y Oceanía. En junio de 2020, la población metropolitana estimada de Sídney era de 5 361 466 habitantes. Es la capital del estado de Nueva Gales del Sur y fue el asentamiento de la primera colonia británica en Australia. Fue fundada en 1788 en la cala de Sídney por Arthur Phillip, almirante de la Primera Flota de Gran Bretaña, y es la ciudad más antigua del país.</p>",
-          "normalizedtitle": "Sídney"
+          "extract": "El Torneo Apertura 2024 fue la centésima duodécima edición del campeonato de liga de la Primera División del fútbol mexicano; se trató del 57.º torneo corto, luego del cambio en el formato de competencia, con el que abrió la temporada 2024-2025.",
+          "extract_html": "<p>El <b>Torneo Apertura 2024</b> fue la centésima duodécima edición del campeonato de liga de la Primera División del fútbol mexicano; se trató del 57.º torneo corto, luego del cambio en el formato de competencia, con el que abrió la temporada 2024-2025.</p>",
+          "normalizedtitle": "Torneo Apertura 2024 (México)"
         },
         {
           "type": "standard",
-          "title": "Tiroteo_de_Bondi_Beach",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Tiroteo de Bondi Beach</span></span>",
+          "title": "Club_de_Fútbol_Monterrey",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Club de Fútbol Monterrey</span></span>",
           "namespace": {
             "id": 0,
             "text": ""
           },
-          "wikibase_item": "Q137383251",
+          "wikibase_item": "Q768253",
           "titles": {
-            "canonical": "Tiroteo_de_Bondi_Beach",
-            "normalized": "Tiroteo de Bondi Beach",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Tiroteo de Bondi Beach</span></span>"
+            "canonical": "Club_de_Fútbol_Monterrey",
+            "normalized": "Club de Fútbol Monterrey",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Club de Fútbol Monterrey</span></span>"
           },
-          "pageid": 11380538,
+          "pageid": 33411,
           "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Bondi_Beach_shooters%2C_Campsie.gif/330px-Bondi_Beach_shooters%2C_Campsie.gif?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Club_de_F%C3%BAtbol_Monterrey_logo.svg/langes-330px-Club_de_F%C3%BAtbol_Monterrey_logo.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
             "width": 330,
-            "height": 220
+            "height": 386
           },
           "originalimage": {
-            "source": "https://upload.wikimedia.org/wikipedia/commons/6/63/Bondi_Beach_shooters%2C_Campsie.gif?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-            "width": 1024,
-            "height": 683
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Club_de_F%C3%BAtbol_Monterrey_logo.svg/langes-500px-Club_de_F%C3%BAtbol_Monterrey_logo.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 491,
+            "height": 575
           },
           "lang": "es",
           "dir": "ltr",
-          "revision": "175994360",
-          "tid": "2ed4f0f4-d089-11f1-906a-a9a452a849ce",
-          "timestamp": "2026-10-25T15:31:44Z",
-          "description": "tiroteo masivo en la playa de Bondi Beach, en Sídney, Australia",
+          "revision": "176750612",
+          "tid": "aeb9487b-f808-11f1-800b-3a559f1f557e",
+          "timestamp": "2026-12-14T21:52:40Z",
+          "description": "club de fútbol de México",
           "description_source": "central",
-          "coordinates": {
-            "lat": -33.88930556,
-            "lon": 151.27825
-          },
           "content_urls": {
             "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Tiroteo_de_Bondi_Beach",
-              "revisions": "https://es.wikipedia.org/wiki/Tiroteo_de_Bondi_Beach?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Tiroteo_de_Bondi_Beach?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Tiroteo_de_Bondi_Beach"
+              "page": "https://es.wikipedia.org/wiki/Club_de_F%C3%BAtbol_Monterrey",
+              "revisions": "https://es.wikipedia.org/wiki/Club_de_F%C3%BAtbol_Monterrey?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Club_de_F%C3%BAtbol_Monterrey?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Club_de_F%C3%BAtbol_Monterrey"
             },
             "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Tiroteo_de_Bondi_Beach",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Tiroteo_de_Bondi_Beach",
-              "edit": "https://es.wikipedia.org/wiki/Tiroteo_de_Bondi_Beach?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Tiroteo_de_Bondi_Beach"
+              "page": "https://es.wikipedia.org/wiki/Club_de_F%C3%BAtbol_Monterrey",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Club_de_F%C3%BAtbol_Monterrey",
+              "edit": "https://es.wikipedia.org/wiki/Club_de_F%C3%BAtbol_Monterrey?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Club_de_F%C3%BAtbol_Monterrey"
             }
           },
-          "extract": "El tiroteo de Bondi Beach, calificado oficialmente por el gobierno australiano como el «ataque terrorista en Australia de 2025» fue un tiroteo masivo antisemita ocurrido el 14 de diciembre de 2025 en la playa de Bondi Beach ubicada en Sídney, estado de Nueva Gales del Sur, Australia.",
-          "extract_html": "<p>El <b>tiroteo de Bondi Beach</b>, calificado oficialmente por el gobierno australiano como el «<b>ataque terrorista en Australia de 2025</b>» fue un tiroteo masivo antisemita ocurrido el 14 de diciembre de 2025 en la playa de Bondi Beach ubicada en Sídney, estado de Nueva Gales del Sur, Australia.</p>",
-          "normalizedtitle": "Tiroteo de Bondi Beach"
+          "extract": "El Club de Fútbol Monterrey, —coloquialmente conocido como «Rayados» o simplemente «Monterrey», abreviado como «C. F. Monterrey»— es un club de fútbol con sede en Monterrey, Nuevo León, México. Fue fundado el 28 de junio de 1945 y disputa sus encuentros como local en el Estadio BBVA, con capacidad para 53 500 espectadores, está ubicado en Guadalupe, en la zona metropolitana de Monterrey.",
+          "extract_html": "<p>El <b>Club de Fútbol Monterrey</b>, —coloquialmente conocido como «<b>Rayados</b>» o simplemente «<b>Monterrey</b>», abreviado como «<b>C. F. Monterrey</b>»— es un club de fútbol con sede en Monterrey, Nuevo León, México. Fue fundado el 28 de junio de 1945 y disputa sus encuentros como local en el Estadio BBVA, con capacidad para 53 500 espectadores, está ubicado en Guadalupe, en la zona metropolitana de Monterrey.</p>",
+          "normalizedtitle": "Club de Fútbol Monterrey"
         },
         {
           "type": "standard",
-          "title": "Janucá",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Janucá</span></span>",
+          "title": "Primera_División_de_México_PRODE_1985",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Primera División de México PRODE 1985</span></span>",
           "namespace": {
             "id": 0,
             "text": ""
           },
-          "wikibase_item": "Q130881",
+          "wikibase_item": "Q20024636",
           "titles": {
-            "canonical": "Janucá",
-            "normalized": "Janucá",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Janucá</span></span>"
+            "canonical": "Primera_División_de_México_PRODE_1985",
+            "normalized": "Primera División de México PRODE 1985",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Primera División de México PRODE 1985</span></span>"
           },
-          "pageid": 232952,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Hanuka-Menorah.jpg/330px-Hanuka-Menorah.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 430
-          },
-          "originalimage": {
-            "source": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Hanuka-Menorah.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-            "width": 800,
-            "height": 1043
-          },
+          "pageid": 989377,
           "lang": "es",
           "dir": "ltr",
-          "revision": "176634020",
-          "tid": "44375713-f1d5-11f1-8f2c-b45579102120",
-          "timestamp": "2026-12-07T00:29:30Z",
-          "description": "festividad judaica",
-          "description_source": "central",
+          "revision": "175926742",
+          "tid": "2593ff8e-ccec-11f1-8d1b-4dcf42600907",
+          "timestamp": "2026-10-21T01:10:04Z",
           "content_urls": {
             "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Januc%C3%A1",
-              "revisions": "https://es.wikipedia.org/wiki/Januc%C3%A1?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Januc%C3%A1?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Januc%C3%A1"
+              "page": "https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_M%C3%A9xico_PRODE_1985",
+              "revisions": "https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_M%C3%A9xico_PRODE_1985?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_M%C3%A9xico_PRODE_1985?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Primera_Divisi%C3%B3n_de_M%C3%A9xico_PRODE_1985"
             },
             "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Januc%C3%A1",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Januc%C3%A1",
-              "edit": "https://es.wikipedia.org/wiki/Januc%C3%A1?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Januc%C3%A1"
+              "page": "https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_M%C3%A9xico_PRODE_1985",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Primera_Divisi%C3%B3n_de_M%C3%A9xico_PRODE_1985",
+              "edit": "https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_M%C3%A9xico_PRODE_1985?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Primera_Divisi%C3%B3n_de_M%C3%A9xico_PRODE_1985"
             }
           },
-          "extract": "Janucá o Jánuca, también conocida como la Fiesta de las Luces o Luminarias y antiguamente como la Fiesta de las Lámparas, es una festividad judía que conmemora la reedificación del Segundo Templo de Jerusalén y la rebelión de los macabeos contra el Imperio seléucida, batallas redactadas en los Libros de Macabeos.",
-          "extract_html": "<p><b>Janucá</b> o <b>Jánuca</b>, también conocida como la <b>Fiesta de las Luces</b> o <b>Luminarias</b> y antiguamente como la <b>Fiesta de las Lámparas</b>, es una festividad judía que conmemora la reedificación del Segundo Templo de Jerusalén y la rebelión de los macabeos contra el Imperio seléucida, batallas redactadas en los Libros de Macabeos.</p>",
-          "normalizedtitle": "Janucá"
+          "extract": "El Torneo PRODE 1985 fue la edición XLIV del campeonato mexicano de liga en la Primera División y uno de los dos torneos cortos en los que se dividió la temporada 1985-1986, comenzó el 12 de julio y concluyó el 6 de octubre. Lo anterior debido a la elección de México como sede de la Copa Mundial de Fútbol de 1986, que motivó a los directivos a organizar una exhaustiva preparación de la Selección mexicana, por lo que decidieron concentrar a los jugadores durante un año, marginándolos de la disputa del torneo de liga. Con ello, y en consecuencia, se optó por dividir la liga en dos torneos cada uno con liguilla y campeón propio.",
+          "extract_html": "<p>El <b>Torneo PRODE 1985</b> fue la edición XLIV del campeonato mexicano de liga en la Primera División y uno de los dos torneos cortos en los que se dividió la temporada 1985-1986, comenzó el 12 de julio y concluyó el 6 de octubre. Lo anterior debido a la elección de México como sede de la Copa Mundial de Fútbol de 1986, que motivó a los directivos a organizar una exhaustiva preparación de la Selección mexicana, por lo que decidieron concentrar a los jugadores durante un año, marginándolos de la disputa del torneo de liga. Con ello, y en consecuencia, se optó por dividir la liga en dos torneos cada uno con liguilla y campeón propio.</p>",
+          "normalizedtitle": "Primera División de México PRODE 1985"
         }
       ],
-      "year": 2025
+      "year": 2024
     },
     {
-      "text": "en el barrio de Samari de Cap-Haïtien, la capital del departamento de Nord (Haití) explota un camión cisterna de combustible. Al menos 90 personas murieron y más de 100 resultaron heridas.",
+      "text": "se inaugura el primer tramo el Tren Maya desde San Francisco de Campeche a Cancún Aeropuerto, tras más de 3 años de construcción y de estar envuelta en controversia por los supuestos estragos ambientales que se generaron durante la obra y de los bloqueos de la justicia mexicana por la \"poca\" viabilidad del proyecto.",
       "pages": [
         {
           "type": "standard",
-          "title": "Cabo_Haitiano",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Cabo Haitiano</span></span>",
+          "title": "Tren_Maya",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Tren Maya</span></span>",
           "namespace": {
             "id": 0,
             "text": ""
           },
-          "wikibase_item": "Q216835",
+          "wikibase_item": "Q59806309",
           "titles": {
-            "canonical": "Cabo_Haitiano",
-            "normalized": "Cabo Haitiano",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Cabo Haitiano</span></span>"
+            "canonical": "Tren_Maya",
+            "normalized": "Tren Maya",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Tren Maya</span></span>"
           },
-          "pageid": 31108,
+          "pageid": 8709820,
           "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/View_of_Cap-Haitien.jpg/330px-View_of_Cap-Haitien.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Logo_Tren_Maya_horizontal_with_slogan.svg/langes-330px-Logo_Tren_Maya_horizontal_with_slogan.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 168
+          },
+          "originalimage": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Logo_Tren_Maya_horizontal_with_slogan.svg/langes-960px-Logo_Tren_Maya_horizontal_with_slogan.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 600,
+            "height": 305
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "176592335",
+          "tid": "81b49c6a-efa3-11f1-a663-9da9374c4cc7",
+          "timestamp": "2026-12-04T05:28:16Z",
+          "description": "tren regional y turístico en México",
+          "description_source": "central",
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Tren_Maya",
+              "revisions": "https://es.wikipedia.org/wiki/Tren_Maya?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Tren_Maya?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Tren_Maya"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Tren_Maya",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Tren_Maya",
+              "edit": "https://es.wikipedia.org/wiki/Tren_Maya?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Tren_Maya"
+            }
+          },
+          "extract": "El Tren maya es una línea de ferrocarril que conecta el sureste de México, pasando por los estados de Chiapas, Tabasco, Campeche, Yucatán y Quintana Roo. Es propiedad de la empresa pública Olmeca-Maya-Mexica. El tren tiene traslados locales, interurbanos e interestatales; así como servicios cargueros o turísticos para connacionales y extranjeros. Fue inaugurado el 15 de diciembre de 2023 por el expresidente Andrés Manuel López Obrador, como parte de los planes nacionales de infraestructura ferroviaria del 2018 al 2050.",
+          "extract_html": "<p>El <b>Tren maya</b> es una línea de ferrocarril que conecta el sureste de México, pasando por los estados de Chiapas, Tabasco, Campeche, Yucatán y Quintana Roo. Es propiedad de la empresa pública Olmeca-Maya-Mexica. El tren tiene traslados locales, interurbanos e interestatales; así como servicios cargueros o turísticos para connacionales y extranjeros. Fue inaugurado el 15 de diciembre de 2023 por el expresidente Andrés Manuel López Obrador, como parte de los planes nacionales de infraestructura ferroviaria del 2018 al 2050.</p>",
+          "normalizedtitle": "Tren Maya"
+        },
+        {
+          "type": "standard",
+          "title": "Estación_de_San_Francisco_de_Campeche_(Tren_Maya)",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Estación de San Francisco de Campeche (Tren Maya)</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q111734207",
+          "titles": {
+            "canonical": "Estación_de_San_Francisco_de_Campeche_(Tren_Maya)",
+            "normalized": "Estación de San Francisco de Campeche (Tren Maya)",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Estación de San Francisco de Campeche (Tren Maya)</span></span>"
+          },
+          "pageid": 10221453,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Tren_Maya_Estaci%C3%B3n_S._F._Campeche_Piso_Inferior.jpg/330px-Tren_Maya_Estaci%C3%B3n_S._F._Campeche_Piso_Inferior.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
             "width": 330,
             "height": 248
           },
           "originalimage": {
-            "source": "https://upload.wikimedia.org/wikipedia/commons/9/9f/View_of_Cap-Haitien.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-            "width": 2592,
-            "height": 1944
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Tren_Maya_Estaci%C3%B3n_S._F._Campeche_Piso_Inferior.jpg/3840px-Tren_Maya_Estaci%C3%B3n_S._F._Campeche_Piso_Inferior.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 4032,
+            "height": 3024
           },
           "lang": "es",
           "dir": "ltr",
-          "revision": "176126524",
-          "tid": "e0a4aa12-d77c-11f1-8b9c-f8e624210224",
-          "timestamp": "2026-11-03T11:51:17Z",
-          "description": "localidad de Haití, capital del departamento Norte",
-          "description_source": "central",
+          "revision": "172444945",
+          "tid": "78d5b73d-1cf6-11f1-826b-1615110b9afa",
+          "timestamp": "2026-03-11T03:00:34Z",
           "coordinates": {
-            "lat": 19.75,
-            "lon": -72.2
+            "lat": 19.82238,
+            "lon": -90.47638
           },
           "content_urls": {
             "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Cabo_Haitiano",
-              "revisions": "https://es.wikipedia.org/wiki/Cabo_Haitiano?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Cabo_Haitiano?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Cabo_Haitiano"
+              "page": "https://es.wikipedia.org/wiki/Estaci%C3%B3n_de_San_Francisco_de_Campeche_(Tren_Maya)",
+              "revisions": "https://es.wikipedia.org/wiki/Estaci%C3%B3n_de_San_Francisco_de_Campeche_(Tren_Maya)?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Estaci%C3%B3n_de_San_Francisco_de_Campeche_(Tren_Maya)?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Estaci%C3%B3n_de_San_Francisco_de_Campeche_(Tren_Maya)"
             },
             "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Cabo_Haitiano",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Cabo_Haitiano",
-              "edit": "https://es.wikipedia.org/wiki/Cabo_Haitiano?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Cabo_Haitiano"
+              "page": "https://es.wikipedia.org/wiki/Estaci%C3%B3n_de_San_Francisco_de_Campeche_(Tren_Maya)",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Estaci%C3%B3n_de_San_Francisco_de_Campeche_(Tren_Maya)",
+              "edit": "https://es.wikipedia.org/wiki/Estaci%C3%B3n_de_San_Francisco_de_Campeche_(Tren_Maya)?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Estaci%C3%B3n_de_San_Francisco_de_Campeche_(Tren_Maya)"
             }
           },
-          "extract": "Cabo Haitiano, conocida en español por su topónimo taíno como Guárico, es una comuna de Haití que está situada en el distrito de Cabo Haitiano,\ndentro del departamento Norte.",
-          "extract_html": "<p><b>Cabo Haitiano</b>, conocida en español por su topónimo taíno como <b>Guárico</b>, es una comuna de Haití que está situada en el distrito de Cabo Haitiano,\ndentro del departamento Norte.</p>",
-          "normalizedtitle": "Cabo Haitiano"
+          "extract": "San Francisco de Campeche es una estación de ferrocarril en San Francisco de Campeche, Campeche de la ruta del Tren Maya.\nLa estación es parte del tramo 2 de 235 km, de esta ruta, se extiende desde Escárcega a Calkiní. En su primera fase, la estación solo comunica con Mérida y Cancún.",
+          "extract_html": "<p><b>San Francisco de Campeche</b> es una estación de ferrocarril en San Francisco de Campeche, Campeche de la ruta del Tren Maya.\nLa estación es parte del tramo 2 de 235 km, de esta ruta, se extiende desde Escárcega a Calkiní. En su primera fase, la estación solo comunica con Mérida y Cancún.</p>",
+          "normalizedtitle": "Estación de San Francisco de Campeche (Tren Maya)"
+        },
+        {
+          "type": "standard",
+          "title": "Estación_de_Cancún_Aeropuerto",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Estación de Cancún Aeropuerto</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q121268963",
+          "titles": {
+            "canonical": "Estación_de_Cancún_Aeropuerto",
+            "normalized": "Estación de Cancún Aeropuerto",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Estación de Cancún Aeropuerto</span></span>"
+          },
+          "pageid": 10630517,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Tren_Maya_Estaci%C3%B3n_Canc%C3%BAn_Piso_Superior.jpg/330px-Tren_Maya_Estaci%C3%B3n_Canc%C3%BAn_Piso_Superior.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 248
+          },
+          "originalimage": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Tren_Maya_Estaci%C3%B3n_Canc%C3%BAn_Piso_Superior.jpg/3840px-Tren_Maya_Estaci%C3%B3n_Canc%C3%BAn_Piso_Superior.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 4032,
+            "height": 3024
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "172444767",
+          "tid": "352e7cd8-1cf5-11f1-b7b9-5325a47b3536",
+          "timestamp": "2026-03-11T02:51:31Z",
+          "description": "estación de trenes en México, parte de la red Tren Maya",
+          "description_source": "central",
+          "coordinates": {
+            "lat": 21.02840742,
+            "lon": -86.87160196
+          },
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Estaci%C3%B3n_de_Canc%C3%BAn_Aeropuerto",
+              "revisions": "https://es.wikipedia.org/wiki/Estaci%C3%B3n_de_Canc%C3%BAn_Aeropuerto?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Estaci%C3%B3n_de_Canc%C3%BAn_Aeropuerto?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Estaci%C3%B3n_de_Canc%C3%BAn_Aeropuerto"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Estaci%C3%B3n_de_Canc%C3%BAn_Aeropuerto",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Estaci%C3%B3n_de_Canc%C3%BAn_Aeropuerto",
+              "edit": "https://es.wikipedia.org/wiki/Estaci%C3%B3n_de_Canc%C3%BAn_Aeropuerto?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Estaci%C3%B3n_de_Canc%C3%BAn_Aeropuerto"
+            }
+          },
+          "extract": "Cancún Aeropuerto es una terminal de ferrocarril en Cancún, Quintana Roo. La estación permite conectar y atender el transporte local y el turismo de Cancún y sus alrededores con otras partes de la Península de Yucatán. El 15 de diciembre de 2023 fue inaugurada la estación en la ruta hacia San Francisco de Campeche, a finales de ese mismo mes se inauguró el trayecto de ida hacia la Palenque, y el 29 de febrero de 2024 el que se dirigía hacia la Playa del Carmen.",
+          "extract_html": "<p><b>Cancún Aeropuerto</b> es una terminal de ferrocarril en Cancún, Quintana Roo. La estación permite conectar y atender el transporte local y el turismo de Cancún y sus alrededores con otras partes de la Península de Yucatán. El 15 de diciembre de 2023 fue inaugurada la estación en la ruta hacia San Francisco de Campeche, a finales de ese mismo mes se inauguró el trayecto de ida hacia la Palenque, y el 29 de febrero de 2024 el que se dirigía hacia la Playa del Carmen.</p>",
+          "normalizedtitle": "Estación de Cancún Aeropuerto"
+        }
+      ],
+      "year": 2023
+    },
+    {
+      "text": "el futbolista Sergio Agüero, se retira de fútbol a los 33 años debido a una arritmia cardíaca.",
+      "pages": [
+        {
+          "type": "standard",
+          "title": "Kun_Agüero",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Kun Agüero</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q119562",
+          "titles": {
+            "canonical": "Kun_Agüero",
+            "normalized": "Kun Agüero",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Kun Agüero</span></span>"
+          },
+          "pageid": 257524,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Ag%C3%BCero_in_2018.jpg/330px-Ag%C3%BCero_in_2018.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 495
+          },
+          "originalimage": {
+            "source": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Ag%C3%BCero_in_2018.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "width": 666,
+            "height": 1000
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "176627244",
+          "tid": "2268ac0d-f192-11f1-b614-5052e7cfadab",
+          "timestamp": "2026-12-06T16:28:57Z",
+          "description": "futbolista argentino",
+          "description_source": "central",
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Kun_Ag%C3%BCero",
+              "revisions": "https://es.wikipedia.org/wiki/Kun_Ag%C3%BCero?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Kun_Ag%C3%BCero?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Kun_Ag%C3%BCero"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Kun_Ag%C3%BCero",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Kun_Ag%C3%BCero",
+              "edit": "https://es.wikipedia.org/wiki/Kun_Ag%C3%BCero?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Kun_Ag%C3%BCero"
+            }
+          },
+          "extract": "Sergio Leonel Agüero del Castillo, también conocido como el Kun Agüero, es un exfutbolista, empresario y comentarista deportivo argentino que jugaba como delantero. Jugó la mayor parte de su carrera en el Manchester City F. C. donde permaneció durante diez temporadas, desde 2011 hasta 2021. También tuvo una etapa en el Atlético de Madrid, desde 2006 hasta 2011. Su último equipo fue el F. C. Barcelona. Fue internacional con la selección de Argentina desde 2006. Es considerado uno de los mejores delanteros de su generación y uno de los mejores jugadores en la historia de la Premier League inglesa según Daily Mirror y diversos medios, competición que disputó durante una década. Actualmente se desempeña como streamer, CEO del equipo de deportes electrónicos KRÜ Esports, presidente del equipo Kunisports de la Kings League –una competición de fútbol 7– y comentarista para ESPN.",
+          "extract_html": "<p><b>Sergio Leonel Agüero del Castillo</b>, también conocido como el <b><i>Kun</i> Agüero</b>, es un exfutbolista, empresario y comentarista deportivo argentino que jugaba como delantero. Jugó la mayor parte de su carrera en el Manchester City F. C. donde permaneció durante diez temporadas, desde 2011 hasta 2021. También tuvo una etapa en el Atlético de Madrid, desde 2006 hasta 2011. Su último equipo fue el F. C. Barcelona. Fue internacional con la selección de Argentina desde 2006. Es considerado uno de los mejores delanteros de su generación y uno de los mejores jugadores en la historia de la Premier League inglesa según <i>Daily Mirror</i> y diversos medios, competición que disputó durante una década. Actualmente se desempeña como <i>streamer,</i> CEO del equipo de deportes electrónicos KRÜ Esports, presidente del equipo Kunisports de la Kings League –una competición de fútbol 7– y comentarista para ESPN.</p>",
+          "normalizedtitle": "Kun Agüero"
+        },
+        {
+          "type": "standard",
+          "title": "Fútbol",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Fútbol</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q2736",
+          "titles": {
+            "canonical": "Fútbol",
+            "normalized": "Fútbol",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Fútbol</span></span>"
+          },
+          "pageid": 674732,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Football_in_Bloomington%2C_Indiana%2C_1995.jpg/330px-Football_in_Bloomington%2C_Indiana%2C_1995.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 225
+          },
+          "originalimage": {
+            "source": "https://upload.wikimedia.org/wikipedia/commons/4/42/Football_in_Bloomington%2C_Indiana%2C_1995.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "width": 3420,
+            "height": 2328
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "176522984",
+          "tid": "454d0de9-ec3e-11f1-b7b9-2be442b24a7f",
+          "timestamp": "2026-11-29T21:46:02Z",
+          "description": "deporte que se practica entre dos equipos de once jugadores",
+          "description_source": "central",
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/F%C3%BAtbol",
+              "revisions": "https://es.wikipedia.org/wiki/F%C3%BAtbol?action=history",
+              "edit": "https://es.wikipedia.org/wiki/F%C3%BAtbol?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:F%C3%BAtbol"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/F%C3%BAtbol",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/F%C3%BAtbol",
+              "edit": "https://es.wikipedia.org/wiki/F%C3%BAtbol?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:F%C3%BAtbol"
+            }
+          },
+          "extract": "El fútbol, futbol o balompié es un deporte de equipo jugado entre dos conjuntos de once jugadores cada uno, mientras que los árbitros se ocupan de que las reglas se cumplan correctamente. Es considerado, ampliamente, como el deporte más popular del mundo, pues lo practican unas 270 millones de personas. También se le conoce como fútbol 11 por el número de jugadores de un equipo o fútbol asociación, nombre derivado de la «Asociación del Fútbol», primera federación oficial del mundo en este deporte y que utilizó ese nombre para distinguirlo de otros deportes que incluyen la palabra «fútbol» o «futbol». En algunos países de habla inglesa, también se lo conoce como soccer, abreviatura de association, puesto que el nombre de football en esos países se asocia mayoritariamente a otros deportes con esa denominación.",
+          "extract_html": "<p>El <b>fútbol</b>, <b>futbol</b> o <b>balompié</b> es un deporte de equipo jugado entre dos conjuntos de once jugadores cada uno, mientras que los árbitros se ocupan de que las reglas se cumplan correctamente. Es considerado, ampliamente, como el deporte más popular del mundo, pues lo practican unas 270 millones de personas. También se le conoce como <b>fútbol 11</b> por el número de jugadores de un equipo o <b>fútbol asociación</b>, nombre derivado de la «Asociación del Fútbol», primera federación oficial del mundo en este deporte y que utilizó ese nombre para distinguirlo de otros deportes que incluyen la palabra «fútbol» o «futbol». En algunos países de habla inglesa, también se lo conoce como <i><b>soccer</b></i>, abreviatura de <i>association</i>, puesto que el nombre de <i>football</i> en esos países se asocia mayoritariamente a otros deportes con esa denominación.</p>",
+          "normalizedtitle": "Fútbol"
+        },
+        {
+          "type": "standard",
+          "title": "Trastorno_del_ritmo_cardíaco",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Trastorno del ritmo cardíaco</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q189331",
+          "titles": {
+            "canonical": "Trastorno_del_ritmo_cardíaco",
+            "normalized": "Trastorno del ritmo cardíaco",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Trastorno del ritmo cardíaco</span></span>"
+          },
+          "pageid": 266113,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Ventricular_fibrillation.png/330px-Ventricular_fibrillation.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 184
+          },
+          "originalimage": {
+            "source": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Ventricular_fibrillation.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "width": 750,
+            "height": 418
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "176259107",
+          "tid": "8ebeebff-de2c-11f1-92b6-72ae1677a27b",
+          "timestamp": "2026-11-12T00:03:58Z",
+          "description": "variación del ritmo cardíaco que no se justifica por razones fisiológicas",
+          "description_source": "central",
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Trastorno_del_ritmo_card%C3%ADaco",
+              "revisions": "https://es.wikipedia.org/wiki/Trastorno_del_ritmo_card%C3%ADaco?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Trastorno_del_ritmo_card%C3%ADaco?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Trastorno_del_ritmo_card%C3%ADaco"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Trastorno_del_ritmo_card%C3%ADaco",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Trastorno_del_ritmo_card%C3%ADaco",
+              "edit": "https://es.wikipedia.org/wiki/Trastorno_del_ritmo_card%C3%ADaco?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Trastorno_del_ritmo_card%C3%ADaco"
+            }
+          },
+          "extract": "El trastorno del ritmo cardíaco o arritmia cardíaca se define como una variación de la frecuencia o el ritmo cardíaco que no se justifica por razones fisiológicas. Se debe a trastornos ya sea en la generación o en la propagación del impulso cardíaco a través del sistema de conducción eléctrica del corazón o una combinación de ambos.",
+          "extract_html": "<p>El <b>trastorno del ritmo cardíaco</b> o <b>arritmia cardíaca</b> se define como una variación de la frecuencia o el ritmo cardíaco que no se justifica por razones fisiológicas. Se debe a trastornos ya sea en la generación o en la propagación del impulso cardíaco a través del sistema de conducción eléctrica del corazón o una combinación de ambos.</p>",
+          "normalizedtitle": "Trastorno del ritmo cardíaco"
         }
       ],
       "year": 2021
     },
     {
-      "text": "ocurrió el último eclipse total de sol del año, llamado El eclipse del siglo, que oscureció por completo a gran parte de la Patagonia de Argentina y Chile, y se miró parcialmente en el resto de los países mencionados, además de otros como Perú, Bolivia, Uruguay y Brasil. Este suceso volverá a ocurrir recién en el año 2048.",
+      "text": "en el este de Papúa Nueva Guinea se registra un terremoto de 7.3 grados en la escala de Richter.",
       "pages": [
         {
           "type": "standard",
-          "title": "Eclipse_solar_del_14_de_diciembre_de_2020",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Eclipse solar del 14 de diciembre de 2020</span></span>",
+          "title": "Papúa_Nueva_Guinea",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Papúa Nueva Guinea</span></span>",
           "namespace": {
             "id": 0,
             "text": ""
           },
-          "wikibase_item": "Q63210",
+          "wikibase_item": "Q691",
           "titles": {
-            "canonical": "Eclipse_solar_del_14_de_diciembre_de_2020",
-            "normalized": "Eclipse solar del 14 de diciembre de 2020",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Eclipse solar del 14 de diciembre de 2020</span></span>"
+            "canonical": "Papúa_Nueva_Guinea",
+            "normalized": "Papúa Nueva Guinea",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Papúa Nueva Guinea</span></span>"
           },
-          "pageid": 3301134,
+          "pageid": 6956,
           "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Eclipse_total_14_de_diciembre_de_2020%2C_Valcheta%2C_Argentina_-_Esteban_J_Andrada.png/330px-Eclipse_total_14_de_diciembre_de_2020%2C_Valcheta%2C_Argentina_-_Esteban_J_Andrada.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 316
-          },
-          "originalimage": {
-            "source": "https://upload.wikimedia.org/wikipedia/commons/6/68/Eclipse_total_14_de_diciembre_de_2020%2C_Valcheta%2C_Argentina_-_Esteban_J_Andrada.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-            "width": 2141,
-            "height": 2050
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "175352583",
-          "tid": "8165cf32-b050-11f1-a385-7ee7e0abee78",
-          "timestamp": "2026-09-14T15:25:24Z",
-          "description": "eclipse total de sol visible en el Pacífico, Chile y Argentina, y el Atlántico",
-          "description_source": "central",
-          "coordinates": {
-            "lat": -40.2569,
-            "lon": -67.9504
-          },
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Eclipse_solar_del_14_de_diciembre_de_2020",
-              "revisions": "https://es.wikipedia.org/wiki/Eclipse_solar_del_14_de_diciembre_de_2020?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Eclipse_solar_del_14_de_diciembre_de_2020?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Eclipse_solar_del_14_de_diciembre_de_2020"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Eclipse_solar_del_14_de_diciembre_de_2020",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Eclipse_solar_del_14_de_diciembre_de_2020",
-              "edit": "https://es.wikipedia.org/wiki/Eclipse_solar_del_14_de_diciembre_de_2020?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Eclipse_solar_del_14_de_diciembre_de_2020"
-            }
-          },
-          "extract": "El lunes 14 de diciembre de 2020, se produjo un eclipse solar en el nodo descendente de la órbita de la Luna, con un efecto total en una franja estrecha que pasa por Chile y Argentina, y un efecto parcial en gran parte de América del Sur. El inicio del eclipse total se vio en Saavedra (Chile) a las 16:00 UTC, y finalizó en Salina del Eje (Argentina) a las 16:25 UTC, con una duración de 2 minutos y 4 segundos.",
-          "extract_html": "<p>El lunes <b>14 de diciembre de 2020,</b> se produjo un <b>eclipse solar</b> en el nodo descendente de la órbita de la Luna, con un efecto total en una franja estrecha que pasa por Chile y Argentina, y un efecto parcial en gran parte de América del Sur. El inicio del eclipse total se vio en Saavedra (Chile) a las 16:00 UTC, y finalizó en Salina del Eje (Argentina) a las 16:25 UTC, con una duración de 2 minutos y 4 segundos.</p>",
-          "normalizedtitle": "Eclipse solar del 14 de diciembre de 2020"
-        },
-        {
-          "type": "standard",
-          "title": "Patagonia",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Patagonia</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q1507",
-          "titles": {
-            "canonical": "Patagonia",
-            "normalized": "Patagonia",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Patagonia</span></span>"
-          },
-          "pageid": 3651660,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Glaciar_Perito_Moreno22_-_Argentina.JPG/330px-Glaciar_Perito_Moreno22_-_Argentina.JPG?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 216
-          },
-          "originalimage": {
-            "source": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Glaciar_Perito_Moreno22_-_Argentina.JPG?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-            "width": 3817,
-            "height": 2503
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "176548955",
-          "tid": "c916100e-ed8e-11f1-853c-f441bc476b73",
-          "timestamp": "2026-12-01T13:54:54Z",
-          "description": "región ubicada en el sur de Argentina y Chile",
-          "description_source": "central",
-          "coordinates": {
-            "lat": -41.81015,
-            "lon": -68.90627
-          },
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Patagonia",
-              "revisions": "https://es.wikipedia.org/wiki/Patagonia?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Patagonia?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Patagonia"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Patagonia",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Patagonia",
-              "edit": "https://es.wikipedia.org/wiki/Patagonia?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Patagonia"
-            }
-          },
-          "extract": "La Patagonia es una región geográfica, histórica y cultural situada en el extremo sur del Cono Sur de América. En términos políticos, abarca territorios de Argentina y Chile, incorporados por ambos Estados a partir de la segunda mitad del siglo XIX.",
-          "extract_html": "<p>La <b>Patagonia</b> es una región geográfica, histórica y cultural situada en el extremo sur del Cono Sur de América. En términos políticos, abarca territorios de Argentina y Chile, incorporados por ambos Estados a partir de la segunda mitad del siglo <span style=\"text-transform:lowercase\">XIX</span>.</p>",
-          "normalizedtitle": "Patagonia"
-        },
-        {
-          "type": "standard",
-          "title": "Argentina",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Argentina</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q414",
-          "titles": {
-            "canonical": "Argentina",
-            "normalized": "Argentina",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Argentina</span></span>"
-          },
-          "pageid": 10,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Flag_of_Argentina.svg/langes-330px-Flag_of_Argentina.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 206
-          },
-          "originalimage": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Flag_of_Argentina.svg/langes-960px-Flag_of_Argentina.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 800,
-            "height": 500
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "176720455",
-          "tid": "6ff78572-f67e-11f1-822d-91ffdd31f3d1",
-          "timestamp": "2026-12-12T22:50:33Z",
-          "description": "país de América del Sur",
-          "description_source": "central",
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Argentina",
-              "revisions": "https://es.wikipedia.org/wiki/Argentina?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Argentina?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Argentina"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Argentina",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Argentina",
-              "edit": "https://es.wikipedia.org/wiki/Argentina?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Argentina"
-            }
-          },
-          "extract": "Argentina, oficialmente República Argentina, es un país soberano ubicado en el extremo sur y sudeste de América del Sur. Adopta la forma de gobierno democrática, federal, representativa y republicana. Se constituye como un país federal descentralizado, compuesto por veintitrés provincias más la Ciudad Autónoma de Buenos Aires, designada como capital federal.",
-          "extract_html": "<p><b>Argentina</b>, oficialmente <b>República Argentina</b>, es un país soberano ubicado en el extremo sur y sudeste de América del Sur. Adopta la forma de gobierno democrática, federal, representativa y republicana. Se constituye como un país federal descentralizado, compuesto por veintitrés provincias más la Ciudad Autónoma de Buenos Aires, designada como capital federal.</p>",
-          "normalizedtitle": "Argentina"
-        },
-        {
-          "type": "standard",
-          "title": "Chile",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Chile</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q298",
-          "titles": {
-            "canonical": "Chile",
-            "normalized": "Chile",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Chile</span></span>"
-          },
-          "pageid": 276780,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Flag_of_Chile.svg/langes-330px-Flag_of_Chile.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 220
-          },
-          "originalimage": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Flag_of_Chile.svg/langes-960px-Flag_of_Chile.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 900,
-            "height": 600
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "176748975",
-          "tid": "84aa57d2-f7f5-11f1-a547-ad21af6e75c2",
-          "timestamp": "2026-12-14T19:35:29Z",
-          "description": "país de América del Sur",
-          "description_source": "central",
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Chile",
-              "revisions": "https://es.wikipedia.org/wiki/Chile?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Chile?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Chile"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Chile",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Chile",
-              "edit": "https://es.wikipedia.org/wiki/Chile?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Chile"
-            }
-          },
-          "extract": "Chile, oficialmente República de Chile, es un país soberano ubicado en el extremo sudoeste de América del Sur. Adopta la forma de gobierno republicana, democrática, presidencialista y unitaria. Su capital y ciudad más poblada es Santiago.",
-          "extract_html": "<p><b>Chile</b>, oficialmente <b>República de Chile</b>, es un país soberano ubicado en el extremo sudoeste de América del Sur. Adopta la forma de gobierno republicana, democrática, presidencialista y unitaria. Su capital y ciudad más poblada es Santiago.</p>",
-          "normalizedtitle": "Chile"
-        },
-        {
-          "type": "standard",
-          "title": "Perú",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Perú</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q419",
-          "titles": {
-            "canonical": "Perú",
-            "normalized": "Perú",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Perú</span></span>"
-          },
-          "pageid": 2145,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Flag_of_Peru.svg/langes-330px-Flag_of_Peru.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 220
-          },
-          "originalimage": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Flag_of_Peru.svg/langes-960px-Flag_of_Peru.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 900,
-            "height": 600
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "176746846",
-          "tid": "32f6d1fb-f7df-11f1-9f2c-5e3a75d7fa54",
-          "timestamp": "2026-12-14T16:55:43Z",
-          "description": "país de América del Sur",
-          "description_source": "central",
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Per%C3%BA",
-              "revisions": "https://es.wikipedia.org/wiki/Per%C3%BA?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Per%C3%BA?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Per%C3%BA"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Per%C3%BA",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Per%C3%BA",
-              "edit": "https://es.wikipedia.org/wiki/Per%C3%BA?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Per%C3%BA"
-            }
-          },
-          "extract": "El Perú, oficialmente República del Perú, es un Estado soberano ubicado en el oeste de América del Sur. Limita al norte, con Ecuador y Colombia; al este, con Brasil y Bolivia; al sur, con Chile; y al oeste, con el océano Pacífico, que bordea sus 2250 km de costa. Su territorio se compone de diversos paisajes: los valles, las mesetas y las altas cumbres de los Andes se despliegan al oeste hacia la costa desértica y el este hacia la Amazonia. Es uno de los países con mayor diversidad biológica y mayores recursos minerales del mundo.",
-          "extract_html": "<p>El <b>Perú</b>, oficialmente <b>República del Perú</b>, es un Estado soberano ubicado en el oeste de América del Sur. Limita al norte, con Ecuador y Colombia; al este, con Brasil y Bolivia; al sur, con Chile; y al oeste, con el océano Pacífico, que bordea sus 2250 km de costa. Su territorio se compone de diversos paisajes: los valles, las mesetas y las altas cumbres de los Andes se despliegan al oeste hacia la costa desértica y el este hacia la Amazonia. Es uno de los países con mayor diversidad biológica y mayores recursos minerales del mundo.</p>",
-          "normalizedtitle": "Perú"
-        },
-        {
-          "type": "standard",
-          "title": "Bolivia",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Bolivia</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q750",
-          "titles": {
-            "canonical": "Bolivia",
-            "normalized": "Bolivia",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Bolivia</span></span>"
-          },
-          "pageid": 110229,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Flag_of_Bolivia.svg/langes-330px-Flag_of_Bolivia.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 225
-          },
-          "originalimage": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Flag_of_Bolivia.svg/langes-1280px-Flag_of_Bolivia.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 1100,
-            "height": 750
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "176748476",
-          "tid": "8e7d8c92-f7f0-11f1-9b9c-1a3a54c06a7e",
-          "timestamp": "2026-12-14T18:59:58Z",
-          "description": "país de América del Sur",
-          "description_source": "central",
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Bolivia",
-              "revisions": "https://es.wikipedia.org/wiki/Bolivia?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Bolivia?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Bolivia"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Bolivia",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Bolivia",
-              "edit": "https://es.wikipedia.org/wiki/Bolivia?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Bolivia"
-            }
-          },
-          "extract": "Bolivia, oficialmente siendo Estado Plurinacional de Bolivia, es un país soberano ubicado en el oeste de América del Sur, miembro de la Comunidad Andina,constituido políticamente como un Estado social plurinacional, unitario, descentralizado y con autonomías. El país está organizado en nueve departamentos, ciento doce provincias. trescientos cuarenta municipios y tres regiones autónomas especiales.",
-          "extract_html": "<p><b>Bolivia</b>, oficialmente siendo <b>Estado Plurinacional de Bolivia</b>, es un país soberano ubicado en el oeste de América del Sur, miembro de la Comunidad Andina,constituido políticamente como un Estado social plurinacional, unitario, descentralizado y con autonomías. El país está organizado en nueve departamentos, ciento doce provincias. trescientos cuarenta municipios y tres regiones autónomas especiales.</p>",
-          "normalizedtitle": "Bolivia"
-        },
-        {
-          "type": "standard",
-          "title": "Uruguay",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Uruguay</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q77",
-          "titles": {
-            "canonical": "Uruguay",
-            "normalized": "Uruguay",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Uruguay</span></span>"
-          },
-          "pageid": 6216,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Flag_of_Uruguay.svg/langes-330px-Flag_of_Uruguay.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 220
-          },
-          "originalimage": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Flag_of_Uruguay.svg/langes-960px-Flag_of_Uruguay.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 512,
-            "height": 341
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "176748960",
-          "tid": "52005f24-f7f5-11f1-9541-0e2d4e4a94de",
-          "timestamp": "2026-12-14T19:34:04Z",
-          "description": "país de América del Sur",
-          "description_source": "central",
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Uruguay",
-              "revisions": "https://es.wikipedia.org/wiki/Uruguay?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Uruguay?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Uruguay"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Uruguay",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Uruguay",
-              "edit": "https://es.wikipedia.org/wiki/Uruguay?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Uruguay"
-            }
-          },
-          "extract": "Uruguay, oficialmente República Oriental del Uruguay, es un país soberano de América del Sur, situado en la parte oriental del Cono Sur. Su capital y ciudad más poblada es Montevideo. Limita al noreste con Brasil, al oeste y suroeste con Argentina, separada por el Río de la Plata; y al sur con el océano Atlántico. Abarca 176 215 km² y es el segundo país más pequeño de Sudamérica, después de Surinam. Según los datos del último censo del Instituto Nacional de Estadística en 2023, la población de Uruguay es de 3 499 451 habitantes, ubicándolo en la décima posición entre los doce países sudamericanos.",
-          "extract_html": "<p><b>Uruguay</b>, oficialmente <b>República Oriental del Uruguay</b>, es un país soberano de América del Sur, situado en la parte oriental del Cono Sur. Su capital y ciudad más poblada es Montevideo. Limita al noreste con Brasil, al oeste y suroeste con Argentina, separada por el Río de la Plata; y al sur con el océano Atlántico. Abarca <span>176 215 km²</span> y es el segundo país más pequeño de Sudamérica, después de Surinam. Según los datos del último censo del Instituto Nacional de Estadística en 2023, la población de Uruguay es de 3 499 451 habitantes, ubicándolo en la décima posición entre los doce países sudamericanos.</p>",
-          "normalizedtitle": "Uruguay"
-        },
-        {
-          "type": "standard",
-          "title": "Brasil",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Brasil</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q155",
-          "titles": {
-            "canonical": "Brasil",
-            "normalized": "Brasil",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Brasil</span></span>"
-          },
-          "pageid": 410,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Flag_of_Brazil.svg/langes-330px-Flag_of_Brazil.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 231
-          },
-          "originalimage": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Flag_of_Brazil.svg/langes-1280px-Flag_of_Brazil.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 1000,
-            "height": 700
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "176591946",
-          "tid": "0e0e8d71-ef9b-11f1-9dbb-ce789dc7897f",
-          "timestamp": "2026-12-04T04:27:46Z",
-          "description": "país de América del Sur",
-          "description_source": "central",
-          "coordinates": {
-            "lat": -23.55,
-            "lon": -46.63333333
-          },
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Brasil",
-              "revisions": "https://es.wikipedia.org/wiki/Brasil?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Brasil?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Brasil"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Brasil",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Brasil",
-              "edit": "https://es.wikipedia.org/wiki/Brasil?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Brasil"
-            }
-          },
-          "extract": "Brasil, oficialmente República Federativa de Brasil, es un país soberano de América del Sur que comprende la mitad oriental del subcontinente y algunos grupos de pequeñas islas en el océano Atlántico. Su capital es Brasilia y su ciudad más poblada, São Paulo. Con una superficie estimada en más de 8 500 000 km², es el tercer mayor país de América y el quinto mayor del mundo en área total.",
-          "extract_html": "<p><b>Brasil</b>, oficialmente <b>República Federativa de Brasil</b>, es un país soberano de América del Sur que comprende la mitad oriental del subcontinente y algunos grupos de pequeñas islas en el océano Atlántico. Su capital es Brasilia y su ciudad más poblada, São Paulo. Con una superficie estimada en más de 8 500 000 km², es el tercer mayor país de América y el quinto mayor del mundo en área total.</p>",
-          "normalizedtitle": "Brasil"
-        },
-        {
-          "type": "standard",
-          "title": "2048",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">2048</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q49923",
-          "titles": {
-            "canonical": "2048",
-            "normalized": "2048",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">2048</span></span>"
-          },
-          "pageid": 21650,
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "175727261",
-          "tid": "662e69ee-c33b-11f1-9d30-5f5f90608198",
-          "timestamp": "2026-10-08T17:12:11Z",
-          "description": "año",
-          "description_source": "central",
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/2048",
-              "revisions": "https://es.wikipedia.org/wiki/2048?action=history",
-              "edit": "https://es.wikipedia.org/wiki/2048?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:2048"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/2048",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/2048",
-              "edit": "https://es.wikipedia.org/wiki/2048?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:2048"
-            }
-          },
-          "extract": "2048 será un año bisiesto comenzado en miércoles en calendario gregoriano. Será también el número 2048 anno Dómini o de la designación de Era Cristiana, además del cuadragésimo octavo del Siglo XXI y del tercer milenio. También será el octavo de la quinta década del Siglo XXI y el noveno y penúltimo del decenio de los 2040. Será designado como:El Año del Dragón, según el horóscopo chino.",
-          "extract_html": "<p><b>2048</b> será un año bisiesto comenzado en miércoles en calendario gregoriano. Será también el número 2048 anno Dómini o de la designación de Era Cristiana, además del cuadragésimo octavo del Siglo <span style=\"text-transform:lowercase\">XXI</span> y del tercer milenio. También será el octavo de la quinta década del Siglo <span style=\"text-transform:lowercase\">XXI</span> y el noveno y penúltimo del decenio de los 2040. Será designado como:</p><ul><li>El Año del Dragón, según el horóscopo chino.</li></ul>",
-          "normalizedtitle": "2048"
-        }
-      ],
-      "year": 2020
-    },
-    {
-      "text": "en Valencia (España) se celebra un acto de presentación nacional de la plataforma civil Movimiento Ciudadano.",
-      "pages": [
-        {
-          "type": "standard",
-          "title": "Valencia",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Valencia</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q8818",
-          "titles": {
-            "canonical": "Valencia",
-            "normalized": "Valencia",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Valencia</span></span>"
-          },
-          "pageid": 5695,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Flag_of_the_Valencian_Community_%282x3%29.svg/langes-330px-Flag_of_the_Valencian_Community_%282x3%29.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 219
-          },
-          "originalimage": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Flag_of_the_Valencian_Community_%282x3%29.svg/langes-960px-Flag_of_the_Valencian_Community_%282x3%29.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 512,
-            "height": 340
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "176659598",
-          "tid": "313c9274-f337-11f1-bdb1-59611e784251",
-          "timestamp": "2026-12-08T18:43:00Z",
-          "description": "ciudad y municipio de España, capital de la Comunidad Valenciana",
-          "description_source": "central",
-          "coordinates": {
-            "lat": 39.47,
-            "lon": -0.37638889
-          },
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Valencia",
-              "revisions": "https://es.wikipedia.org/wiki/Valencia?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Valencia?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Valencia"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Valencia",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Valencia",
-              "edit": "https://es.wikipedia.org/wiki/Valencia?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Valencia"
-            }
-          },
-          "extract": "Valencia es un municipio y una ciudad de España, capital de la provincia homónima y de la Comunidad Valenciana. Su población es de 840 792 habitantes, alcanzando los 1 679 125 habitantes si se incluye su área metropolitana. Es la tercera ciudad y área metropolitana más poblada de España, por detrás de Madrid y Barcelona.",
-          "extract_html": "<p><b>Valencia</b> es un municipio y una ciudad de España, capital de la provincia homónima y de la Comunidad Valenciana. Su población es de <span>840 792 habitantes</span>, alcanzando los 1 679 125 habitantes si se incluye su área metropolitana. Es la tercera ciudad y área metropolitana más poblada de España, por detrás de Madrid y Barcelona.</p>",
-          "normalizedtitle": "Valencia"
-        }
-      ],
-      "year": 2013
-    },
-    {
-      "text": "en China, se inicia la construcción de la presa de las Tres Gargantas.",
-      "pages": [
-        {
-          "type": "standard",
-          "title": "República_Popular_China",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">República Popular China</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q148",
-          "titles": {
-            "canonical": "República_Popular_China",
-            "normalized": "República Popular China",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">República Popular China</span></span>"
-          },
-          "pageid": 17801,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Flag_of_the_People%27s_Republic_of_China.svg/langes-330px-Flag_of_the_People%27s_Republic_of_China.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 220
-          },
-          "originalimage": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Flag_of_the_People%27s_Republic_of_China.svg/langes-960px-Flag_of_the_People%27s_Republic_of_China.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 900,
-            "height": 600
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "176598882",
-          "tid": "3da9b04f-f00c-11f1-98c1-d02971aced44",
-          "timestamp": "2026-12-04T17:57:59Z",
-          "description": "país de Asia Oriental",
-          "description_source": "central",
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Rep%C3%BAblica_Popular_China",
-              "revisions": "https://es.wikipedia.org/wiki/Rep%C3%BAblica_Popular_China?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Rep%C3%BAblica_Popular_China?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Rep%C3%BAblica_Popular_China"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Rep%C3%BAblica_Popular_China",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Rep%C3%BAblica_Popular_China",
-              "edit": "https://es.wikipedia.org/wiki/Rep%C3%BAblica_Popular_China?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Rep%C3%BAblica_Popular_China"
-            }
-          },
-          "extract": "La República Popular China, mayormente conocida como China, es un país soberano de Asia Oriental con capital en Pekín. Es el segundo país más poblado del mundo. Es la primera economía mundial en PIB por paridad de poder adquisitivo (PPA),y la segunda a precios corrientes (nominal), tras Estados Unidos. Se constituye como un Estado socialista de partido hegemónico gobernado por el Partido Comunista de China. \nEstá dividida en veintidós provincias, cinco regiones autónomas, cuatro municipios bajo jurisdicción central y dos regiones administrativas especiales, que son Hong Kong y Macao. Asimismo, reclama la provincia de Taiwán, que es controlada por la República de China con un estatus político de la isla controvertido después del fin de la guerra civil china, cuando sirvió de refugio a los nacionalistas del Kuomintang.",
-          "extract_html": "<p>La <b>República Popular China</b>, mayormente conocida como <b>China</b>, es un país soberano de Asia Oriental con capital en Pekín. Es el segundo país más poblado del mundo. Es la primera economía mundial en PIB por paridad de poder adquisitivo (PPA),y la segunda a precios corrientes (nominal), tras Estados Unidos. Se constituye como un Estado socialista de partido hegemónico gobernado por el Partido Comunista de China. \nEstá dividida en veintidós provincias, cinco regiones autónomas, cuatro municipios bajo jurisdicción central y dos regiones administrativas especiales, que son Hong Kong y Macao. Asimismo, reclama la provincia de Taiwán, que es controlada por la República de China con un estatus político de la isla controvertido después del fin de la guerra civil china, cuando sirvió de refugio a los nacionalistas del Kuomintang.</p>",
-          "normalizedtitle": "República Popular China"
-        },
-        {
-          "type": "standard",
-          "title": "Presa_de_las_Tres_Gargantas",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Presa de las Tres Gargantas</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q12514",
-          "titles": {
-            "canonical": "Presa_de_las_Tres_Gargantas",
-            "normalized": "Presa de las Tres Gargantas",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Presa de las Tres Gargantas</span></span>"
-          },
-          "pageid": 38126,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/ThreeGorgesDam-China2009.jpg/330px-ThreeGorgesDam-China2009.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 205
-          },
-          "originalimage": {
-            "source": "https://upload.wikimedia.org/wikipedia/commons/a/ab/ThreeGorgesDam-China2009.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-            "width": 2847,
-            "height": 1768
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "175470257",
-          "tid": "bc46a12b-b606-11f1-b06b-d2fa20176999",
-          "timestamp": "2026-09-21T21:52:27Z",
-          "description": "mayor obra hidráulica de China",
-          "description_source": "central",
-          "coordinates": {
-            "lat": 30.82386,
-            "lon": 111.00367
-          },
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Presa_de_las_Tres_Gargantas",
-              "revisions": "https://es.wikipedia.org/wiki/Presa_de_las_Tres_Gargantas?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Presa_de_las_Tres_Gargantas?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Presa_de_las_Tres_Gargantas"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Presa_de_las_Tres_Gargantas",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Presa_de_las_Tres_Gargantas",
-              "edit": "https://es.wikipedia.org/wiki/Presa_de_las_Tres_Gargantas?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Presa_de_las_Tres_Gargantas"
-            }
-          },
-          "extract": "La presa de las Tres Gargantas es una planta hidroeléctrica situada en el curso del río Yangtsé en China. Es la planta hidroeléctrica más grande del mundo en extensión y en capacidad instalada. El proyecto en su conjunto, que incluye la presa propiamente dicha, las centrales eléctricas, el transporte, los desvíos y la construcción de otros edificios relacionados, totaliza 27,47 millones de m³ de hormigón, según las cifras oficiales de 2012. La obra ha costado más que cualquier otro proyecto de construcción en la historia, con estimaciones no oficiales de hasta 75 000 millones de dólares.",
-          "extract_html": "<p>La <b>presa de las Tres Gargantas</b> es una planta hidroeléctrica situada en el curso del río Yangtsé en China. Es la planta hidroeléctrica más grande del mundo en extensión y en capacidad instalada. El proyecto en su conjunto, que incluye la presa propiamente dicha, las centrales eléctricas, el transporte, los desvíos y la construcción de otros edificios relacionados, totaliza <span>27,47 millones de m³</span> de hormigón, según las cifras oficiales de 2012. La obra ha costado más que cualquier otro proyecto de construcción en la historia, con estimaciones no oficiales de hasta 75 000 millones de dólares.</p>",
-          "normalizedtitle": "Presa de las Tres Gargantas"
-        }
-      ],
-      "year": 1994
-    },
-    {
-      "text": "en una escuela primaria en la localidad estadounidense de Newtown (Connecticut) sucede una masacre que deja 28 fallecidos, entre ellos 20 niños.",
-      "pages": [
-        {
-          "type": "standard",
-          "title": "Newtown_(Connecticut)",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Newtown (Connecticut)</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q738356",
-          "titles": {
-            "canonical": "Newtown_(Connecticut)",
-            "normalized": "Newtown (Connecticut)",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Newtown (Connecticut)</span></span>"
-          },
-          "pageid": 4407685,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/50_Main_Street%2C_Newtown_CT.jpg/330px-50_Main_Street%2C_Newtown_CT.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Flag_of_Papua_New_Guinea.svg/langes-330px-Flag_of_Papua_New_Guinea.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
             "width": 330,
             "height": 248
           },
           "originalimage": {
-            "source": "https://upload.wikimedia.org/wikipedia/commons/8/8a/50_Main_Street%2C_Newtown_CT.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-            "width": 3264,
-            "height": 2448
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Flag_of_Papua_New_Guinea.svg/langes-960px-Flag_of_Papua_New_Guinea.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 800,
+            "height": 600
           },
           "lang": "es",
           "dir": "ltr",
-          "revision": "156892132",
-          "tid": "4cecf9be-af10-11ee-8c32-41a3c6710716",
-          "timestamp": "2024-01-09T16:58:24Z",
-          "description": "pueblo del condado de Fairfield, estado de Connecticut, Estados Unidos",
+          "revision": "176702003",
+          "tid": "bbcc0102-f590-11f1-b031-9aecb40935f5",
+          "timestamp": "2026-12-11T18:29:00Z",
+          "description": "país insular de Oceanía",
           "description_source": "central",
-          "coordinates": {
-            "lat": 41.41333333,
-            "lon": -73.30888889
-          },
           "content_urls": {
             "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Newtown_(Connecticut)",
-              "revisions": "https://es.wikipedia.org/wiki/Newtown_(Connecticut)?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Newtown_(Connecticut)?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Newtown_(Connecticut)"
+              "page": "https://es.wikipedia.org/wiki/Pap%C3%BAa_Nueva_Guinea",
+              "revisions": "https://es.wikipedia.org/wiki/Pap%C3%BAa_Nueva_Guinea?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Pap%C3%BAa_Nueva_Guinea?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Pap%C3%BAa_Nueva_Guinea"
             },
             "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Newtown_(Connecticut)",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Newtown_(Connecticut)",
-              "edit": "https://es.wikipedia.org/wiki/Newtown_(Connecticut)?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Newtown_(Connecticut)"
+              "page": "https://es.wikipedia.org/wiki/Pap%C3%BAa_Nueva_Guinea",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Pap%C3%BAa_Nueva_Guinea",
+              "edit": "https://es.wikipedia.org/wiki/Pap%C3%BAa_Nueva_Guinea?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Pap%C3%BAa_Nueva_Guinea"
             }
           },
-          "extract": "Newtown es un pueblo ubicado en el condado de Fairfield en el estado estadounidense de Connecticut. En el año 2005 tenía una población de 26.996 habitantes y una densidad poblacional de 180 personas por km².",
-          "extract_html": "<p><b>Newtown</b> es un pueblo ubicado en el condado de Fairfield en el estado estadounidense de Connecticut. En el año 2005 tenía una población de 26.996 habitantes y una densidad poblacional de 180 personas por km².</p>",
-          "normalizedtitle": "Newtown (Connecticut)"
+          "extract": "Papúa Nueva Guinea, oficialmente denominado Estado Independiente de Papúa Nueva Guinea, es un país soberano de Oceanía que ocupa la mitad oriental de la isla de Nueva Guinea y una numerosa cantidad de islas situadas alrededor de esta. La otra mitad de la isla pertenece a Indonesia, y se compone de la región denominada Nueva Guinea Occidental. Su capital y ciudad más poblada es Puerto Moresby. Papúa Nueva Guinea está al norte de Australia, al oeste de las Islas Salomón y al suroeste del océano Pacífico, en una región definida desde inicios del siglo XIX como Melanesia.",
+          "extract_html": "<p><b>Papúa Nueva Guinea</b>, oficialmente denominado <b>Estado Independiente de Papúa Nueva Guinea</b>, es un país soberano de Oceanía que ocupa la mitad oriental de la isla de Nueva Guinea y una numerosa cantidad de islas situadas alrededor de esta. La otra mitad de la isla pertenece a Indonesia, y se compone de la región denominada Nueva Guinea Occidental. Su capital y ciudad más poblada es Puerto Moresby. Papúa Nueva Guinea está al norte de Australia, al oeste de las Islas Salomón y al suroeste del océano Pacífico, en una región definida desde inicios del siglo <span style=\"text-transform:lowercase\">XIX</span> como Melanesia.</p>",
+          "normalizedtitle": "Papúa Nueva Guinea"
         },
         {
           "type": "standard",
-          "title": "Masacre_de_la_Escuela_Primaria_de_Sandy_Hook",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Masacre de la Escuela Primaria de Sandy Hook</span></span>",
+          "title": "Escala_sismológica_de_Richter",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Escala sismológica de Richter</span></span>",
           "namespace": {
             "id": 0,
             "text": ""
           },
-          "wikibase_item": "Q906933",
+          "wikibase_item": "Q38768",
           "titles": {
-            "canonical": "Masacre_de_la_Escuela_Primaria_de_Sandy_Hook",
-            "normalized": "Masacre de la Escuela Primaria de Sandy Hook",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Masacre de la Escuela Primaria de Sandy Hook</span></span>"
+            "canonical": "Escala_sismológica_de_Richter",
+            "normalized": "Escala sismológica de Richter",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Escala sismológica de Richter</span></span>"
           },
-          "pageid": 5534953,
+          "pageid": 21127,
           "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Police_at_Sandy_Hook.PNG/330px-Police_at_Sandy_Hook.PNG?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Ondas_s%C3%ADsmicas_s_p.svg/langes-330px-Ondas_s%C3%ADsmicas_s_p.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
             "width": 330,
-            "height": 222
+            "height": 264
           },
           "originalimage": {
-            "source": "https://upload.wikimedia.org/wikipedia/commons/4/46/Police_at_Sandy_Hook.PNG?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-            "width": 636,
-            "height": 427
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Ondas_s%C3%ADsmicas_s_p.svg/langes-250px-Ondas_s%C3%ADsmicas_s_p.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 250,
+            "height": 200
           },
           "lang": "es",
           "dir": "ltr",
-          "revision": "176528411",
-          "tid": "b4971d9d-ec7f-11f1-b965-fb35d40a0a7a",
-          "timestamp": "2026-11-30T05:34:26Z",
-          "description": "masacre en una escuela primaria en Newtown, Connecticut, Estados Unidos",
+          "revision": "176166133",
+          "tid": "933164e1-d959-11f1-a8a4-cfe43e29c40d",
+          "timestamp": "2026-11-05T20:43:37Z",
+          "description": "escala logarítmica arbitraria que asigna un número para cuantificar la energía que libera un terremoto",
+          "description_source": "central",
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Escala_sismol%C3%B3gica_de_Richter",
+              "revisions": "https://es.wikipedia.org/wiki/Escala_sismol%C3%B3gica_de_Richter?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Escala_sismol%C3%B3gica_de_Richter?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Escala_sismol%C3%B3gica_de_Richter"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Escala_sismol%C3%B3gica_de_Richter",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Escala_sismol%C3%B3gica_de_Richter",
+              "edit": "https://es.wikipedia.org/wiki/Escala_sismol%C3%B3gica_de_Richter?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Escala_sismol%C3%B3gica_de_Richter"
+            }
+          },
+          "extract": "La escala sismológica de Richter, también conocida como escala de magnitud local (ML), es una escala logarítmica que asigna un número para cuantificar la energía que libera un terremoto, denominada así en honor del sismólogo estadounidense Charles Francis Richter.",
+          "extract_html": "<p>La <b>escala sismológica de Richter</b>, también conocida como <b>escala de magnitud local</b> (<b><i>M</i><sub>L</sub></b>), es una escala logarítmica que asigna un número para cuantificar la energía que libera un terremoto, denominada así en honor del sismólogo estadounidense Charles Francis Richter.</p>",
+          "normalizedtitle": "Escala sismológica de Richter"
+        }
+      ],
+      "year": 2011
+    },
+    {
+      "text": "en Bután abdica el rey Jigme Singye Wangchuck, después de 34 años de reinado. Le entrega el mando a su hijo Jigme Khesar Namgyel Wangchuck (de 26 años de edad), quien reinará desde Timbu.",
+      "pages": [
+        {
+          "type": "standard",
+          "title": "Bután",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Bután</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q917",
+          "titles": {
+            "canonical": "Bután",
+            "normalized": "Bután",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Bután</span></span>"
+          },
+          "pageid": 7833,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Flag_of_Bhutan.svg/langes-330px-Flag_of_Bhutan.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 220
+          },
+          "originalimage": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Flag_of_Bhutan.svg/langes-960px-Flag_of_Bhutan.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 900,
+            "height": 600
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "176649808",
+          "tid": "f427c0bc-f2a4-11f1-97fa-4c1833c964ec",
+          "timestamp": "2026-12-08T01:16:11Z",
+          "description": "país de Asia del Sur",
+          "description_source": "central",
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/But%C3%A1n",
+              "revisions": "https://es.wikipedia.org/wiki/But%C3%A1n?action=history",
+              "edit": "https://es.wikipedia.org/wiki/But%C3%A1n?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:But%C3%A1n"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/But%C3%A1n",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/But%C3%A1n",
+              "edit": "https://es.wikipedia.org/wiki/But%C3%A1n?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:But%C3%A1n"
+            }
+          },
+          "extract": "Bután es un país del sur de Asia ubicado en la cordillera del Himalaya y sin salida al mar. Limita al norte con la República Popular China y al sur con la India. Se trata de una nación regida por una monarquía constitucional, cuyos órganos y sede de gobierno se hallan en la capital, Timbu. Con una superficie de 40 994 km² y una población inferior a los 800 000 habitantes, Bután es uno de los países más pequeños y con menos población del planeta. Su territorio está dividido en veinte distritos.",
+          "extract_html": "<p><b>Bután</b> es un país del sur de Asia ubicado en la cordillera del Himalaya y sin salida al mar. Limita al norte con la República Popular China y al sur con la India. Se trata de una nación regida por una monarquía constitucional, cuyos órganos y sede de gobierno se hallan en la capital, Timbu. Con una superficie de 40 994 km² y una población inferior a los 800 000 habitantes, Bután es uno de los países más pequeños y con menos población del planeta. Su territorio está dividido en veinte distritos.</p>",
+          "normalizedtitle": "Bután"
+        },
+        {
+          "type": "no-extract",
+          "title": "Anexo:Dirigentes_de_Bután",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-namespace\">Anexo</span><span class=\"mw-page-title-separator\">:</span><span class=\"mw-page-title-main\">Dirigentes de Bután</span></span>",
+          "namespace": {
+            "id": 104,
+            "text": "Anexo"
+          },
+          "wikibase_item": "Q284478",
+          "titles": {
+            "canonical": "Anexo:Dirigentes_de_Bután",
+            "normalized": "Anexo:Dirigentes de Bután",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-namespace\">Anexo</span><span class=\"mw-page-title-separator\">:</span><span class=\"mw-page-title-main\">Dirigentes de Bután</span></span>"
+          },
+          "pageid": 555756,
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "170179981",
+          "tid": "5d619709-b296-11f0-9beb-bb88656e8dd6",
+          "timestamp": "2025-10-26T18:05:33Z",
+          "description": "artículo de lista de Wikimedia",
+          "description_source": "central",
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Anexo%3ADirigentes_de_But%C3%A1n",
+              "revisions": "https://es.wikipedia.org/wiki/Anexo%3ADirigentes_de_But%C3%A1n?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Anexo%3ADirigentes_de_But%C3%A1n?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Anexo_discusi%C3%B3n:Dirigentes_de_But%C3%A1n"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Anexo%3ADirigentes_de_But%C3%A1n",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Anexo%3ADirigentes_de_But%C3%A1n",
+              "edit": "https://es.wikipedia.org/wiki/Anexo%3ADirigentes_de_But%C3%A1n?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Anexo_discusi%C3%B3n:Dirigentes_de_But%C3%A1n"
+            }
+          },
+          "extract": "",
+          "extract_html": "",
+          "normalizedtitle": "Anexo:Dirigentes de Bután"
+        },
+        {
+          "type": "standard",
+          "title": "Jigme_Singye_Wangchuck",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Jigme Singye Wangchuck</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q200273",
+          "titles": {
+            "canonical": "Jigme_Singye_Wangchuck",
+            "normalized": "Jigme Singye Wangchuck",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Jigme Singye Wangchuck</span></span>"
+          },
+          "pageid": 556766,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Jigme_Singye_Wangchuck_2008.jpg/330px-Jigme_Singye_Wangchuck_2008.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 377
+          },
+          "originalimage": {
+            "source": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Jigme_Singye_Wangchuck_2008.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "width": 605,
+            "height": 691
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "169838367",
+          "tid": "ed05bd29-a273-11f0-9a48-3352ffc29249",
+          "timestamp": "2025-10-06T05:18:43Z",
+          "description": "cuarto rey de Bután",
+          "description_source": "central",
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Jigme_Singye_Wangchuck",
+              "revisions": "https://es.wikipedia.org/wiki/Jigme_Singye_Wangchuck?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Jigme_Singye_Wangchuck?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Jigme_Singye_Wangchuck"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Jigme_Singye_Wangchuck",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Jigme_Singye_Wangchuck",
+              "edit": "https://es.wikipedia.org/wiki/Jigme_Singye_Wangchuck?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Jigme_Singye_Wangchuck"
+            }
+          },
+          "extract": "Jigme Singye Wangchuck fue Rey Dragón de Bután desde el 24 de julio de 1972, hasta su abdicación en 2006. Fue el cuarto monarca de la dinastía Wangchuck, y el más joven del mundo al momento de su ascenso al trono. Es el padre del actual rey Jigme Khesar Namgyel.",
+          "extract_html": "<p><b>Jigme Singye Wangchuck</b> fue Rey Dragón de Bután desde el 24 de julio de 1972, hasta su abdicación en 2006. Fue el cuarto monarca de la dinastía Wangchuck, y el más joven del mundo al momento de su ascenso al trono. Es el padre del actual rey Jigme Khesar Namgyel.</p>",
+          "normalizedtitle": "Jigme Singye Wangchuck"
+        },
+        {
+          "type": "standard",
+          "title": "Jigme_Khesar_Namgyel_Wangchuck",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Jigme Khesar Namgyel Wangchuck</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q57376",
+          "titles": {
+            "canonical": "Jigme_Khesar_Namgyel_Wangchuck",
+            "normalized": "Jigme Khesar Namgyel Wangchuck",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Jigme Khesar Namgyel Wangchuck</span></span>"
+          },
+          "pageid": 680902,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Jigme_Khesar_Namgyel_Wangchuck_at_the_Enthronement_of_Naruhito.jpg/330px-Jigme_Khesar_Namgyel_Wangchuck_at_the_Enthronement_of_Naruhito.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 475
+          },
+          "originalimage": {
+            "source": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Jigme_Khesar_Namgyel_Wangchuck_at_the_Enthronement_of_Naruhito.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "width": 494,
+            "height": 711
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "172989906",
+          "tid": "e64ca847-389d-11f1-88d2-422d66d50994",
+          "timestamp": "2026-04-15T07:37:05Z",
+          "description": "soberano de Bután",
+          "description_source": "central",
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Jigme_Khesar_Namgyel_Wangchuck",
+              "revisions": "https://es.wikipedia.org/wiki/Jigme_Khesar_Namgyel_Wangchuck?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Jigme_Khesar_Namgyel_Wangchuck?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Jigme_Khesar_Namgyel_Wangchuck"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Jigme_Khesar_Namgyel_Wangchuck",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Jigme_Khesar_Namgyel_Wangchuck",
+              "edit": "https://es.wikipedia.org/wiki/Jigme_Khesar_Namgyel_Wangchuck?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Jigme_Khesar_Namgyel_Wangchuck"
+            }
+          },
+          "extract": "Jigme Khesar Namgyel Wangchuck es el actual rey dragón de Bután (Druk Gyalpo). Ascendió al trono en diciembre de 2006 tras la abdicación de su padre, el rey Jigme Singye Wangchuck, convirtiéndose en el monarca reinante más joven del mundo, a la edad de 28 años.",
+          "extract_html": "<p><b>Jigme Khesar Namgyel Wangchuck</b> es el actual rey dragón de Bután <i>(Druk Gyalpo).</i> Ascendió al trono en diciembre de 2006 tras la abdicación de su padre, el rey Jigme Singye Wangchuck, convirtiéndose en el monarca reinante más joven del mundo, a la edad de 28 años.</p>",
+          "normalizedtitle": "Jigme Khesar Namgyel Wangchuck"
+        },
+        {
+          "type": "standard",
+          "title": "Timbu",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Timbu</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q9270",
+          "titles": {
+            "canonical": "Timbu",
+            "normalized": "Timbu",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Timbu</span></span>"
+          },
+          "pageid": 104001,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Thimphu_view_080907.JPG/330px-Thimphu_view_080907.JPG?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 248
+          },
+          "originalimage": {
+            "source": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Thimphu_view_080907.JPG?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "width": 2848,
+            "height": 2136
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "176575302",
+          "tid": "1055e629-eecc-11f1-8be8-e0a7361cd912",
+          "timestamp": "2026-12-03T03:46:04Z",
+          "description": "capital de Bután",
           "description_source": "central",
           "coordinates": {
-            "lat": 41.42,
-            "lon": -73.2786
+            "lat": 27.47135,
+            "lon": 89.63367
           },
           "content_urls": {
             "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Masacre_de_la_Escuela_Primaria_de_Sandy_Hook",
-              "revisions": "https://es.wikipedia.org/wiki/Masacre_de_la_Escuela_Primaria_de_Sandy_Hook?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Masacre_de_la_Escuela_Primaria_de_Sandy_Hook?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Masacre_de_la_Escuela_Primaria_de_Sandy_Hook"
+              "page": "https://es.wikipedia.org/wiki/Timbu",
+              "revisions": "https://es.wikipedia.org/wiki/Timbu?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Timbu?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Timbu"
             },
             "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Masacre_de_la_Escuela_Primaria_de_Sandy_Hook",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Masacre_de_la_Escuela_Primaria_de_Sandy_Hook",
-              "edit": "https://es.wikipedia.org/wiki/Masacre_de_la_Escuela_Primaria_de_Sandy_Hook?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Masacre_de_la_Escuela_Primaria_de_Sandy_Hook"
+              "page": "https://es.wikipedia.org/wiki/Timbu",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Timbu",
+              "edit": "https://es.wikipedia.org/wiki/Timbu?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Timbu"
             }
           },
-          "extract": "La masacre de la Escuela Primaria de Sandy Hook fue un tiroteo escolar que ocurrió en la escuela primaria local Sandy Hook de Newtown, Connecticut, Estados Unidos el 14 de diciembre de 2012. El perpetrador, Adam Lanza, disparo y mató a 26 personas en total. Las víctimas fueron 20 niños y seis adultos del personal escolar. Ese mismo día, antes de conducir hacia la escuela, Lanza disparó fatalmente a su madre en su casa de Newtown. Cuando las primeras autoridades llegaron al recinto, Lanza se suicidó con un disparo en la cabeza.",
-          "extract_html": "<p>La <b>masacre de la Escuela Primaria de Sandy Hook</b> fue un tiroteo escolar que ocurrió en la escuela primaria local Sandy Hook de Newtown, Connecticut, Estados Unidos el 14 de diciembre de 2012. El perpetrador, Adam Lanza, disparo y mató a 26 personas en total. Las víctimas fueron 20 niños y seis adultos del personal escolar. Ese mismo día, antes de conducir hacia la escuela, Lanza disparó fatalmente a su madre en su casa de Newtown. Cuando las primeras autoridades llegaron al recinto, Lanza se suicidó con un disparo en la cabeza.</p>",
-          "normalizedtitle": "Masacre de la Escuela Primaria de Sandy Hook"
+          "extract": "Timbu o Timbú es la capital y mayor ciudad del Reino de Bután y del distrito homónimo. Según el censo de 2017, cuenta con una población estimada de 114 551 habitantes. La urbe constituye el mayor centro económico del país, ya que representa un 45 % del producto interior bruto nacional. Es una de las capitales a mayor altitud del mundo, después de ciudades como Quito y Sucre.",
+          "extract_html": "<p><b>Timbu</b> o <b>Timbú</b> es la capital y mayor ciudad del Reino de Bután y del distrito homónimo. Según el censo de 2017, cuenta con una población estimada de <span>114 551</span> habitantes. La urbe constituye el mayor centro económico del país, ya que representa un <span>45 %</span> del producto interior bruto nacional. Es una de las capitales a mayor altitud del mundo, después de ciudades como Quito y Sucre.</p>",
+          "normalizedtitle": "Timbu"
         }
       ],
-      "year": 2012
+      "year": 2006
+    },
+    {
+      "text": "Air Madrid deja de funcionar dejando a 300 000 pasajeros varados en todo el mundo.",
+      "pages": [
+        {
+          "type": "standard",
+          "title": "Air_Madrid",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Air Madrid</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q407486",
+          "titles": {
+            "canonical": "Air_Madrid",
+            "normalized": "Air Madrid",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Air Madrid</span></span>"
+          },
+          "pageid": 366566,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Airbus_A330-223_-_Air_Madrid_%28Novair%29_-_SE-RBG_-_LEMD.jpg/330px-Airbus_A330-223_-_Air_Madrid_%28Novair%29_-_SE-RBG_-_LEMD.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 186
+          },
+          "originalimage": {
+            "source": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Airbus_A330-223_-_Air_Madrid_%28Novair%29_-_SE-RBG_-_LEMD.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "width": 2816,
+            "height": 1584
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "172642431",
+          "tid": "2a0822b0-26dd-11f1-ae5e-55c533ac0e63",
+          "timestamp": "2026-03-23T17:24:36Z",
+          "description": "aerolínea de España (2003-2006)",
+          "description_source": "central",
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Air_Madrid",
+              "revisions": "https://es.wikipedia.org/wiki/Air_Madrid?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Air_Madrid?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Air_Madrid"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Air_Madrid",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Air_Madrid",
+              "edit": "https://es.wikipedia.org/wiki/Air_Madrid?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Air_Madrid"
+            }
+          },
+          "extract": "Air Madrid Líneas Aéreas S.A. fue una aerolínea española. La empresa suspendió sus operaciones de vuelo el 15 de diciembre de 2006.",
+          "extract_html": "<p><b>Air Madrid Líneas Aéreas S.A.</b> fue una aerolínea española. La empresa suspendió sus operaciones de vuelo el 15 de diciembre de 2006.</p>",
+          "normalizedtitle": "Air Madrid"
+        }
+      ],
+      "year": 2006
     }
   ]
 }
