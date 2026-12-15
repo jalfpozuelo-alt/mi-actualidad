@@ -128,6 +128,7 @@ const impactBoost = story => /Internacional|Política|Economía|Sociedad/.test(s
 const storyTopic = story => { const text = `${story.section} ${story.title}`.toLowerCase(); if (/tecnolog|\bia\b|inteligencia artificial|software|hardware/.test(text)) return 'Tecnología'; if (/ciencia|salud|medicina|investigación|espacio/.test(text)) return 'Ciencia'; if (/clima|medio ambiente|calentamiento|energía|emisiones/.test(text)) return 'Clima'; if (/ciudad|vivienda|urban|municip|metro|alcald/.test(text)) return 'Ciudades'; if (/econom|mercado|empleo|empresa|finanz|inflación/.test(text)) return 'Economía'; if (/polít|gobierno|elección|parlamento|presidente|partido|diplomac/.test(text)) return 'Política'; return 'Sociedad'; };
 const technologyWords = /\b(ai|ia|inteligencia artificial|artificial intelligence|machine learning|aprendizaje automático|software|hardware|internet|app|aplicación|móvil|mobile|iphone|android|google|apple|microsoft|nvidia|tesla|chip|chips|ordenador|computer|tecnolog|technology|ciberseguridad|cybersecurity|robot|videojuego|gaming|pantalla|wifi|semiconductor|satélite|satellite|dron|drone|datos digitales|digital data|samsung|bixby|meta|openai|anthropic|chatgpt|cloud|nube|algoritmo|algorithm|modelo de lenguaje|language model|red social|social media|privacidad digital|digital privacy)\b/i;
 const isTechnologyTitle = title => technologyWords.test(title);
+const genericLiveTitle = /^(?:here(?:'|’)s?\s+the\s+latest|here(?:'|’)s?\s+are\s+the\s+latest|latest\s+news|live\s+updates?|live\s+blog|breaking\s+news|aquí:?\s*las?\s+noticias\s+m[aá]s\s+recientes|noticias\s+m[aá]s\s+recientes|[uú]ltimas\s+noticias|seguimiento\s+en\s+directo|en\s+directo)$/i;
 
 const eligibleSources = catalog.sources.filter(source => editorial.enabledSources.includes(source.id) && (!selectedCountries || selectedCountries.has(source.country)) && (!selectedProfiles || selectedProfiles.has(source.editorialProfile || 'generalist')));
 const sourcesByCountry = new Map();
@@ -156,7 +157,7 @@ for (const source of sourceQueue) {
       const originalTitle = item.title?.trim();
       const publishedAt = item.isoDate || item.pubDate || null;
       const maxAgeDays = source.sections.includes('Tecnología') ? 2 : editorial.maxAgeDays;
-      if (!url || !originalTitle || !publishedAt || Date.now() - new Date(publishedAt).getTime() > maxAgeDays * 86400000) continue;
+      if (!url || !originalTitle || !publishedAt || genericLiveTitle.test(originalTitle.trim()) || Date.now() - new Date(publishedAt).getTime() > maxAgeDays * 86400000) continue;
       const translatedTitle = spanishSources.has(source.id) ? originalTitle : await withTimeout(translateTitle.call(source, originalTitle), translationTitleTimeout, `Traducción de ${source.name}`).catch(() => null);
       if (!translatedTitle && !spanishSources.has(source.id)) {
         translationStats.fallbackOriginal++;
