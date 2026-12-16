@@ -93,7 +93,7 @@ async function fetchIneSeries(indicator){
   if(!seriesId) throw new Error('INE: falta seriesId configurado');
   // 400 monthly observations cover the requested 2000-to-present window;
   // the final filter below also protects the dataset if INE returns older data.
-  const url=`https://servicios.ine.es/wstempus/js/ES/DATOS_SERIE/${seriesId}?nult=400`;
+  const url=`https://servicios.ine.es/wstempus/js/ES/DATOS_SERIE/${seriesId}?date=20000101:`;
   const response=await fetch(url);
   if(!response.ok) throw new Error(`INE no disponible para ${seriesId}`);
   const json=await response.json();
