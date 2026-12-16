@@ -103,6 +103,7 @@ async function fetchIneSeries(indicator){
 const adapters={
   'deficit-publico': fetchEurostatDeficit,
   'tasa-paro-epa': fetchIneSeries,
+  'produccion-industrial': fetchIneSeries,
   'paro-registrado': fetchSepe,
   'afiliacion': fetchSeguridadSocial,
   ...Object.fromEntries(Object.keys(PAGE_RULES).map(id=>[id,fetchReleaseValue]))
