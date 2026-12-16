@@ -140,6 +140,7 @@ const adapters={
   'deficit-publico': fetchEurostatDeficit,
   'tasa-paro-epa': fetchIneSeries,
   'pib-tasa-interanual': fetchIneSeries,
+  'pib-real': fetchIneSeries,
   'ipc-general': fetchIpcAnnual,
   'paro-registrado': fetchSepe,
   'afiliacion': fetchSeguridadSocial,
