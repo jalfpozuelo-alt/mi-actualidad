@@ -151,3 +151,5 @@
 .indicatorChart .chartLabels span{font-size:.72rem;color:#596b63;overflow:hidden;text-overflow:ellipsis}
 .chartPointDetails{display:flex;justify-content:center;gap:.55rem;margin:.45rem auto 0;padding:.38rem .7rem;width:max-content;max-width:90%;border-radius:999px;background:#1f7660;color:#fff;font-size:.82rem;box-shadow:0 3px 8px rgba(31,118,96,.2)}
 .dark .indicatorChart{background:linear-gradient(145deg,#24342f,#1d2825);border-color:#49685b}.dark .indicatorChart .chartGrid line{stroke:#476158}.dark .indicatorChart .chartLabels span{color:#b7c9c1}
+
+.chartScrollHint{display:flex;justify-content:center;color:#5a8173;font-size:.7rem;letter-spacing:.03em;margin-top:.35rem;opacity:.8}.indicatorChart .chartGrid line{stroke:#d7e5dd;stroke-dasharray:1.5 2}.dark .indicatorChart .chartGrid line{stroke:#476158}
