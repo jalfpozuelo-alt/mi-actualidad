@@ -18,7 +18,7 @@ export async function POST(req:Request){
     const text=String(body.text||'').trim().slice(0,8000);
     const title=String(body.title||'').trim().slice(0,300);
     if(!text) return json(req,{ok:false,message:'Medida vacía'},400);
-    const prompt=`Verifica de forma breve esta medida del programa electoral y responde en español. Usa fuentes oficiales cuando sea posible. Indica: estado probable (pendiente, en curso o cumplida), evidencias y enlaces si los conoces. No inventes datos.
+    const prompt=`Verifica de forma breve esta medida del programa electoral del futuro Gobierno del Partido Popular y responde en español. El objeto de seguimiento es exclusivamente ese Gobierno y sus actuaciones desde su toma de posesión; no atribuyas al Gobierno del PP decisiones tomadas por el Gobierno de Pedro Sánchez ni por gobiernos anteriores. Puedes mencionar actuaciones anteriores solo como contexto y dejando claro que no cuentan como cumplimiento del PP. Si el Gobierno del PP todavía no ha tomado posesión, responde “todavía no evaluable” y no lo sustituyas por el estado de la medida bajo otro Gobierno. Usa únicamente fuentes oficiales cuando sea posible. Indica: estado respecto al Gobierno del PP (todavía no evaluable, pendiente, en curso o cumplida), evidencias oficiales fechadas y el organismo que las publica. No inventes datos.
 
 ${title}
 ${text}`;
