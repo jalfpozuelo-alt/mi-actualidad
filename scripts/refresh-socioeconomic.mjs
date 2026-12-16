@@ -88,6 +88,17 @@ async function fetchReleaseValue(indicator){
   return [{period,value,publishedAt:new Date().toISOString().slice(0,10),provisional:true}];
 }
 
+async function fetchRealGdpAnnual(indicator){
+  const url='https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_gdp?geo=ES&na_item=B1GQ&unit=CLV_I15&freq=A';
+  const response=await fetch(url);
+  if(!response.ok) throw new Error('Eurostat PIB real anual no disponible');
+  const json=await response.json();
+  const times=json.dimension?.time?.category?.index||{};
+  const values=json.value||{};
+  const rows=Object.entries(times).map(([year,index])=>({year,value:Number(values[index])})).filter(x=>x.year>=2000&&Number.isFinite(x.value)).sort((a,b)=>a.year-b.year);
+  return rows.slice(1).map((row,i)=>({period:String(row.year),value:(row.value/rows[i].value-1)*100,publishedAt:new Date().toISOString().slice(0,10),provisional:false}));
+}
+
 async function fetchIneSeries(indicator){
   const seriesId=indicator.query?.seriesId;
   if(!seriesId) throw new Error('INE: falta seriesId configurado');
@@ -140,7 +151,7 @@ const adapters={
   'deficit-publico': fetchEurostatDeficit,
   'tasa-paro-epa': fetchIneSeries,
   'pib-tasa-interanual': fetchIneSeries,
-  'pib-real': fetchIneSeries,
+  'pib-real': fetchRealGdpAnnual,
   'ipc-general': fetchIpcAnnual,
   'paro-registrado': fetchSepe,
   'afiliacion': fetchSeguridadSocial,
