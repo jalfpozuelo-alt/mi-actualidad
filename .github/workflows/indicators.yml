@@ -1,5 +1,7 @@
 name: Actualización de indicadores socioeconómicos
 on:
+  push:
+    branches: [main]
   schedule:
     - cron: '15 6 1 * *'
       timezone: Europe/Madrid
