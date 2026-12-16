@@ -91,7 +91,7 @@ async function fetchReleaseValue(indicator){
 async function fetchIneSeries(indicator){
   const seriesId=indicator.query?.seriesId;
   if(!seriesId) throw new Error('INE: falta seriesId configurado');
-  const url=`https://servicios.ine.es/wstempus/js/ES/DATOS_SERIE/${seriesId}?nult=120`;
+  const url=`https://servicios.ine.es/wstempus/js/ES/DATOS_SERIE/${seriesId}?nult=400`;
   const response=await fetch(url);
   if(!response.ok) throw new Error(`INE no disponible para ${seriesId}`);
   const json=await response.json();
