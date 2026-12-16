@@ -99,7 +99,7 @@ async function fetchIneSeries(indicator){
   const json=await response.json();
   const series=Array.isArray(json)?json[0]:json;
   const values=series?.Data||series?.data||[];
-  return values.map(item=>({period:String(item.Anyo??item.periodo??item.Periodo),value:Number(String(item.Valor??item.value).replace(',','.')),publishedAt:new Date().toISOString().slice(0,10),provisional:false})).filter(item=>item.period&&Number.isFinite(item.value)&&Number((item.period.match(/\d{4}/)||['0'])[0])>=2000);
+  return values.map(item=>{const year=item.Anyo??item.anyo??item.Anno??item.anno; const rawPeriod=item.T3_Periodo??item.Periodo??item.periodo??item.Fecha??item.fecha??''; const period=String(rawPeriod).match(/\d{4}/)?.[0]===String(year)?String(rawPeriod):year?`${year} ${String(rawPeriod)}`:String(rawPeriod); return {period,value:Number(String(item.Valor??item.value??item.ValorNumerico??'').replace(',','.')),publishedAt:new Date().toISOString().slice(0,10),provisional:false};}).filter(item=>item.period&&Number.isFinite(item.value)&&Number((item.period.match(/\d{4}/)||['0'])[0])>=2000);
 }
 
 function collectObjects(value, out=[]){
