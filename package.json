@@ -19,6 +19,7 @@
     "react-dom": "latest",
     "rss-parser": "^3.13.0",
     "typescript": "latest",
-    "vite": "latest"
+    "vite": "latest",
+    "echarts": "^6.0.0"
   }
 }
