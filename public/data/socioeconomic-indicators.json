@@ -347,9 +347,9 @@
       "query": {
         "provider": "INE",
         "cadence": "monthly",
-        "endpoint": "https://www.ine.es/consul/serie.do",
-        "seriesId": null,
-        "method": "ine-series-pending-verification"
+        "endpoint": "https://servicios.ine.es/wstempus/js/ES/DATOS_SERIE/IPC251852?nult=400",
+        "seriesId": "IPC251852",
+        "method": "ine-series"
       },
       "schedule": {
         "nextReference": "Diciembre de 2026",
