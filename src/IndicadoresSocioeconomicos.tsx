@@ -2,7 +2,7 @@ import {useEffect,useMemo,useState} from 'react';
 
 type Observation={period:string;value:number;publishedAt:string;provisional?:boolean};
 type Schedule={nextReference:string;nextWindow:string;scheduleNote:string};
-type Indicator={id:string;group:string;name:string;unit:string;frequency:string;value:number|null;previousValue:number|null;status:string;period?:string;publishedAt?:string;observations?:Observation[];schedule?:Schedule;description?:string;interpretation?:string;sourceName:string;sourceUrl:string};
+type Indicator={id:string;group:string;name:string;unit:string;frequency:string;value:number|null;previousValue:number|null;status:string;period?:string;publishedAt?:string;observations?:Observation[];initialValue?:number|null;initialPeriod?:string;initialPublishedAt?:string;schedule?:Schedule;description?:string;interpretation?:string;sourceName:string;sourceUrl:string};
 type Dataset={snapshotDate:string;referenceLabel:string;indicators:Indicator[]};
 
 const esNumber=new Intl.NumberFormat('es-ES',{maximumFractionDigits:2});
