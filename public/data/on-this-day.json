@@ -1,921 +1,947 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "source": "Wikimedia",
   "items": [
     {
-      "text": "el Club América se corona campeón del Apertura 2024 del futbol mexicano, tras vencer 2-3 al Monterrey, significando su título 16 y el primer tricampeonato en la historia de los torneos cortos y el primero desde el torneo PRODE 1985 que se consigue dicha hazaña.",
+      "text": "En Argentina se realiza el primer vuelo del biplano de escuela y acrobacia Focke-Wulf Fw 44 Stieglitz (I.Ae. 23), producido bajo licencia alemana en la Fábrica Militar de Aviones. Piloto: sargento Santiago S. Germanó.",
       "pages": [
         {
           "type": "standard",
-          "title": "Club_América",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Club América</span></span>",
+          "title": "Argentina",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Argentina</span></span>",
           "namespace": {
             "id": 0,
             "text": ""
           },
-          "wikibase_item": "Q459090",
+          "wikibase_item": "Q414",
           "titles": {
-            "canonical": "Club_América",
-            "normalized": "Club América",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Club América</span></span>"
+            "canonical": "Argentina",
+            "normalized": "Argentina",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Argentina</span></span>"
           },
-          "pageid": 117215,
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "176754518",
-          "tid": "5e0a1177-f831-11f1-b287-c4a6b9140c35",
-          "timestamp": "2026-12-15T02:43:54Z",
-          "description": "club de fútbol de México",
-          "description_source": "central",
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Club_Am%C3%A9rica",
-              "revisions": "https://es.wikipedia.org/wiki/Club_Am%C3%A9rica?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Club_Am%C3%A9rica?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Club_Am%C3%A9rica"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Club_Am%C3%A9rica",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Club_Am%C3%A9rica",
-              "edit": "https://es.wikipedia.org/wiki/Club_Am%C3%A9rica?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Club_Am%C3%A9rica"
-            }
-          },
-          "extract": "El Club de Fútbol América S. A. de C. V. es un equipo de fútbol profesional de la Primera División de México. Fue fundado el 12 de octubre de 1916 en la Ciudad de México, por un grupo de estudiantes encabezados por el jugador Rafael Garza Gutiérrez y el profesor y entrenador Eugenio Cenóz. Disputa sus partidos como local en el Estadio Banorte, y los colores tradicionales del uniforme americanista son el amarillo y el azul.",
-          "extract_html": "<p>El <b>Club de Fútbol América S. A. de C. V.</b> es un equipo de fútbol profesional de la Primera División de México. Fue fundado el 12 de octubre de 1916 en la Ciudad de México, por un grupo de estudiantes encabezados por el jugador Rafael Garza Gutiérrez y el profesor y entrenador Eugenio Cenóz. Disputa sus partidos como local en el Estadio Banorte, y los colores tradicionales del uniforme americanista son el amarillo y el azul.</p>",
-          "normalizedtitle": "Club América"
-        },
-        {
-          "type": "standard",
-          "title": "Torneo_Apertura_2024_(México)",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Torneo Apertura 2024 (México)</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q126393404",
-          "titles": {
-            "canonical": "Torneo_Apertura_2024_(México)",
-            "normalized": "Torneo Apertura 2024 (México)",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Torneo Apertura 2024 (México)</span></span>"
-          },
-          "pageid": 10911115,
+          "pageid": 10,
           "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Estadio_BBVA_Bancomer_%281%29.jpg/330px-Estadio_BBVA_Bancomer_%281%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Flag_of_Argentina.svg/langes-330px-Flag_of_Argentina.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
             "width": 330,
-            "height": 209
+            "height": 206
           },
           "originalimage": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Estadio_BBVA_Bancomer_%281%29.jpg/3840px-Estadio_BBVA_Bancomer_%281%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 4440,
-            "height": 2808
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Flag_of_Argentina.svg/langes-960px-Flag_of_Argentina.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 800,
+            "height": 500
           },
           "lang": "es",
           "dir": "ltr",
-          "revision": "176364147",
-          "tid": "b92a2320-e3bf-11f1-8403-43dd4369c0b8",
-          "timestamp": "2026-11-19T02:20:01Z",
-          "description": "Torneo Apertura 2024 de la Liga MX",
+          "revision": "176720455",
+          "tid": "6ff7831d-f67e-11f1-ab64-4eca40cb48f0",
+          "timestamp": "2026-12-12T22:50:33Z",
+          "description": "país de América del Sur",
           "description_source": "central",
           "content_urls": {
             "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Torneo_Apertura_2024_(M%C3%A9xico)",
-              "revisions": "https://es.wikipedia.org/wiki/Torneo_Apertura_2024_(M%C3%A9xico)?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Torneo_Apertura_2024_(M%C3%A9xico)?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Torneo_Apertura_2024_(M%C3%A9xico)"
+              "page": "https://es.wikipedia.org/wiki/Argentina",
+              "revisions": "https://es.wikipedia.org/wiki/Argentina?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Argentina?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Argentina"
             },
             "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Torneo_Apertura_2024_(M%C3%A9xico)",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Torneo_Apertura_2024_(M%C3%A9xico)",
-              "edit": "https://es.wikipedia.org/wiki/Torneo_Apertura_2024_(M%C3%A9xico)?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Torneo_Apertura_2024_(M%C3%A9xico)"
+              "page": "https://es.wikipedia.org/wiki/Argentina",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Argentina",
+              "edit": "https://es.wikipedia.org/wiki/Argentina?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Argentina"
             }
           },
-          "extract": "El Torneo Apertura 2024 fue la centésima duodécima edición del campeonato de liga de la Primera División del fútbol mexicano; se trató del 57.º torneo corto, luego del cambio en el formato de competencia, con el que abrió la temporada 2024-2025.",
-          "extract_html": "<p>El <b>Torneo Apertura 2024</b> fue la centésima duodécima edición del campeonato de liga de la Primera División del fútbol mexicano; se trató del 57.º torneo corto, luego del cambio en el formato de competencia, con el que abrió la temporada 2024-2025.</p>",
-          "normalizedtitle": "Torneo Apertura 2024 (México)"
+          "extract": "Argentina, oficialmente República Argentina, es un país soberano ubicado en el extremo sur y sudeste de América del Sur. Adopta la forma de gobierno democrática, federal, representativa y republicana. Se constituye como un país federal descentralizado, compuesto por veintitrés provincias más la Ciudad Autónoma de Buenos Aires, designada como capital federal.",
+          "extract_html": "<p><b>Argentina</b>, oficialmente <b>República Argentina</b>, es un país soberano ubicado en el extremo sur y sudeste de América del Sur. Adopta la forma de gobierno democrática, federal, representativa y republicana. Se constituye como un país federal descentralizado, compuesto por veintitrés provincias más la Ciudad Autónoma de Buenos Aires, designada como capital federal.</p>",
+          "normalizedtitle": "Argentina"
         },
         {
           "type": "standard",
-          "title": "Club_de_Fútbol_Monterrey",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Club de Fútbol Monterrey</span></span>",
+          "title": "I.Ae._23",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">I.Ae. 23</span></span>",
           "namespace": {
             "id": 0,
             "text": ""
           },
-          "wikibase_item": "Q768253",
+          "wikibase_item": "Q5390216",
           "titles": {
-            "canonical": "Club_de_Fútbol_Monterrey",
-            "normalized": "Club de Fútbol Monterrey",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Club de Fútbol Monterrey</span></span>"
+            "canonical": "I.Ae._23",
+            "normalized": "I.Ae. 23",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">I.Ae. 23</span></span>"
           },
-          "pageid": 33411,
+          "pageid": 637320,
           "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Club_de_F%C3%BAtbol_Monterrey_logo.svg/langes-330px-Club_de_F%C3%BAtbol_Monterrey_logo.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/IA23.jpg/330px-IA23.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
             "width": 330,
-            "height": 386
+            "height": 207
           },
           "originalimage": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Club_de_F%C3%BAtbol_Monterrey_logo.svg/langes-500px-Club_de_F%C3%BAtbol_Monterrey_logo.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 491,
-            "height": 575
+            "source": "https://upload.wikimedia.org/wikipedia/commons/a/a6/IA23.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "width": 640,
+            "height": 402
           },
           "lang": "es",
           "dir": "ltr",
-          "revision": "176750612",
-          "tid": "aeb9487b-f808-11f1-800b-3a559f1f557e",
-          "timestamp": "2026-12-14T21:52:40Z",
-          "description": "club de fútbol de México",
+          "revision": "170901554",
+          "tid": "480ea4ec-d57e-11f0-aa01-07bdacd1e1aa",
+          "timestamp": "2025-12-10T04:11:20Z",
+          "description": "avión fabricado por FMA",
           "description_source": "central",
           "content_urls": {
             "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Club_de_F%C3%BAtbol_Monterrey",
-              "revisions": "https://es.wikipedia.org/wiki/Club_de_F%C3%BAtbol_Monterrey?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Club_de_F%C3%BAtbol_Monterrey?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Club_de_F%C3%BAtbol_Monterrey"
+              "page": "https://es.wikipedia.org/wiki/I.Ae._23",
+              "revisions": "https://es.wikipedia.org/wiki/I.Ae._23?action=history",
+              "edit": "https://es.wikipedia.org/wiki/I.Ae._23?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:I.Ae._23"
             },
             "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Club_de_F%C3%BAtbol_Monterrey",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Club_de_F%C3%BAtbol_Monterrey",
-              "edit": "https://es.wikipedia.org/wiki/Club_de_F%C3%BAtbol_Monterrey?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Club_de_F%C3%BAtbol_Monterrey"
+              "page": "https://es.wikipedia.org/wiki/I.Ae._23",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/I.Ae._23",
+              "edit": "https://es.wikipedia.org/wiki/I.Ae._23?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:I.Ae._23"
             }
           },
-          "extract": "El Club de Fútbol Monterrey, —coloquialmente conocido como «Rayados» o simplemente «Monterrey», abreviado como «C. F. Monterrey»— es un club de fútbol con sede en Monterrey, Nuevo León, México. Fue fundado el 28 de junio de 1945 y disputa sus encuentros como local en el Estadio BBVA, con capacidad para 53 500 espectadores, está ubicado en Guadalupe, en la zona metropolitana de Monterrey.",
-          "extract_html": "<p>El <b>Club de Fútbol Monterrey</b>, —coloquialmente conocido como «<b>Rayados</b>» o simplemente «<b>Monterrey</b>», abreviado como «<b>C. F. Monterrey</b>»— es un club de fútbol con sede en Monterrey, Nuevo León, México. Fue fundado el 28 de junio de 1945 y disputa sus encuentros como local en el Estadio BBVA, con capacidad para 53 500 espectadores, está ubicado en Guadalupe, en la zona metropolitana de Monterrey.</p>",
-          "normalizedtitle": "Club de Fútbol Monterrey"
+          "extract": "El I.Ae. 23 fue un avión biplano de entrenamiento primario y acrobático construido por la Fábrica Militar de Aviones (FMA) de Argentina. Era conocido como \"Focke-Wulf de Madera\", por tratarse esencialmente de un biplano alemán Focke-Wulf Fw 44 J construido bajo licencia con madera argentina.",
+          "extract_html": "<p>El <b>I.Ae. 23</b> fue un avión biplano de entrenamiento primario y acrobático construido por la Fábrica Militar de Aviones (FMA) de Argentina. Era conocido como \"Focke-Wulf de Madera\", por tratarse esencialmente de un biplano alemán Focke-Wulf Fw 44 J construido bajo licencia con madera argentina.</p>",
+          "normalizedtitle": "I.Ae. 23"
         },
         {
           "type": "standard",
-          "title": "Primera_División_de_México_PRODE_1985",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Primera División de México PRODE 1985</span></span>",
+          "title": "Fábrica_Militar_de_Aviones",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Fábrica Militar de Aviones</span></span>",
           "namespace": {
             "id": 0,
             "text": ""
           },
-          "wikibase_item": "Q20024636",
+          "wikibase_item": "Q97446386",
           "titles": {
-            "canonical": "Primera_División_de_México_PRODE_1985",
-            "normalized": "Primera División de México PRODE 1985",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Primera División de México PRODE 1985</span></span>"
+            "canonical": "Fábrica_Militar_de_Aviones",
+            "normalized": "Fábrica Militar de Aviones",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Fábrica Militar de Aviones</span></span>"
           },
-          "pageid": 989377,
+          "pageid": 9515027,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Emblema-de-la-Fabrica-Militar-de-Aviones.svg/langes-330px-Emblema-de-la-Fabrica-Militar-de-Aviones.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 354
+          },
+          "originalimage": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Emblema-de-la-Fabrica-Militar-de-Aviones.svg/langes-960px-Emblema-de-la-Fabrica-Militar-de-Aviones.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 512,
+            "height": 550
+          },
           "lang": "es",
           "dir": "ltr",
-          "revision": "175926742",
-          "tid": "2593ff8e-ccec-11f1-8d1b-4dcf42600907",
-          "timestamp": "2026-10-21T01:10:04Z",
+          "revision": "174827844",
+          "tid": "dffafa84-96da-11f1-8464-f44348e70e1d",
+          "timestamp": "2026-08-13T05:50:23Z",
+          "description": "ex fábrica de la fuerza aérea de Argentina",
+          "description_source": "central",
           "content_urls": {
             "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_M%C3%A9xico_PRODE_1985",
-              "revisions": "https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_M%C3%A9xico_PRODE_1985?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_M%C3%A9xico_PRODE_1985?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Primera_Divisi%C3%B3n_de_M%C3%A9xico_PRODE_1985"
+              "page": "https://es.wikipedia.org/wiki/F%C3%A1brica_Militar_de_Aviones",
+              "revisions": "https://es.wikipedia.org/wiki/F%C3%A1brica_Militar_de_Aviones?action=history",
+              "edit": "https://es.wikipedia.org/wiki/F%C3%A1brica_Militar_de_Aviones?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:F%C3%A1brica_Militar_de_Aviones"
             },
             "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_M%C3%A9xico_PRODE_1985",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Primera_Divisi%C3%B3n_de_M%C3%A9xico_PRODE_1985",
-              "edit": "https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_M%C3%A9xico_PRODE_1985?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Primera_Divisi%C3%B3n_de_M%C3%A9xico_PRODE_1985"
+              "page": "https://es.wikipedia.org/wiki/F%C3%A1brica_Militar_de_Aviones",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/F%C3%A1brica_Militar_de_Aviones",
+              "edit": "https://es.wikipedia.org/wiki/F%C3%A1brica_Militar_de_Aviones?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:F%C3%A1brica_Militar_de_Aviones"
             }
           },
-          "extract": "El Torneo PRODE 1985 fue la edición XLIV del campeonato mexicano de liga en la Primera División y uno de los dos torneos cortos en los que se dividió la temporada 1985-1986, comenzó el 12 de julio y concluyó el 6 de octubre. Lo anterior debido a la elección de México como sede de la Copa Mundial de Fútbol de 1986, que motivó a los directivos a organizar una exhaustiva preparación de la Selección mexicana, por lo que decidieron concentrar a los jugadores durante un año, marginándolos de la disputa del torneo de liga. Con ello, y en consecuencia, se optó por dividir la liga en dos torneos cada uno con liguilla y campeón propio.",
-          "extract_html": "<p>El <b>Torneo PRODE 1985</b> fue la edición XLIV del campeonato mexicano de liga en la Primera División y uno de los dos torneos cortos en los que se dividió la temporada 1985-1986, comenzó el 12 de julio y concluyó el 6 de octubre. Lo anterior debido a la elección de México como sede de la Copa Mundial de Fútbol de 1986, que motivó a los directivos a organizar una exhaustiva preparación de la Selección mexicana, por lo que decidieron concentrar a los jugadores durante un año, marginándolos de la disputa del torneo de liga. Con ello, y en consecuencia, se optó por dividir la liga en dos torneos cada uno con liguilla y campeón propio.</p>",
-          "normalizedtitle": "Primera División de México PRODE 1985"
+          "extract": "La Fábrica Militar de Aviones (FMA) fue una planta de diseño, prueba y fabricación de aviones de la Fuerza Aérea Argentina. Fue privatizada en 1995 y entregada a LMAASA, y luego fue re-estatizada en 2009 fundándose la actual FAdeA.",
+          "extract_html": "<p>La <b>Fábrica Militar de Aviones</b> (<b>FMA</b>) fue una planta de diseño, prueba y fabricación de aviones de la Fuerza Aérea Argentina. Fue privatizada en 1995 y entregada a LMAASA, y luego fue re-estatizada en 2009 fundándose la actual FAdeA.</p>",
+          "normalizedtitle": "Fábrica Militar de Aviones"
         }
       ],
-      "year": 2024
+      "year": 1937
     },
     {
-      "text": "se inaugura el primer tramo el Tren Maya desde San Francisco de Campeche a Cancún Aeropuerto, tras más de 3 años de construcción y de estar envuelta en controversia por los supuestos estragos ambientales que se generaron durante la obra y de los bloqueos de la justicia mexicana por la \"poca\" viabilidad del proyecto.",
+      "text": "en México, Sebastián Vizcaíno es el primer europeo que arriba a la bahía de Monterrey, en la que funda el puerto del mismo nombre.",
       "pages": [
         {
           "type": "standard",
-          "title": "Tren_Maya",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Tren Maya</span></span>",
+          "title": "México",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">México</span></span>",
           "namespace": {
             "id": 0,
             "text": ""
           },
-          "wikibase_item": "Q59806309",
+          "wikibase_item": "Q96",
           "titles": {
-            "canonical": "Tren_Maya",
-            "normalized": "Tren Maya",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Tren Maya</span></span>"
+            "canonical": "México",
+            "normalized": "México",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">México</span></span>"
           },
-          "pageid": 8709820,
+          "pageid": 1830,
           "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Logo_Tren_Maya_horizontal_with_slogan.svg/langes-330px-Logo_Tren_Maya_horizontal_with_slogan.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Flag_of_Mexico.svg/langes-330px-Flag_of_Mexico.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
             "width": 330,
-            "height": 168
+            "height": 189
           },
           "originalimage": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Logo_Tren_Maya_horizontal_with_slogan.svg/langes-960px-Logo_Tren_Maya_horizontal_with_slogan.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 600,
-            "height": 305
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Flag_of_Mexico.svg/langes-1280px-Flag_of_Mexico.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 980,
+            "height": 560
           },
           "lang": "es",
           "dir": "ltr",
-          "revision": "176592335",
-          "tid": "81b49c6a-efa3-11f1-a663-9da9374c4cc7",
-          "timestamp": "2026-12-04T05:28:16Z",
-          "description": "tren regional y turístico en México",
+          "revision": "176664400",
+          "tid": "95c71396-f36e-11f1-bf7d-7f0573c8111a",
+          "timestamp": "2026-12-09T01:19:31Z",
+          "description": "país de América del Norte",
           "description_source": "central",
           "content_urls": {
             "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Tren_Maya",
-              "revisions": "https://es.wikipedia.org/wiki/Tren_Maya?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Tren_Maya?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Tren_Maya"
+              "page": "https://es.wikipedia.org/wiki/M%C3%A9xico",
+              "revisions": "https://es.wikipedia.org/wiki/M%C3%A9xico?action=history",
+              "edit": "https://es.wikipedia.org/wiki/M%C3%A9xico?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:M%C3%A9xico"
             },
             "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Tren_Maya",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Tren_Maya",
-              "edit": "https://es.wikipedia.org/wiki/Tren_Maya?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Tren_Maya"
+              "page": "https://es.wikipedia.org/wiki/M%C3%A9xico",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/M%C3%A9xico",
+              "edit": "https://es.wikipedia.org/wiki/M%C3%A9xico?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:M%C3%A9xico"
             }
           },
-          "extract": "El Tren maya es una línea de ferrocarril que conecta el sureste de México, pasando por los estados de Chiapas, Tabasco, Campeche, Yucatán y Quintana Roo. Es propiedad de la empresa pública Olmeca-Maya-Mexica. El tren tiene traslados locales, interurbanos e interestatales; así como servicios cargueros o turísticos para connacionales y extranjeros. Fue inaugurado el 15 de diciembre de 2023 por el expresidente Andrés Manuel López Obrador, como parte de los planes nacionales de infraestructura ferroviaria del 2018 al 2050.",
-          "extract_html": "<p>El <b>Tren maya</b> es una línea de ferrocarril que conecta el sureste de México, pasando por los estados de Chiapas, Tabasco, Campeche, Yucatán y Quintana Roo. Es propiedad de la empresa pública Olmeca-Maya-Mexica. El tren tiene traslados locales, interurbanos e interestatales; así como servicios cargueros o turísticos para connacionales y extranjeros. Fue inaugurado el 15 de diciembre de 2023 por el expresidente Andrés Manuel López Obrador, como parte de los planes nacionales de infraestructura ferroviaria del 2018 al 2050.</p>",
-          "normalizedtitle": "Tren Maya"
+          "extract": "México, oficialmente Estados Unidos Mexicanos, es un país soberano ubicado en la parte meridional de América del Norte; su capital y ciudad más poblada es la Ciudad de México. De acuerdo con la constitución vigente, su forma de gobierno consiste en una república representativa, democrática, laica y federal, compuesta por 32 entidades federativas.",
+          "extract_html": "<p><b>México</b>, oficialmente <b>Estados Unidos Mexicanos</b>, es un país soberano ubicado en la parte meridional de América del Norte; su capital y ciudad más poblada es la Ciudad de México. De acuerdo con la constitución vigente, su forma de gobierno consiste en una república representativa, democrática, laica y federal, compuesta por 32 entidades federativas.</p>",
+          "normalizedtitle": "México"
         },
         {
           "type": "standard",
-          "title": "Estación_de_San_Francisco_de_Campeche_(Tren_Maya)",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Estación de San Francisco de Campeche (Tren Maya)</span></span>",
+          "title": "Sebastián_Vizcaíno",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Sebastián Vizcaíno</span></span>",
           "namespace": {
             "id": 0,
             "text": ""
           },
-          "wikibase_item": "Q111734207",
+          "wikibase_item": "Q141710",
           "titles": {
-            "canonical": "Estación_de_San_Francisco_de_Campeche_(Tren_Maya)",
-            "normalized": "Estación de San Francisco de Campeche (Tren Maya)",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Estación de San Francisco de Campeche (Tren Maya)</span></span>"
+            "canonical": "Sebastián_Vizcaíno",
+            "normalized": "Sebastián Vizcaíno",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Sebastián Vizcaíno</span></span>"
           },
-          "pageid": 10221453,
+          "pageid": 93976,
           "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Tren_Maya_Estaci%C3%B3n_S._F._Campeche_Piso_Inferior.jpg/330px-Tren_Maya_Estaci%C3%B3n_S._F._Campeche_Piso_Inferior.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 248
+            "source": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Vizcaino.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "width": 329,
+            "height": 400
           },
           "originalimage": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Tren_Maya_Estaci%C3%B3n_S._F._Campeche_Piso_Inferior.jpg/3840px-Tren_Maya_Estaci%C3%B3n_S._F._Campeche_Piso_Inferior.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 4032,
-            "height": 3024
+            "source": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Vizcaino.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "width": 329,
+            "height": 400
           },
           "lang": "es",
           "dir": "ltr",
-          "revision": "172444945",
-          "tid": "78d5b73d-1cf6-11f1-826b-1615110b9afa",
-          "timestamp": "2026-03-11T03:00:34Z",
-          "coordinates": {
-            "lat": 19.82238,
-            "lon": -90.47638
-          },
+          "revision": "169102964",
+          "tid": "b09521ef-7ebc-11f0-ba1c-e82c8266826c",
+          "timestamp": "2025-08-21T18:28:53Z",
+          "description": "marino, explorador y embajador español (1548-1623)",
+          "description_source": "central",
           "content_urls": {
             "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Estaci%C3%B3n_de_San_Francisco_de_Campeche_(Tren_Maya)",
-              "revisions": "https://es.wikipedia.org/wiki/Estaci%C3%B3n_de_San_Francisco_de_Campeche_(Tren_Maya)?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Estaci%C3%B3n_de_San_Francisco_de_Campeche_(Tren_Maya)?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Estaci%C3%B3n_de_San_Francisco_de_Campeche_(Tren_Maya)"
+              "page": "https://es.wikipedia.org/wiki/Sebasti%C3%A1n_Vizca%C3%ADno",
+              "revisions": "https://es.wikipedia.org/wiki/Sebasti%C3%A1n_Vizca%C3%ADno?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Sebasti%C3%A1n_Vizca%C3%ADno?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Sebasti%C3%A1n_Vizca%C3%ADno"
             },
             "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Estaci%C3%B3n_de_San_Francisco_de_Campeche_(Tren_Maya)",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Estaci%C3%B3n_de_San_Francisco_de_Campeche_(Tren_Maya)",
-              "edit": "https://es.wikipedia.org/wiki/Estaci%C3%B3n_de_San_Francisco_de_Campeche_(Tren_Maya)?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Estaci%C3%B3n_de_San_Francisco_de_Campeche_(Tren_Maya)"
+              "page": "https://es.wikipedia.org/wiki/Sebasti%C3%A1n_Vizca%C3%ADno",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Sebasti%C3%A1n_Vizca%C3%ADno",
+              "edit": "https://es.wikipedia.org/wiki/Sebasti%C3%A1n_Vizca%C3%ADno?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Sebasti%C3%A1n_Vizca%C3%ADno"
             }
           },
-          "extract": "San Francisco de Campeche es una estación de ferrocarril en San Francisco de Campeche, Campeche de la ruta del Tren Maya.\nLa estación es parte del tramo 2 de 235 km, de esta ruta, se extiende desde Escárcega a Calkiní. En su primera fase, la estación solo comunica con Mérida y Cancún.",
-          "extract_html": "<p><b>San Francisco de Campeche</b> es una estación de ferrocarril en San Francisco de Campeche, Campeche de la ruta del Tren Maya.\nLa estación es parte del tramo 2 de 235 km, de esta ruta, se extiende desde Escárcega a Calkiní. En su primera fase, la estación solo comunica con Mérida y Cancún.</p>",
-          "normalizedtitle": "Estación de San Francisco de Campeche (Tren Maya)"
+          "extract": "Sebastián Vizcaíno fue un comerciante, militar, explorador y diplomático español que es recordado por haber realizado un viaje para cartografiar las costas del océano Pacífico de la actual California y haber sido el primer embajador de España en Japón.",
+          "extract_html": "<p><b>Sebastián Vizcaíno</b> fue un comerciante, militar, explorador y diplomático español que es recordado por haber realizado un viaje para cartografiar las costas del océano Pacífico de la actual California y haber sido el primer embajador de España en Japón.</p>",
+          "normalizedtitle": "Sebastián Vizcaíno"
         },
         {
           "type": "standard",
-          "title": "Estación_de_Cancún_Aeropuerto",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Estación de Cancún Aeropuerto</span></span>",
+          "title": "Bahía_de_Monterrey",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Bahía de Monterrey</span></span>",
           "namespace": {
             "id": 0,
             "text": ""
           },
-          "wikibase_item": "Q121268963",
+          "wikibase_item": "Q584588",
           "titles": {
-            "canonical": "Estación_de_Cancún_Aeropuerto",
-            "normalized": "Estación de Cancún Aeropuerto",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Estación de Cancún Aeropuerto</span></span>"
+            "canonical": "Bahía_de_Monterrey",
+            "normalized": "Bahía de Monterrey",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Bahía de Monterrey</span></span>"
           },
-          "pageid": 10630517,
+          "pageid": 2035026,
           "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Tren_Maya_Estaci%C3%B3n_Canc%C3%BAn_Piso_Superior.jpg/330px-Tren_Maya_Estaci%C3%B3n_Canc%C3%BAn_Piso_Superior.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/South_Monterey_Bay.jpg/330px-South_Monterey_Bay.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
             "width": 330,
-            "height": 248
+            "height": 220
           },
           "originalimage": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Tren_Maya_Estaci%C3%B3n_Canc%C3%BAn_Piso_Superior.jpg/3840px-Tren_Maya_Estaci%C3%B3n_Canc%C3%BAn_Piso_Superior.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 4032,
-            "height": 3024
+            "source": "https://upload.wikimedia.org/wikipedia/commons/8/88/South_Monterey_Bay.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "width": 3072,
+            "height": 2048
           },
           "lang": "es",
           "dir": "ltr",
-          "revision": "172444767",
-          "tid": "352e7cd8-1cf5-11f1-b7b9-5325a47b3536",
-          "timestamp": "2026-03-11T02:51:31Z",
-          "description": "estación de trenes en México, parte de la red Tren Maya",
+          "revision": "174956329",
+          "tid": "fe996cfd-9d44-11f1-8b41-bba488ae9a52",
+          "timestamp": "2026-08-21T09:45:08Z",
+          "description": "bahía del océano Pacífico en California, Estados Unidos",
           "description_source": "central",
           "coordinates": {
-            "lat": 21.02840742,
-            "lon": -86.87160196
+            "lat": 36.8,
+            "lon": -121.9
           },
           "content_urls": {
             "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Estaci%C3%B3n_de_Canc%C3%BAn_Aeropuerto",
-              "revisions": "https://es.wikipedia.org/wiki/Estaci%C3%B3n_de_Canc%C3%BAn_Aeropuerto?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Estaci%C3%B3n_de_Canc%C3%BAn_Aeropuerto?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Estaci%C3%B3n_de_Canc%C3%BAn_Aeropuerto"
+              "page": "https://es.wikipedia.org/wiki/Bah%C3%ADa_de_Monterrey",
+              "revisions": "https://es.wikipedia.org/wiki/Bah%C3%ADa_de_Monterrey?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Bah%C3%ADa_de_Monterrey?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Bah%C3%ADa_de_Monterrey"
             },
             "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Estaci%C3%B3n_de_Canc%C3%BAn_Aeropuerto",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Estaci%C3%B3n_de_Canc%C3%BAn_Aeropuerto",
-              "edit": "https://es.wikipedia.org/wiki/Estaci%C3%B3n_de_Canc%C3%BAn_Aeropuerto?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Estaci%C3%B3n_de_Canc%C3%BAn_Aeropuerto"
+              "page": "https://es.wikipedia.org/wiki/Bah%C3%ADa_de_Monterrey",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Bah%C3%ADa_de_Monterrey",
+              "edit": "https://es.wikipedia.org/wiki/Bah%C3%ADa_de_Monterrey?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Bah%C3%ADa_de_Monterrey"
             }
           },
-          "extract": "Cancún Aeropuerto es una terminal de ferrocarril en Cancún, Quintana Roo. La estación permite conectar y atender el transporte local y el turismo de Cancún y sus alrededores con otras partes de la Península de Yucatán. El 15 de diciembre de 2023 fue inaugurada la estación en la ruta hacia San Francisco de Campeche, a finales de ese mismo mes se inauguró el trayecto de ida hacia la Palenque, y el 29 de febrero de 2024 el que se dirigía hacia la Playa del Carmen.",
-          "extract_html": "<p><b>Cancún Aeropuerto</b> es una terminal de ferrocarril en Cancún, Quintana Roo. La estación permite conectar y atender el transporte local y el turismo de Cancún y sus alrededores con otras partes de la Península de Yucatán. El 15 de diciembre de 2023 fue inaugurada la estación en la ruta hacia San Francisco de Campeche, a finales de ese mismo mes se inauguró el trayecto de ida hacia la Palenque, y el 29 de febrero de 2024 el que se dirigía hacia la Playa del Carmen.</p>",
-          "normalizedtitle": "Estación de Cancún Aeropuerto"
+          "extract": "La bahía de Monterrey es una bahía del océano Pacífico, en la costa de California, Estados Unidos, al sur de San Francisco y San José, entre Santa Cruz y Monterrey. La bahía, casi semicircular, está rodeada por un segmento de la Ruta Estatal 1, en la cual conecta hacia Santa Cruz en el extremo norte y hacia Monterrey en el extremo sur, en la península de Monterrey. El «área de la bahía de Monterrey» es un coloquialismo local que a veces se usa para describir la totalidad de las comunidades de la costa central de los condados de Santa Cruz y Monterrey.",
+          "extract_html": "<p>La <b>bahía de Monterrey</b> es una bahía del océano Pacífico, en la costa de California, Estados Unidos, al sur de San Francisco y San José, entre Santa Cruz y Monterrey. La bahía, casi semicircular, está rodeada por un segmento de la Ruta Estatal 1, en la cual conecta hacia Santa Cruz en el extremo norte y hacia Monterrey en el extremo sur, en la península de Monterrey. El «área de la bahía de Monterrey» es un coloquialismo local que a veces se usa para describir la totalidad de las comunidades de la costa central de los condados de Santa Cruz y Monterrey.</p>",
+          "normalizedtitle": "Bahía de Monterrey"
+        },
+        {
+          "type": "standard",
+          "title": "Monterrey",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Monterrey</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q81033",
+          "titles": {
+            "canonical": "Monterrey",
+            "normalized": "Monterrey",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Monterrey</span></span>"
+          },
+          "pageid": 28737,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/View_of_Monterrey_%282015%29.jpg/330px-View_of_Monterrey_%282015%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 186
+          },
+          "originalimage": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/View_of_Monterrey_%282015%29.jpg/3840px-View_of_Monterrey_%282015%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 6000,
+            "height": 3375
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "176433494",
+          "tid": "39f66b71-e770-11f1-9689-fed97abb68d7",
+          "timestamp": "2026-11-23T19:01:02Z",
+          "description": "capital del estado de Nuevo León, México",
+          "description_source": "central",
+          "coordinates": {
+            "lat": 25.68444444,
+            "lon": -100.31805556
+          },
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Monterrey",
+              "revisions": "https://es.wikipedia.org/wiki/Monterrey?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Monterrey?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Monterrey"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Monterrey",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Monterrey",
+              "edit": "https://es.wikipedia.org/wiki/Monterrey?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Monterrey"
+            }
+          },
+          "extract": "Monterrey es una metrópoli mexicana, cabecera del municipio de Monterrey, capital y ciudad más poblada del estado de Nuevo León. Se encuentra en las faldas de la Sierra Madre Oriental en la región noreste de México. Su zona metropolitana es considerada la ciudad más rica de América Latina, y alberga el municipio de San Pedro Garza García, que es considerado el municipio con el PIB per capita más alto de los municipios de México y Latinoamérica.",
+          "extract_html": "<p><b>Monterrey</b> es una metrópoli mexicana, cabecera del municipio de Monterrey, capital y ciudad más poblada del estado de Nuevo León. Se encuentra en las faldas de la Sierra Madre Oriental en la región noreste de México. Su zona metropolitana es considerada la ciudad más rica de América Latina, y alberga el municipio de San Pedro Garza García, que es considerado el municipio con el PIB per capita más alto de los municipios de México y Latinoamérica.</p>",
+          "normalizedtitle": "Monterrey"
         }
       ],
-      "year": 2023
+      "year": 1602
     },
     {
-      "text": "el futbolista Sergio Agüero, se retira de fútbol a los 33 años debido a una arritmia cardíaca.",
+      "text": "Se publica Five Nights at Freddy's: Security Breach (FNaF 9) el noveno juego de la franquicia.",
       "pages": [
         {
           "type": "standard",
-          "title": "Kun_Agüero",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Kun Agüero</span></span>",
+          "title": "Five_Nights_at_Freddy's:_Security_Breach",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Five Nights at Freddy&#039;s: Security Breach</span></span>",
           "namespace": {
             "id": 0,
             "text": ""
           },
-          "wikibase_item": "Q119562",
+          "wikibase_item": "Q97479056",
           "titles": {
-            "canonical": "Kun_Agüero",
-            "normalized": "Kun Agüero",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Kun Agüero</span></span>"
+            "canonical": "Five_Nights_at_Freddy's:_Security_Breach",
+            "normalized": "Five Nights at Freddy's: Security Breach",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Five Nights at Freddy&#039;s: Security Breach</span></span>"
           },
-          "pageid": 257524,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Ag%C3%BCero_in_2018.jpg/330px-Ag%C3%BCero_in_2018.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 495
-          },
-          "originalimage": {
-            "source": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Ag%C3%BCero_in_2018.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-            "width": 666,
-            "height": 1000
-          },
+          "pageid": 10122454,
           "lang": "es",
           "dir": "ltr",
-          "revision": "176627244",
-          "tid": "2268ac0d-f192-11f1-b614-5052e7cfadab",
-          "timestamp": "2026-12-06T16:28:57Z",
-          "description": "futbolista argentino",
+          "revision": "176385882",
+          "tid": "d7466e33-e4f6-11f1-9bff-e325d4395e48",
+          "timestamp": "2026-11-20T15:27:05Z",
+          "description": "videojuego de 2021",
           "description_source": "central",
           "content_urls": {
             "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Kun_Ag%C3%BCero",
-              "revisions": "https://es.wikipedia.org/wiki/Kun_Ag%C3%BCero?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Kun_Ag%C3%BCero?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Kun_Ag%C3%BCero"
+              "page": "https://es.wikipedia.org/wiki/Five_Nights_at_Freddy's%3A_Security_Breach",
+              "revisions": "https://es.wikipedia.org/wiki/Five_Nights_at_Freddy's%3A_Security_Breach?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Five_Nights_at_Freddy's%3A_Security_Breach?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Five_Nights_at_Freddy's%3A_Security_Breach"
             },
             "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Kun_Ag%C3%BCero",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Kun_Ag%C3%BCero",
-              "edit": "https://es.wikipedia.org/wiki/Kun_Ag%C3%BCero?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Kun_Ag%C3%BCero"
+              "page": "https://es.wikipedia.org/wiki/Five_Nights_at_Freddy's%3A_Security_Breach",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Five_Nights_at_Freddy's%3A_Security_Breach",
+              "edit": "https://es.wikipedia.org/wiki/Five_Nights_at_Freddy's%3A_Security_Breach?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Five_Nights_at_Freddy's%3A_Security_Breach"
             }
           },
-          "extract": "Sergio Leonel Agüero del Castillo, también conocido como el Kun Agüero, es un exfutbolista, empresario y comentarista deportivo argentino que jugaba como delantero. Jugó la mayor parte de su carrera en el Manchester City F. C. donde permaneció durante diez temporadas, desde 2011 hasta 2021. También tuvo una etapa en el Atlético de Madrid, desde 2006 hasta 2011. Su último equipo fue el F. C. Barcelona. Fue internacional con la selección de Argentina desde 2006. Es considerado uno de los mejores delanteros de su generación y uno de los mejores jugadores en la historia de la Premier League inglesa según Daily Mirror y diversos medios, competición que disputó durante una década. Actualmente se desempeña como streamer, CEO del equipo de deportes electrónicos KRÜ Esports, presidente del equipo Kunisports de la Kings League –una competición de fútbol 7– y comentarista para ESPN.",
-          "extract_html": "<p><b>Sergio Leonel Agüero del Castillo</b>, también conocido como el <b><i>Kun</i> Agüero</b>, es un exfutbolista, empresario y comentarista deportivo argentino que jugaba como delantero. Jugó la mayor parte de su carrera en el Manchester City F. C. donde permaneció durante diez temporadas, desde 2011 hasta 2021. También tuvo una etapa en el Atlético de Madrid, desde 2006 hasta 2011. Su último equipo fue el F. C. Barcelona. Fue internacional con la selección de Argentina desde 2006. Es considerado uno de los mejores delanteros de su generación y uno de los mejores jugadores en la historia de la Premier League inglesa según <i>Daily Mirror</i> y diversos medios, competición que disputó durante una década. Actualmente se desempeña como <i>streamer,</i> CEO del equipo de deportes electrónicos KRÜ Esports, presidente del equipo Kunisports de la Kings League –una competición de fútbol 7– y comentarista para ESPN.</p>",
-          "normalizedtitle": "Kun Agüero"
-        },
-        {
-          "type": "standard",
-          "title": "Fútbol",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Fútbol</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q2736",
-          "titles": {
-            "canonical": "Fútbol",
-            "normalized": "Fútbol",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Fútbol</span></span>"
-          },
-          "pageid": 674732,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Football_in_Bloomington%2C_Indiana%2C_1995.jpg/330px-Football_in_Bloomington%2C_Indiana%2C_1995.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 225
-          },
-          "originalimage": {
-            "source": "https://upload.wikimedia.org/wikipedia/commons/4/42/Football_in_Bloomington%2C_Indiana%2C_1995.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-            "width": 3420,
-            "height": 2328
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "176522984",
-          "tid": "454d0de9-ec3e-11f1-b7b9-2be442b24a7f",
-          "timestamp": "2026-11-29T21:46:02Z",
-          "description": "deporte que se practica entre dos equipos de once jugadores",
-          "description_source": "central",
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/F%C3%BAtbol",
-              "revisions": "https://es.wikipedia.org/wiki/F%C3%BAtbol?action=history",
-              "edit": "https://es.wikipedia.org/wiki/F%C3%BAtbol?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:F%C3%BAtbol"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/F%C3%BAtbol",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/F%C3%BAtbol",
-              "edit": "https://es.wikipedia.org/wiki/F%C3%BAtbol?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:F%C3%BAtbol"
-            }
-          },
-          "extract": "El fútbol, futbol o balompié es un deporte de equipo jugado entre dos conjuntos de once jugadores cada uno, mientras que los árbitros se ocupan de que las reglas se cumplan correctamente. Es considerado, ampliamente, como el deporte más popular del mundo, pues lo practican unas 270 millones de personas. También se le conoce como fútbol 11 por el número de jugadores de un equipo o fútbol asociación, nombre derivado de la «Asociación del Fútbol», primera federación oficial del mundo en este deporte y que utilizó ese nombre para distinguirlo de otros deportes que incluyen la palabra «fútbol» o «futbol». En algunos países de habla inglesa, también se lo conoce como soccer, abreviatura de association, puesto que el nombre de football en esos países se asocia mayoritariamente a otros deportes con esa denominación.",
-          "extract_html": "<p>El <b>fútbol</b>, <b>futbol</b> o <b>balompié</b> es un deporte de equipo jugado entre dos conjuntos de once jugadores cada uno, mientras que los árbitros se ocupan de que las reglas se cumplan correctamente. Es considerado, ampliamente, como el deporte más popular del mundo, pues lo practican unas 270 millones de personas. También se le conoce como <b>fútbol 11</b> por el número de jugadores de un equipo o <b>fútbol asociación</b>, nombre derivado de la «Asociación del Fútbol», primera federación oficial del mundo en este deporte y que utilizó ese nombre para distinguirlo de otros deportes que incluyen la palabra «fútbol» o «futbol». En algunos países de habla inglesa, también se lo conoce como <i><b>soccer</b></i>, abreviatura de <i>association</i>, puesto que el nombre de <i>football</i> en esos países se asocia mayoritariamente a otros deportes con esa denominación.</p>",
-          "normalizedtitle": "Fútbol"
-        },
-        {
-          "type": "standard",
-          "title": "Trastorno_del_ritmo_cardíaco",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Trastorno del ritmo cardíaco</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q189331",
-          "titles": {
-            "canonical": "Trastorno_del_ritmo_cardíaco",
-            "normalized": "Trastorno del ritmo cardíaco",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Trastorno del ritmo cardíaco</span></span>"
-          },
-          "pageid": 266113,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Ventricular_fibrillation.png/330px-Ventricular_fibrillation.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 184
-          },
-          "originalimage": {
-            "source": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Ventricular_fibrillation.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-            "width": 750,
-            "height": 418
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "176259107",
-          "tid": "8ebeebff-de2c-11f1-92b6-72ae1677a27b",
-          "timestamp": "2026-11-12T00:03:58Z",
-          "description": "variación del ritmo cardíaco que no se justifica por razones fisiológicas",
-          "description_source": "central",
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Trastorno_del_ritmo_card%C3%ADaco",
-              "revisions": "https://es.wikipedia.org/wiki/Trastorno_del_ritmo_card%C3%ADaco?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Trastorno_del_ritmo_card%C3%ADaco?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Trastorno_del_ritmo_card%C3%ADaco"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Trastorno_del_ritmo_card%C3%ADaco",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Trastorno_del_ritmo_card%C3%ADaco",
-              "edit": "https://es.wikipedia.org/wiki/Trastorno_del_ritmo_card%C3%ADaco?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Trastorno_del_ritmo_card%C3%ADaco"
-            }
-          },
-          "extract": "El trastorno del ritmo cardíaco o arritmia cardíaca se define como una variación de la frecuencia o el ritmo cardíaco que no se justifica por razones fisiológicas. Se debe a trastornos ya sea en la generación o en la propagación del impulso cardíaco a través del sistema de conducción eléctrica del corazón o una combinación de ambos.",
-          "extract_html": "<p>El <b>trastorno del ritmo cardíaco</b> o <b>arritmia cardíaca</b> se define como una variación de la frecuencia o el ritmo cardíaco que no se justifica por razones fisiológicas. Se debe a trastornos ya sea en la generación o en la propagación del impulso cardíaco a través del sistema de conducción eléctrica del corazón o una combinación de ambos.</p>",
-          "normalizedtitle": "Trastorno del ritmo cardíaco"
+          "extract": "Five Nights at Freddy's: Security Breach es un videojuego de terror y supervivencia en primera persona de 2021 desarrollado por Steel Wool Studios y publicado por ScottGames. Es la novena entrega principal de la serie Five Nights at Freddy's. Ambientado en un gran complejo de entretenimiento, el jugador asume el papel de un joven llamado Gregory, quien debe evadir a las hostiles mascotas animatrónicas del complejo, así como al guardia nocturno, intentando sobrevivir hasta la mañana. El juego presenta diferencias significativas con respecto a otras entregas de la franquicia, entre las que destaca la jugabilidad de libre movimiento.",
+          "extract_html": "<p><i><b>Five Nights at Freddy's: Security Breach</b></i> es un videojuego de terror y supervivencia en primera persona de 2021 desarrollado por Steel Wool Studios y publicado por ScottGames. Es la novena entrega principal de la serie <i>Five Nights at Freddy's</i>. Ambientado en un gran complejo de entretenimiento, el jugador asume el papel de un joven llamado Gregory, quien debe evadir a las hostiles mascotas animatrónicas del complejo, así como al guardia nocturno, intentando sobrevivir hasta la mañana. El juego presenta diferencias significativas con respecto a otras entregas de la franquicia, entre las que destaca la jugabilidad de libre movimiento.</p>",
+          "normalizedtitle": "Five Nights at Freddy's: Security Breach"
         }
       ],
       "year": 2021
     },
     {
-      "text": "en el este de Papúa Nueva Guinea se registra un terremoto de 7.3 grados en la escala de Richter.",
+      "text": "El tifón Rai (conocido en Filipinas como Tifón Odette) toca tierra en Filipinas, equivalente a un huracán de categoría 5, causa la muerte de 408 personas, la evacuación de 400,000 personas y devasta las provincias de Bohol, Guimarás y Cebú.",
       "pages": [
         {
           "type": "standard",
-          "title": "Papúa_Nueva_Guinea",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Papúa Nueva Guinea</span></span>",
+          "title": "Tifón_Rai",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Tifón Rai</span></span>",
           "namespace": {
             "id": 0,
             "text": ""
           },
-          "wikibase_item": "Q691",
+          "wikibase_item": "Q110087935",
           "titles": {
-            "canonical": "Papúa_Nueva_Guinea",
-            "normalized": "Papúa Nueva Guinea",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Papúa Nueva Guinea</span></span>"
+            "canonical": "Tifón_Rai",
+            "normalized": "Tifón Rai",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Tifón Rai</span></span>"
           },
-          "pageid": 6956,
+          "pageid": 10110778,
           "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Flag_of_Papua_New_Guinea.svg/langes-330px-Flag_of_Papua_New_Guinea.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Rai_2021-12-16_0159Z.jpg/330px-Rai_2021-12-16_0159Z.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
             "width": 330,
-            "height": 248
+            "height": 413
           },
           "originalimage": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Flag_of_Papua_New_Guinea.svg/langes-960px-Flag_of_Papua_New_Guinea.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 800,
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Rai_2021-12-16_0159Z.jpg/3840px-Rai_2021-12-16_0159Z.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 6400,
+            "height": 8000
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "173466534",
+          "tid": "eff436df-5024-11f1-b6bf-6b4dc1b164fa",
+          "timestamp": "2026-05-15T06:11:40Z",
+          "description": "Tifón en el noroeste del Pacífico en 2021",
+          "description_source": "central",
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Tif%C3%B3n_Rai",
+              "revisions": "https://es.wikipedia.org/wiki/Tif%C3%B3n_Rai?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Tif%C3%B3n_Rai?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Tif%C3%B3n_Rai"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Tif%C3%B3n_Rai",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Tif%C3%B3n_Rai",
+              "edit": "https://es.wikipedia.org/wiki/Tif%C3%B3n_Rai?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Tif%C3%B3n_Rai"
+            }
+          },
+          "extract": "El tifón Rai, conocido en Filipinas como tifón Odette, fue un ciclón tropical catastrófico, poderoso y mortal que azotó Filipinas. Rai se convirtió en el primer supertifón equivalente a Categoría 5 que se desarrolló en el mes de diciembre desde Nock-ten en 2016, y el tercer supertifón de categoría 5 registrado en el Mar de China Meridional, después de Pamela en 1954 y Rammasun en 2014. La segunda tormenta tropical, el noveno tifón y el quinto súper tifón de la temporada de tifones del Pacífico de 2021, el sistema se originó a partir de una perturbación tropical cerca del ecuador el 10 de diciembre, formándose cerca del sitio de otra área de baja presión que se había disipado en el pasado. día. Las condiciones alrededor del sistema fueron favorables para un mayor desarrollo, y lentamente se convirtió en una depresión tropical el 12 de diciembre. El mismo día, el Centro Conjunto de Alerta de Tifones de los Estados Unidos (JTWC) emitió una Alerta de Formación de Ciclones Tropicales (TCFA) sobre la consolidación de la depresión. Se produjo una mayor intensificación, y Rai se convirtió en tormenta tropical al día siguiente, antes de pasar al sur del atolón Ngulu. Después de pasar cerca de Palau e impactar a la nación isleña, Rai ingresó al Área de Responsabilidad de Filipinas (PAR) en la noche del 14 de diciembre, donde la PAGASA lo llamó \"Odette\". Al día siguiente, tanto la JMA como la JTWC elevaron la intensidad del sistema a un tifón equivalente a Categoría 1 de gama baja, mientras seguía apareciendo un ojo. Mientras se acercaba a Filipinas, Rai inesperadamente se intensificó rápidamente hasta convertirse en un súper tifón de categoría 5 justo antes de su primera llegada a tierra en Siargao. Luego se debilitó lenta pero constantemente a medida que atravesaba Visayas, saliendo al mar de Sulu. Después de tocar tierra por última vez en Palawan, Rai continuó debilitándose antes de volver a intensificarse inesperadamente en un tifón equivalente a la categoría 5 el 18 de diciembre, mientras se acercaba a Vietnam. Al día siguiente, Rai inició otra fase de debilitamiento.",
+          "extract_html": "<p>El <b>tifón Rai</b>, conocido en Filipinas como <b>tifón Odette</b>, fue un ciclón tropical catastrófico, poderoso y mortal que azotó Filipinas. Rai se convirtió en el primer supertifón equivalente a Categoría 5 que se desarrolló en el mes de diciembre desde Nock-ten en 2016, y el tercer supertifón de categoría 5 registrado en el Mar de China Meridional, después de Pamela en 1954 y Rammasun en 2014. La segunda tormenta tropical, el noveno tifón y el quinto súper tifón de la temporada de tifones del Pacífico de 2021, el sistema se originó a partir de una perturbación tropical cerca del ecuador el 10 de diciembre, formándose cerca del sitio de otra área de baja presión que se había disipado en el pasado. día. Las condiciones alrededor del sistema fueron favorables para un mayor desarrollo, y lentamente se convirtió en una depresión tropical el 12 de diciembre. El mismo día, el Centro Conjunto de Alerta de Tifones de los Estados Unidos (JTWC) emitió una Alerta de Formación de Ciclones Tropicales (TCFA) sobre la consolidación de la depresión. Se produjo una mayor intensificación, y Rai se convirtió en tormenta tropical al día siguiente, antes de pasar al sur del atolón Ngulu. Después de pasar cerca de Palau e impactar a la nación isleña, Rai ingresó al Área de Responsabilidad de Filipinas (PAR) en la noche del 14 de diciembre, donde la PAGASA lo llamó \"Odette\". Al día siguiente, tanto la JMA como la JTWC elevaron la intensidad del sistema a un tifón equivalente a Categoría 1 de gama baja, mientras seguía apareciendo un ojo. Mientras se acercaba a Filipinas, Rai inesperadamente se intensificó rápidamente hasta convertirse en un súper tifón de categoría 5 justo antes de su primera llegada a tierra en Siargao. Luego se debilitó lenta pero constantemente a medida que atravesaba Visayas, saliendo al mar de Sulu. Después de tocar tierra por última vez en Palawan, Rai continuó debilitándose antes de volver a intensificarse inesperadamente en un tifón equivalente a la categoría 5 el 18 de diciembre, mientras se acercaba a Vietnam. Al día siguiente, Rai inició otra fase de debilitamiento.</p>",
+          "normalizedtitle": "Tifón Rai"
+        },
+        {
+          "type": "standard",
+          "title": "Filipinas",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Filipinas</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q928",
+          "titles": {
+            "canonical": "Filipinas",
+            "normalized": "Filipinas",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Filipinas</span></span>"
+          },
+          "pageid": 7782,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Flag_of_the_Philippines.svg/langes-330px-Flag_of_the_Philippines.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 165
+          },
+          "originalimage": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Flag_of_the_Philippines.svg/langes-1280px-Flag_of_the_Philippines.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 1200,
             "height": 600
           },
           "lang": "es",
           "dir": "ltr",
-          "revision": "176702003",
-          "tid": "bbcc0102-f590-11f1-b031-9aecb40935f5",
-          "timestamp": "2026-12-11T18:29:00Z",
-          "description": "país insular de Oceanía",
+          "revision": "176672810",
+          "tid": "c651911b-f3f4-11f1-b7da-5edd8a8be444",
+          "timestamp": "2026-12-09T17:20:05Z",
+          "description": "país insular de Asia Sudoriental",
           "description_source": "central",
           "content_urls": {
             "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Pap%C3%BAa_Nueva_Guinea",
-              "revisions": "https://es.wikipedia.org/wiki/Pap%C3%BAa_Nueva_Guinea?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Pap%C3%BAa_Nueva_Guinea?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Pap%C3%BAa_Nueva_Guinea"
+              "page": "https://es.wikipedia.org/wiki/Filipinas",
+              "revisions": "https://es.wikipedia.org/wiki/Filipinas?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Filipinas?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Filipinas"
             },
             "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Pap%C3%BAa_Nueva_Guinea",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Pap%C3%BAa_Nueva_Guinea",
-              "edit": "https://es.wikipedia.org/wiki/Pap%C3%BAa_Nueva_Guinea?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Pap%C3%BAa_Nueva_Guinea"
+              "page": "https://es.wikipedia.org/wiki/Filipinas",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Filipinas",
+              "edit": "https://es.wikipedia.org/wiki/Filipinas?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Filipinas"
             }
           },
-          "extract": "Papúa Nueva Guinea, oficialmente denominado Estado Independiente de Papúa Nueva Guinea, es un país soberano de Oceanía que ocupa la mitad oriental de la isla de Nueva Guinea y una numerosa cantidad de islas situadas alrededor de esta. La otra mitad de la isla pertenece a Indonesia, y se compone de la región denominada Nueva Guinea Occidental. Su capital y ciudad más poblada es Puerto Moresby. Papúa Nueva Guinea está al norte de Australia, al oeste de las Islas Salomón y al suroeste del océano Pacífico, en una región definida desde inicios del siglo XIX como Melanesia.",
-          "extract_html": "<p><b>Papúa Nueva Guinea</b>, oficialmente denominado <b>Estado Independiente de Papúa Nueva Guinea</b>, es un país soberano de Oceanía que ocupa la mitad oriental de la isla de Nueva Guinea y una numerosa cantidad de islas situadas alrededor de esta. La otra mitad de la isla pertenece a Indonesia, y se compone de la región denominada Nueva Guinea Occidental. Su capital y ciudad más poblada es Puerto Moresby. Papúa Nueva Guinea está al norte de Australia, al oeste de las Islas Salomón y al suroeste del océano Pacífico, en una región definida desde inicios del siglo <span style=\"text-transform:lowercase\">XIX</span> como Melanesia.</p>",
-          "normalizedtitle": "Papúa Nueva Guinea"
+          "extract": "Filipinas —oficialmente la República de Filipinas — es un país insular situado en el Sudeste Asiático, sobre el océano Pacífico. Su capital es Manila y su ciudad más poblada es la Ciudad Quezón. Al norte se encuentra separado de la isla de Taiwán por el estrecho de Luzón; al oeste se halla el mar de la China Meridional y Vietnam; al suroeste, Borneo; al sur, el mar de Célebes lo separa de otras islas de Indonesia, y al este limita con el mar de Filipinas. Su ubicación en el cinturón de fuego del Pacífico y su clima tropical lo convierten en un lugar propenso a terremotos y tifones. El país es rico en recursos naturales y se encuentra en una de las zonas con mayor biodiversidad del mundo. Está formado por 7.107 islas que se clasifican geográficamente en tres grupos: Luzón, las Bisayas y Mindanao.",
+          "extract_html": "<p><b>Filipinas</b> —oficialmente la <b>República de Filipinas</b> — es un país insular situado en el Sudeste Asiático, sobre el océano Pacífico. Su capital es Manila y su ciudad más poblada es la Ciudad Quezón. Al norte se encuentra separado de la isla de Taiwán por el estrecho de Luzón; al oeste se halla el mar de la China Meridional y Vietnam; al suroeste, Borneo; al sur, el mar de Célebes lo separa de otras islas de Indonesia, y al este limita con el mar de Filipinas. Su ubicación en el cinturón de fuego del Pacífico y su clima tropical lo convierten en un lugar propenso a terremotos y tifones. El país es rico en recursos naturales y se encuentra en una de las zonas con mayor biodiversidad del mundo. Está formado por 7.107 islas que se clasifican geográficamente en tres grupos: Luzón, las Bisayas y Mindanao.</p>",
+          "normalizedtitle": "Filipinas"
         },
         {
           "type": "standard",
-          "title": "Escala_sismológica_de_Richter",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Escala sismológica de Richter</span></span>",
+          "title": "Bohol",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Bohol</span></span>",
           "namespace": {
             "id": 0,
             "text": ""
           },
-          "wikibase_item": "Q38768",
+          "wikibase_item": "Q13752",
           "titles": {
-            "canonical": "Escala_sismológica_de_Richter",
-            "normalized": "Escala sismológica de Richter",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Escala sismológica de Richter</span></span>"
+            "canonical": "Bohol",
+            "normalized": "Bohol",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Bohol</span></span>"
           },
-          "pageid": 21127,
+          "pageid": 708162,
           "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Ondas_s%C3%ADsmicas_s_p.svg/langes-330px-Ondas_s%C3%ADsmicas_s_p.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Dumaluan_beach.jpg/330px-Dumaluan_beach.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
             "width": 330,
-            "height": 264
+            "height": 248
           },
           "originalimage": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Ondas_s%C3%ADsmicas_s_p.svg/langes-250px-Ondas_s%C3%ADsmicas_s_p.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 250,
-            "height": 200
+            "source": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Dumaluan_beach.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "width": 1500,
+            "height": 1125
           },
           "lang": "es",
           "dir": "ltr",
-          "revision": "176166133",
-          "tid": "933164e1-d959-11f1-a8a4-cfe43e29c40d",
-          "timestamp": "2026-11-05T20:43:37Z",
-          "description": "escala logarítmica arbitraria que asigna un número para cuantificar la energía que libera un terremoto",
+          "revision": "176400743",
+          "tid": "2bb221d0-e5b9-11f1-8e65-8ed558edc350",
+          "timestamp": "2026-11-21T14:38:09Z",
+          "description": "provincia de Filipinas",
           "description_source": "central",
+          "coordinates": {
+            "lat": 9.88333333,
+            "lon": 124.21666667
+          },
           "content_urls": {
             "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Escala_sismol%C3%B3gica_de_Richter",
-              "revisions": "https://es.wikipedia.org/wiki/Escala_sismol%C3%B3gica_de_Richter?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Escala_sismol%C3%B3gica_de_Richter?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Escala_sismol%C3%B3gica_de_Richter"
+              "page": "https://es.wikipedia.org/wiki/Bohol",
+              "revisions": "https://es.wikipedia.org/wiki/Bohol?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Bohol?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Bohol"
             },
             "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Escala_sismol%C3%B3gica_de_Richter",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Escala_sismol%C3%B3gica_de_Richter",
-              "edit": "https://es.wikipedia.org/wiki/Escala_sismol%C3%B3gica_de_Richter?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Escala_sismol%C3%B3gica_de_Richter"
+              "page": "https://es.wikipedia.org/wiki/Bohol",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Bohol",
+              "edit": "https://es.wikipedia.org/wiki/Bohol?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Bohol"
             }
           },
-          "extract": "La escala sismológica de Richter, también conocida como escala de magnitud local (ML), es una escala logarítmica que asigna un número para cuantificar la energía que libera un terremoto, denominada así en honor del sismólogo estadounidense Charles Francis Richter.",
-          "extract_html": "<p>La <b>escala sismológica de Richter</b>, también conocida como <b>escala de magnitud local</b> (<b><i>M</i><sub>L</sub></b>), es una escala logarítmica que asigna un número para cuantificar la energía que libera un terremoto, denominada así en honor del sismólogo estadounidense Charles Francis Richter.</p>",
-          "normalizedtitle": "Escala sismológica de Richter"
-        }
-      ],
-      "year": 2011
-    },
-    {
-      "text": "en Bután abdica el rey Jigme Singye Wangchuck, después de 34 años de reinado. Le entrega el mando a su hijo Jigme Khesar Namgyel Wangchuck (de 26 años de edad), quien reinará desde Timbu.",
-      "pages": [
+          "extract": "Bohol es una provincia de Filipinas situada en la región de Bisayas Centrales. Según el censo de 2020, tiene una población de 1 394 329 habitantes. Incluye la isla homónima y 81 islas pequeñas e islotes.",
+          "extract_html": "<p><b>Bohol</b> es una provincia de Filipinas situada en la región de Bisayas Centrales. Según el censo de 2020, tiene una población de 1 394 329 habitantes. Incluye la isla homónima y 81 islas pequeñas e islotes.</p>",
+          "normalizedtitle": "Bohol"
+        },
         {
           "type": "standard",
-          "title": "Bután",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Bután</span></span>",
+          "title": "Guimarás_(Filipinas)",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Guimarás (Filipinas)</span></span>",
           "namespace": {
             "id": 0,
             "text": ""
           },
-          "wikibase_item": "Q917",
+          "wikibase_item": "Q13810",
           "titles": {
-            "canonical": "Bután",
-            "normalized": "Bután",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Bután</span></span>"
+            "canonical": "Guimarás_(Filipinas)",
+            "normalized": "Guimarás (Filipinas)",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Guimarás (Filipinas)</span></span>"
           },
-          "pageid": 7833,
+          "pageid": 2112276,
           "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Flag_of_Bhutan.svg/langes-330px-Flag_of_Bhutan.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Bacolod_-_Guimaras_Strait.jpg/330px-Bacolod_-_Guimaras_Strait.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
             "width": 330,
             "height": 220
           },
           "originalimage": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Flag_of_Bhutan.svg/langes-960px-Flag_of_Bhutan.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 900,
-            "height": 600
+            "source": "https://upload.wikimedia.org/wikipedia/commons/3/31/Bacolod_-_Guimaras_Strait.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "width": 1024,
+            "height": 683
           },
           "lang": "es",
           "dir": "ltr",
-          "revision": "176649808",
-          "tid": "f427c0bc-f2a4-11f1-97fa-4c1833c964ec",
-          "timestamp": "2026-12-08T01:16:11Z",
-          "description": "país de Asia del Sur",
-          "description_source": "central",
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/But%C3%A1n",
-              "revisions": "https://es.wikipedia.org/wiki/But%C3%A1n?action=history",
-              "edit": "https://es.wikipedia.org/wiki/But%C3%A1n?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:But%C3%A1n"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/But%C3%A1n",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/But%C3%A1n",
-              "edit": "https://es.wikipedia.org/wiki/But%C3%A1n?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:But%C3%A1n"
-            }
-          },
-          "extract": "Bután es un país del sur de Asia ubicado en la cordillera del Himalaya y sin salida al mar. Limita al norte con la República Popular China y al sur con la India. Se trata de una nación regida por una monarquía constitucional, cuyos órganos y sede de gobierno se hallan en la capital, Timbu. Con una superficie de 40 994 km² y una población inferior a los 800 000 habitantes, Bután es uno de los países más pequeños y con menos población del planeta. Su territorio está dividido en veinte distritos.",
-          "extract_html": "<p><b>Bután</b> es un país del sur de Asia ubicado en la cordillera del Himalaya y sin salida al mar. Limita al norte con la República Popular China y al sur con la India. Se trata de una nación regida por una monarquía constitucional, cuyos órganos y sede de gobierno se hallan en la capital, Timbu. Con una superficie de 40 994 km² y una población inferior a los 800 000 habitantes, Bután es uno de los países más pequeños y con menos población del planeta. Su territorio está dividido en veinte distritos.</p>",
-          "normalizedtitle": "Bután"
-        },
-        {
-          "type": "no-extract",
-          "title": "Anexo:Dirigentes_de_Bután",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-namespace\">Anexo</span><span class=\"mw-page-title-separator\">:</span><span class=\"mw-page-title-main\">Dirigentes de Bután</span></span>",
-          "namespace": {
-            "id": 104,
-            "text": "Anexo"
-          },
-          "wikibase_item": "Q284478",
-          "titles": {
-            "canonical": "Anexo:Dirigentes_de_Bután",
-            "normalized": "Anexo:Dirigentes de Bután",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-namespace\">Anexo</span><span class=\"mw-page-title-separator\">:</span><span class=\"mw-page-title-main\">Dirigentes de Bután</span></span>"
-          },
-          "pageid": 555756,
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "170179981",
-          "tid": "5d619709-b296-11f0-9beb-bb88656e8dd6",
-          "timestamp": "2025-10-26T18:05:33Z",
-          "description": "artículo de lista de Wikimedia",
-          "description_source": "central",
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Anexo%3ADirigentes_de_But%C3%A1n",
-              "revisions": "https://es.wikipedia.org/wiki/Anexo%3ADirigentes_de_But%C3%A1n?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Anexo%3ADirigentes_de_But%C3%A1n?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Anexo_discusi%C3%B3n:Dirigentes_de_But%C3%A1n"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Anexo%3ADirigentes_de_But%C3%A1n",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Anexo%3ADirigentes_de_But%C3%A1n",
-              "edit": "https://es.wikipedia.org/wiki/Anexo%3ADirigentes_de_But%C3%A1n?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Anexo_discusi%C3%B3n:Dirigentes_de_But%C3%A1n"
-            }
-          },
-          "extract": "",
-          "extract_html": "",
-          "normalizedtitle": "Anexo:Dirigentes de Bután"
-        },
-        {
-          "type": "standard",
-          "title": "Jigme_Singye_Wangchuck",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Jigme Singye Wangchuck</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q200273",
-          "titles": {
-            "canonical": "Jigme_Singye_Wangchuck",
-            "normalized": "Jigme Singye Wangchuck",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Jigme Singye Wangchuck</span></span>"
-          },
-          "pageid": 556766,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Jigme_Singye_Wangchuck_2008.jpg/330px-Jigme_Singye_Wangchuck_2008.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 377
-          },
-          "originalimage": {
-            "source": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Jigme_Singye_Wangchuck_2008.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-            "width": 605,
-            "height": 691
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "169838367",
-          "tid": "ed05bd29-a273-11f0-9a48-3352ffc29249",
-          "timestamp": "2025-10-06T05:18:43Z",
-          "description": "cuarto rey de Bután",
-          "description_source": "central",
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Jigme_Singye_Wangchuck",
-              "revisions": "https://es.wikipedia.org/wiki/Jigme_Singye_Wangchuck?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Jigme_Singye_Wangchuck?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Jigme_Singye_Wangchuck"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Jigme_Singye_Wangchuck",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Jigme_Singye_Wangchuck",
-              "edit": "https://es.wikipedia.org/wiki/Jigme_Singye_Wangchuck?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Jigme_Singye_Wangchuck"
-            }
-          },
-          "extract": "Jigme Singye Wangchuck fue Rey Dragón de Bután desde el 24 de julio de 1972, hasta su abdicación en 2006. Fue el cuarto monarca de la dinastía Wangchuck, y el más joven del mundo al momento de su ascenso al trono. Es el padre del actual rey Jigme Khesar Namgyel.",
-          "extract_html": "<p><b>Jigme Singye Wangchuck</b> fue Rey Dragón de Bután desde el 24 de julio de 1972, hasta su abdicación en 2006. Fue el cuarto monarca de la dinastía Wangchuck, y el más joven del mundo al momento de su ascenso al trono. Es el padre del actual rey Jigme Khesar Namgyel.</p>",
-          "normalizedtitle": "Jigme Singye Wangchuck"
-        },
-        {
-          "type": "standard",
-          "title": "Jigme_Khesar_Namgyel_Wangchuck",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Jigme Khesar Namgyel Wangchuck</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q57376",
-          "titles": {
-            "canonical": "Jigme_Khesar_Namgyel_Wangchuck",
-            "normalized": "Jigme Khesar Namgyel Wangchuck",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Jigme Khesar Namgyel Wangchuck</span></span>"
-          },
-          "pageid": 680902,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Jigme_Khesar_Namgyel_Wangchuck_at_the_Enthronement_of_Naruhito.jpg/330px-Jigme_Khesar_Namgyel_Wangchuck_at_the_Enthronement_of_Naruhito.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 475
-          },
-          "originalimage": {
-            "source": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Jigme_Khesar_Namgyel_Wangchuck_at_the_Enthronement_of_Naruhito.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-            "width": 494,
-            "height": 711
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "172989906",
-          "tid": "e64ca847-389d-11f1-88d2-422d66d50994",
-          "timestamp": "2026-04-15T07:37:05Z",
-          "description": "soberano de Bután",
-          "description_source": "central",
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Jigme_Khesar_Namgyel_Wangchuck",
-              "revisions": "https://es.wikipedia.org/wiki/Jigme_Khesar_Namgyel_Wangchuck?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Jigme_Khesar_Namgyel_Wangchuck?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Jigme_Khesar_Namgyel_Wangchuck"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Jigme_Khesar_Namgyel_Wangchuck",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Jigme_Khesar_Namgyel_Wangchuck",
-              "edit": "https://es.wikipedia.org/wiki/Jigme_Khesar_Namgyel_Wangchuck?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Jigme_Khesar_Namgyel_Wangchuck"
-            }
-          },
-          "extract": "Jigme Khesar Namgyel Wangchuck es el actual rey dragón de Bután (Druk Gyalpo). Ascendió al trono en diciembre de 2006 tras la abdicación de su padre, el rey Jigme Singye Wangchuck, convirtiéndose en el monarca reinante más joven del mundo, a la edad de 28 años.",
-          "extract_html": "<p><b>Jigme Khesar Namgyel Wangchuck</b> es el actual rey dragón de Bután <i>(Druk Gyalpo).</i> Ascendió al trono en diciembre de 2006 tras la abdicación de su padre, el rey Jigme Singye Wangchuck, convirtiéndose en el monarca reinante más joven del mundo, a la edad de 28 años.</p>",
-          "normalizedtitle": "Jigme Khesar Namgyel Wangchuck"
-        },
-        {
-          "type": "standard",
-          "title": "Timbu",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Timbu</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q9270",
-          "titles": {
-            "canonical": "Timbu",
-            "normalized": "Timbu",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Timbu</span></span>"
-          },
-          "pageid": 104001,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Thimphu_view_080907.JPG/330px-Thimphu_view_080907.JPG?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 248
-          },
-          "originalimage": {
-            "source": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Thimphu_view_080907.JPG?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-            "width": 2848,
-            "height": 2136
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "176575302",
-          "tid": "1055e629-eecc-11f1-8be8-e0a7361cd912",
-          "timestamp": "2026-12-03T03:46:04Z",
-          "description": "capital de Bután",
+          "revision": "176403572",
+          "tid": "86f50970-e5db-11f1-beb8-f80cd207e905",
+          "timestamp": "2026-11-21T18:44:05Z",
+          "description": "provincia de Filipinas",
           "description_source": "central",
           "coordinates": {
-            "lat": 27.47135,
-            "lon": 89.63367
+            "lat": 10.56666667,
+            "lon": 122.58333333
           },
           "content_urls": {
             "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Timbu",
-              "revisions": "https://es.wikipedia.org/wiki/Timbu?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Timbu?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Timbu"
+              "page": "https://es.wikipedia.org/wiki/Guimar%C3%A1s_(Filipinas)",
+              "revisions": "https://es.wikipedia.org/wiki/Guimar%C3%A1s_(Filipinas)?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Guimar%C3%A1s_(Filipinas)?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Guimar%C3%A1s_(Filipinas)"
             },
             "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Timbu",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Timbu",
-              "edit": "https://es.wikipedia.org/wiki/Timbu?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Timbu"
+              "page": "https://es.wikipedia.org/wiki/Guimar%C3%A1s_(Filipinas)",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Guimar%C3%A1s_(Filipinas)",
+              "edit": "https://es.wikipedia.org/wiki/Guimar%C3%A1s_(Filipinas)?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Guimar%C3%A1s_(Filipinas)"
             }
           },
-          "extract": "Timbu o Timbú es la capital y mayor ciudad del Reino de Bután y del distrito homónimo. Según el censo de 2017, cuenta con una población estimada de 114 551 habitantes. La urbe constituye el mayor centro económico del país, ya que representa un 45 % del producto interior bruto nacional. Es una de las capitales a mayor altitud del mundo, después de ciudades como Quito y Sucre.",
-          "extract_html": "<p><b>Timbu</b> o <b>Timbú</b> es la capital y mayor ciudad del Reino de Bután y del distrito homónimo. Según el censo de 2017, cuenta con una población estimada de <span>114 551</span> habitantes. La urbe constituye el mayor centro económico del país, ya que representa un <span>45 %</span> del producto interior bruto nacional. Es una de las capitales a mayor altitud del mundo, después de ciudades como Quito y Sucre.</p>",
-          "normalizedtitle": "Timbu"
+          "extract": "Guimarás es una provincia insular en la región de Bisayas Occidentales en Filipinas. Su capital es Jordán. La entera isla forma parte del área metropolitana de Iloílo-Guimarás.",
+          "extract_html": "<p><b>Guimarás</b> es una provincia insular en la región de Bisayas Occidentales en Filipinas. Su capital es Jordán. La entera isla forma parte del área metropolitana de Iloílo-Guimarás.</p>",
+          "normalizedtitle": "Guimarás (Filipinas)"
+        },
+        {
+          "type": "standard",
+          "title": "Cebú",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Cebú</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q1467",
+          "titles": {
+            "canonical": "Cebú",
+            "normalized": "Cebú",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Cebú</span></span>"
+          },
+          "pageid": 270490,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Cebu_City.jpg/330px-Cebu_City.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 181
+          },
+          "originalimage": {
+            "source": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Cebu_City.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "width": 1424,
+            "height": 783
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "176477547",
+          "tid": "fea3ac5b-e9ca-11f1-948b-696b10a2a376",
+          "timestamp": "2026-11-26T18:55:49Z",
+          "description": "ciudad de Filipinas y cabecera de la provincia de Cebú",
+          "description_source": "central",
+          "coordinates": {
+            "lat": 10.293,
+            "lon": 123.902
+          },
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Ceb%C3%BA",
+              "revisions": "https://es.wikipedia.org/wiki/Ceb%C3%BA?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Ceb%C3%BA?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Ceb%C3%BA"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Ceb%C3%BA",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Ceb%C3%BA",
+              "edit": "https://es.wikipedia.org/wiki/Ceb%C3%BA?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Ceb%C3%BA"
+            }
+          },
+          "extract": "Cebú es una ciudad filipina situada en la costa oriental de la isla de Cebú, en la región de Bisayas Centrales. Es la cabecera de la provincia de Cebú. Su población es de 814.296 habitantes y 2.775.897 habitantes en la aglomeración .\nCebú es, tras Manila, el centro económico y mercantil más importante de las Filipinas. Cuenta con numerosos parques empresariales, distrito de negocios, universidades, colegios, hospitales y otros servicios. Por otra parte, en sus proximidades se halla la isla de Mactán, que acoge un nutrido turismo.",
+          "extract_html": "<p><b>Cebú</b> es una ciudad filipina situada en la costa oriental de la isla de Cebú, en la región de Bisayas Centrales. Es la cabecera de la provincia de Cebú. Su población es de 814.296 habitantes y 2.775.897 habitantes en la aglomeración .\nCebú es, tras Manila, el centro económico y mercantil más importante de las Filipinas. Cuenta con numerosos parques empresariales, distrito de negocios, universidades, colegios, hospitales y otros servicios. Por otra parte, en sus proximidades se halla la isla de Mactán, que acoge un nutrido turismo.</p>",
+          "normalizedtitle": "Cebú"
         }
       ],
-      "year": 2006
+      "year": 2021
     },
     {
-      "text": "Air Madrid deja de funcionar dejando a 300 000 pasajeros varados en todo el mundo.",
+      "text": "en Cochabamba (Bolivia), el presidente del Estado Plurinacional Evo Morales en frente de una concentración de cientos de miles de personas, confirma de forma oficial su postulación a una tercera reelección al mandato del país (el segundo en las leyes del Estado Plurinacional).",
       "pages": [
         {
           "type": "standard",
-          "title": "Air_Madrid",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Air Madrid</span></span>",
+          "title": "Cochabamba",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Cochabamba</span></span>",
           "namespace": {
             "id": 0,
             "text": ""
           },
-          "wikibase_item": "Q407486",
+          "wikibase_item": "Q183124",
           "titles": {
-            "canonical": "Air_Madrid",
-            "normalized": "Air Madrid",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Air Madrid</span></span>"
+            "canonical": "Cochabamba",
+            "normalized": "Cochabamba",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Cochabamba</span></span>"
           },
-          "pageid": 366566,
+          "pageid": 129534,
           "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Airbus_A330-223_-_Air_Madrid_%28Novair%29_-_SE-RBG_-_LEMD.jpg/330px-Airbus_A330-223_-_Air_Madrid_%28Novair%29_-_SE-RBG_-_LEMD.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Cocha_Noche.jpg/330px-Cocha_Noche.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
             "width": 330,
-            "height": 186
+            "height": 265
           },
           "originalimage": {
-            "source": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Airbus_A330-223_-_Air_Madrid_%28Novair%29_-_SE-RBG_-_LEMD.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-            "width": 2816,
-            "height": 1584
+            "source": "https://upload.wikimedia.org/wikipedia/commons/d/de/Cocha_Noche.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "width": 1401,
+            "height": 1123
           },
           "lang": "es",
           "dir": "ltr",
-          "revision": "172642431",
-          "tid": "2a0822b0-26dd-11f1-ae5e-55c533ac0e63",
-          "timestamp": "2026-03-23T17:24:36Z",
-          "description": "aerolínea de España (2003-2006)",
+          "revision": "175943788",
+          "tid": "f5c32843-cdd9-11f1-9ed5-e76f278e4efd",
+          "timestamp": "2026-10-22T05:32:24Z",
+          "description": "ciudad de Bolivia, capital del departamento de Cochabamba",
+          "description_source": "central",
+          "coordinates": {
+            "lat": -17.3935419,
+            "lon": -66.1570139
+          },
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Cochabamba",
+              "revisions": "https://es.wikipedia.org/wiki/Cochabamba?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Cochabamba?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Cochabamba"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Cochabamba",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Cochabamba",
+              "edit": "https://es.wikipedia.org/wiki/Cochabamba?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Cochabamba"
+            }
+          },
+          "extract": "Cochabamba es una ciudad de Bolivia, capital del departamento homónimo y de la provincia de Cercado. Está ubicada en el centro del país, en los valles centrales de la región subandina, entre el altiplano y los llanos orientales, a una altitud promedio de 2570 m s. n. m. Se extiende por ambas orillas del río Rocha, que atraviesa la ciudad de este a oeste. Con una población de 661 484 habitantes de acuerdo al censo 2024, es la cuarta ciudad más poblada de Bolivia. Cochabamba forma parte de la región metropolitana de Kanata (RMK) que incluye a los municipios de Sacaba, Quillacollo, Colcapirhua, Tiquipaya, Vinto y Sipe Sipe. La población del área metropolitana asciende a los 1.5 millones de habitantes, la tercera del país, según datos oficiales del INE.",
+          "extract_html": "<p><b>Cochabamba</b> es una ciudad de Bolivia, capital del departamento homónimo y de la provincia de Cercado. Está ubicada en el centro del país, en los valles centrales de la región subandina, entre el altiplano y los llanos orientales, a una altitud promedio de 2570 m s. n. m. Se extiende por ambas orillas del río Rocha, que atraviesa la ciudad de este a oeste. Con una población de 661 484 habitantes de acuerdo al censo 2024, es la cuarta ciudad más poblada de Bolivia. Cochabamba forma parte de la región metropolitana de Kanata (RMK) que incluye a los municipios de Sacaba, Quillacollo, Colcapirhua, Tiquipaya, Vinto y Sipe Sipe. La población del área metropolitana asciende a los 1.5 millones de habitantes, la tercera del país, según datos oficiales del INE.</p>",
+          "normalizedtitle": "Cochabamba"
+        },
+        {
+          "type": "standard",
+          "title": "Bolivia",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Bolivia</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q750",
+          "titles": {
+            "canonical": "Bolivia",
+            "normalized": "Bolivia",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Bolivia</span></span>"
+          },
+          "pageid": 110229,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Flag_of_Bolivia.svg/langes-330px-Flag_of_Bolivia.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 225
+          },
+          "originalimage": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Flag_of_Bolivia.svg/langes-1280px-Flag_of_Bolivia.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 1100,
+            "height": 750
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "176748476",
+          "tid": "8e7d8ee5-f7f0-11f1-9add-45a3ee50593a",
+          "timestamp": "2026-12-14T18:59:58Z",
+          "description": "país de América del Sur",
           "description_source": "central",
           "content_urls": {
             "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Air_Madrid",
-              "revisions": "https://es.wikipedia.org/wiki/Air_Madrid?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Air_Madrid?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Air_Madrid"
+              "page": "https://es.wikipedia.org/wiki/Bolivia",
+              "revisions": "https://es.wikipedia.org/wiki/Bolivia?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Bolivia?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Bolivia"
             },
             "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Air_Madrid",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Air_Madrid",
-              "edit": "https://es.wikipedia.org/wiki/Air_Madrid?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Air_Madrid"
+              "page": "https://es.wikipedia.org/wiki/Bolivia",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Bolivia",
+              "edit": "https://es.wikipedia.org/wiki/Bolivia?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Bolivia"
             }
           },
-          "extract": "Air Madrid Líneas Aéreas S.A. fue una aerolínea española. La empresa suspendió sus operaciones de vuelo el 15 de diciembre de 2006.",
-          "extract_html": "<p><b>Air Madrid Líneas Aéreas S.A.</b> fue una aerolínea española. La empresa suspendió sus operaciones de vuelo el 15 de diciembre de 2006.</p>",
-          "normalizedtitle": "Air Madrid"
+          "extract": "Bolivia, oficialmente siendo Estado Plurinacional de Bolivia, es un país soberano ubicado en el oeste de América del Sur, miembro de la Comunidad Andina,constituido políticamente como un Estado social plurinacional, unitario, descentralizado y con autonomías. El país está organizado en nueve departamentos, ciento doce provincias. trescientos cuarenta municipios y tres regiones autónomas especiales.",
+          "extract_html": "<p><b>Bolivia</b>, oficialmente siendo <b>Estado Plurinacional de Bolivia</b>, es un país soberano ubicado en el oeste de América del Sur, miembro de la Comunidad Andina,constituido políticamente como un Estado social plurinacional, unitario, descentralizado y con autonomías. El país está organizado en nueve departamentos, ciento doce provincias. trescientos cuarenta municipios y tres regiones autónomas especiales.</p>",
+          "normalizedtitle": "Bolivia"
+        },
+        {
+          "type": "standard",
+          "title": "Evo_Morales",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Evo Morales</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q42410",
+          "titles": {
+            "canonical": "Evo_Morales",
+            "normalized": "Evo Morales",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Evo Morales</span></span>"
+          },
+          "pageid": 141993,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Evo_Morales_Ayma_%28cropped_3%29.jpg/330px-Evo_Morales_Ayma_%28cropped_3%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 472
+          },
+          "originalimage": {
+            "source": "https://upload.wikimedia.org/wikipedia/commons/5/58/Evo_Morales_Ayma_%28cropped_3%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "width": 1647,
+            "height": 2357
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "176644497",
+          "tid": "c7f1504a-f26e-11f1-8db1-b09c58e474b2",
+          "timestamp": "2026-12-07T18:48:24Z",
+          "description": "presidente de Bolivia de 2006 a 2019",
+          "description_source": "central",
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Evo_Morales",
+              "revisions": "https://es.wikipedia.org/wiki/Evo_Morales?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Evo_Morales?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Evo_Morales"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Evo_Morales",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Evo_Morales",
+              "edit": "https://es.wikipedia.org/wiki/Evo_Morales?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Evo_Morales"
+            }
+          },
+          "extract": "Juan Evo Morales Ayma es un político y sindicalista cocalero boliviano, que se desempeñó como presidente de Bolivia desde el 22 de enero de 2006 hasta el 10 de noviembre de 2019, fecha en que presentó su dimisión debido a una crisis política. Es líder de EVO Pueblo desde marzo de 2025.",
+          "extract_html": "<p><b>Juan Evo Morales Ayma</b> es un político y sindicalista cocalero boliviano, que se desempeñó como presidente de Bolivia desde el 22 de enero de 2006 hasta el 10 de noviembre de 2019, fecha en que presentó su dimisión debido a una crisis política. Es líder de EVO Pueblo desde marzo de 2025.</p>",
+          "normalizedtitle": "Evo Morales"
         }
       ],
-      "year": 2006
+      "year": 2017
+    },
+    {
+      "text": "Bon Jovi publica su tercer álbum en vivo This House Is Not For Sale: Live From The London Palladium.",
+      "pages": [
+        {
+          "type": "standard",
+          "title": "Bon_Jovi",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Bon Jovi</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q259254",
+          "titles": {
+            "canonical": "Bon_Jovi",
+            "normalized": "Bon Jovi",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Bon Jovi</span></span>"
+          },
+          "pageid": 203258,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Bonjoviband2013.png/330px-Bonjoviband2013.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 171
+          },
+          "originalimage": {
+            "source": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Bonjoviband2013.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "width": 1855,
+            "height": 960
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "176307510",
+          "tid": "564a3909-e0e6-11f1-849e-7dc501fe369e",
+          "timestamp": "2026-11-15T11:18:52Z",
+          "description": "banda de rock estadounidense de Nueva Jersey",
+          "description_source": "central",
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Bon_Jovi",
+              "revisions": "https://es.wikipedia.org/wiki/Bon_Jovi?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Bon_Jovi?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Bon_Jovi"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Bon_Jovi",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Bon_Jovi",
+              "edit": "https://es.wikipedia.org/wiki/Bon_Jovi?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Bon_Jovi"
+            }
+          },
+          "extract": "Bon Jovi es una banda estadounidense de rock formada en 1983 en Nueva Jersey por su líder y vocalista, Jon Bon Jovi. La formación actual la completan el teclista David Bryan, el batería Tico Torres, el bajista Hugh McDonald, los guitarristas Phil X y John Shanks, y el percusionista Everett Bradley. El guitarrista Richie Sambora abandonó la formación en 2013 tras haber permanecido treinta años en ella. Es uno de los grupos de rock más exitosos de todos los tiempos, ha vendido más de 130 millones de discos y ofrecido más de 2800 conciertos en cincuenta países. Además está considerado como un icono global de la música y forma parte del Salón de la Fama del Rock and Roll.",
+          "extract_html": "<p><b>Bon Jovi</b> es una banda estadounidense de <i>rock</i> formada en 1983 en Nueva Jersey por su líder y vocalista, Jon Bon Jovi. La formación actual la completan el teclista David Bryan, el batería Tico Torres, el bajista Hugh McDonald, los guitarristas Phil X y John Shanks, y el percusionista Everett Bradley. El guitarrista Richie Sambora abandonó la formación en 2013 tras haber permanecido treinta años en ella. Es uno de los grupos de <i>rock</i> más exitosos de todos los tiempos, ha vendido más de 130 millones de discos y ofrecido más de 2800 conciertos en cincuenta países. Además está considerado como un icono global de la música y forma parte del Salón de la Fama del Rock and Roll.</p>",
+          "normalizedtitle": "Bon Jovi"
+        },
+        {
+          "type": "standard",
+          "title": "This_House_Is_Not_For_Sale:_Live_From_The_London_Palladium",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">This House Is Not For Sale: Live From The London Palladium</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q27980990",
+          "titles": {
+            "canonical": "This_House_Is_Not_For_Sale:_Live_From_The_London_Palladium",
+            "normalized": "This House Is Not For Sale: Live From The London Palladium",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">This House Is Not For Sale: Live From The London Palladium</span></span>"
+          },
+          "pageid": 7692773,
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "157203026",
+          "tid": "2debdf6a-b3d2-11ee-8386-a9bcc1be11ad",
+          "timestamp": "2024-01-15T18:16:19Z",
+          "description": "álbum de Bon Jovi",
+          "description_source": "central",
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/This_House_Is_Not_For_Sale%3A_Live_From_The_London_Palladium",
+              "revisions": "https://es.wikipedia.org/wiki/This_House_Is_Not_For_Sale%3A_Live_From_The_London_Palladium?action=history",
+              "edit": "https://es.wikipedia.org/wiki/This_House_Is_Not_For_Sale%3A_Live_From_The_London_Palladium?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:This_House_Is_Not_For_Sale%3A_Live_From_The_London_Palladium"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/This_House_Is_Not_For_Sale%3A_Live_From_The_London_Palladium",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/This_House_Is_Not_For_Sale%3A_Live_From_The_London_Palladium",
+              "edit": "https://es.wikipedia.org/wiki/This_House_Is_Not_For_Sale%3A_Live_From_The_London_Palladium?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:This_House_Is_Not_For_Sale%3A_Live_From_The_London_Palladium"
+            }
+          },
+          "extract": "This House Is Not For Sale: Live From The London Palladium es el tercer álbum en vivo de la banda de rock estadounidense Bon Jovi, que fue lanzado el 16 de diciembre de 2016. Este disco incluye 15 canciones en vivo pertenecientes al álbum This House Is Not For Sale.",
+          "extract_html": "<p><b>This House Is Not For Sale: Live From The London Palladium</b> es el tercer álbum en vivo de la banda de rock estadounidense Bon Jovi, que fue lanzado el 16 de diciembre de 2016. Este disco incluye 15 canciones en vivo pertenecientes al álbum <i>This House Is Not For Sale</i>.</p>",
+          "normalizedtitle": "This House Is Not For Sale: Live From The London Palladium"
+        }
+      ],
+      "year": 2016
     }
   ]
 }
