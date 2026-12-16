@@ -154,3 +154,4 @@
 
 .chartScrollHint{display:flex;justify-content:center;color:#5a8173;font-size:.7rem;letter-spacing:.03em;margin-top:.35rem;opacity:.8}.indicatorChart .chartGrid line{stroke:#d7e5dd;stroke-dasharray:1.5 2}.dark .indicatorChart .chartGrid line{stroke:#476158}
 .chartAxisLabel{fill:#526b60;font-size:4.6px;font-weight:600}.dark .chartAxisLabel{fill:#c0d0c8}
+.indicatorChartEcharts{touch-action:pan-y;user-select:none;-webkit-user-select:none}.indicatorChartEcharts>div{touch-action:pan-y}
