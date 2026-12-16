@@ -4,7 +4,7 @@
   "totalSeats": 720,
   "assignedSeats": 718,
   "vacantSeats": 2,
-  "checkedAt": "2026-12-14T23:34:54.280Z",
+  "checkedAt": "2026-12-16T01:38:18.870Z",
   "sourceUrl": "https://data.europarl.europa.eu/api/v2/meps/show-current?format=application%2Fld%2Bjson",
   "groups": [
     {
@@ -191,6 +191,6 @@
     "stage": "completed",
     "label": "Composición recalculada desde datos oficiales",
     "progress": 100,
-    "checkedAt": "2026-12-14T23:34:54.280Z"
+    "checkedAt": "2026-12-16T01:38:18.870Z"
   }
 }
