@@ -141,3 +141,5 @@
 .dark .programmeBlocks .measureActions button:nth-child(2){background:#1d4b46!important;border-color:#70cfc0!important;color:#e3fff9!important}
 .programmeBlocks .measureAdmin button{background:#15539a!important;border-color:#15539a!important;color:#fff!important;box-shadow:0 3px 8px rgba(21,83,154,.2)}
 .dark .programmeBlocks .measureAdmin button{background:#6ea6e6!important;border-color:#6ea6e6!important;color:#10243b!important}
+
+.indicatorChartScroll{width:100%;overflow-x:auto;overflow-y:hidden;-webkit-overflow-scrolling:touch;padding-bottom:4px}.indicatorChartScroll .indicatorChart{margin:0}.indicatorIcon{display:inline-block;font-size:1.05em;vertical-align:-.08em;margin-right:.2rem}.chartLabels{display:flex;justify-content:space-between;gap:12px;white-space:nowrap}.chartLabels span{font-variant-numeric:tabular-nums}
