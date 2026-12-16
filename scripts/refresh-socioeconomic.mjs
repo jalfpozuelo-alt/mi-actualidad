@@ -91,20 +91,47 @@ async function fetchReleaseValue(indicator){
 async function fetchIneSeries(indicator){
   const seriesId=indicator.query?.seriesId;
   if(!seriesId) throw new Error('INE: falta seriesId configurado');
+  // 400 monthly observations cover the requested 2000-to-present window;
+  // the final filter below also protects the dataset if INE returns older data.
   const url=`https://servicios.ine.es/wstempus/js/ES/DATOS_SERIE/${seriesId}?nult=400`;
   const response=await fetch(url);
   if(!response.ok) throw new Error(`INE no disponible para ${seriesId}`);
   const json=await response.json();
   const series=Array.isArray(json)?json[0]:json;
   const values=series?.Data||series?.data||[];
-  return values.map(item=>({period:String(item.Anyo??item.periodo??item.Periodo),value:Number(String(item.Valor??item.value).replace(',','.')),publishedAt:new Date().toISOString().slice(0,10),provisional:false})).filter(item=>item.period&&Number.isFinite(item.value));
+  return values.map(item=>({period:String(item.Anyo??item.periodo??item.Periodo),value:Number(String(item.Valor??item.value).replace(',','.')),publishedAt:new Date().toISOString().slice(0,10),provisional:false})).filter(item=>item.period&&Number.isFinite(item.value)&&Number((item.period.match(/\d{4}/)||['0'])[0])>=2000);
+}
+
+function collectObjects(value, out=[]){
+  if(Array.isArray(value)){ for(const item of value) collectObjects(item,out); return out; }
+  if(value && typeof value==='object'){
+    out.push(value);
+    for(const child of Object.values(value)) collectObjects(child,out);
+  }
+  return out;
+}
+
+async function fetchIpcAnnual(indicator){
+  const pages=await Promise.all([1,2,3,4].map(async page=>{
+    const response=await fetch(`https://servicios.ine.es/wstempus/js/ES/SERIES_OPERACION/IPC?page=${page}`);
+    if(!response.ok) throw new Error(`INE IPC catálogo no disponible (${response.status})`);
+    return response.json();
+  }));
+  const candidates=pages.flatMap(page=>collectObjects(page)).filter(item=>{
+    const text=Object.values(item).filter(v=>typeof v==='string').join(' ').toLowerCase();
+    return /general/.test(text) && /anual|interanual/.test(text) && /nacional/.test(text);
+  });
+  const found=candidates.find(item=>typeof item.COD==='string'||typeof item.Id==='string'||typeof item.id==='string');
+  const seriesId=found?.COD||found?.Id||found?.id;
+  if(!seriesId) throw new Error('INE IPC: no se encontró la serie anual del índice general');
+  return fetchIneSeries({...indicator,query:{...indicator.query,seriesId}});
 }
 
 const adapters={
   'deficit-publico': fetchEurostatDeficit,
   'tasa-paro-epa': fetchIneSeries,
-  'produccion-industrial': fetchIneSeries,
-  'arope': fetchIneSeries,
+  'pib-tasa-interanual': fetchIneSeries,
+  'ipc-general': fetchIpcAnnual,
   'paro-registrado': fetchSepe,
   'afiliacion': fetchSeguridadSocial,
   ...Object.fromEntries(Object.keys(PAGE_RULES).map(id=>[id,fetchReleaseValue]))
@@ -134,3 +161,4 @@ const merged=mergeIndicatorDataset(dataset,incoming);
 await fs.writeFile(DATA,JSON.stringify(merged,null,2)+'\n');
 if(errors.length) console.warn(JSON.stringify({checked,errors},null,2));
 console.log(JSON.stringify({checked,updated:Object.keys(incoming),errors:errors.length,message:'Fuentes comprobadas; se publican solo datos nuevos verificables y se conserva el último dato válido ante errores'},null,2));
+
