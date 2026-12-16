@@ -133,3 +133,9 @@
 
 .aiAnswer{box-sizing:border-box;max-width:100%;min-width:0;overflow:hidden;overflow-wrap:anywhere;word-break:break-word}.aiAnswer p{overflow-wrap:anywhere;word-break:break-word}
 @media(max-width:700px){.aiAnswer{font-size:16px;line-height:1.5;padding:12px;max-width:calc(100vw - 24px)}}
+
+.programmeBlocks .measureActions button:first-child{background:#fff3cf!important;border-color:#e0ad3b!important;color:#684b00!important;box-shadow:0 3px 8px rgba(224,173,59,.18)}
+.programmeBlocks .measureActions button:nth-child(2){background:#e5f6f2!important;border-color:#48a99a!important;color:#17685e!important;box-shadow:0 3px 8px rgba(72,169,154,.16)}
+.programmeBlocks .measureActions button:first-child:hover,.programmeBlocks .measureActions button:nth-child(2):hover{filter:brightness(.97);transform:translateY(-1px)}
+.dark .programmeBlocks .measureActions button:first-child{background:#55451f!important;border-color:#e6bc57!important;color:#fff4ce!important}
+.dark .programmeBlocks .measureActions button:nth-child(2){background:#1d4b46!important;border-color:#70cfc0!important;color:#e3fff9!important}
