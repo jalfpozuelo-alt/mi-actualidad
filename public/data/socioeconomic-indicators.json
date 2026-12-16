@@ -310,7 +310,8 @@
       "query": {
         "provider": "INE",
         "cadence": "quarterly",
-        "method": "official-growth"
+        "method": "official-growth",
+        "seriesId": "CNTR6551"
       },
       "schedule": {
         "nextReference": "Cuarto trimestre de 2026",
