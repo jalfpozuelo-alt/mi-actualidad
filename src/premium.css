@@ -143,3 +143,11 @@
 .dark .programmeBlocks .measureAdmin button{background:#6ea6e6!important;border-color:#6ea6e6!important;color:#10243b!important}
 
 .indicatorChartScroll{width:100%;overflow-x:auto;overflow-y:hidden;-webkit-overflow-scrolling:touch;padding-bottom:4px}.indicatorChartScroll .indicatorChart{margin:0}.indicatorIcon{display:inline-block;font-size:1.05em;vertical-align:-.08em;margin-right:.2rem}.chartLabels{display:flex;justify-content:space-between;gap:12px;white-space:nowrap}.chartLabels span{font-variant-numeric:tabular-nums}
+
+.indicatorChart{background:linear-gradient(145deg,#fffdf8,#eef8f3);border:1px solid #d6e5dc;border-radius:16px;padding:.65rem .55rem .5rem;box-shadow:0 6px 18px rgba(31,118,96,.08)}
+.indicatorChart .chartPlot{position:relative}
+.indicatorChart .chartGrid line{stroke:#dbe8e0;stroke-width:.7}
+.indicatorChart .chartLabels{margin-top:.25rem;text-align:center;align-items:center;gap:0!important}
+.indicatorChart .chartLabels span{font-size:.72rem;color:#596b63;overflow:hidden;text-overflow:ellipsis}
+.chartPointDetails{display:flex;justify-content:center;gap:.55rem;margin:.45rem auto 0;padding:.38rem .7rem;width:max-content;max-width:90%;border-radius:999px;background:#1f7660;color:#fff;font-size:.82rem;box-shadow:0 3px 8px rgba(31,118,96,.2)}
+.dark .indicatorChart{background:linear-gradient(145deg,#24342f,#1d2825);border-color:#49685b}.dark .indicatorChart .chartGrid line{stroke:#476158}.dark .indicatorChart .chartLabels span{color:#b7c9c1}
