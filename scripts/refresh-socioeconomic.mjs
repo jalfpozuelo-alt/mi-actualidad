@@ -121,7 +121,16 @@ async function fetchIpcAnnual(indicator){
     const text=Object.values(item).filter(v=>typeof v==='string').join(' ').toLowerCase();
     return /general/.test(text) && /anual|interanual/.test(text) && /nacional/.test(text);
   });
-  const found=candidates.find(item=>typeof item.COD==='string'||typeof item.Id==='string'||typeof item.id==='string');
+  const found=candidates
+    .map(item=>{
+      const text=Object.values(item).filter(v=>typeof v==='string').join(' ').toLowerCase();
+      const score=(/variación anual|variacion anual|tasa anual|interanual/.test(text)?8:0)
+        +(/índice general nacional|indice general nacional/.test(text)?6:0)
+        +(/tasa de variación/.test(text)?2:0);
+      return {item,score};
+    })
+    .filter(x=>typeof (x.item.COD||x.item.Id||x.item.id)==='string')
+    .sort((a,b)=>b.score-a.score)[0]?.item;
   const seriesId=found?.COD||found?.Id||found?.id;
   if(!seriesId) throw new Error('INE IPC: no se encontró la serie anual del índice general');
   return fetchIneSeries({...indicator,query:{...indicator.query,seriesId}});
