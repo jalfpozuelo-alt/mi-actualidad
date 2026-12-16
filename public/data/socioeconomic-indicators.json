@@ -522,8 +522,8 @@
         "nextWindow": "Diciembre de 2026, según calendario del INE",
         "scheduleNote": "Difusión mensual; el dato puede ser provisional y revisarse"
       },
-      "description": "Mide la evolución mensual del volumen de producción de las ramas industriales.",
-      "interpretation": "Un 0,8 % mensual significa que la producción industrial fue un 0,8 % mayor que el mes anterior, según la serie publicada. Una subida apunta a más actividad industrial; una bajada, a menos producción. Conviene mirar también la tasa anual para evitar interpretar un solo mes.",
+      "description": "Mide el nivel de producción industrial de España mediante el índice general del IPI, con base 2021=100.",
+      "interpretation": "Un valor de 100 representa el nivel medio del año base 2021. El valor 109,319 indica el nivel del índice en octubre de 2026; no es un porcentaje. La evolución se interpreta comparando el índice de cada mes con los anteriores.",
       "initialValue": 110.096,
       "initialPeriod": "Septiembre de 2026",
       "initialPublishedAt": "2026-12-04"
