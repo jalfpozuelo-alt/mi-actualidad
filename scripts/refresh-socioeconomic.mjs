@@ -172,3 +172,5 @@ await fs.writeFile(DATA,JSON.stringify(merged,null,2)+'\n');
 if(errors.length) console.warn(JSON.stringify({checked,errors},null,2));
 console.log(JSON.stringify({checked,updated:Object.keys(incoming),errors:errors.length,message:'Fuentes comprobadas; se publican solo datos nuevos verificables y se conserva el último dato válido ante errores'},null,2));
 
+
+// Trigger verified historical GDP refresh.
