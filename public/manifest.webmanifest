@@ -1,9 +1,9 @@
 {
   "name": "MI ACTUALIDAD",
   "short_name": "Actualidad",
-  "start_url": "./",
-  "scope": "./",
-  "id": "./",
+  "start_url": "/",
+  "scope": "/",
+  "id": "/",
   "display": "standalone",
   "background_color": "#f4f1ea",
   "theme_color": "#123e73",
