@@ -1,3 +1,4 @@
+import {validSession} from './auth/_lib.ts';
 const ALLOWED_ORIGINS=["https://jalfpozuelo-alt.github.io","https://mi-actualidad.vercel.app"];
 const REPO="jalfpozuelo-alt/mi-actualidad";
 const API="https://api.github.com";
