@@ -1,7 +1,5 @@
 name: Actualización de indicadores socioeconómicos
 on:
-  push:
-    branches: [main]
   schedule:
     - cron: '15 6 * * *'
       timezone: Europe/Madrid
@@ -23,7 +21,7 @@ jobs:
       - run: npm ci
       - name: Consultar fuentes oficiales y fusionar histórico
         run: npm run refresh-indicators
-      - name: Actualizar resumen del IPC desde el INE
+      - name: Actualizar IPC desde las tablas vigentes del INE
         run: node scripts/refresh-ipc.mjs
       - name: Validar aplicación
         run: npm run check

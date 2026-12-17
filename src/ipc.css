@@ -2,4 +2,4 @@
 /* Keep numeric values and their units together on desktop and mobile. */
 .ipcTable th:not(:first-child),.ipcTable td:not(:first-child){white-space:nowrap}
 @media(max-width:700px){.ipcTable{table-layout:fixed;width:100%;font-size:10px}.ipcTable th,.ipcTable td{padding:7px 4px;white-space:normal;overflow-wrap:anywhere}.ipcTable th:first-child,.ipcTable td:first-child{width:39%}.ipcTable th:nth-child(2),.ipcTable td:nth-child(2){width:17%;white-space:nowrap}.ipcTable th:nth-child(3),.ipcTable td:nth-child(3){width:24%}.ipcTable th:nth-child(4),.ipcTable td:nth-child(4){width:20%}.ipcTable th:not(:first-child),.ipcTable td:not(:first-child){text-align:right}.ipcTable td:not(:first-child){white-space:nowrap}.ipcTable thead th:nth-child(3),.ipcTable thead th:nth-child(4){line-height:1.05}}
-
+.ipcSubgroup{background:#fff8df}.ipcSubgroup th{font-weight:500;padding-left:22px}.dark .ipcSubgroup{background:#3a3525}
