@@ -18,6 +18,8 @@
 .hero{padding-bottom:22px!important}.hero+h2{margin-top:10px!important}
 @media(max-width:600px){.hero{padding-bottom:16px!important}.hero+h2{margin-top:6px!important}}
 
+@media(max-width:700px){.mobileNav{position:fixed!important;z-index:2147483647;transform:translateZ(0);-webkit-transform:translateZ(0);will-change:transform}}
+
 .sourceBias{display:inline-block;width:.78rem;height:.78rem;vertical-align:middle;margin-left:.4rem;border-radius:2px;border:1px solid rgba(0,0,0,.12);box-shadow:none}.sourceBias-radicalLeft{background:#8E44AD}.sourceBias-progressive{background:#DC3545}.sourceBias-liberal{background:#E5B700}.sourceBias-conservative{background:#2563B8}.sourceBias-nationalist{background:#C77732}.sourceBias-radicalRight{background:#23864B}.sourceBias-public,.sourceBias-generalist{background:#9299A3}.sourceBias-state{background:#58616A}.dark .sourceBias{border-color:rgba(255,255,255,.24)}
 
 .storyImage{display:block;width:calc(100% + 36px);height:170px;object-fit:cover;object-position:center;margin:-18px -18px 18px}.dark .storyImage{filter:saturate(.92)}.appError{min-height:100vh;padding:48px 24px;background:#f4f1ea;color:#1d2926}.appError h1{font:700 42px 'Playfair Display',serif}.appError button{border:0;border-radius:8px;padding:12px 16px;background:#b15f3f;color:#fff;font-weight:800}@media(max-width:600px){.storyImage{height:150px;margin:-18px -18px 18px}}
@@ -52,34 +54,6 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #b15f
 .preferenceBulk{display:flex;flex-wrap:wrap;gap:6px;margin:2px 0 4px}
 .preferenceBulk button{border:1px solid #b15f3f;border-radius:6px;background:transparent;color:inherit;padding:6px 8px;font-size:10px;font-weight:700;cursor:pointer}
 .preferenceBulk button:hover{background:#b15f3f;color:#fff}
-.countryMenu{max-height:min(60vh,520px);overflow-y:auto;overscroll-behavior:auto}
+.countryMenu{max-height:min(60vh,520px);overflow-y:auto;overscroll-behavior:contain}
+@media(max-width:700px){.mobileNav>button span{font-size:8px;letter-spacing:-.03em;white-space:nowrap}.mobileNav{gap:0}.mobileNav>button{padding-left:1px;padding-right:1px}}
 
-.indicatorValue{display:block;font-size:1.55rem}.indicatorValue--positive{color:#16803c}.indicatorValue--negative{color:#b42318}.indicatorValue--neutral{color:#1d2926}
-
-.indicatorChart{padding:12px 0}.chartPlot{position:relative}.chartPlot svg{display:block;width:100%;height:200px;overflow:visible}.chartGrid line{stroke:currentColor;stroke-opacity:.16;stroke-width:.7}.chartScale{position:absolute;inset:4px auto 8px 6px;display:flex;flex-direction:column;justify-content:space-between;font-size:.72rem;color:#68736f;pointer-events:none;background:color-mix(in srgb,var(--paper,#f4f1ea) 72%,transparent);padding:0 4px}.chartLabels{display:flex;justify-content:space-between;font-size:.72rem;color:#68736f;margin-left:0;padding-top:6px;gap:8px}.indicatorChart circle{cursor:pointer}
-
-
-@media(max-width:700px){.mobileNav{position:fixed!important;z-index:2147483647;transform:translateZ(0);-webkit-transform:translateZ(0);will-change:transform}}
-
-
-@media(max-width:700px){.mobileNav{position:fixed!important;top:auto!important;left:10px!important;right:10px!important;bottom:calc(8px + env(safe-area-inset-bottom))!important;transform:none!important;-webkit-transform:none!important;will-change:auto!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important}}
-
-
-/* El filtro de países acompaña al contenido durante el scroll. */
-.countryBar{position:static!important;top:auto!important}
-
-
-/* Cabecera más compacta en la vista de seguimiento. */
-@media(max-width:700px){.app>header{padding-bottom:8px}.tracking .sectionHead{padding-top:8px!important}}
-
-
-/* Compactar el salto entre la cabecera y Seguimiento en ambas pestañas. */
-.app>header{padding-bottom:6px}.tracking{padding-top:0}.tracking .sectionHead{padding-top:4px!important;margin-top:0!important;margin-bottom:8px}
-
-
-/* Ajuste final: reducir aproximadamente a la mitad el hueco antes de Seguimiento. */
-.app>header{padding-bottom:0}.tracking{margin-top:-12px}.tracking .sectionHead{padding-top:0!important;margin-top:0!important}
-
-.adminLogin{font-size:.62rem;opacity:.45;color:inherit;text-decoration:none}.adminLogin:hover{opacity:.9}.ownerAccess{font-size:.72rem;color:var(--ink,#17324d);text-decoration:none;border:1px solid currentColor;border-radius:999px;padding:.35rem .65rem;margin-left:.5rem;white-space:nowrap}.dark .ownerAccess{color:#f4f1ea}@media(max-width:700px){.ownerAccess{font-size:.65rem;padding:.28rem .5rem}}
-
-footer{padding-bottom:6rem}
