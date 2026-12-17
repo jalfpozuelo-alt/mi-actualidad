@@ -18,15 +18,15 @@
       "subgroups": [
         {
           "code": "01.1",
-          "name": "Alimentos. Ponderación. ",
+          "name": "Alimentos.",
           "weight": 15.921899999999999,
-          "yearly": null
+          "yearly": 2.1
         },
         {
           "code": "01.2",
-          "name": "Bebidas no alcohólicas. Ponderación. ",
+          "name": "Bebidas no alcohólicas.",
           "weight": 1.4858,
-          "yearly": null
+          "yearly": 6
         }
       ]
     },
@@ -40,15 +40,15 @@
       "subgroups": [
         {
           "code": "02.1",
-          "name": "Bebidas alcohólicas. Ponderación. ",
+          "name": "Bebidas alcohólicas.",
           "weight": 1.4851,
-          "yearly": null
+          "yearly": 1
         },
         {
           "code": "02.3",
-          "name": "Tabaco. Ponderación. ",
+          "name": "Tabaco.",
           "weight": 2.0285,
-          "yearly": null
+          "yearly": 6
         }
       ]
     },
@@ -62,15 +62,15 @@
       "subgroups": [
         {
           "code": "03.1",
-          "name": "Vestido. Ponderación. ",
+          "name": "Vestido.",
           "weight": 2.6568,
-          "yearly": null
+          "yearly": 0.6
         },
         {
           "code": "03.2",
-          "name": "Calzado. Ponderación. ",
+          "name": "Calzado.",
           "weight": 0.9249,
-          "yearly": null
+          "yearly": 0
         }
       ]
     },
@@ -84,27 +84,27 @@
       "subgroups": [
         {
           "code": "04.1",
-          "name": "Pagos reales efectuados de alquiler de la vivienda. Ponderación. ",
+          "name": "Pagos reales efectuados de alquiler de la vivienda.",
           "weight": 3.6442,
-          "yearly": null
+          "yearly": 2.4
         },
         {
           "code": "04.3",
-          "name": "Mantenimiento, reparación y seguridad de la vivienda. Ponderación. ",
+          "name": "Mantenimiento, reparación y seguridad de la vivienda.",
           "weight": 1.1154,
-          "yearly": null
+          "yearly": 2.9
         },
         {
           "code": "04.4",
-          "name": "Suministro de agua y servicios diversos relacionados con la vivienda. Ponderación. ",
+          "name": "Suministro de agua y servicios diversos relacionados con la vivienda.",
           "weight": 2.7195,
-          "yearly": null
+          "yearly": 4.2
         },
         {
           "code": "04.5",
-          "name": "Electricidad, gas y otros combustibles. Ponderación. ",
+          "name": "Electricidad, gas y otros combustibles.",
           "weight": 4.7793,
-          "yearly": null
+          "yearly": 10.7
         }
       ]
     },
@@ -118,39 +118,39 @@
       "subgroups": [
         {
           "code": "05.1",
-          "name": "Muebles, accesorios y alfombras. Ponderación. ",
+          "name": "Muebles, accesorios y alfombras.",
           "weight": 1.24,
-          "yearly": null
+          "yearly": 0.3
         },
         {
           "code": "05.2",
-          "name": "Artículos textiles para el hogar. Ponderación. ",
+          "name": "Artículos textiles para el hogar.",
           "weight": 0.2781,
-          "yearly": null
+          "yearly": -0.7
         },
         {
           "code": "05.3",
-          "name": "Aparatos domésticos. Ponderación. ",
+          "name": "Aparatos domésticos.",
           "weight": 0.649,
-          "yearly": null
+          "yearly": -1.4
         },
         {
           "code": "05.4",
-          "name": "Cristalería, vajilla y utensilios para el hogar. Ponderación. ",
+          "name": "Cristalería, vajilla y utensilios para el hogar.",
           "weight": 0.11910000000000001,
-          "yearly": null
+          "yearly": 0.2
         },
         {
           "code": "05.5",
-          "name": "Herramientas y equipos para el hogar y el jardín. Ponderación. ",
+          "name": "Herramientas y equipos para el hogar y el jardín.",
           "weight": 0.1807,
-          "yearly": null
+          "yearly": -0.2
         },
         {
           "code": "05.6",
-          "name": "Bienes y servicios para el mantenimiento corriente del hogar. Ponderación. ",
+          "name": "Bienes y servicios para el mantenimiento corriente del hogar.",
           "weight": 2.2757,
-          "yearly": null
+          "yearly": 2
         }
       ]
     },
@@ -164,25 +164,25 @@
       "subgroups": [
         {
           "code": "06.1",
-          "name": "Medicamentos y productos sanitarios. Ponderación. ",
+          "name": "Medicamentos y productos sanitarios.",
           "weight": 2.0271999999999997,
-          "yearly": null
+          "yearly": 0.6
         },
         {
           "code": "06.2",
-          "name": "Servicios de cuidados ambulatorios. Ponderación. ",
+          "name": "Servicios de cuidados ambulatorios.",
           "weight": 2.6688,
-          "yearly": null
+          "yearly": 2.8
         },
         {
           "code": "06.3",
-          "name": "Servicios de cuidados hospitalarios. Ponderación. ",
+          "name": "Servicios de cuidados hospitalarios.",
           "weight": 0.479,
-          "yearly": null
+          "yearly": 2.3
         },
         {
           "code": "06.4",
-          "name": "Otros servicios sanitarios. Ponderación. ",
+          "name": "Otros servicios sanitarios.",
           "weight": 0.0534,
           "yearly": null
         }
@@ -198,25 +198,25 @@
       "subgroups": [
         {
           "code": "07.1",
-          "name": "Adquisición de vehículos. Ponderación. ",
+          "name": "Adquisición de vehículos.",
           "weight": 4.4546,
-          "yearly": null
+          "yearly": 1.6
         },
         {
           "code": "07.2",
-          "name": "Utilización de vehículos personales. Ponderación. ",
+          "name": "Utilización de vehículos personales.",
           "weight": 8.442,
-          "yearly": null
+          "yearly": -0.8
         },
         {
           "code": "07.3",
-          "name": "Servicios de transporte de pasajeros. Ponderación. ",
+          "name": "Servicios de transporte de pasajeros.",
           "weight": 2.3686,
-          "yearly": null
+          "yearly": 5.4
         },
         {
           "code": "07.4",
-          "name": "Servicios de transporte de mercancías. Ponderación. ",
+          "name": "Servicios de transporte de mercancías.",
           "weight": 0.20390000000000003,
           "yearly": null
         }
@@ -232,15 +232,15 @@
       "subgroups": [
         {
           "code": "08.1",
-          "name": "Equipos de información y comunicaciones. Ponderación. ",
+          "name": "Equipos de información y comunicaciones.",
           "weight": 1.1382999999999999,
-          "yearly": null
+          "yearly": -6.1
         },
         {
           "code": "08.3",
-          "name": "Servicios de información y comunicaciones. Ponderación. ",
+          "name": "Servicios de información y comunicaciones.",
           "weight": 2.6085000000000003,
-          "yearly": null
+          "yearly": 2.5
         }
       ]
     },
@@ -254,45 +254,45 @@
       "subgroups": [
         {
           "code": "09.1",
-          "name": "Equipos duraderos para fines recreativos. Ponderación. ",
+          "name": "Equipos duraderos para fines recreativos.",
           "weight": 0.10869999999999999,
           "yearly": null
         },
         {
           "code": "09.2",
-          "name": "Otros artículos para fines recreativos. Ponderación. ",
+          "name": "Otros artículos para fines recreativos.",
           "weight": 0.5277000000000001,
-          "yearly": null
+          "yearly": -1.6
         },
         {
           "code": "09.3",
-          "name": "Productos de jardinería y mascotas. Ponderación. ",
+          "name": "Productos de jardinería y mascotas.",
           "weight": 0.5797,
-          "yearly": null
+          "yearly": 1.2
         },
         {
           "code": "09.4",
-          "name": "Servicios para fines recreativos. Ponderación. ",
+          "name": "Servicios para fines recreativos.",
           "weight": 3.5116,
-          "yearly": null
+          "yearly": 1.6
         },
         {
           "code": "09.6",
-          "name": "Servicios culturales. Ponderación. ",
+          "name": "Servicios culturales.",
           "weight": 0.5686,
-          "yearly": null
+          "yearly": 3.1
         },
         {
           "code": "09.7",
-          "name": "Periódicos, libros y artículos de papelería. Ponderación. ",
+          "name": "Periódicos, libros y artículos de papelería.",
           "weight": 0.4868,
-          "yearly": null
+          "yearly": 1.7
         },
         {
           "code": "09.8",
-          "name": "Paquetes turísticos. Ponderación. ",
+          "name": "Paquetes turísticos.",
           "weight": 1.693,
-          "yearly": null
+          "yearly": 2.2
         }
       ]
     },
@@ -306,27 +306,27 @@
       "subgroups": [
         {
           "code": "10.1",
-          "name": "Educación Infantil y Primaria. Ponderación. ",
+          "name": "Educación Infantil y Primaria.",
           "weight": 0.3001,
-          "yearly": null
+          "yearly": 3.1
         },
         {
           "code": "10.2",
-          "name": "Educación Secundaria. Ponderación. ",
+          "name": "Educación Secundaria.",
           "weight": 0.2412,
-          "yearly": null
+          "yearly": 3.5
         },
         {
           "code": "10.4",
-          "name": "Educación Superior. Ponderación. ",
+          "name": "Educación Superior.",
           "weight": 0.4821,
-          "yearly": null
+          "yearly": 2
         },
         {
           "code": "10.5",
-          "name": "Educación no reglada y no formal. Ponderación. ",
+          "name": "Educación no reglada y no formal.",
           "weight": 0.5852,
-          "yearly": null
+          "yearly": 2.2
         }
       ]
     },
@@ -340,15 +340,15 @@
       "subgroups": [
         {
           "code": "11.1",
-          "name": "Servicios de comidas y bebidas. Ponderación. ",
+          "name": "Servicios de comidas y bebidas.",
           "weight": 15.541599999999999,
-          "yearly": null
+          "yearly": 4.1
         },
         {
           "code": "11.2",
-          "name": "Servicios de alojamiento. Ponderación. ",
+          "name": "Servicios de alojamiento.",
           "weight": 1.4910999999999999,
-          "yearly": null
+          "yearly": 6.4
         }
       ]
     },
@@ -362,15 +362,15 @@
       "subgroups": [
         {
           "code": "12.1",
-          "name": "Seguros. Ponderación. ",
+          "name": "Seguros.",
           "weight": 1.0329000000000002,
-          "yearly": null
+          "yearly": 9.1
         },
         {
           "code": "12.2",
-          "name": "Servicios financieros. Ponderación. ",
+          "name": "Servicios financieros.",
           "weight": 1.2338,
-          "yearly": null
+          "yearly": 0
         }
       ]
     },
@@ -384,27 +384,27 @@
       "subgroups": [
         {
           "code": "13.1",
-          "name": "Cuidado personal. Ponderación. ",
+          "name": "Cuidado personal.",
           "weight": 3.0755,
-          "yearly": null
+          "yearly": 1.9
         },
         {
           "code": "13.2",
-          "name": "Otros efectos personales. Ponderación. ",
+          "name": "Otros efectos personales.",
           "weight": 0.4829,
-          "yearly": null
+          "yearly": 6.2
         },
         {
           "code": "13.3",
-          "name": "Protección social. Ponderación. ",
+          "name": "Protección social.",
           "weight": 1.2267,
-          "yearly": null
+          "yearly": 4.4
         },
         {
           "code": "13.9",
-          "name": "Otros servicios. Ponderación. ",
+          "name": "Otros servicios.",
           "weight": 0.8823000000000001,
-          "yearly": null
+          "yearly": 1.5
         }
       ]
     }
@@ -414,3 +414,4 @@
   "available": true,
   "note": "Subgrupos y ponderaciones descargados de las tablas vigentes 76157 y 76145 del INE."
 }
+
