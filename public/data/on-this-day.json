@@ -1,947 +1,767 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "source": "Wikimedia",
   "items": [
     {
-      "text": "En Argentina se realiza el primer vuelo del biplano de escuela y acrobacia Focke-Wulf Fw 44 Stieglitz (I.Ae. 23), producido bajo licencia alemana en la Fábrica Militar de Aviones. Piloto: sargento Santiago S. Germanó.",
+      "text": "En Vanuatu, tiene lugar un potente   terremoto, de 7,3 grados en la escala de Richter, con cuantiosos daños materiales y hasta el momento, decenas de personas fallecidas.",
       "pages": [
         {
           "type": "standard",
-          "title": "Argentina",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Argentina</span></span>",
+          "title": "Vanuatu",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Vanuatu</span></span>",
           "namespace": {
             "id": 0,
             "text": ""
           },
-          "wikibase_item": "Q414",
+          "wikibase_item": "Q686",
           "titles": {
-            "canonical": "Argentina",
-            "normalized": "Argentina",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Argentina</span></span>"
+            "canonical": "Vanuatu",
+            "normalized": "Vanuatu",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Vanuatu</span></span>"
           },
-          "pageid": 10,
+          "pageid": 32402,
           "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Flag_of_Argentina.svg/langes-330px-Flag_of_Argentina.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Flag_of_Vanuatu.svg/langes-330px-Flag_of_Vanuatu.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
             "width": 330,
-            "height": 206
+            "height": 198
           },
           "originalimage": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Flag_of_Argentina.svg/langes-960px-Flag_of_Argentina.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 800,
-            "height": 500
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Flag_of_Vanuatu.svg/langes-960px-Flag_of_Vanuatu.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 600,
+            "height": 360
           },
           "lang": "es",
           "dir": "ltr",
-          "revision": "176720455",
-          "tid": "6ff782ef-f67e-11f1-8eb5-3815e52d8796",
-          "timestamp": "2026-12-12T22:50:33Z",
-          "description": "país de América del Sur",
+          "revision": "176572838",
+          "tid": "2904d49a-eeb1-11f1-8bd8-6bf3580c6003",
+          "timestamp": "2026-12-03T00:33:29Z",
+          "description": "país insular de Oceanía",
           "description_source": "central",
           "content_urls": {
             "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Argentina",
-              "revisions": "https://es.wikipedia.org/wiki/Argentina?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Argentina?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Argentina"
+              "page": "https://es.wikipedia.org/wiki/Vanuatu",
+              "revisions": "https://es.wikipedia.org/wiki/Vanuatu?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Vanuatu?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Vanuatu"
             },
             "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Argentina",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Argentina",
-              "edit": "https://es.wikipedia.org/wiki/Argentina?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Argentina"
+              "page": "https://es.wikipedia.org/wiki/Vanuatu",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Vanuatu",
+              "edit": "https://es.wikipedia.org/wiki/Vanuatu?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Vanuatu"
             }
           },
-          "extract": "Argentina, oficialmente República Argentina, es un país soberano ubicado en el extremo sur y sudeste de América del Sur. Adopta la forma de gobierno democrática, federal, representativa y republicana. Se constituye como un país federal descentralizado, compuesto por veintitrés provincias más la Ciudad Autónoma de Buenos Aires, designada como capital federal.",
-          "extract_html": "<p><b>Argentina</b>, oficialmente <b>República Argentina</b>, es un país soberano ubicado en el extremo sur y sudeste de América del Sur. Adopta la forma de gobierno democrática, federal, representativa y republicana. Se constituye como un país federal descentralizado, compuesto por veintitrés provincias más la Ciudad Autónoma de Buenos Aires, designada como capital federal.</p>",
-          "normalizedtitle": "Argentina"
+          "extract": "Vanuatu, oficialmente la República de Vanuatu, es un país soberano insular ubicado en Oceanía, localizado en el océano Pacífico Sur. El archipiélago, que es de origen volcánico, se encuentra a unos 1750 km al este de Australia, 500 km al noreste de Nueva Caledonia, al oeste de Fiyi y al sur de las Islas Salomón, cerca de Nueva Guinea. Su nombre inicial fue Austrialia del Espíritu Santo, y posteriormente los ingleses le cambiaron el nombre al de Nuevas Hébridas.",
+          "extract_html": "<p><b>Vanuatu</b>, oficialmente la <b>República de Vanuatu</b>, es un país soberano insular ubicado en Oceanía, localizado en el océano Pacífico Sur. El archipiélago, que es de origen volcánico, se encuentra a unos 1750 km al este de Australia, 500 km al noreste de Nueva Caledonia, al oeste de Fiyi y al sur de las Islas Salomón, cerca de Nueva Guinea. Su nombre inicial fue <i>Austrialia del Espíritu Santo</i>, y posteriormente los ingleses le cambiaron el nombre al de <i>Nuevas Hébridas.</i></p>",
+          "normalizedtitle": "Vanuatu"
         },
         {
           "type": "standard",
-          "title": "I.Ae._23",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">I.Ae. 23</span></span>",
+          "title": "Terremoto_de_Port_Vila_de_2024",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Terremoto de Port Vila de 2024</span></span>",
           "namespace": {
             "id": 0,
             "text": ""
           },
-          "wikibase_item": "Q5390216",
+          "wikibase_item": "Q131457095",
           "titles": {
-            "canonical": "I.Ae._23",
-            "normalized": "I.Ae. 23",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">I.Ae. 23</span></span>"
+            "canonical": "Terremoto_de_Port_Vila_de_2024",
+            "normalized": "Terremoto de Port Vila de 2024",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Terremoto de Port Vila de 2024</span></span>"
           },
-          "pageid": 637320,
+          "pageid": 11070417,
           "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/IA23.jpg/330px-IA23.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/2024-12-17_Port-Vila%2C_Vanuatu_M7.3_earthquake_shakemap_%28USGS%29.jpg/330px-2024-12-17_Port-Vila%2C_Vanuatu_M7.3_earthquake_shakemap_%28USGS%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
             "width": 330,
-            "height": 207
+            "height": 409
           },
           "originalimage": {
-            "source": "https://upload.wikimedia.org/wikipedia/commons/a/a6/IA23.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-            "width": 640,
-            "height": 402
+            "source": "https://upload.wikimedia.org/wikipedia/commons/d/d7/2024-12-17_Port-Vila%2C_Vanuatu_M7.3_earthquake_shakemap_%28USGS%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "width": 787,
+            "height": 975
           },
           "lang": "es",
           "dir": "ltr",
-          "revision": "170901554",
-          "tid": "480ea4ec-d57e-11f0-aa01-07bdacd1e1aa",
-          "timestamp": "2025-12-10T04:11:20Z",
-          "description": "avión fabricado por FMA",
-          "description_source": "central",
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/I.Ae._23",
-              "revisions": "https://es.wikipedia.org/wiki/I.Ae._23?action=history",
-              "edit": "https://es.wikipedia.org/wiki/I.Ae._23?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:I.Ae._23"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/I.Ae._23",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/I.Ae._23",
-              "edit": "https://es.wikipedia.org/wiki/I.Ae._23?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:I.Ae._23"
-            }
-          },
-          "extract": "El I.Ae. 23 fue un avión biplano de entrenamiento primario y acrobático construido por la Fábrica Militar de Aviones (FMA) de Argentina. Era conocido como \"Focke-Wulf de Madera\", por tratarse esencialmente de un biplano alemán Focke-Wulf Fw 44 J construido bajo licencia con madera argentina.",
-          "extract_html": "<p>El <b>I.Ae. 23</b> fue un avión biplano de entrenamiento primario y acrobático construido por la Fábrica Militar de Aviones (FMA) de Argentina. Era conocido como \"Focke-Wulf de Madera\", por tratarse esencialmente de un biplano alemán Focke-Wulf Fw 44 J construido bajo licencia con madera argentina.</p>",
-          "normalizedtitle": "I.Ae. 23"
-        },
-        {
-          "type": "standard",
-          "title": "Fábrica_Militar_de_Aviones",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Fábrica Militar de Aviones</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q97446386",
-          "titles": {
-            "canonical": "Fábrica_Militar_de_Aviones",
-            "normalized": "Fábrica Militar de Aviones",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Fábrica Militar de Aviones</span></span>"
-          },
-          "pageid": 9515027,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Emblema-de-la-Fabrica-Militar-de-Aviones.svg/langes-330px-Emblema-de-la-Fabrica-Militar-de-Aviones.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 354
-          },
-          "originalimage": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Emblema-de-la-Fabrica-Militar-de-Aviones.svg/langes-960px-Emblema-de-la-Fabrica-Militar-de-Aviones.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 512,
-            "height": 550
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "174827844",
-          "tid": "dffafa84-96da-11f1-8464-f44348e70e1d",
-          "timestamp": "2026-08-13T05:50:23Z",
-          "description": "ex fábrica de la fuerza aérea de Argentina",
-          "description_source": "central",
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/F%C3%A1brica_Militar_de_Aviones",
-              "revisions": "https://es.wikipedia.org/wiki/F%C3%A1brica_Militar_de_Aviones?action=history",
-              "edit": "https://es.wikipedia.org/wiki/F%C3%A1brica_Militar_de_Aviones?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:F%C3%A1brica_Militar_de_Aviones"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/F%C3%A1brica_Militar_de_Aviones",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/F%C3%A1brica_Militar_de_Aviones",
-              "edit": "https://es.wikipedia.org/wiki/F%C3%A1brica_Militar_de_Aviones?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:F%C3%A1brica_Militar_de_Aviones"
-            }
-          },
-          "extract": "La Fábrica Militar de Aviones (FMA) fue una planta de diseño, prueba y fabricación de aviones de la Fuerza Aérea Argentina. Fue privatizada en 1995 y entregada a LMAASA, y luego fue re-estatizada en 2009 fundándose la actual FAdeA.",
-          "extract_html": "<p>La <b>Fábrica Militar de Aviones</b> (<b>FMA</b>) fue una planta de diseño, prueba y fabricación de aviones de la Fuerza Aérea Argentina. Fue privatizada en 1995 y entregada a LMAASA, y luego fue re-estatizada en 2009 fundándose la actual FAdeA.</p>",
-          "normalizedtitle": "Fábrica Militar de Aviones"
-        }
-      ],
-      "year": 1937
-    },
-    {
-      "text": "en México, Sebastián Vizcaíno es el primer europeo que arriba a la bahía de Monterrey, en la que funda el puerto del mismo nombre.",
-      "pages": [
-        {
-          "type": "standard",
-          "title": "México",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">México</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q96",
-          "titles": {
-            "canonical": "México",
-            "normalized": "México",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">México</span></span>"
-          },
-          "pageid": 1830,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Flag_of_Mexico.svg/langes-330px-Flag_of_Mexico.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 189
-          },
-          "originalimage": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Flag_of_Mexico.svg/langes-1280px-Flag_of_Mexico.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 980,
-            "height": 560
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "176664400",
-          "tid": "95c71396-f36e-11f1-bf7d-7f0573c8111a",
-          "timestamp": "2026-12-09T01:19:31Z",
-          "description": "país de América del Norte",
-          "description_source": "central",
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/M%C3%A9xico",
-              "revisions": "https://es.wikipedia.org/wiki/M%C3%A9xico?action=history",
-              "edit": "https://es.wikipedia.org/wiki/M%C3%A9xico?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:M%C3%A9xico"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/M%C3%A9xico",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/M%C3%A9xico",
-              "edit": "https://es.wikipedia.org/wiki/M%C3%A9xico?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:M%C3%A9xico"
-            }
-          },
-          "extract": "México, oficialmente Estados Unidos Mexicanos, es un país soberano ubicado en la parte meridional de América del Norte; su capital y ciudad más poblada es la Ciudad de México. De acuerdo con la constitución vigente, su forma de gobierno consiste en una república representativa, democrática, laica y federal, compuesta por 32 entidades federativas.",
-          "extract_html": "<p><b>México</b>, oficialmente <b>Estados Unidos Mexicanos</b>, es un país soberano ubicado en la parte meridional de América del Norte; su capital y ciudad más poblada es la Ciudad de México. De acuerdo con la constitución vigente, su forma de gobierno consiste en una república representativa, democrática, laica y federal, compuesta por 32 entidades federativas.</p>",
-          "normalizedtitle": "México"
-        },
-        {
-          "type": "standard",
-          "title": "Sebastián_Vizcaíno",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Sebastián Vizcaíno</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q141710",
-          "titles": {
-            "canonical": "Sebastián_Vizcaíno",
-            "normalized": "Sebastián Vizcaíno",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Sebastián Vizcaíno</span></span>"
-          },
-          "pageid": 93976,
-          "thumbnail": {
-            "source": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Vizcaino.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-            "width": 329,
-            "height": 400
-          },
-          "originalimage": {
-            "source": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Vizcaino.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-            "width": 329,
-            "height": 400
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "169102964",
-          "tid": "b09521ef-7ebc-11f0-ba1c-e82c8266826c",
-          "timestamp": "2025-08-21T18:28:53Z",
-          "description": "marino, explorador y embajador español (1548-1623)",
-          "description_source": "central",
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Sebasti%C3%A1n_Vizca%C3%ADno",
-              "revisions": "https://es.wikipedia.org/wiki/Sebasti%C3%A1n_Vizca%C3%ADno?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Sebasti%C3%A1n_Vizca%C3%ADno?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Sebasti%C3%A1n_Vizca%C3%ADno"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Sebasti%C3%A1n_Vizca%C3%ADno",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Sebasti%C3%A1n_Vizca%C3%ADno",
-              "edit": "https://es.wikipedia.org/wiki/Sebasti%C3%A1n_Vizca%C3%ADno?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Sebasti%C3%A1n_Vizca%C3%ADno"
-            }
-          },
-          "extract": "Sebastián Vizcaíno fue un comerciante, militar, explorador y diplomático español que es recordado por haber realizado un viaje para cartografiar las costas del océano Pacífico de la actual California y haber sido el primer embajador de España en Japón.",
-          "extract_html": "<p><b>Sebastián Vizcaíno</b> fue un comerciante, militar, explorador y diplomático español que es recordado por haber realizado un viaje para cartografiar las costas del océano Pacífico de la actual California y haber sido el primer embajador de España en Japón.</p>",
-          "normalizedtitle": "Sebastián Vizcaíno"
-        },
-        {
-          "type": "standard",
-          "title": "Bahía_de_Monterrey",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Bahía de Monterrey</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q584588",
-          "titles": {
-            "canonical": "Bahía_de_Monterrey",
-            "normalized": "Bahía de Monterrey",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Bahía de Monterrey</span></span>"
-          },
-          "pageid": 2035026,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/South_Monterey_Bay.jpg/330px-South_Monterey_Bay.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 220
-          },
-          "originalimage": {
-            "source": "https://upload.wikimedia.org/wikipedia/commons/8/88/South_Monterey_Bay.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-            "width": 3072,
-            "height": 2048
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "174956329",
-          "tid": "fe996cfd-9d44-11f1-8b41-bba488ae9a52",
-          "timestamp": "2026-08-21T09:45:08Z",
-          "description": "bahía del océano Pacífico en California, Estados Unidos",
+          "revision": "176724770",
+          "tid": "021e7da1-f6bd-11f1-9c82-a876a9ee27c8",
+          "timestamp": "2026-12-13T06:18:27Z",
+          "description": "movimiento telúrico violento, de 7.3 Mw, ocurrido en la capital de Vanuatu",
           "description_source": "central",
           "coordinates": {
-            "lat": 36.8,
-            "lon": -121.9
+            "lat": -17.686,
+            "lon": 168.034
           },
           "content_urls": {
             "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Bah%C3%ADa_de_Monterrey",
-              "revisions": "https://es.wikipedia.org/wiki/Bah%C3%ADa_de_Monterrey?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Bah%C3%ADa_de_Monterrey?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Bah%C3%ADa_de_Monterrey"
+              "page": "https://es.wikipedia.org/wiki/Terremoto_de_Port_Vila_de_2024",
+              "revisions": "https://es.wikipedia.org/wiki/Terremoto_de_Port_Vila_de_2024?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Terremoto_de_Port_Vila_de_2024?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Terremoto_de_Port_Vila_de_2024"
             },
             "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Bah%C3%ADa_de_Monterrey",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Bah%C3%ADa_de_Monterrey",
-              "edit": "https://es.wikipedia.org/wiki/Bah%C3%ADa_de_Monterrey?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Bah%C3%ADa_de_Monterrey"
+              "page": "https://es.wikipedia.org/wiki/Terremoto_de_Port_Vila_de_2024",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Terremoto_de_Port_Vila_de_2024",
+              "edit": "https://es.wikipedia.org/wiki/Terremoto_de_Port_Vila_de_2024?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Terremoto_de_Port_Vila_de_2024"
             }
           },
-          "extract": "La bahía de Monterrey es una bahía del océano Pacífico, en la costa de California, Estados Unidos, al sur de San Francisco y San José, entre Santa Cruz y Monterrey. La bahía, casi semicircular, está rodeada por un segmento de la Ruta Estatal 1, en la cual conecta hacia Santa Cruz en el extremo norte y hacia Monterrey en el extremo sur, en la península de Monterrey. El «área de la bahía de Monterrey» es un coloquialismo local que a veces se usa para describir la totalidad de las comunidades de la costa central de los condados de Santa Cruz y Monterrey.",
-          "extract_html": "<p>La <b>bahía de Monterrey</b> es una bahía del océano Pacífico, en la costa de California, Estados Unidos, al sur de San Francisco y San José, entre Santa Cruz y Monterrey. La bahía, casi semicircular, está rodeada por un segmento de la Ruta Estatal 1, en la cual conecta hacia Santa Cruz en el extremo norte y hacia Monterrey en el extremo sur, en la península de Monterrey. El «área de la bahía de Monterrey» es un coloquialismo local que a veces se usa para describir la totalidad de las comunidades de la costa central de los condados de Santa Cruz y Monterrey.</p>",
-          "normalizedtitle": "Bahía de Monterrey"
-        },
+          "extract": "El terremoto de Port Vila fue un sismo, ocurrido a las 12:47:26 del 17 de diciembre de 2024, que afectó a dicho puerto, la capital de Vanuatu, con una magnitud de 7.3. El movimiento telúrico provocó 16 muertos y más de 200 heridos, siendo este el más mortífero en la historia de Vanuatu.",
+          "extract_html": "<p>El <b>terremoto de Port Vila</b> fue un sismo, ocurrido a las 12:47:26 del 17 de diciembre de 2024, que afectó a dicho puerto, la capital de Vanuatu, con una magnitud de 7.3. El movimiento telúrico provocó 16 muertos y más de 200 heridos, siendo este el más mortífero en la historia de Vanuatu.</p>",
+          "normalizedtitle": "Terremoto de Port Vila de 2024"
+        }
+      ],
+      "year": 2024
+    },
+    {
+      "text": "RBD da su último concierto en Ciudad de México definitivamente.",
+      "pages": [
         {
           "type": "standard",
-          "title": "Monterrey",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Monterrey</span></span>",
+          "title": "RBD",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">RBD</span></span>",
           "namespace": {
             "id": 0,
             "text": ""
           },
-          "wikibase_item": "Q81033",
+          "wikibase_item": "Q211528",
           "titles": {
-            "canonical": "Monterrey",
-            "normalized": "Monterrey",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Monterrey</span></span>"
+            "canonical": "RBD",
+            "normalized": "RBD",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">RBD</span></span>"
           },
-          "pageid": 28737,
+          "pageid": 235284,
           "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/View_of_Monterrey_%282015%29.jpg/330px-View_of_Monterrey_%282015%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/RBD_in_Brazil_in_February_2006_01_%28cropped%29.jpg/330px-RBD_in_Brazil_in_February_2006_01_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 330
+          },
+          "originalimage": {
+            "source": "https://upload.wikimedia.org/wikipedia/commons/c/c5/RBD_in_Brazil_in_February_2006_01_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "width": 1500,
+            "height": 1500
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "176275894",
+          "tid": "ab812063-df11-11f1-82e6-64c8e552b2e5",
+          "timestamp": "2026-11-13T03:24:01Z",
+          "description": "grupo musical mexicano",
+          "description_source": "central",
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/RBD",
+              "revisions": "https://es.wikipedia.org/wiki/RBD?action=history",
+              "edit": "https://es.wikipedia.org/wiki/RBD?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:RBD"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/RBD",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/RBD",
+              "edit": "https://es.wikipedia.org/wiki/RBD?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:RBD"
+            }
+          },
+          "extract": "RBD fue un grupo mexicano que ganó popularidad de la telenovela Rebelde (2004-2006). Fue formado originalmente por Anahí, Dulce María, Maite Perroni, Alfonso Herrera, Christopher Uckermann y Christian Chávez. Creado por Pedro Damián, dentro de la telenovela Rebelde, el grupo consiguió fama internacional desde su formación en 2004 hasta su separación en 2009, vendiendo más de 15 millones de récords, convirtiéndose en uno de los actos latinos con mayores ventas de todos los tiempos.",
+          "extract_html": "<p><b>RBD</b> fue un grupo mexicano que ganó popularidad de la telenovela <i>Rebelde</i> (2004-2006). Fue formado originalmente por Anahí, Dulce María, Maite Perroni, Alfonso Herrera, Christopher Uckermann y Christian Chávez. Creado por Pedro Damián, dentro de la telenovela <i>Rebelde</i>, el grupo consiguió fama internacional desde su formación en 2004 hasta su separación en 2009, vendiendo más de 15 millones de récords, convirtiéndose en uno de los actos latinos con mayores ventas de todos los tiempos.</p>",
+          "normalizedtitle": "RBD"
+        },
+        {
+          "type": "standard",
+          "title": "Ciudad_de_México",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Ciudad de México</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q1489",
+          "titles": {
+            "canonical": "Ciudad_de_México",
+            "normalized": "Ciudad de México",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Ciudad de México</span></span>"
+          },
+          "pageid": 122118,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Catedral_Metropolitana_de_la_Ciudad_de_M%C3%A9xico_1.jpg/330px-Catedral_Metropolitana_de_la_Ciudad_de_M%C3%A9xico_1.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
             "width": 330,
             "height": 186
           },
           "originalimage": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/View_of_Monterrey_%282015%29.jpg/3840px-View_of_Monterrey_%282015%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 6000,
-            "height": 3375
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Catedral_Metropolitana_de_la_Ciudad_de_M%C3%A9xico_1.jpg/3840px-Catedral_Metropolitana_de_la_Ciudad_de_M%C3%A9xico_1.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 3921,
+            "height": 2206
           },
           "lang": "es",
           "dir": "ltr",
-          "revision": "176433494",
-          "tid": "39f66b71-e770-11f1-9689-fed97abb68d7",
-          "timestamp": "2026-11-23T19:01:02Z",
-          "description": "capital del estado de Nuevo León, México",
+          "revision": "176694592",
+          "tid": "ea0ff73a-f51c-11f1-8e9c-767bd00fdba5",
+          "timestamp": "2026-12-11T04:39:56Z",
+          "description": "capital de México",
           "description_source": "central",
           "coordinates": {
-            "lat": 25.68444444,
-            "lon": -100.31805556
+            "lat": 19.353773,
+            "lon": -99.13589
           },
           "content_urls": {
             "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Monterrey",
-              "revisions": "https://es.wikipedia.org/wiki/Monterrey?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Monterrey?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Monterrey"
+              "page": "https://es.wikipedia.org/wiki/Ciudad_de_M%C3%A9xico",
+              "revisions": "https://es.wikipedia.org/wiki/Ciudad_de_M%C3%A9xico?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Ciudad_de_M%C3%A9xico?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Ciudad_de_M%C3%A9xico"
             },
             "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Monterrey",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Monterrey",
-              "edit": "https://es.wikipedia.org/wiki/Monterrey?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Monterrey"
+              "page": "https://es.wikipedia.org/wiki/Ciudad_de_M%C3%A9xico",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Ciudad_de_M%C3%A9xico",
+              "edit": "https://es.wikipedia.org/wiki/Ciudad_de_M%C3%A9xico?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Ciudad_de_M%C3%A9xico"
             }
           },
-          "extract": "Monterrey es una metrópoli mexicana, cabecera del municipio de Monterrey, capital y ciudad más poblada del estado de Nuevo León. Se encuentra en las faldas de la Sierra Madre Oriental en la región noreste de México. Su zona metropolitana es considerada la ciudad más rica de América Latina, y alberga el municipio de San Pedro Garza García, que es considerado el municipio con el PIB per capita más alto de los municipios de México y Latinoamérica.",
-          "extract_html": "<p><b>Monterrey</b> es una metrópoli mexicana, cabecera del municipio de Monterrey, capital y ciudad más poblada del estado de Nuevo León. Se encuentra en las faldas de la Sierra Madre Oriental en la región noreste de México. Su zona metropolitana es considerada la ciudad más rica de América Latina, y alberga el municipio de San Pedro Garza García, que es considerado el municipio con el PIB per capita más alto de los municipios de México y Latinoamérica.</p>",
-          "normalizedtitle": "Monterrey"
+          "extract": "La Ciudad de México, antes denominada también México, Distrito Federal, es la capital de los Estados Unidos Mexicanos, sede de los Poderes de la Unión y una de las entidades federativas que, junto con los treinta y un estados, conforman el país. Está dividida en dieciséis demarcaciones territoriales. Se localiza en el valle de México en la región centro sur del país; colinda al norte, oeste y este con el Estado de México y al sur con Morelos. Tiene una extensión territorial de 1495 km², lo que representa el 0.1 % del territorio nacional, siendo la entidad más pequeña del país.",
+          "extract_html": "<p>La <b>Ciudad de México</b>, antes denominada también <b>México, Distrito Federal</b>, es la capital de los Estados Unidos Mexicanos, sede de los Poderes de la Unión y una de las entidades federativas que, junto con los treinta y un estados, conforman el país. Está dividida en dieciséis demarcaciones territoriales. Se localiza en el valle de México en la región centro sur del país; colinda al norte, oeste y este con el Estado de México y al sur con Morelos. Tiene una extensión territorial de 1495 km², lo que representa el 0.1 % del territorio nacional, siendo la entidad más pequeña del país.</p>",
+          "normalizedtitle": "Ciudad de México"
         }
       ],
-      "year": 1602
+      "year": 2023
     },
     {
-      "text": "Se publica Five Nights at Freddy's: Security Breach (FNaF 9) el noveno juego de la franquicia.",
+      "text": "En la Exhacienda de Salvatierra en Guanajuato un grupo de jóvenes celebraba una posada al momento en que un grupo armado ingresó al lugar y disparó en contra de ellos Como saldo 11 personas fallecidas en el lugar.",
+      "pages": [],
+      "year": 2023
+    },
+    {
+      "text": "en Catar, se disputó el tercer lugar de la Copa Mundial de Fútbol de Catar 2022 donde la Selección de Croacia le ganó a la Selección Marroquí 2 a 1 quedando así el tercer puesto del torneo.",
       "pages": [
         {
           "type": "standard",
-          "title": "Five_Nights_at_Freddy's:_Security_Breach",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Five Nights at Freddy&#039;s: Security Breach</span></span>",
+          "title": "Copa_Mundial_de_Fútbol",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Copa Mundial de Fútbol</span></span>",
           "namespace": {
             "id": 0,
             "text": ""
           },
-          "wikibase_item": "Q97479056",
+          "wikibase_item": "Q19317",
           "titles": {
-            "canonical": "Five_Nights_at_Freddy's:_Security_Breach",
-            "normalized": "Five Nights at Freddy's: Security Breach",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Five Nights at Freddy&#039;s: Security Breach</span></span>"
+            "canonical": "Copa_Mundial_de_Fútbol",
+            "normalized": "Copa Mundial de Fútbol",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Copa Mundial de Fútbol</span></span>"
           },
-          "pageid": 10122454,
+          "pageid": 8915,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/FIFA_World_Cup_Trophy_photo_by_Djuradj_Vujcic.jpg/330px-FIFA_World_Cup_Trophy_photo_by_Djuradj_Vujcic.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 447
+          },
+          "originalimage": {
+            "source": "https://upload.wikimedia.org/wikipedia/commons/c/ce/FIFA_World_Cup_Trophy_photo_by_Djuradj_Vujcic.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "width": 723,
+            "height": 980
+          },
           "lang": "es",
           "dir": "ltr",
-          "revision": "176385882",
-          "tid": "d7466e33-e4f6-11f1-9bff-e325d4395e48",
-          "timestamp": "2026-11-20T15:27:05Z",
-          "description": "videojuego de 2021",
+          "revision": "176064928",
+          "tid": "adc38576-d411-11f1-b0ea-97a157f8c650",
+          "timestamp": "2026-10-30T03:26:22Z",
+          "description": "torneo internacional de fútbol masculino a nivel de selecciones nacionales",
           "description_source": "central",
           "content_urls": {
             "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Five_Nights_at_Freddy's%3A_Security_Breach",
-              "revisions": "https://es.wikipedia.org/wiki/Five_Nights_at_Freddy's%3A_Security_Breach?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Five_Nights_at_Freddy's%3A_Security_Breach?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Five_Nights_at_Freddy's%3A_Security_Breach"
+              "page": "https://es.wikipedia.org/wiki/Copa_Mundial_de_F%C3%BAtbol",
+              "revisions": "https://es.wikipedia.org/wiki/Copa_Mundial_de_F%C3%BAtbol?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Copa_Mundial_de_F%C3%BAtbol?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Copa_Mundial_de_F%C3%BAtbol"
             },
             "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Five_Nights_at_Freddy's%3A_Security_Breach",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Five_Nights_at_Freddy's%3A_Security_Breach",
-              "edit": "https://es.wikipedia.org/wiki/Five_Nights_at_Freddy's%3A_Security_Breach?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Five_Nights_at_Freddy's%3A_Security_Breach"
+              "page": "https://es.wikipedia.org/wiki/Copa_Mundial_de_F%C3%BAtbol",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Copa_Mundial_de_F%C3%BAtbol",
+              "edit": "https://es.wikipedia.org/wiki/Copa_Mundial_de_F%C3%BAtbol?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Copa_Mundial_de_F%C3%BAtbol"
             }
           },
-          "extract": "Five Nights at Freddy's: Security Breach es un videojuego de terror y supervivencia en primera persona de 2021 desarrollado por Steel Wool Studios y publicado por ScottGames. Es la novena entrega principal de la serie Five Nights at Freddy's. Ambientado en un gran complejo de entretenimiento, el jugador asume el papel de un joven llamado Gregory, quien debe evadir a las hostiles mascotas animatrónicas del complejo, así como al guardia nocturno, intentando sobrevivir hasta la mañana. El juego presenta diferencias significativas con respecto a otras entregas de la franquicia, entre las que destaca la jugabilidad de libre movimiento.",
-          "extract_html": "<p><i><b>Five Nights at Freddy's: Security Breach</b></i> es un videojuego de terror y supervivencia en primera persona de 2021 desarrollado por Steel Wool Studios y publicado por ScottGames. Es la novena entrega principal de la serie <i>Five Nights at Freddy's</i>. Ambientado en un gran complejo de entretenimiento, el jugador asume el papel de un joven llamado Gregory, quien debe evadir a las hostiles mascotas animatrónicas del complejo, así como al guardia nocturno, intentando sobrevivir hasta la mañana. El juego presenta diferencias significativas con respecto a otras entregas de la franquicia, entre las que destaca la jugabilidad de libre movimiento.</p>",
-          "normalizedtitle": "Five Nights at Freddy's: Security Breach"
+          "extract": "La Copa Mundial de la FIFA, también conocida como Copa Mundial de Fútbol, Copa del Mundo o simplemente Mundial, es el principal torneo internacional oficial de fútbol masculino a nivel de selecciones nacionales en el mundo.",
+          "extract_html": "<p>La <b>Copa Mundial de la FIFA</b>, también conocida como <b>Copa Mundial de Fútbol</b>, <b>Copa del Mundo</b> o simplemente <b>Mundial</b>, es el principal torneo internacional oficial de fútbol masculino a nivel de selecciones nacionales en el mundo.</p>",
+          "normalizedtitle": "Copa Mundial de Fútbol"
+        },
+        {
+          "type": "standard",
+          "title": "Copa_Mundial_de_Fútbol_de_2022",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Copa Mundial de Fútbol de 2022</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q284163",
+          "titles": {
+            "canonical": "Copa_Mundial_de_Fútbol_de_2022",
+            "normalized": "Copa Mundial de Fútbol de 2022",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Copa Mundial de Fútbol de 2022</span></span>"
+          },
+          "pageid": 3180316,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Argentina_3-3_Francia_-_Copa_Mundial_2022_-_Argentina_campe%C3%B3n_%28cropped%29.jpg/330px-Argentina_3-3_Francia_-_Copa_Mundial_2022_-_Argentina_campe%C3%B3n_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 221
+          },
+          "originalimage": {
+            "source": "https://upload.wikimedia.org/wikipedia/commons/8/88/Argentina_3-3_Francia_-_Copa_Mundial_2022_-_Argentina_campe%C3%B3n_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "width": 745,
+            "height": 498
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "176120346",
+          "tid": "f7b4b241-d71e-11f1-bd0d-9183394e7699",
+          "timestamp": "2026-11-03T00:39:03Z",
+          "description": "XXII edición de la Copa Mundial de la FIFA",
+          "description_source": "central",
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Copa_Mundial_de_F%C3%BAtbol_de_2022",
+              "revisions": "https://es.wikipedia.org/wiki/Copa_Mundial_de_F%C3%BAtbol_de_2022?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Copa_Mundial_de_F%C3%BAtbol_de_2022?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Copa_Mundial_de_F%C3%BAtbol_de_2022"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Copa_Mundial_de_F%C3%BAtbol_de_2022",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Copa_Mundial_de_F%C3%BAtbol_de_2022",
+              "edit": "https://es.wikipedia.org/wiki/Copa_Mundial_de_F%C3%BAtbol_de_2022?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Copa_Mundial_de_F%C3%BAtbol_de_2022"
+            }
+          },
+          "extract": "La Copa Mundial de la FIFA Catar 2022 fue la vigésima segunda edición de la Copa Mundial de Fútbol masculino organizada por la FIFA. Esta edición del evento se desarrolló del 20 de noviembre al 18 de diciembre en el otoño de Catar, que consiguió los derechos de organización el 2 de diciembre de 2010.",
+          "extract_html": "<p>La <b>Copa Mundial de la FIFA Catar 2022</b> fue la vigésima segunda edición de la Copa Mundial de Fútbol masculino organizada por la FIFA. Esta edición del evento se desarrolló del 20 de noviembre al 18 de diciembre en el otoño de Catar, que consiguió los derechos de organización el 2 de diciembre de 2010.</p>",
+          "normalizedtitle": "Copa Mundial de Fútbol de 2022"
+        },
+        {
+          "type": "standard",
+          "title": "Selección_de_fútbol_de_Croacia",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Selección de fútbol de Croacia</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q134479",
+          "titles": {
+            "canonical": "Selección_de_fútbol_de_Croacia",
+            "normalized": "Selección de fútbol de Croacia",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Selección de fútbol de Croacia</span></span>"
+          },
+          "pageid": 153426,
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "176366067",
+          "tid": "c275b6ac-e3dc-11f1-ac64-32429e1fd74f",
+          "timestamp": "2026-11-19T05:47:52Z",
+          "description": "Equipo de fútbol masculino representativo de la República de Croacia",
+          "description_source": "central",
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Selecci%C3%B3n_de_f%C3%BAtbol_de_Croacia",
+              "revisions": "https://es.wikipedia.org/wiki/Selecci%C3%B3n_de_f%C3%BAtbol_de_Croacia?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Selecci%C3%B3n_de_f%C3%BAtbol_de_Croacia?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Selecci%C3%B3n_de_f%C3%BAtbol_de_Croacia"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Selecci%C3%B3n_de_f%C3%BAtbol_de_Croacia",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Selecci%C3%B3n_de_f%C3%BAtbol_de_Croacia",
+              "edit": "https://es.wikipedia.org/wiki/Selecci%C3%B3n_de_f%C3%BAtbol_de_Croacia?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Selecci%C3%B3n_de_f%C3%BAtbol_de_Croacia"
+            }
+          },
+          "extract": "La selección masculina de fútbol de Croacia es el equipo representativo de ese país. Desde 1940 es controlado por la Federación Croata de Fútbol en las competiciones oficiales organizadas por la UEFA y la FIFA.",
+          "extract_html": "<p>La <b>selección masculina de fútbol de Croacia</b> es el equipo representativo de ese país. Desde 1940 es controlado por la Federación Croata de Fútbol en las competiciones oficiales organizadas por la UEFA y la FIFA.</p>",
+          "normalizedtitle": "Selección de fútbol de Croacia"
+        },
+        {
+          "type": "standard",
+          "title": "Selección_de_fútbol_de_Marruecos",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Selección de fútbol de Marruecos</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q207337",
+          "titles": {
+            "canonical": "Selección_de_fútbol_de_Marruecos",
+            "normalized": "Selección de fútbol de Marruecos",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Selección de fútbol de Marruecos</span></span>"
+          },
+          "pageid": 6422890,
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "176484584",
+          "tid": "984a754c-ea22-11f1-898d-14c218e260e3",
+          "timestamp": "2026-11-27T05:22:53Z",
+          "description": "equipo de fútbol representativo de Marruecos",
+          "description_source": "central",
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Selecci%C3%B3n_de_f%C3%BAtbol_de_Marruecos",
+              "revisions": "https://es.wikipedia.org/wiki/Selecci%C3%B3n_de_f%C3%BAtbol_de_Marruecos?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Selecci%C3%B3n_de_f%C3%BAtbol_de_Marruecos?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Selecci%C3%B3n_de_f%C3%BAtbol_de_Marruecos"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Selecci%C3%B3n_de_f%C3%BAtbol_de_Marruecos",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Selecci%C3%B3n_de_f%C3%BAtbol_de_Marruecos",
+              "edit": "https://es.wikipedia.org/wiki/Selecci%C3%B3n_de_f%C3%BAtbol_de_Marruecos?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Selecci%C3%B3n_de_f%C3%BAtbol_de_Marruecos"
+            }
+          },
+          "extract": "La selección de fútbol de Marruecos es el equipo representativo del país de Marruecos perteneciente a la Real Federación de Fútbol de Marruecos (FRMF), participa en las competiciones oficiales organizadas por la Federación Internacional de Fútbol Asociación (FIFA) y la Confederación Africana de Fútbol (CAF).",
+          "extract_html": "<p>La <b>selección de fútbol de Marruecos</b> es el equipo representativo del país de Marruecos perteneciente a la Real Federación de Fútbol de Marruecos (FRMF), participa en las competiciones oficiales organizadas por la Federación Internacional de Fútbol Asociación (FIFA) y la Confederación Africana de Fútbol (CAF).</p>",
+          "normalizedtitle": "Selección de fútbol de Marruecos"
+        },
+        {
+          "type": "no-extract",
+          "title": "Anexo:Semifinales_de_la_Copa_Mundial_de_Fútbol_de_2022",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-namespace\">Anexo</span><span class=\"mw-page-title-separator\">:</span><span class=\"mw-page-title-main\">Semifinales de la Copa Mundial de Fútbol de 2022</span></span>",
+          "namespace": {
+            "id": 104,
+            "text": "Anexo"
+          },
+          "titles": {
+            "canonical": "Anexo:Semifinales_de_la_Copa_Mundial_de_Fútbol_de_2022",
+            "normalized": "Anexo:Semifinales de la Copa Mundial de Fútbol de 2022",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-namespace\">Anexo</span><span class=\"mw-page-title-separator\">:</span><span class=\"mw-page-title-main\">Semifinales de la Copa Mundial de Fútbol de 2022</span></span>"
+          },
+          "pageid": 10401544,
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "175036708",
+          "tid": "4f6de41d-a0fc-11f1-83f8-2da91379a6e6",
+          "timestamp": "2026-08-26T03:14:55Z",
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Anexo%3ASemifinales_de_la_Copa_Mundial_de_F%C3%BAtbol_de_2022",
+              "revisions": "https://es.wikipedia.org/wiki/Anexo%3ASemifinales_de_la_Copa_Mundial_de_F%C3%BAtbol_de_2022?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Anexo%3ASemifinales_de_la_Copa_Mundial_de_F%C3%BAtbol_de_2022?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Anexo_discusi%C3%B3n:Semifinales_de_la_Copa_Mundial_de_F%C3%BAtbol_de_2022"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Anexo%3ASemifinales_de_la_Copa_Mundial_de_F%C3%BAtbol_de_2022",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Anexo%3ASemifinales_de_la_Copa_Mundial_de_F%C3%BAtbol_de_2022",
+              "edit": "https://es.wikipedia.org/wiki/Anexo%3ASemifinales_de_la_Copa_Mundial_de_F%C3%BAtbol_de_2022?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Anexo_discusi%C3%B3n:Semifinales_de_la_Copa_Mundial_de_F%C3%BAtbol_de_2022"
+            }
+          },
+          "extract": "",
+          "extract_html": "",
+          "normalizedtitle": "Anexo:Semifinales de la Copa Mundial de Fútbol de 2022"
+        }
+      ],
+      "year": 2022
+    },
+    {
+      "text": "se estrena a nivel mundial, Spider-Man: No Way Home, vigesimoséptima película del UCM, protagonizada por Tom Holland, que marca el regreso de Andrew Garfield y Tobey Maguire como sus respectivos Spider-Man, tras 7 y 14 años de haber dejado el papel, respectivamente.",
+      "pages": [
+        {
+          "type": "standard",
+          "title": "Spider-Man:_No_Way_Home",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Spider-Man: No Way Home</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q68934496",
+          "titles": {
+            "canonical": "Spider-Man:_No_Way_Home",
+            "normalized": "Spider-Man: No Way Home",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Spider-Man: No Way Home</span></span>"
+          },
+          "pageid": 9717004,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Spider_Man_No_Way_Home_Logo.svg/langes-330px-Spider_Man_No_Way_Home_Logo.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 121
+          },
+          "originalimage": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Spider_Man_No_Way_Home_Logo.svg/langes-960px-Spider_Man_No_Way_Home_Logo.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 512,
+            "height": 187
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "176785531",
+          "tid": "67ce7b87-f9d9-11f1-a47b-1d126b76dcf2",
+          "timestamp": "2026-12-17T05:19:17Z",
+          "description": "película de 2021 dirigida por Jon Watts",
+          "description_source": "central",
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Spider-Man%3A_No_Way_Home",
+              "revisions": "https://es.wikipedia.org/wiki/Spider-Man%3A_No_Way_Home?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Spider-Man%3A_No_Way_Home?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Spider-Man%3A_No_Way_Home"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Spider-Man%3A_No_Way_Home",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Spider-Man%3A_No_Way_Home",
+              "edit": "https://es.wikipedia.org/wiki/Spider-Man%3A_No_Way_Home?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Spider-Man%3A_No_Way_Home"
+            }
+          },
+          "extract": "Spider-Man: No Way Home es una película estadounidense de superhéroes basada en el personaje Spider-Man, de Marvel Comics, coproducida por Columbia Pictures y Marvel Studios, y distribuida por Sony Pictures Releasing. Es la secuela de Spider-Man: Homecoming (2017) y Spider-Man: Lejos de casa (2019), y la película número 27 en el Universo cinematográfico de Marvel (UCM). La película está dirigida por Jon Watts, escrita por Chris McKenna y Erik Sommers, y protagonizada por Tom Holland como Peter Parker / Spider-Man, junto a un elenco conformado por Zendaya, Benedict Cumberbatch, Jacob Batalon, Jon Favreau, Jamie Foxx, Willem Dafoe, Alfred Molina, Benedict Wong, Tony Revolori, Marisa Tomei, Andrew Garfield y Tobey Maguire. En la película, Peter Parker le pide al Dr. Stephen Strange (Cumberbatch) que lo ayude a hacer de su identidad como Spider-Man un secreto después de que esto fue revelado al mundo por Mysterio al final de Far From Home. Cuando el hechizo sale mal debido a las acciones arriesgadas de Parker, el multiverso se abre y visitantes villanos de realidades alternativas son llevados al universo de Parker.",
+          "extract_html": "<p><i><b>Spider-Man: No Way Home</b></i> es una película estadounidense de superhéroes basada en el personaje Spider-Man, de Marvel Comics, coproducida por Columbia Pictures y Marvel Studios, y distribuida por Sony Pictures Releasing. Es la secuela de <i>Spider-Man: Homecoming</i> (2017) y <i>Spider-Man: Lejos de casa</i> (2019), y la película número 27 en el Universo cinematográfico de Marvel (UCM). La película está dirigida por Jon Watts, escrita por Chris McKenna y Erik Sommers, y protagonizada por Tom Holland como Peter Parker / Spider-Man, junto a un elenco conformado por Zendaya, Benedict Cumberbatch, Jacob Batalon, Jon Favreau, Jamie Foxx, Willem Dafoe, Alfred Molina, Benedict Wong, Tony Revolori, Marisa Tomei, Andrew Garfield y Tobey Maguire. En la película, Peter Parker le pide al Dr. Stephen Strange (Cumberbatch) que lo ayude a hacer de su identidad como Spider-Man un secreto después de que esto fue revelado al mundo por Mysterio al final de <i>Far From Home</i>. Cuando el hechizo sale mal debido a las acciones arriesgadas de Parker, el multiverso se abre y visitantes villanos de realidades alternativas son llevados al universo de Parker.</p>",
+          "normalizedtitle": "Spider-Man: No Way Home"
+        },
+        {
+          "type": "standard",
+          "title": "Universo_cinematográfico_de_Marvel",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Universo cinematográfico de Marvel</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q642878",
+          "titles": {
+            "canonical": "Universo_cinematográfico_de_Marvel",
+            "normalized": "Universo cinematográfico de Marvel",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Universo cinematográfico de Marvel</span></span>"
+          },
+          "pageid": 2830688,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Marvel_Cinematic_Universe.png/330px-Marvel_Cinematic_Universe.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 135
+          },
+          "originalimage": {
+            "source": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Marvel_Cinematic_Universe.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "width": 800,
+            "height": 328
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "176691895",
+          "tid": "883a97b0-f4f2-11f1-9383-17deafd81873",
+          "timestamp": "2026-12-10T23:36:33Z",
+          "description": "universo cinematográfico ficticio compartido entre películas producidas por Marvel Studios",
+          "description_source": "central",
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Universo_cinematogr%C3%A1fico_de_Marvel",
+              "revisions": "https://es.wikipedia.org/wiki/Universo_cinematogr%C3%A1fico_de_Marvel?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Universo_cinematogr%C3%A1fico_de_Marvel?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Universo_cinematogr%C3%A1fico_de_Marvel"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Universo_cinematogr%C3%A1fico_de_Marvel",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Universo_cinematogr%C3%A1fico_de_Marvel",
+              "edit": "https://es.wikipedia.org/wiki/Universo_cinematogr%C3%A1fico_de_Marvel?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Universo_cinematogr%C3%A1fico_de_Marvel"
+            }
+          },
+          "extract": "El Universo cinematográfico de Marvel es una franquicia de medios y un universo compartido, centrada en una serie de películas de superhéroes producidas por Marvel Studios. Las películas están basadas en personajes que aparecen en los cómics estadounidenses publicados por Marvel Comics. La franquicia también incluye series de televisión, cortometrajes, series digitales y literatura. El universo compartido, al igual que el Universo Marvel original en los cómics, se estableció mediante cruce de elementos, escenarios, elenco y personajes comunes de la trama.",
+          "extract_html": "<p>El <b>Universo cinematográfico de Marvel</b> es una franquicia de medios y un universo compartido, centrada en una serie de películas de superhéroes producidas por Marvel Studios. Las películas están basadas en personajes que aparecen en los cómics estadounidenses publicados por Marvel Comics. La franquicia también incluye series de televisión, cortometrajes, series digitales y literatura. El universo compartido, al igual que el Universo Marvel original en los cómics, se estableció mediante cruce de elementos, escenarios, elenco y personajes comunes de la trama.</p>",
+          "normalizedtitle": "Universo cinematográfico de Marvel"
+        },
+        {
+          "type": "standard",
+          "title": "Tom_Holland",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Tom Holland</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q2023710",
+          "titles": {
+            "canonical": "Tom_Holland",
+            "normalized": "Tom Holland",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Tom Holland</span></span>"
+          },
+          "pageid": 5445513,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/TomHolland-byPhilipRomano.jpg/330px-TomHolland-byPhilipRomano.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 496
+          },
+          "originalimage": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/TomHolland-byPhilipRomano.jpg/3840px-TomHolland-byPhilipRomano.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 4024,
+            "height": 6048
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "176670249",
+          "tid": "b7f47dba-f3d6-11f1-9538-e4818dada5b9",
+          "timestamp": "2026-12-09T13:44:56Z",
+          "description": "Actor inglés (nacido en 1996)",
+          "description_source": "central",
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Tom_Holland",
+              "revisions": "https://es.wikipedia.org/wiki/Tom_Holland?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Tom_Holland?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Tom_Holland"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Tom_Holland",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Tom_Holland",
+              "edit": "https://es.wikipedia.org/wiki/Tom_Holland?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Tom_Holland"
+            }
+          },
+          "extract": "Thomas Stanley Holland, conocido simplemente como Tom Holland, es un actor, actor de voz y bailarín británico. Comenzó su carrera en el teatro en 2008 interpretando al personaje titular en el musical Billy Elliot. Posteriormente, tras graduarse de la BRIT School en 2012, debutó en el cine con la película Lo imposible (2012) y logró gran reconocimiento por parte de la crítica, tras haber sido nombrado por la National Board of Review como el actor revelación de ese año, además de haber sido nominado a los Premios de la Crítica Cinematográfica como mejor intérprete joven.",
+          "extract_html": "<p><b>Thomas Stanley Holland</b>, conocido simplemente como <b>Tom Holland</b>, es un actor, actor de voz y bailarín británico. Comenzó su carrera en el teatro en 2008 interpretando al personaje titular en el musical <i>Billy Elliot</i>. Posteriormente, tras graduarse de la BRIT School en 2012, debutó en el cine con la película <i>Lo imposible</i> (2012) y logró gran reconocimiento por parte de la crítica, tras haber sido nombrado por la National Board of Review como el actor revelación de ese año, además de haber sido nominado a los Premios de la Crítica Cinematográfica como mejor intérprete joven.</p>",
+          "normalizedtitle": "Tom Holland"
+        },
+        {
+          "type": "standard",
+          "title": "Andrew_Garfield",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Andrew Garfield</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q23891",
+          "titles": {
+            "canonical": "Andrew_Garfield",
+            "normalized": "Andrew Garfield",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Andrew Garfield</span></span>"
+          },
+          "pageid": 2090256,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Andrew_Garfield_at_the_2026_New_York_Film_Festival-18.jpg/330px-Andrew_Garfield_at_the_2026_New_York_Film_Festival-18.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 495
+          },
+          "originalimage": {
+            "source": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Andrew_Garfield_at_the_2026_New_York_Film_Festival-18.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "width": 3333,
+            "height": 5000
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "176685345",
+          "tid": "b2179f07-f4a1-11f1-bf8c-3b3f3cfd3133",
+          "timestamp": "2026-12-10T13:57:54Z",
+          "description": "Actor inglés y estadounidense (n. 1983)",
+          "description_source": "central",
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Andrew_Garfield",
+              "revisions": "https://es.wikipedia.org/wiki/Andrew_Garfield?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Andrew_Garfield?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Andrew_Garfield"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Andrew_Garfield",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Andrew_Garfield",
+              "edit": "https://es.wikipedia.org/wiki/Andrew_Garfield?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Andrew_Garfield"
+            }
+          },
+          "extract": "Andrew Russell Garfield es un actor y productor británico-estadonidense. Conocido por interpretar a Spider-Man en la franquicia cinematográfica The Amazing Spider-Man, de Marc Webb. Ha recibido varios galardones, incluido un premio Tony, un premio BAFTA y un Globo de Oro. Time incluyó a Garfield en su lista de las cien personas más influyentes del mundo en 2022.",
+          "extract_html": "<p><b>Andrew Russell Garfield</b> es un actor y productor británico-estadonidense. Conocido por interpretar a Spider-Man en la franquicia cinematográfica <i>The Amazing Spider-Man</i>, de Marc Webb. Ha recibido varios galardones, incluido un premio Tony, un premio BAFTA y un Globo de Oro. <i>Time</i> incluyó a Garfield en su lista de las cien personas más influyentes del mundo en 2022.</p>",
+          "normalizedtitle": "Andrew Garfield"
+        },
+        {
+          "type": "standard",
+          "title": "Tobey_Maguire",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Tobey Maguire</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q165524",
+          "titles": {
+            "canonical": "Tobey_Maguire",
+            "normalized": "Tobey Maguire",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Tobey Maguire</span></span>"
+          },
+          "pageid": 693802,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Tobey_Maguire_2014.jpg/330px-Tobey_Maguire_2014.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 439
+          },
+          "originalimage": {
+            "source": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Tobey_Maguire_2014.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "width": 769,
+            "height": 1024
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "176781614",
+          "tid": "3cc53415-f99b-11f1-8f4a-2e88ed662b89",
+          "timestamp": "2026-12-16T21:54:16Z",
+          "description": "actor y productor de cine estadounidense",
+          "description_source": "central",
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Tobey_Maguire",
+              "revisions": "https://es.wikipedia.org/wiki/Tobey_Maguire?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Tobey_Maguire?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Tobey_Maguire"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Tobey_Maguire",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Tobey_Maguire",
+              "edit": "https://es.wikipedia.org/wiki/Tobey_Maguire?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Tobey_Maguire"
+            }
+          },
+          "extract": "Tobias Vincent Maguire es un actor y productor de cine estadounidense, conocido principalmente por interpretar a Peter Parker en la trilogía de Spider-Man de Sam Raimi (2002-2007), y por supuesto por el papel que retomó en 2021 en Spider-Man: No Way Home.",
+          "extract_html": "<p><b>Tobias Vincent Maguire</b> es un actor y productor de cine estadounidense, conocido principalmente por interpretar a Peter Parker en la trilogía de Spider-Man de Sam Raimi (2002-2007), y por supuesto por el papel que retomó en 2021 en <i>Spider-Man: No Way Home</i>.</p>",
+          "normalizedtitle": "Tobey Maguire"
         }
       ],
       "year": 2021
     },
     {
-      "text": "El tifón Rai (conocido en Filipinas como Tifón Odette) toca tierra en Filipinas, equivalente a un huracán de categoría 5, causa la muerte de 408 personas, la evacuación de 400,000 personas y devasta las provincias de Bohol, Guimarás y Cebú.",
+      "text": "en Chile, Sebastián Piñera vuelve al poder tras ser elegido con el 54,57 % de los votos válidamente emitidos en la segunda vuelta presidencial frente a su contendiente Alejandro Guillier.",
       "pages": [
         {
           "type": "standard",
-          "title": "Tifón_Rai",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Tifón Rai</span></span>",
+          "title": "Sebastián_Piñera",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Sebastián Piñera</span></span>",
           "namespace": {
             "id": 0,
             "text": ""
           },
-          "wikibase_item": "Q110087935",
+          "wikibase_item": "Q306",
           "titles": {
-            "canonical": "Tifón_Rai",
-            "normalized": "Tifón Rai",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Tifón Rai</span></span>"
+            "canonical": "Sebastián_Piñera",
+            "normalized": "Sebastián Piñera",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Sebastián Piñera</span></span>"
           },
-          "pageid": 10110778,
+          "pageid": 133453,
           "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Rai_2021-12-16_0159Z.jpg/330px-Rai_2021-12-16_0159Z.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Retrato_Oficial_Presidente_Pi%C3%B1era_2018.jpg/330px-Retrato_Oficial_Presidente_Pi%C3%B1era_2018.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
             "width": 330,
-            "height": 413
+            "height": 427
           },
           "originalimage": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Rai_2021-12-16_0159Z.jpg/3840px-Rai_2021-12-16_0159Z.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 6400,
-            "height": 8000
+            "source": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Retrato_Oficial_Presidente_Pi%C3%B1era_2018.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "width": 2008,
+            "height": 2598
           },
           "lang": "es",
           "dir": "ltr",
-          "revision": "173466534",
-          "tid": "eff436df-5024-11f1-b6bf-6b4dc1b164fa",
-          "timestamp": "2026-05-15T06:11:40Z",
-          "description": "Tifón en el noroeste del Pacífico en 2021",
+          "revision": "176574759",
+          "tid": "61161122-eec5-11f1-abb8-5d63a8928a53",
+          "timestamp": "2026-12-03T02:58:13Z",
+          "description": "empresario y político chileno, presidente de Chile",
           "description_source": "central",
           "content_urls": {
             "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Tif%C3%B3n_Rai",
-              "revisions": "https://es.wikipedia.org/wiki/Tif%C3%B3n_Rai?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Tif%C3%B3n_Rai?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Tif%C3%B3n_Rai"
+              "page": "https://es.wikipedia.org/wiki/Sebasti%C3%A1n_Pi%C3%B1era",
+              "revisions": "https://es.wikipedia.org/wiki/Sebasti%C3%A1n_Pi%C3%B1era?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Sebasti%C3%A1n_Pi%C3%B1era?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Sebasti%C3%A1n_Pi%C3%B1era"
             },
             "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Tif%C3%B3n_Rai",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Tif%C3%B3n_Rai",
-              "edit": "https://es.wikipedia.org/wiki/Tif%C3%B3n_Rai?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Tif%C3%B3n_Rai"
+              "page": "https://es.wikipedia.org/wiki/Sebasti%C3%A1n_Pi%C3%B1era",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Sebasti%C3%A1n_Pi%C3%B1era",
+              "edit": "https://es.wikipedia.org/wiki/Sebasti%C3%A1n_Pi%C3%B1era?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Sebasti%C3%A1n_Pi%C3%B1era"
             }
           },
-          "extract": "El tifón Rai, conocido en Filipinas como tifón Odette, fue un ciclón tropical catastrófico, poderoso y mortal que azotó Filipinas. Rai se convirtió en el primer supertifón equivalente a Categoría 5 que se desarrolló en el mes de diciembre desde Nock-ten en 2016, y el tercer supertifón de categoría 5 registrado en el Mar de China Meridional, después de Pamela en 1954 y Rammasun en 2014. La segunda tormenta tropical, el noveno tifón y el quinto súper tifón de la temporada de tifones del Pacífico de 2021, el sistema se originó a partir de una perturbación tropical cerca del ecuador el 10 de diciembre, formándose cerca del sitio de otra área de baja presión que se había disipado en el pasado. día. Las condiciones alrededor del sistema fueron favorables para un mayor desarrollo, y lentamente se convirtió en una depresión tropical el 12 de diciembre. El mismo día, el Centro Conjunto de Alerta de Tifones de los Estados Unidos (JTWC) emitió una Alerta de Formación de Ciclones Tropicales (TCFA) sobre la consolidación de la depresión. Se produjo una mayor intensificación, y Rai se convirtió en tormenta tropical al día siguiente, antes de pasar al sur del atolón Ngulu. Después de pasar cerca de Palau e impactar a la nación isleña, Rai ingresó al Área de Responsabilidad de Filipinas (PAR) en la noche del 14 de diciembre, donde la PAGASA lo llamó \"Odette\". Al día siguiente, tanto la JMA como la JTWC elevaron la intensidad del sistema a un tifón equivalente a Categoría 1 de gama baja, mientras seguía apareciendo un ojo. Mientras se acercaba a Filipinas, Rai inesperadamente se intensificó rápidamente hasta convertirse en un súper tifón de categoría 5 justo antes de su primera llegada a tierra en Siargao. Luego se debilitó lenta pero constantemente a medida que atravesaba Visayas, saliendo al mar de Sulu. Después de tocar tierra por última vez en Palawan, Rai continuó debilitándose antes de volver a intensificarse inesperadamente en un tifón equivalente a la categoría 5 el 18 de diciembre, mientras se acercaba a Vietnam. Al día siguiente, Rai inició otra fase de debilitamiento.",
-          "extract_html": "<p>El <b>tifón Rai</b>, conocido en Filipinas como <b>tifón Odette</b>, fue un ciclón tropical catastrófico, poderoso y mortal que azotó Filipinas. Rai se convirtió en el primer supertifón equivalente a Categoría 5 que se desarrolló en el mes de diciembre desde Nock-ten en 2016, y el tercer supertifón de categoría 5 registrado en el Mar de China Meridional, después de Pamela en 1954 y Rammasun en 2014. La segunda tormenta tropical, el noveno tifón y el quinto súper tifón de la temporada de tifones del Pacífico de 2021, el sistema se originó a partir de una perturbación tropical cerca del ecuador el 10 de diciembre, formándose cerca del sitio de otra área de baja presión que se había disipado en el pasado. día. Las condiciones alrededor del sistema fueron favorables para un mayor desarrollo, y lentamente se convirtió en una depresión tropical el 12 de diciembre. El mismo día, el Centro Conjunto de Alerta de Tifones de los Estados Unidos (JTWC) emitió una Alerta de Formación de Ciclones Tropicales (TCFA) sobre la consolidación de la depresión. Se produjo una mayor intensificación, y Rai se convirtió en tormenta tropical al día siguiente, antes de pasar al sur del atolón Ngulu. Después de pasar cerca de Palau e impactar a la nación isleña, Rai ingresó al Área de Responsabilidad de Filipinas (PAR) en la noche del 14 de diciembre, donde la PAGASA lo llamó \"Odette\". Al día siguiente, tanto la JMA como la JTWC elevaron la intensidad del sistema a un tifón equivalente a Categoría 1 de gama baja, mientras seguía apareciendo un ojo. Mientras se acercaba a Filipinas, Rai inesperadamente se intensificó rápidamente hasta convertirse en un súper tifón de categoría 5 justo antes de su primera llegada a tierra en Siargao. Luego se debilitó lenta pero constantemente a medida que atravesaba Visayas, saliendo al mar de Sulu. Después de tocar tierra por última vez en Palawan, Rai continuó debilitándose antes de volver a intensificarse inesperadamente en un tifón equivalente a la categoría 5 el 18 de diciembre, mientras se acercaba a Vietnam. Al día siguiente, Rai inició otra fase de debilitamiento.</p>",
-          "normalizedtitle": "Tifón Rai"
-        },
-        {
-          "type": "standard",
-          "title": "Filipinas",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Filipinas</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q928",
-          "titles": {
-            "canonical": "Filipinas",
-            "normalized": "Filipinas",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Filipinas</span></span>"
-          },
-          "pageid": 7782,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Flag_of_the_Philippines.svg/langes-330px-Flag_of_the_Philippines.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 165
-          },
-          "originalimage": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Flag_of_the_Philippines.svg/langes-1280px-Flag_of_the_Philippines.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 1200,
-            "height": 600
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "176672810",
-          "tid": "c651911b-f3f4-11f1-b7da-5edd8a8be444",
-          "timestamp": "2026-12-09T17:20:05Z",
-          "description": "país insular de Asia Sudoriental",
-          "description_source": "central",
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Filipinas",
-              "revisions": "https://es.wikipedia.org/wiki/Filipinas?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Filipinas?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Filipinas"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Filipinas",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Filipinas",
-              "edit": "https://es.wikipedia.org/wiki/Filipinas?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Filipinas"
-            }
-          },
-          "extract": "Filipinas —oficialmente la República de Filipinas — es un país insular situado en el Sudeste Asiático, sobre el océano Pacífico. Su capital es Manila y su ciudad más poblada es la Ciudad Quezón. Al norte se encuentra separado de la isla de Taiwán por el estrecho de Luzón; al oeste se halla el mar de la China Meridional y Vietnam; al suroeste, Borneo; al sur, el mar de Célebes lo separa de otras islas de Indonesia, y al este limita con el mar de Filipinas. Su ubicación en el cinturón de fuego del Pacífico y su clima tropical lo convierten en un lugar propenso a terremotos y tifones. El país es rico en recursos naturales y se encuentra en una de las zonas con mayor biodiversidad del mundo. Está formado por 7.107 islas que se clasifican geográficamente en tres grupos: Luzón, las Bisayas y Mindanao.",
-          "extract_html": "<p><b>Filipinas</b> —oficialmente la <b>República de Filipinas</b> — es un país insular situado en el Sudeste Asiático, sobre el océano Pacífico. Su capital es Manila y su ciudad más poblada es la Ciudad Quezón. Al norte se encuentra separado de la isla de Taiwán por el estrecho de Luzón; al oeste se halla el mar de la China Meridional y Vietnam; al suroeste, Borneo; al sur, el mar de Célebes lo separa de otras islas de Indonesia, y al este limita con el mar de Filipinas. Su ubicación en el cinturón de fuego del Pacífico y su clima tropical lo convierten en un lugar propenso a terremotos y tifones. El país es rico en recursos naturales y se encuentra en una de las zonas con mayor biodiversidad del mundo. Está formado por 7.107 islas que se clasifican geográficamente en tres grupos: Luzón, las Bisayas y Mindanao.</p>",
-          "normalizedtitle": "Filipinas"
-        },
-        {
-          "type": "standard",
-          "title": "Bohol",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Bohol</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q13752",
-          "titles": {
-            "canonical": "Bohol",
-            "normalized": "Bohol",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Bohol</span></span>"
-          },
-          "pageid": 708162,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Dumaluan_beach.jpg/330px-Dumaluan_beach.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 248
-          },
-          "originalimage": {
-            "source": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Dumaluan_beach.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-            "width": 1500,
-            "height": 1125
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "176400743",
-          "tid": "2bb221d0-e5b9-11f1-8e65-8ed558edc350",
-          "timestamp": "2026-11-21T14:38:09Z",
-          "description": "provincia de Filipinas",
-          "description_source": "central",
-          "coordinates": {
-            "lat": 9.88333333,
-            "lon": 124.21666667
-          },
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Bohol",
-              "revisions": "https://es.wikipedia.org/wiki/Bohol?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Bohol?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Bohol"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Bohol",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Bohol",
-              "edit": "https://es.wikipedia.org/wiki/Bohol?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Bohol"
-            }
-          },
-          "extract": "Bohol es una provincia de Filipinas situada en la región de Bisayas Centrales. Según el censo de 2020, tiene una población de 1 394 329 habitantes. Incluye la isla homónima y 81 islas pequeñas e islotes.",
-          "extract_html": "<p><b>Bohol</b> es una provincia de Filipinas situada en la región de Bisayas Centrales. Según el censo de 2020, tiene una población de 1 394 329 habitantes. Incluye la isla homónima y 81 islas pequeñas e islotes.</p>",
-          "normalizedtitle": "Bohol"
-        },
-        {
-          "type": "standard",
-          "title": "Guimarás_(Filipinas)",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Guimarás (Filipinas)</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q13810",
-          "titles": {
-            "canonical": "Guimarás_(Filipinas)",
-            "normalized": "Guimarás (Filipinas)",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Guimarás (Filipinas)</span></span>"
-          },
-          "pageid": 2112276,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Bacolod_-_Guimaras_Strait.jpg/330px-Bacolod_-_Guimaras_Strait.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 220
-          },
-          "originalimage": {
-            "source": "https://upload.wikimedia.org/wikipedia/commons/3/31/Bacolod_-_Guimaras_Strait.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-            "width": 1024,
-            "height": 683
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "176403572",
-          "tid": "86f50970-e5db-11f1-beb8-f80cd207e905",
-          "timestamp": "2026-11-21T18:44:05Z",
-          "description": "provincia de Filipinas",
-          "description_source": "central",
-          "coordinates": {
-            "lat": 10.56666667,
-            "lon": 122.58333333
-          },
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Guimar%C3%A1s_(Filipinas)",
-              "revisions": "https://es.wikipedia.org/wiki/Guimar%C3%A1s_(Filipinas)?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Guimar%C3%A1s_(Filipinas)?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Guimar%C3%A1s_(Filipinas)"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Guimar%C3%A1s_(Filipinas)",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Guimar%C3%A1s_(Filipinas)",
-              "edit": "https://es.wikipedia.org/wiki/Guimar%C3%A1s_(Filipinas)?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Guimar%C3%A1s_(Filipinas)"
-            }
-          },
-          "extract": "Guimarás es una provincia insular en la región de Bisayas Occidentales en Filipinas. Su capital es Jordán. La entera isla forma parte del área metropolitana de Iloílo-Guimarás.",
-          "extract_html": "<p><b>Guimarás</b> es una provincia insular en la región de Bisayas Occidentales en Filipinas. Su capital es Jordán. La entera isla forma parte del área metropolitana de Iloílo-Guimarás.</p>",
-          "normalizedtitle": "Guimarás (Filipinas)"
-        },
-        {
-          "type": "standard",
-          "title": "Cebú",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Cebú</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q1467",
-          "titles": {
-            "canonical": "Cebú",
-            "normalized": "Cebú",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Cebú</span></span>"
-          },
-          "pageid": 270490,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Cebu_City.jpg/330px-Cebu_City.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 181
-          },
-          "originalimage": {
-            "source": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Cebu_City.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-            "width": 1424,
-            "height": 783
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "176477547",
-          "tid": "fea3ac5b-e9ca-11f1-948b-696b10a2a376",
-          "timestamp": "2026-11-26T18:55:49Z",
-          "description": "ciudad de Filipinas y cabecera de la provincia de Cebú",
-          "description_source": "central",
-          "coordinates": {
-            "lat": 10.293,
-            "lon": 123.902
-          },
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Ceb%C3%BA",
-              "revisions": "https://es.wikipedia.org/wiki/Ceb%C3%BA?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Ceb%C3%BA?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Ceb%C3%BA"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Ceb%C3%BA",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Ceb%C3%BA",
-              "edit": "https://es.wikipedia.org/wiki/Ceb%C3%BA?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Ceb%C3%BA"
-            }
-          },
-          "extract": "Cebú es una ciudad filipina situada en la costa oriental de la isla de Cebú, en la región de Bisayas Centrales. Es la cabecera de la provincia de Cebú. Su población es de 814.296 habitantes y 2.775.897 habitantes en la aglomeración .\nCebú es, tras Manila, el centro económico y mercantil más importante de las Filipinas. Cuenta con numerosos parques empresariales, distrito de negocios, universidades, colegios, hospitales y otros servicios. Por otra parte, en sus proximidades se halla la isla de Mactán, que acoge un nutrido turismo.",
-          "extract_html": "<p><b>Cebú</b> es una ciudad filipina situada en la costa oriental de la isla de Cebú, en la región de Bisayas Centrales. Es la cabecera de la provincia de Cebú. Su población es de 814.296 habitantes y 2.775.897 habitantes en la aglomeración .\nCebú es, tras Manila, el centro económico y mercantil más importante de las Filipinas. Cuenta con numerosos parques empresariales, distrito de negocios, universidades, colegios, hospitales y otros servicios. Por otra parte, en sus proximidades se halla la isla de Mactán, que acoge un nutrido turismo.</p>",
-          "normalizedtitle": "Cebú"
-        }
-      ],
-      "year": 2021
-    },
-    {
-      "text": "en Cochabamba (Bolivia), el presidente del Estado Plurinacional Evo Morales en frente de una concentración de cientos de miles de personas, confirma de forma oficial su postulación a una tercera reelección al mandato del país (el segundo en las leyes del Estado Plurinacional).",
-      "pages": [
-        {
-          "type": "standard",
-          "title": "Cochabamba",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Cochabamba</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q183124",
-          "titles": {
-            "canonical": "Cochabamba",
-            "normalized": "Cochabamba",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Cochabamba</span></span>"
-          },
-          "pageid": 129534,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Cocha_Noche.jpg/330px-Cocha_Noche.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 265
-          },
-          "originalimage": {
-            "source": "https://upload.wikimedia.org/wikipedia/commons/d/de/Cocha_Noche.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-            "width": 1401,
-            "height": 1123
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "175943788",
-          "tid": "f5c3247d-cdd9-11f1-a8de-d13c15e061f6",
-          "timestamp": "2026-10-22T05:32:24Z",
-          "description": "ciudad de Bolivia, capital del departamento de Cochabamba",
-          "description_source": "central",
-          "coordinates": {
-            "lat": -17.3935419,
-            "lon": -66.1570139
-          },
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Cochabamba",
-              "revisions": "https://es.wikipedia.org/wiki/Cochabamba?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Cochabamba?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Cochabamba"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Cochabamba",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Cochabamba",
-              "edit": "https://es.wikipedia.org/wiki/Cochabamba?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Cochabamba"
-            }
-          },
-          "extract": "Cochabamba es una ciudad de Bolivia, capital del departamento homónimo y de la provincia de Cercado. Está ubicada en el centro del país, en los valles centrales de la región subandina, entre el altiplano y los llanos orientales, a una altitud promedio de 2570 m s. n. m. Se extiende por ambas orillas del río Rocha, que atraviesa la ciudad de este a oeste. Con una población de 661 484 habitantes de acuerdo al censo 2024, es la cuarta ciudad más poblada de Bolivia. Cochabamba forma parte de la región metropolitana de Kanata (RMK) que incluye a los municipios de Sacaba, Quillacollo, Colcapirhua, Tiquipaya, Vinto y Sipe Sipe. La población del área metropolitana asciende a los 1.5 millones de habitantes, la tercera del país, según datos oficiales del INE.",
-          "extract_html": "<p><b>Cochabamba</b> es una ciudad de Bolivia, capital del departamento homónimo y de la provincia de Cercado. Está ubicada en el centro del país, en los valles centrales de la región subandina, entre el altiplano y los llanos orientales, a una altitud promedio de 2570 m s. n. m. Se extiende por ambas orillas del río Rocha, que atraviesa la ciudad de este a oeste. Con una población de 661 484 habitantes de acuerdo al censo 2024, es la cuarta ciudad más poblada de Bolivia. Cochabamba forma parte de la región metropolitana de Kanata (RMK) que incluye a los municipios de Sacaba, Quillacollo, Colcapirhua, Tiquipaya, Vinto y Sipe Sipe. La población del área metropolitana asciende a los 1.5 millones de habitantes, la tercera del país, según datos oficiales del INE.</p>",
-          "normalizedtitle": "Cochabamba"
-        },
-        {
-          "type": "standard",
-          "title": "Bolivia",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Bolivia</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q750",
-          "titles": {
-            "canonical": "Bolivia",
-            "normalized": "Bolivia",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Bolivia</span></span>"
-          },
-          "pageid": 110229,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Flag_of_Bolivia.svg/langes-330px-Flag_of_Bolivia.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 225
-          },
-          "originalimage": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Flag_of_Bolivia.svg/langes-1280px-Flag_of_Bolivia.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 1100,
-            "height": 750
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "176748476",
-          "tid": "8e7d8ee5-f7f0-11f1-9add-45a3ee50593a",
-          "timestamp": "2026-12-14T18:59:58Z",
-          "description": "país de América del Sur",
-          "description_source": "central",
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Bolivia",
-              "revisions": "https://es.wikipedia.org/wiki/Bolivia?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Bolivia?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Bolivia"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Bolivia",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Bolivia",
-              "edit": "https://es.wikipedia.org/wiki/Bolivia?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Bolivia"
-            }
-          },
-          "extract": "Bolivia, oficialmente siendo Estado Plurinacional de Bolivia, es un país soberano ubicado en el oeste de América del Sur, miembro de la Comunidad Andina,constituido políticamente como un Estado social plurinacional, unitario, descentralizado y con autonomías. El país está organizado en nueve departamentos, ciento doce provincias. trescientos cuarenta municipios y tres regiones autónomas especiales.",
-          "extract_html": "<p><b>Bolivia</b>, oficialmente siendo <b>Estado Plurinacional de Bolivia</b>, es un país soberano ubicado en el oeste de América del Sur, miembro de la Comunidad Andina,constituido políticamente como un Estado social plurinacional, unitario, descentralizado y con autonomías. El país está organizado en nueve departamentos, ciento doce provincias. trescientos cuarenta municipios y tres regiones autónomas especiales.</p>",
-          "normalizedtitle": "Bolivia"
-        },
-        {
-          "type": "standard",
-          "title": "Evo_Morales",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Evo Morales</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q42410",
-          "titles": {
-            "canonical": "Evo_Morales",
-            "normalized": "Evo Morales",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Evo Morales</span></span>"
-          },
-          "pageid": 141993,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Evo_Morales_Ayma_%28cropped_3%29.jpg/330px-Evo_Morales_Ayma_%28cropped_3%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 472
-          },
-          "originalimage": {
-            "source": "https://upload.wikimedia.org/wikipedia/commons/5/58/Evo_Morales_Ayma_%28cropped_3%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-            "width": 1647,
-            "height": 2357
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "176644497",
-          "tid": "c7f1504a-f26e-11f1-8db1-b09c58e474b2",
-          "timestamp": "2026-12-07T18:48:24Z",
-          "description": "presidente de Bolivia de 2006 a 2019",
-          "description_source": "central",
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Evo_Morales",
-              "revisions": "https://es.wikipedia.org/wiki/Evo_Morales?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Evo_Morales?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Evo_Morales"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Evo_Morales",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Evo_Morales",
-              "edit": "https://es.wikipedia.org/wiki/Evo_Morales?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Evo_Morales"
-            }
-          },
-          "extract": "Juan Evo Morales Ayma es un político y sindicalista cocalero boliviano, que se desempeñó como presidente de Bolivia desde el 22 de enero de 2006 hasta el 10 de noviembre de 2019, fecha en que presentó su dimisión debido a una crisis política. Es líder de EVO Pueblo desde marzo de 2025.",
-          "extract_html": "<p><b>Juan Evo Morales Ayma</b> es un político y sindicalista cocalero boliviano, que se desempeñó como presidente de Bolivia desde el 22 de enero de 2006 hasta el 10 de noviembre de 2019, fecha en que presentó su dimisión debido a una crisis política. Es líder de EVO Pueblo desde marzo de 2025.</p>",
-          "normalizedtitle": "Evo Morales"
+          "extract": "Miguel Juan Sebastián Piñera Echenique fue un político, ingeniero comercial y empresario chileno. Ejerció como presidente de la República de Chile en dos períodos no consecutivos entre 2010-2014 y 2018-2022; además fue el primer Presidente pro tempore de la CELAC (2011-2013), primer Presidente pro tempore de la Alianza del Pacifico y el primer Presidente pro tempore del PROSUR (2019-2020).",
+          "extract_html": "<p><b>Miguel Juan Sebastián Piñera Echenique</b> fue un político, ingeniero comercial y empresario chileno. Ejerció como presidente de la República de Chile en dos períodos no consecutivos entre 2010-2014 y 2018-2022; además fue el primer <span>Presidente <i>pro tempore</i> de la CELAC</span> (2011-2013), primer Presidente pro tempore de la Alianza del Pacifico y el primer Presidente pro tempore del PROSUR (2019-2020).</p>",
+          "normalizedtitle": "Sebastián Piñera"
         }
       ],
       "year": 2017
-    },
-    {
-      "text": "Bon Jovi publica su tercer álbum en vivo This House Is Not For Sale: Live From The London Palladium.",
-      "pages": [
-        {
-          "type": "standard",
-          "title": "Bon_Jovi",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Bon Jovi</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q259254",
-          "titles": {
-            "canonical": "Bon_Jovi",
-            "normalized": "Bon Jovi",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Bon Jovi</span></span>"
-          },
-          "pageid": 203258,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Bonjoviband2013.png/330px-Bonjoviband2013.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 171
-          },
-          "originalimage": {
-            "source": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Bonjoviband2013.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-            "width": 1855,
-            "height": 960
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "176307510",
-          "tid": "564a3909-e0e6-11f1-849e-7dc501fe369e",
-          "timestamp": "2026-11-15T11:18:52Z",
-          "description": "banda de rock estadounidense de Nueva Jersey",
-          "description_source": "central",
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Bon_Jovi",
-              "revisions": "https://es.wikipedia.org/wiki/Bon_Jovi?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Bon_Jovi?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Bon_Jovi"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Bon_Jovi",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Bon_Jovi",
-              "edit": "https://es.wikipedia.org/wiki/Bon_Jovi?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Bon_Jovi"
-            }
-          },
-          "extract": "Bon Jovi es una banda estadounidense de rock formada en 1983 en Nueva Jersey por su líder y vocalista, Jon Bon Jovi. La formación actual la completan el teclista David Bryan, el batería Tico Torres, el bajista Hugh McDonald, los guitarristas Phil X y John Shanks, y el percusionista Everett Bradley. El guitarrista Richie Sambora abandonó la formación en 2013 tras haber permanecido treinta años en ella. Es uno de los grupos de rock más exitosos de todos los tiempos, ha vendido más de 130 millones de discos y ofrecido más de 2800 conciertos en cincuenta países. Además está considerado como un icono global de la música y forma parte del Salón de la Fama del Rock and Roll.",
-          "extract_html": "<p><b>Bon Jovi</b> es una banda estadounidense de <i>rock</i> formada en 1983 en Nueva Jersey por su líder y vocalista, Jon Bon Jovi. La formación actual la completan el teclista David Bryan, el batería Tico Torres, el bajista Hugh McDonald, los guitarristas Phil X y John Shanks, y el percusionista Everett Bradley. El guitarrista Richie Sambora abandonó la formación en 2013 tras haber permanecido treinta años en ella. Es uno de los grupos de <i>rock</i> más exitosos de todos los tiempos, ha vendido más de 130 millones de discos y ofrecido más de 2800 conciertos en cincuenta países. Además está considerado como un icono global de la música y forma parte del Salón de la Fama del Rock and Roll.</p>",
-          "normalizedtitle": "Bon Jovi"
-        },
-        {
-          "type": "standard",
-          "title": "This_House_Is_Not_For_Sale:_Live_From_The_London_Palladium",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">This House Is Not For Sale: Live From The London Palladium</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q27980990",
-          "titles": {
-            "canonical": "This_House_Is_Not_For_Sale:_Live_From_The_London_Palladium",
-            "normalized": "This House Is Not For Sale: Live From The London Palladium",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">This House Is Not For Sale: Live From The London Palladium</span></span>"
-          },
-          "pageid": 7692773,
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "157203026",
-          "tid": "2debdd2b-b3d2-11ee-9565-457234d75ce1",
-          "timestamp": "2024-01-15T18:16:19Z",
-          "description": "álbum de Bon Jovi",
-          "description_source": "central",
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/This_House_Is_Not_For_Sale%3A_Live_From_The_London_Palladium",
-              "revisions": "https://es.wikipedia.org/wiki/This_House_Is_Not_For_Sale%3A_Live_From_The_London_Palladium?action=history",
-              "edit": "https://es.wikipedia.org/wiki/This_House_Is_Not_For_Sale%3A_Live_From_The_London_Palladium?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:This_House_Is_Not_For_Sale%3A_Live_From_The_London_Palladium"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/This_House_Is_Not_For_Sale%3A_Live_From_The_London_Palladium",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/This_House_Is_Not_For_Sale%3A_Live_From_The_London_Palladium",
-              "edit": "https://es.wikipedia.org/wiki/This_House_Is_Not_For_Sale%3A_Live_From_The_London_Palladium?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:This_House_Is_Not_For_Sale%3A_Live_From_The_London_Palladium"
-            }
-          },
-          "extract": "This House Is Not For Sale: Live From The London Palladium es el tercer álbum en vivo de la banda de rock estadounidense Bon Jovi, que fue lanzado el 16 de diciembre de 2016. Este disco incluye 15 canciones en vivo pertenecientes al álbum This House Is Not For Sale.",
-          "extract_html": "<p><b>This House Is Not For Sale: Live From The London Palladium</b> es el tercer álbum en vivo de la banda de rock estadounidense Bon Jovi, que fue lanzado el 16 de diciembre de 2016. Este disco incluye 15 canciones en vivo pertenecientes al álbum <i>This House Is Not For Sale</i>.</p>",
-          "normalizedtitle": "This House Is Not For Sale: Live From The London Palladium"
-        }
-      ],
-      "year": 2016
     }
   ]
 }
