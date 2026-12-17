@@ -47,7 +47,7 @@ export default function IndicadoresSocioeconomicos(props:{authorized?:boolean}){
  if(error)return <section className="indicatorsPanel"><p className="trackingNotice">{error}</p></section>;
  if(!data)return <section className="indicatorsPanel"><p>Cargando indicadores…</p></section>;
  return <section className="indicatorsPanel" aria-label="Evolución socioeconómica de España">
-  <div className="sectionHead indicatorsSectionHead"><h2>Evolución socioeconómica de España</h2><p className="indicatorLastUpdate">Datos actualizados por última vez: <strong>{formatDate(data.snapshotDate)}</strong></p><p>{data.referenceLabel}. Las cifras se incorporarán desde fuentes oficiales verificadas.</p></div>
+  <div className="sectionHead indicatorsSectionHead"><h2>Evolución socioeconómica de España</h2><p className="indicatorLastUpdate">Datos actualizados por última vez: <strong>{formatDate(data.snapshotDate)}</strong></p></div>
   <div className="indicatorToolbar" style={{display:"none"}} />
   {authorized&&notice&&<p className="indicatorNotice" role="status">{notice}</p>}
   {authorized&&changedIndicators.length>0&&<div className="indicatorChanges" role="status"><strong>Han cambiado en la última actualización:</strong><span>{changedIndicators.map(i=>i.name).join(' · ')}</span></div>}
