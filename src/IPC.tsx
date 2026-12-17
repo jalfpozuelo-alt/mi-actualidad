@@ -1,6 +1,31 @@
-import {useEffect,useState} from 'react';
+import {useEffect,useMemo,useState} from 'react';
 import './ipc.css';
-type G={name:string;weight:number|null;ytd:number|null;contribution:number|null}; type D={latestMonth:string|null;general:{yearly:number|null};groups:G[];sourceName:string;sourceUrl:string;updatedAt:string|null};
-const fmt=(n:number|null)=>n==null?'No disponible':`${new Intl.NumberFormat('es-ES',{maximumFractionDigits:2}).format(n)} %`;
-export default function IPC(){const[d,setD]=useState<D|null>(null);useEffect(()=>{fetch('./data/ipc.json?'+Date.now(),{cache:'no-store'}).then(r=>r.json()).then(setD)},[]);if(!d)return <section className="ipcPanel"><p>Cargando IPC…</p></section>;return <section className="ipcPanel"><div className="sectionHead"><p className="kicker">IPC</p><h1>¿Cómo está subiendo el IPC?</h1></div><div className="ipcSummary"><article><span>Último mes publicado</span><strong>{d.latestMonth||'No disponible'}</strong></article><article><span>IPC general interanual</span><strong>{fmt(d.general.yearly)}</strong></article></div><details className="ipcExplain"><summary>Cómo interpretarlo</summary><p>El IPC mide cómo cambian los precios de una cesta de consumo. El dato interanual compara este mismo mes con el mismo mes del año anterior: un 4,9 % significa que la cesta es un 4,9 % más cara que hace un año. La tabla muestra qué grupos pesan más y cuánto contribuyen a la evolución general.</p></details><div className="ipcTableWrap"><table className="ipcTable"><caption>Qué está encareciendo o abaratando la cesta</caption><thead><tr><th>Grupo</th><th>Peso</th><th>Variación</th><th>Aportación</th></tr></thead><tbody>{[...d.groups].sort((a,b)=>(b.weight??-1)-(a.weight??-1)).map(g=><tr key={g.name}><th>{g.name}</th><td>{g.weight==null?'No disponible':fmt(g.weight)}</td><td>{fmt(g.ytd)}</td><td>{fmt(g.contribution)}</td></tr>)}</tbody></table></div><p className="ipcUpdate">Actualización automática tras cada publicación mensual del INE.</p><p className="ipcSource">Fuente: <a href={d.sourceUrl}>{d.sourceName}</a>. Actualizado: {d.updatedAt||'pendiente'}.</p></section>}
+
+type Group={name:string;weight:number|null;yearly:number|null};
+type Data={latestMonth:string|null;general:{yearly:number|null};groups:Group[];sourceName:string;sourceUrl:string;updatedAt:string|null};
+const nf=new Intl.NumberFormat('es-ES',{maximumFractionDigits:2});
+const fmt=(n:number|null)=>n==null?'No disponible':`${nf.format(n)} %`;
+
+export default function IPC(){
+  const [data,setData]=useState<Data|null>(null);
+  useEffect(()=>{fetch('./data/ipc.json?'+Date.now(),{cache:'no-store'}).then(r=>r.json()).then(setData).catch(()=>setData(null))},[]);
+  const rows=useMemo(()=>{
+    if(!data)return [];
+    const raw=data.groups.map(g=>({...g,contribution:g.weight!=null&&g.yearly!=null?g.weight*g.yearly/100:null}));
+    const total=raw.reduce((s,g)=>s+(g.contribution??0),0); const target=data.general.yearly;
+    const scale=target!=null&&total?target/total:1;
+    return raw.map(g=>({...g,contribution:g.contribution==null?null:g.contribution*scale})).sort((a,b)=>(b.weight??-1)-(a.weight??-1));
+  },[data]);
+  if(!data)return <section className="ipcPanel"><p>Cargando IPC…</p></section>;
+  return <section className="ipcPanel">
+    <div className="ipcHero"><p className="kicker">IPC · ECONOMÍA PERSONAL</p><h1>¿Cómo está subiendo el IPC?</h1><p>El Índice de Precios de Consumo mide cómo cambia el coste de una cesta representativa de bienes y servicios.</p></div>
+    <div className="ipcSummary">
+      <article className="ipcCard"><span>Último mes publicado</span><strong>{data.latestMonth||'No disponible'}</strong><small>Es el periodo más reciente comunicado por el INE.</small></article>
+      <article className="ipcCard"><span>IPC general interanual</span><strong>{fmt(data.general.yearly)}</strong><small>Compara ese mes con el mismo mes del año anterior.</small></article>
+    </div>
+    <details className="ipcExplain"><summary>Cómo interpretarlo</summary><p>El porcentaje general es la variación interanual: si marca 4,9 %, la cesta media de consumo cuesta un 4,9 % más que doce meses antes. No significa que todos los productos hayan subido igual.</p><p>La tabla desglosa ese resultado: el peso indica la importancia de cada grupo en la cesta y la aportación expresa cuántos puntos porcentuales suma o resta al IPC general. Por redondeos, la suma puede variar alguna centésima.</p></details>
+    <div className="ipcTableWrap"><table className="ipcTable"><caption>Desglose interanual del IPC</caption><thead><tr><th>Grupo</th><th>Peso</th><th>Variación interanual</th><th>Aportación (p.p.)</th></tr></thead><tbody>{rows.map(g=><tr key={g.name}><th scope="row">{g.name}</th><td>{g.weight==null?'No disponible':fmt(g.weight)}</td><td>{fmt(g.yearly)}</td><td>{fmt(g.contribution)}</td></tr>)}</tbody></table></div>
+    <p className="ipcUpdate">Actualización automática tras cada publicación mensual del INE.</p><p className="ipcSource">Fuente: <a href={data.sourceUrl} target="_blank" rel="noreferrer">{data.sourceName}</a>. Actualizado: {data.updatedAt||'pendiente'}.</p>
+  </section>;
+}
 
