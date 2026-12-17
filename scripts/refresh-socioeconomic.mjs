@@ -89,7 +89,7 @@ async function fetchReleaseValue(indicator){
 }
 
 async function fetchRealGdpAnnual(indicator){
-  const url='https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_gdp?geo=ES&na_item=B1GQ&unit=CLV_PCH_PRE&freq=A';
+  const url='https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_gdp?geo=ES&na_item=B1GQ&unit=CLV_PCH_PRE&freq=A&sinceTimePeriod=2000';
   const response=await fetch(url);
   if(!response.ok) throw new Error('Eurostat PIB real anual no disponible');
   const json=await response.json();
