@@ -2,11 +2,11 @@
   "updatedAt": "2026-12-17",
   "latestMonth": "2026-11",
   "general": {
-    "yearly": 4.9,
-    "monthly": 0.6,
+    "yearly": 4,
+    "monthly": -0.6,
     "ytd": null
   },
-  "core": 3.1,
+  "core": 1.5,
   "groups": [
     {
       "name": "Alimentación y bebidas no alcohólicas",
@@ -457,5 +457,5 @@
   "sourceName": "INE · Índice de precios de consumo",
   "sourceUrl": "https://www.ine.es/dyngs/INEbase/es/operacion.htm?c=Estadistica_C&cid=1254736176802&menu=ultiDatos&idp=1254735976607",
   "available": true,
-  "note": "Subgrupos y ponderaciones descargados de las tablas vigentes 76157 y 76126 del INE."
+  "note": "Subgrupos, ponderaciones y general descargados de las tablas vigentes 76157 y 76126 del INE."
 }
