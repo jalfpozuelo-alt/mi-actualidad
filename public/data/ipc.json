@@ -1,12 +1,12 @@
 {
   "updatedAt": "2026-12-17",
-  "latestMonth": "2026-11",
+  "latestMonth": "2026-10",
   "general": {
-    "yearly": 2.6,
-    "monthly": null,
+    "yearly": 4.9,
+    "monthly": 0.6,
     "ytd": null
   },
-  "core": 1.5,
+  "core": 3.1,
   "groups": [
     {
       "name": "Alimentación y bebidas no alcohólicas",
@@ -261,3 +261,4 @@
   "available": true,
   "note": "Variaciones y ponderaciones oficiales del INE; la aportación se calcula como aproximación ponderada cuando el desglose oficial no se publica en la API."
 }
+
