@@ -1,0 +1,22 @@
+import fs from 'node:fs/promises';
+const OUT='public/data/ipc.json';
+const API='https://servicios.ine.es/wstempus/js/ES';
+const sourceUrl='https://www.ine.es/dyngs/INEbase/es/operacion.htm?c=Estadistica_C&cid=1254736176802&menu=ultiDatos&idp=1254735976607';
+const normalize=s=>String(s||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/\s+/g,' ').trim();
+const catalog=[];
+for(let page=1;page<=10;page++){const r=await fetch(`${API}/SERIES_OPERACION/IPC?page=${page}`);if(!r.ok)break;const rows=await r.json();if(!Array.isArray(rows)||!rows.length)break;catalog.push(...rows)}
+const national=catalog.filter(x=>normalize(x.Nombre).startsWith('nacional.'));
+const pick=regex=>national.filter(x=>regex.test(normalize(x.Nombre))).sort((a,b)=>a.Id-b.Id)[0]||null;
+const groups=[['Alimentación y bebidas no alcohólicas','alimentos y bebidas no alcoholicas'],['Bebidas alcohólicas y tabaco','bebidas alcoholicas y tabaco'],['Vestido y calzado','vestido y calzado'],['Vivienda, agua, electricidad y gas','vivienda'],['Muebles y artículos del hogar','menaje'],['Sanidad','medicina'],['Transporte','transporte'],['Información y comunicaciones','comunicaciones'],['Ocio, deporte y cultura','ocio y cultura'],['Educación','ensenanza'],['Restaurantes y alojamiento','hoteles, cafes y restaurantes'],['Seguros y servicios financieros','otros bienes y servicios'],['Cuidado personal y otros servicios','otros bienes y servicios']];
+async function series(id){if(!id)return[];const r=await fetch(`${API}/DATOS_SERIE/${id}?date=20000101:`);if(!r.ok)throw new Error(`INE ${id}: ${r.status}`);const json=await r.json();const data=(Array.isArray(json)?json[0]:json)?.Data||[];return data.map(x=>{const year=x.Anyo??x.anyo;const month=x.FK_Periodo??x.Periodo??x.periodo;return {period:year?`${year}-${String(month||'').padStart(2,'0')}`:String(x.Fecha??x.fecha??''),year:Number(year||0),value:Number(String(x.Valor??x.value??'').replace(',','.'))}}).filter(x=>x.period&&Number.isFinite(x.value));}
+const latest=async item=>{const values=await series(item?.COD);return values.at(-1)||null};
+const general={yearly:pick(/general\. variacion anual\.?$/),monthly:pick(/general\. variacion mensual\.?$/),ytd:pick(/general\. variacion en lo que va de ano\.?$/)};
+const core=pick(/general sin alimentos no elaborados ni productos energeticos.*variacion anual/);
+const gvRaw={yearly:await latest(general.yearly),monthly:await latest(general.monthly),ytd:await latest(general.ytd)};
+const gv=Object.fromEntries(Object.entries(gvRaw).map(([key,row])=>[key,row&&row.year>=2025?row:null]));
+const groupRows=[];
+for(const [name,needle] of groups){const e=needle.replace(/[.*+?^${}()|[\]\\]/g,'\\$&');const annual=pick(new RegExp(`${e}.*variacion anual`));const monthly=pick(new RegExp(`${e}.*variacion mensual`));const ytd=pick(new RegExp(`${e}.*variacion en lo que va de ano`));groupRows.push({name,weight:null,monthly:(await latest(monthly))?.value??null,yearly:(await latest(annual))?.value??null,ytd:(await latest(ytd))?.value??null,contribution:null})}
+const result={updatedAt:new Date().toISOString().slice(0,10),latestMonth:gv.yearly?.period||null,general:{yearly:gv.yearly?.value??null,monthly:gv.monthly?.value??null,ytd:gv.ytd?.value??null},core:(await latest(core))?.value??null,groups:groupRows,sourceName:'INE · Índice de precios de consumo',sourceUrl,available:Boolean(gv.yearly||gv.monthly),note:'Series cargadas desde el catálogo y la API JSON del INE. Las ponderaciones y aportaciones se mantienen no disponibles hasta localizar su tabla oficial.'};
+await fs.writeFile(OUT,JSON.stringify(result,null,2)+'\n');
+console.log(JSON.stringify({catalog:national.length,available:result.available,groups:groupRows.filter(x=>x.yearly!==null).length,latestMonth:result.latestMonth},null,2));
+
