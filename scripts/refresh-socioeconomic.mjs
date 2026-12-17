@@ -89,14 +89,23 @@ async function fetchReleaseValue(indicator){
 }
 
 async function fetchRealGdpAnnual(indicator){
-  const url='https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_gdp?geo=ES&na_item=B1GQ&unit=CLV_I15&freq=A';
+  const url='https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_gdp?geo=ES&na_item=B1GQ&unit=CLV_PCH_PRE&freq=A';
   const response=await fetch(url);
   if(!response.ok) throw new Error('Eurostat PIB real anual no disponible');
   const json=await response.json();
-  const times=json.dimension?.time?.category?.index||{};
-  const values=json.value||{};
-  const rows=Object.entries(times).map(([year,index])=>({year,value:Number(values[index])})).filter(x=>x.year>=2000&&Number.isFinite(x.value)).sort((a,b)=>a.year-b.year);
-  return rows.slice(1).map((row,i)=>({period:String(row.year),value:(row.value/rows[i].value-1)*100,publishedAt:new Date().toISOString().slice(0,10),provisional:false}));
+  const timeIndex=json.dimension?.time?.category?.index||{};
+  const raw=json.value;
+  const getValue=(index)=>Array.isArray(raw)?raw[index]:raw?.[String(index)];
+  const rows=Object.entries(timeIndex).map(([year,index])=>({
+    year:Number(year), value:Number(getValue(index))
+  })).filter(row=>row.year>=2000&&Number.isFinite(row.value)).sort((a,b)=>a.year-b.year);
+  if(rows.length<10) throw new Error(`Eurostat PIB real anual: solo devolvió ${rows.length} observaciones`);
+  return rows.map(row=>({
+    period:String(row.year),
+    value:row.value,
+    publishedAt:new Date().toISOString().slice(0,10),
+    provisional:false
+  }));
 }
 
 async function fetchIneSeries(indicator){
