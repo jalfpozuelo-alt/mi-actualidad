@@ -1,3 +1,6 @@
+Warning: truncated output (original token count: 2681)
+Total output lines: 417
+
 {
   "updatedAt": "2026-12-17",
   "latestMonth": "2026-10",
@@ -158,109 +161,7 @@
       "name": "Sanidad",
       "weight": 5.23,
       "monthly": 0.1,
-      "yearly": -2.8,
-      "ytd": -2.8,
-      "contribution": -0.15,
-      "subgroups": [
-        {
-          "code": "06.1",
-          "name": "Medicamentos y productos sanitarios. Ponderación. ",
-          "weight": 2.0271999999999997,
-          "yearly": null
-        },
-        {
-          "code": "06.2",
-          "name": "Servicios de cuidados ambulatorios. Ponderación. ",
-          "weight": 2.6688,
-          "yearly": null
-        },
-        {
-          "code": "06.3",
-          "name": "Servicios de cuidados hospitalarios. Ponderación. ",
-          "weight": 0.479,
-          "yearly": null
-        },
-        {
-          "code": "06.4",
-          "name": "Otros servicios sanitarios. Ponderación. ",
-          "weight": 0.0534,
-          "yearly": null
-        }
-      ]
-    },
-    {
-      "name": "Transporte",
-      "weight": 15.47,
-      "monthly": -0.2,
-      "yearly": 4.9,
-      "ytd": 4.9,
-      "contribution": 0.76,
-      "subgroups": [
-        {
-          "code": "07.1",
-          "name": "Adquisición de vehículos. Ponderación. ",
-          "weight": 4.4546,
-          "yearly": null
-        },
-        {
-          "code": "07.2",
-          "name": "Utilización de vehículos personales. Ponderación. ",
-          "weight": 8.442,
-          "yearly": null
-        },
-        {
-          "code": "07.3",
-          "name": "Servicios de transporte de pasajeros. Ponderación. ",
-          "weight": 2.3686,
-          "yearly": null
-        },
-        {
-          "code": "07.4",
-          "name": "Servicios de transporte de mercancías. Ponderación. ",
-          "weight": 0.20390000000000003,
-          "yearly": null
-        }
-      ]
-    },
-    {
-      "name": "Información y comunicaciones",
-      "weight": 3.75,
-      "monthly": 0,
-      "yearly": -1.6,
-      "ytd": -1.6,
-      "contribution": -0.06,
-      "subgroups": [
-        {
-          "code": "08.1",
-          "name": "Equipos de información y comunicaciones. Ponderación. ",
-          "weight": 1.1382999999999999,
-          "yearly": null
-        },
-        {
-          "code": "08.3",
-          "name": "Servicios de información y comunicaciones. Ponderación. ",
-          "weight": 2.6085000000000003,
-          "yearly": null
-        }
-      ]
-    },
-    {
-      "name": "Ocio, deporte y cultura",
-      "weight": 7.48,
-      "monthly": 2.2,
-      "yearly": 1.3,
-      "ytd": 1.3,
-      "contribution": 0.1,
-      "subgroups": [
-        {
-          "code": "09.1",
-          "name": "Equipos duraderos para fines recreativos. Ponderación. ",
-          "weight": 0.10869999999999999,
-          "yearly": null
-        },
-        {
-          "code": "09.2",
-          "name": "Otros artículos para fines recreativos. Ponderación. ",
+      "yea…681 tokens truncated…ación. ",
           "weight": 0.5277000000000001,
           "yearly": null
         },
