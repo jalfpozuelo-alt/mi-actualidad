@@ -14,7 +14,16 @@ const GRAPHABLE_IDS=new Set(['tasa-paro-epa','pib-tasa-interanual','ipc-general'
 function trendFor(i:Indicator){const obs=i.observations||[];if(obs.length<2)return {tone:'neutral',label:''};const first=i.initialValue??obs[0].value,last=i.value??obs[obs.length-1].value;if(last===first)return {tone:'neutral',label:'Sin cambios'};const lowerIsBetter=['paro-registrado','tasa-paro-epa','ipc-general','coste-salarial-real','deuda-publica','deficit-publico','arope','vivienda'].includes(i.id);const improved=lowerIsBetter?last<first:last>first;return {tone:improved?'positive':'negative',label:improved?'Mejora frente a la foto inicial':'Empeora frente a la foto inicial'};}
 
 function changedInLatestUpdate(i:Indicator,snapshotDate:string){const obs=i.observations||[];if(obs.length<2)return false;const latest=obs[obs.length-1],previous=obs[obs.length-2];return latest.publishedAt===snapshotDate && latest.value!==previous.value;}
-function historyFor(i:Indicator):Observation[]{return i.observations||[];}
+const ANNUAL_GRAPH_IDS=new Set(['tasa-paro-epa','pib-tasa-interanual']);
+function historyFor(i:Indicator):Observation[]{
+  const observations=i.observations||[];
+  if(!ANNUAL_GRAPH_IDS.has(i.id))return observations;
+  const annual=new Map<string,Observation>();
+  for(const observation of observations){
+    if(/^\d{4}$/.test(String(observation.period)))annual.set(String(observation.period),observation);
+  }
+  return [...annual.values()].sort((a,b)=>Number(a.period)-Number(b.period));
+}
 
 function iconFor(id:string){const icons:Record<string,string>={'produccion-industrial':'🏭',afiliacion:'👥','paro-registrado':'🧑‍💼','tasa-paro-epa':'📉','pib-tasa-interanual':'📊','ipc-general':'🛒','coste-salarial-real':'💶',vivienda:'🏠','deuda-publica':'🏛️','comercio-minorista':'🛍️','pension-jubilacion-media':'👵','pension-media':'💳',smi:'💰',arope:'🤝','productividad-hora':'⚙️','deficit-publico':'📚','salario-medio':'💼',gini:'⚖️','pensionistas-total':'👨‍👩‍👧‍👦','coste-pensiones-mensual':'🧾'};return icons[id]||'📈';}
 function observationDate(period:string){const y=period.match(/(\d{4})/);if(!y)return 0;const m=period.match(/(enero|febrero|marzo|abril|mayo|junio|julio|agosto|septiembre|octubre|noviembre|diciembre)/i);const months=['enero','febrero','marzo','abril','mayo','junio','julio','agosto','septiembre','octubre','noviembre','diciembre'];return Number(y[1])*12+(m?months.indexOf(m[1].toLowerCase()):0);}
