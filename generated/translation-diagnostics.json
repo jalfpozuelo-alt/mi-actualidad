@@ -1,19 +1,25 @@
 {
-  "generatedAt": "2026-12-17T06:51:25.674Z",
+  "generatedAt": "2026-12-17T07:44:19.921Z",
   "stats": {
     "googleAttempts": 0,
     "googleSuccess": 0,
     "googleErrors": 0,
     "googleHttpErrors": 0,
     "googleInvalidResponses": 0,
-    "myMemoryAttempts": 7,
-    "myMemorySuccess": 1,
+    "myMemoryAttempts": 42,
+    "myMemorySuccess": 35,
     "myMemoryErrors": 0,
     "myMemoryHttpErrors": 0,
-    "myMemoryInvalidResponses": 12,
+    "myMemoryInvalidResponses": 14,
     "skippedNoProvider": 0,
-    "fallbackOriginal": 6,
+    "fallbackOriginal": 7,
     "diagnostics": [
+      {
+        "provider": "mymemory",
+        "kind": "invalid",
+        "status": 200,
+        "message": "traducción rechazada por validación"
+      },
       {
         "provider": "mymemory",
         "kind": "invalid",
