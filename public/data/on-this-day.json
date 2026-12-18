@@ -1,0 +1,767 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-17",
+  "source": "Wikimedia",
+  "items": [
+    {
+      "text": "En Vanuatu, tiene lugar un potente   terremoto, de 7,3 grados en la escala de Richter, con cuantiosos daños materiales y hasta el momento, decenas de personas fallecidas.",
+      "pages": [
+        {
+          "type": "standard",
+          "title": "Vanuatu",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Vanuatu</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q686",
+          "titles": {
+            "canonical": "Vanuatu",
+            "normalized": "Vanuatu",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Vanuatu</span></span>"
+          },
+          "pageid": 32402,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Flag_of_Vanuatu.svg/langes-330px-Flag_of_Vanuatu.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 198
+          },
+          "originalimage": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Flag_of_Vanuatu.svg/langes-960px-Flag_of_Vanuatu.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 600,
+            "height": 360
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "176572838",
+          "tid": "2904d49a-eeb1-11f1-8bd8-6bf3580c6003",
+          "timestamp": "2026-12-03T00:33:29Z",
+          "description": "país insular de Oceanía",
+          "description_source": "central",
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Vanuatu",
+              "revisions": "https://es.wikipedia.org/wiki/Vanuatu?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Vanuatu?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Vanuatu"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Vanuatu",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Vanuatu",
+              "edit": "https://es.wikipedia.org/wiki/Vanuatu?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Vanuatu"
+            }
+          },
+          "extract": "Vanuatu, oficialmente la República de Vanuatu, es un país soberano insular ubicado en Oceanía, localizado en el océano Pacífico Sur. El archipiélago, que es de origen volcánico, se encuentra a unos 1750 km al este de Australia, 500 km al noreste de Nueva Caledonia, al oeste de Fiyi y al sur de las Islas Salomón, cerca de Nueva Guinea. Su nombre inicial fue Austrialia del Espíritu Santo, y posteriormente los ingleses le cambiaron el nombre al de Nuevas Hébridas.",
+          "extract_html": "<p><b>Vanuatu</b>, oficialmente la <b>República de Vanuatu</b>, es un país soberano insular ubicado en Oceanía, localizado en el océano Pacífico Sur. El archipiélago, que es de origen volcánico, se encuentra a unos 1750 km al este de Australia, 500 km al noreste de Nueva Caledonia, al oeste de Fiyi y al sur de las Islas Salomón, cerca de Nueva Guinea. Su nombre inicial fue <i>Austrialia del Espíritu Santo</i>, y posteriormente los ingleses le cambiaron el nombre al de <i>Nuevas Hébridas.</i></p>",
+          "normalizedtitle": "Vanuatu"
+        },
+        {
+          "type": "standard",
+          "title": "Terremoto_de_Port_Vila_de_2024",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Terremoto de Port Vila de 2024</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q131457095",
+          "titles": {
+            "canonical": "Terremoto_de_Port_Vila_de_2024",
+            "normalized": "Terremoto de Port Vila de 2024",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Terremoto de Port Vila de 2024</span></span>"
+          },
+          "pageid": 11070417,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/2024-12-17_Port-Vila%2C_Vanuatu_M7.3_earthquake_shakemap_%28USGS%29.jpg/330px-2024-12-17_Port-Vila%2C_Vanuatu_M7.3_earthquake_shakemap_%28USGS%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 409
+          },
+          "originalimage": {
+            "source": "https://upload.wikimedia.org/wikipedia/commons/d/d7/2024-12-17_Port-Vila%2C_Vanuatu_M7.3_earthquake_shakemap_%28USGS%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "width": 787,
+            "height": 975
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "176724770",
+          "tid": "021e7da1-f6bd-11f1-9c82-a876a9ee27c8",
+          "timestamp": "2026-12-13T06:18:27Z",
+          "description": "movimiento telúrico violento, de 7.3 Mw, ocurrido en la capital de Vanuatu",
+          "description_source": "central",
+          "coordinates": {
+            "lat": -17.686,
+            "lon": 168.034
+          },
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Terremoto_de_Port_Vila_de_2024",
+              "revisions": "https://es.wikipedia.org/wiki/Terremoto_de_Port_Vila_de_2024?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Terremoto_de_Port_Vila_de_2024?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Terremoto_de_Port_Vila_de_2024"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Terremoto_de_Port_Vila_de_2024",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Terremoto_de_Port_Vila_de_2024",
+              "edit": "https://es.wikipedia.org/wiki/Terremoto_de_Port_Vila_de_2024?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Terremoto_de_Port_Vila_de_2024"
+            }
+          },
+          "extract": "El terremoto de Port Vila fue un sismo, ocurrido a las 12:47:26 del 17 de diciembre de 2024, que afectó a dicho puerto, la capital de Vanuatu, con una magnitud de 7.3. El movimiento telúrico provocó 16 muertos y más de 200 heridos, siendo este el más mortífero en la historia de Vanuatu.",
+          "extract_html": "<p>El <b>terremoto de Port Vila</b> fue un sismo, ocurrido a las 12:47:26 del 17 de diciembre de 2024, que afectó a dicho puerto, la capital de Vanuatu, con una magnitud de 7.3. El movimiento telúrico provocó 16 muertos y más de 200 heridos, siendo este el más mortífero en la historia de Vanuatu.</p>",
+          "normalizedtitle": "Terremoto de Port Vila de 2024"
+        }
+      ],
+      "year": 2024
+    },
+    {
+      "text": "RBD da su último concierto en Ciudad de México definitivamente.",
+      "pages": [
+        {
+          "type": "standard",
+          "title": "RBD",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">RBD</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q211528",
+          "titles": {
+            "canonical": "RBD",
+            "normalized": "RBD",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">RBD</span></span>"
+          },
+          "pageid": 235284,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/RBD_in_Brazil_in_February_2006_01_%28cropped%29.jpg/330px-RBD_in_Brazil_in_February_2006_01_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 330
+          },
+          "originalimage": {
+            "source": "https://upload.wikimedia.org/wikipedia/commons/c/c5/RBD_in_Brazil_in_February_2006_01_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "width": 1500,
+            "height": 1500
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "176275894",
+          "tid": "ab812063-df11-11f1-82e6-64c8e552b2e5",
+          "timestamp": "2026-11-13T03:24:01Z",
+          "description": "grupo musical mexicano",
+          "description_source": "central",
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/RBD",
+              "revisions": "https://es.wikipedia.org/wiki/RBD?action=history",
+              "edit": "https://es.wikipedia.org/wiki/RBD?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:RBD"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/RBD",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/RBD",
+              "edit": "https://es.wikipedia.org/wiki/RBD?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:RBD"
+            }
+          },
+          "extract": "RBD fue un grupo mexicano que ganó popularidad de la telenovela Rebelde (2004-2006). Fue formado originalmente por Anahí, Dulce María, Maite Perroni, Alfonso Herrera, Christopher Uckermann y Christian Chávez. Creado por Pedro Damián, dentro de la telenovela Rebelde, el grupo consiguió fama internacional desde su formación en 2004 hasta su separación en 2009, vendiendo más de 15 millones de récords, convirtiéndose en uno de los actos latinos con mayores ventas de todos los tiempos.",
+          "extract_html": "<p><b>RBD</b> fue un grupo mexicano que ganó popularidad de la telenovela <i>Rebelde</i> (2004-2006). Fue formado originalmente por Anahí, Dulce María, Maite Perroni, Alfonso Herrera, Christopher Uckermann y Christian Chávez. Creado por Pedro Damián, dentro de la telenovela <i>Rebelde</i>, el grupo consiguió fama internacional desde su formación en 2004 hasta su separación en 2009, vendiendo más de 15 millones de récords, convirtiéndose en uno de los actos latinos con mayores ventas de todos los tiempos.</p>",
+          "normalizedtitle": "RBD"
+        },
+        {
+          "type": "standard",
+          "title": "Ciudad_de_México",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Ciudad de México</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q1489",
+          "titles": {
+            "canonical": "Ciudad_de_México",
+            "normalized": "Ciudad de México",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Ciudad de México</span></span>"
+          },
+          "pageid": 122118,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Catedral_Metropolitana_de_la_Ciudad_de_M%C3%A9xico_1.jpg/330px-Catedral_Metropolitana_de_la_Ciudad_de_M%C3%A9xico_1.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 186
+          },
+          "originalimage": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Catedral_Metropolitana_de_la_Ciudad_de_M%C3%A9xico_1.jpg/3840px-Catedral_Metropolitana_de_la_Ciudad_de_M%C3%A9xico_1.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 3921,
+            "height": 2206
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "176694592",
+          "tid": "ea0ff73a-f51c-11f1-8e9c-767bd00fdba5",
+          "timestamp": "2026-12-11T04:39:56Z",
+          "description": "capital de México",
+          "description_source": "central",
+          "coordinates": {
+            "lat": 19.353773,
+            "lon": -99.13589
+          },
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Ciudad_de_M%C3%A9xico",
+              "revisions": "https://es.wikipedia.org/wiki/Ciudad_de_M%C3%A9xico?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Ciudad_de_M%C3%A9xico?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Ciudad_de_M%C3%A9xico"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Ciudad_de_M%C3%A9xico",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Ciudad_de_M%C3%A9xico",
+              "edit": "https://es.wikipedia.org/wiki/Ciudad_de_M%C3%A9xico?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Ciudad_de_M%C3%A9xico"
+            }
+          },
+          "extract": "La Ciudad de México, antes denominada también México, Distrito Federal, es la capital de los Estados Unidos Mexicanos, sede de los Poderes de la Unión y una de las entidades federativas que, junto con los treinta y un estados, conforman el país. Está dividida en dieciséis demarcaciones territoriales. Se localiza en el valle de México en la región centro sur del país; colinda al norte, oeste y este con el Estado de México y al sur con Morelos. Tiene una extensión territorial de 1495 km², lo que representa el 0.1 % del territorio nacional, siendo la entidad más pequeña del país.",
+          "extract_html": "<p>La <b>Ciudad de México</b>, antes denominada también <b>México, Distrito Federal</b>, es la capital de los Estados Unidos Mexicanos, sede de los Poderes de la Unión y una de las entidades federativas que, junto con los treinta y un estados, conforman el país. Está dividida en dieciséis demarcaciones territoriales. Se localiza en el valle de México en la región centro sur del país; colinda al norte, oeste y este con el Estado de México y al sur con Morelos. Tiene una extensión territorial de 1495 km², lo que representa el 0.1 % del territorio nacional, siendo la entidad más pequeña del país.</p>",
+          "normalizedtitle": "Ciudad de México"
+        }
+      ],
+      "year": 2023
+    },
+    {
+      "text": "En la Exhacienda de Salvatierra en Guanajuato un grupo de jóvenes celebraba una posada al momento en que un grupo armado ingresó al lugar y disparó en contra de ellos Como saldo 11 personas fallecidas en el lugar.",
+      "pages": [],
+      "year": 2023
+    },
+    {
+      "text": "en Catar, se disputó el tercer lugar de la Copa Mundial de Fútbol de Catar 2022 donde la Selección de Croacia le ganó a la Selección Marroquí 2 a 1 quedando así el tercer puesto del torneo.",
+      "pages": [
+        {
+          "type": "standard",
+          "title": "Copa_Mundial_de_Fútbol",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Copa Mundial de Fútbol</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q19317",
+          "titles": {
+            "canonical": "Copa_Mundial_de_Fútbol",
+            "normalized": "Copa Mundial de Fútbol",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Copa Mundial de Fútbol</span></span>"
+          },
+          "pageid": 8915,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/FIFA_World_Cup_Trophy_photo_by_Djuradj_Vujcic.jpg/330px-FIFA_World_Cup_Trophy_photo_by_Djuradj_Vujcic.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 447
+          },
+          "originalimage": {
+            "source": "https://upload.wikimedia.org/wikipedia/commons/c/ce/FIFA_World_Cup_Trophy_photo_by_Djuradj_Vujcic.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "width": 723,
+            "height": 980
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "176064928",
+          "tid": "adc38576-d411-11f1-b0ea-97a157f8c650",
+          "timestamp": "2026-10-30T03:26:22Z",
+          "description": "torneo internacional de fútbol masculino a nivel de selecciones nacionales",
+          "description_source": "central",
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Copa_Mundial_de_F%C3%BAtbol",
+              "revisions": "https://es.wikipedia.org/wiki/Copa_Mundial_de_F%C3%BAtbol?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Copa_Mundial_de_F%C3%BAtbol?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Copa_Mundial_de_F%C3%BAtbol"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Copa_Mundial_de_F%C3%BAtbol",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Copa_Mundial_de_F%C3%BAtbol",
+              "edit": "https://es.wikipedia.org/wiki/Copa_Mundial_de_F%C3%BAtbol?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Copa_Mundial_de_F%C3%BAtbol"
+            }
+          },
+          "extract": "La Copa Mundial de la FIFA, también conocida como Copa Mundial de Fútbol, Copa del Mundo o simplemente Mundial, es el principal torneo internacional oficial de fútbol masculino a nivel de selecciones nacionales en el mundo.",
+          "extract_html": "<p>La <b>Copa Mundial de la FIFA</b>, también conocida como <b>Copa Mundial de Fútbol</b>, <b>Copa del Mundo</b> o simplemente <b>Mundial</b>, es el principal torneo internacional oficial de fútbol masculino a nivel de selecciones nacionales en el mundo.</p>",
+          "normalizedtitle": "Copa Mundial de Fútbol"
+        },
+        {
+          "type": "standard",
+          "title": "Copa_Mundial_de_Fútbol_de_2022",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Copa Mundial de Fútbol de 2022</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q284163",
+          "titles": {
+            "canonical": "Copa_Mundial_de_Fútbol_de_2022",
+            "normalized": "Copa Mundial de Fútbol de 2022",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Copa Mundial de Fútbol de 2022</span></span>"
+          },
+          "pageid": 3180316,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Argentina_3-3_Francia_-_Copa_Mundial_2022_-_Argentina_campe%C3%B3n_%28cropped%29.jpg/330px-Argentina_3-3_Francia_-_Copa_Mundial_2022_-_Argentina_campe%C3%B3n_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 221
+          },
+          "originalimage": {
+            "source": "https://upload.wikimedia.org/wikipedia/commons/8/88/Argentina_3-3_Francia_-_Copa_Mundial_2022_-_Argentina_campe%C3%B3n_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "width": 745,
+            "height": 498
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "176120346",
+          "tid": "f7b4b241-d71e-11f1-bd0d-9183394e7699",
+          "timestamp": "2026-11-03T00:39:03Z",
+          "description": "XXII edición de la Copa Mundial de la FIFA",
+          "description_source": "central",
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Copa_Mundial_de_F%C3%BAtbol_de_2022",
+              "revisions": "https://es.wikipedia.org/wiki/Copa_Mundial_de_F%C3%BAtbol_de_2022?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Copa_Mundial_de_F%C3%BAtbol_de_2022?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Copa_Mundial_de_F%C3%BAtbol_de_2022"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Copa_Mundial_de_F%C3%BAtbol_de_2022",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Copa_Mundial_de_F%C3%BAtbol_de_2022",
+              "edit": "https://es.wikipedia.org/wiki/Copa_Mundial_de_F%C3%BAtbol_de_2022?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Copa_Mundial_de_F%C3%BAtbol_de_2022"
+            }
+          },
+          "extract": "La Copa Mundial de la FIFA Catar 2022 fue la vigésima segunda edición de la Copa Mundial de Fútbol masculino organizada por la FIFA. Esta edición del evento se desarrolló del 20 de noviembre al 18 de diciembre en el otoño de Catar, que consiguió los derechos de organización el 2 de diciembre de 2010.",
+          "extract_html": "<p>La <b>Copa Mundial de la FIFA Catar 2022</b> fue la vigésima segunda edición de la Copa Mundial de Fútbol masculino organizada por la FIFA. Esta edición del evento se desarrolló del 20 de noviembre al 18 de diciembre en el otoño de Catar, que consiguió los derechos de organización el 2 de diciembre de 2010.</p>",
+          "normalizedtitle": "Copa Mundial de Fútbol de 2022"
+        },
+        {
+          "type": "standard",
+          "title": "Selección_de_fútbol_de_Croacia",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Selección de fútbol de Croacia</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q134479",
+          "titles": {
+            "canonical": "Selección_de_fútbol_de_Croacia",
+            "normalized": "Selección de fútbol de Croacia",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Selección de fútbol de Croacia</span></span>"
+          },
+          "pageid": 153426,
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "176366067",
+          "tid": "c275b6ac-e3dc-11f1-ac64-32429e1fd74f",
+          "timestamp": "2026-11-19T05:47:52Z",
+          "description": "Equipo de fútbol masculino representativo de la República de Croacia",
+          "description_source": "central",
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Selecci%C3%B3n_de_f%C3%BAtbol_de_Croacia",
+              "revisions": "https://es.wikipedia.org/wiki/Selecci%C3%B3n_de_f%C3%BAtbol_de_Croacia?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Selecci%C3%B3n_de_f%C3%BAtbol_de_Croacia?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Selecci%C3%B3n_de_f%C3%BAtbol_de_Croacia"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Selecci%C3%B3n_de_f%C3%BAtbol_de_Croacia",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Selecci%C3%B3n_de_f%C3%BAtbol_de_Croacia",
+              "edit": "https://es.wikipedia.org/wiki/Selecci%C3%B3n_de_f%C3%BAtbol_de_Croacia?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Selecci%C3%B3n_de_f%C3%BAtbol_de_Croacia"
+            }
+          },
+          "extract": "La selección masculina de fútbol de Croacia es el equipo representativo de ese país. Desde 1940 es controlado por la Federación Croata de Fútbol en las competiciones oficiales organizadas por la UEFA y la FIFA.",
+          "extract_html": "<p>La <b>selección masculina de fútbol de Croacia</b> es el equipo representativo de ese país. Desde 1940 es controlado por la Federación Croata de Fútbol en las competiciones oficiales organizadas por la UEFA y la FIFA.</p>",
+          "normalizedtitle": "Selección de fútbol de Croacia"
+        },
+        {
+          "type": "standard",
+          "title": "Selección_de_fútbol_de_Marruecos",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Selección de fútbol de Marruecos</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q207337",
+          "titles": {
+            "canonical": "Selección_de_fútbol_de_Marruecos",
+            "normalized": "Selección de fútbol de Marruecos",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Selección de fútbol de Marruecos</span></span>"
+          },
+          "pageid": 6422890,
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "176484584",
+          "tid": "984a754c-ea22-11f1-898d-14c218e260e3",
+          "timestamp": "2026-11-27T05:22:53Z",
+          "description": "equipo de fútbol representativo de Marruecos",
+          "description_source": "central",
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Selecci%C3%B3n_de_f%C3%BAtbol_de_Marruecos",
+              "revisions": "https://es.wikipedia.org/wiki/Selecci%C3%B3n_de_f%C3%BAtbol_de_Marruecos?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Selecci%C3%B3n_de_f%C3%BAtbol_de_Marruecos?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Selecci%C3%B3n_de_f%C3%BAtbol_de_Marruecos"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Selecci%C3%B3n_de_f%C3%BAtbol_de_Marruecos",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Selecci%C3%B3n_de_f%C3%BAtbol_de_Marruecos",
+              "edit": "https://es.wikipedia.org/wiki/Selecci%C3%B3n_de_f%C3%BAtbol_de_Marruecos?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Selecci%C3%B3n_de_f%C3%BAtbol_de_Marruecos"
+            }
+          },
+          "extract": "La selección de fútbol de Marruecos es el equipo representativo del país de Marruecos perteneciente a la Real Federación de Fútbol de Marruecos (FRMF), participa en las competiciones oficiales organizadas por la Federación Internacional de Fútbol Asociación (FIFA) y la Confederación Africana de Fútbol (CAF).",
+          "extract_html": "<p>La <b>selección de fútbol de Marruecos</b> es el equipo representativo del país de Marruecos perteneciente a la Real Federación de Fútbol de Marruecos (FRMF), participa en las competiciones oficiales organizadas por la Federación Internacional de Fútbol Asociación (FIFA) y la Confederación Africana de Fútbol (CAF).</p>",
+          "normalizedtitle": "Selección de fútbol de Marruecos"
+        },
+        {
+          "type": "no-extract",
+          "title": "Anexo:Semifinales_de_la_Copa_Mundial_de_Fútbol_de_2022",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-namespace\">Anexo</span><span class=\"mw-page-title-separator\">:</span><span class=\"mw-page-title-main\">Semifinales de la Copa Mundial de Fútbol de 2022</span></span>",
+          "namespace": {
+            "id": 104,
+            "text": "Anexo"
+          },
+          "titles": {
+            "canonical": "Anexo:Semifinales_de_la_Copa_Mundial_de_Fútbol_de_2022",
+            "normalized": "Anexo:Semifinales de la Copa Mundial de Fútbol de 2022",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-namespace\">Anexo</span><span class=\"mw-page-title-separator\">:</span><span class=\"mw-page-title-main\">Semifinales de la Copa Mundial de Fútbol de 2022</span></span>"
+          },
+          "pageid": 10401544,
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "175036708",
+          "tid": "4f6de41d-a0fc-11f1-83f8-2da91379a6e6",
+          "timestamp": "2026-08-26T03:14:55Z",
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Anexo%3ASemifinales_de_la_Copa_Mundial_de_F%C3%BAtbol_de_2022",
+              "revisions": "https://es.wikipedia.org/wiki/Anexo%3ASemifinales_de_la_Copa_Mundial_de_F%C3%BAtbol_de_2022?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Anexo%3ASemifinales_de_la_Copa_Mundial_de_F%C3%BAtbol_de_2022?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Anexo_discusi%C3%B3n:Semifinales_de_la_Copa_Mundial_de_F%C3%BAtbol_de_2022"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Anexo%3ASemifinales_de_la_Copa_Mundial_de_F%C3%BAtbol_de_2022",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Anexo%3ASemifinales_de_la_Copa_Mundial_de_F%C3%BAtbol_de_2022",
+              "edit": "https://es.wikipedia.org/wiki/Anexo%3ASemifinales_de_la_Copa_Mundial_de_F%C3%BAtbol_de_2022?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Anexo_discusi%C3%B3n:Semifinales_de_la_Copa_Mundial_de_F%C3%BAtbol_de_2022"
+            }
+          },
+          "extract": "",
+          "extract_html": "",
+          "normalizedtitle": "Anexo:Semifinales de la Copa Mundial de Fútbol de 2022"
+        }
+      ],
+      "year": 2022
+    },
+    {
+      "text": "se estrena a nivel mundial, Spider-Man: No Way Home, vigesimoséptima película del UCM, protagonizada por Tom Holland, que marca el regreso de Andrew Garfield y Tobey Maguire como sus respectivos Spider-Man, tras 7 y 14 años de haber dejado el papel, respectivamente.",
+      "pages": [
+        {
+          "type": "standard",
+          "title": "Spider-Man:_No_Way_Home",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Spider-Man: No Way Home</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q68934496",
+          "titles": {
+            "canonical": "Spider-Man:_No_Way_Home",
+            "normalized": "Spider-Man: No Way Home",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Spider-Man: No Way Home</span></span>"
+          },
+          "pageid": 9717004,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Spider_Man_No_Way_Home_Logo.svg/langes-330px-Spider_Man_No_Way_Home_Logo.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 121
+          },
+          "originalimage": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Spider_Man_No_Way_Home_Logo.svg/langes-960px-Spider_Man_No_Way_Home_Logo.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 512,
+            "height": 187
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "176785531",
+          "tid": "67ce7b87-f9d9-11f1-a47b-1d126b76dcf2",
+          "timestamp": "2026-12-17T05:19:17Z",
+          "description": "película de 2021 dirigida por Jon Watts",
+          "description_source": "central",
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Spider-Man%3A_No_Way_Home",
+              "revisions": "https://es.wikipedia.org/wiki/Spider-Man%3A_No_Way_Home?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Spider-Man%3A_No_Way_Home?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Spider-Man%3A_No_Way_Home"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Spider-Man%3A_No_Way_Home",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Spider-Man%3A_No_Way_Home",
+              "edit": "https://es.wikipedia.org/wiki/Spider-Man%3A_No_Way_Home?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Spider-Man%3A_No_Way_Home"
+            }
+          },
+          "extract": "Spider-Man: No Way Home es una película estadounidense de superhéroes basada en el personaje Spider-Man, de Marvel Comics, coproducida por Columbia Pictures y Marvel Studios, y distribuida por Sony Pictures Releasing. Es la secuela de Spider-Man: Homecoming (2017) y Spider-Man: Lejos de casa (2019), y la película número 27 en el Universo cinematográfico de Marvel (UCM). La película está dirigida por Jon Watts, escrita por Chris McKenna y Erik Sommers, y protagonizada por Tom Holland como Peter Parker / Spider-Man, junto a un elenco conformado por Zendaya, Benedict Cumberbatch, Jacob Batalon, Jon Favreau, Jamie Foxx, Willem Dafoe, Alfred Molina, Benedict Wong, Tony Revolori, Marisa Tomei, Andrew Garfield y Tobey Maguire. En la película, Peter Parker le pide al Dr. Stephen Strange (Cumberbatch) que lo ayude a hacer de su identidad como Spider-Man un secreto después de que esto fue revelado al mundo por Mysterio al final de Far From Home. Cuando el hechizo sale mal debido a las acciones arriesgadas de Parker, el multiverso se abre y visitantes villanos de realidades alternativas son llevados al universo de Parker.",
+          "extract_html": "<p><i><b>Spider-Man: No Way Home</b></i> es una película estadounidense de superhéroes basada en el personaje Spider-Man, de Marvel Comics, coproducida por Columbia Pictures y Marvel Studios, y distribuida por Sony Pictures Releasing. Es la secuela de <i>Spider-Man: Homecoming</i> (2017) y <i>Spider-Man: Lejos de casa</i> (2019), y la película número 27 en el Universo cinematográfico de Marvel (UCM). La película está dirigida por Jon Watts, escrita por Chris McKenna y Erik Sommers, y protagonizada por Tom Holland como Peter Parker / Spider-Man, junto a un elenco conformado por Zendaya, Benedict Cumberbatch, Jacob Batalon, Jon Favreau, Jamie Foxx, Willem Dafoe, Alfred Molina, Benedict Wong, Tony Revolori, Marisa Tomei, Andrew Garfield y Tobey Maguire. En la película, Peter Parker le pide al Dr. Stephen Strange (Cumberbatch) que lo ayude a hacer de su identidad como Spider-Man un secreto después de que esto fue revelado al mundo por Mysterio al final de <i>Far From Home</i>. Cuando el hechizo sale mal debido a las acciones arriesgadas de Parker, el multiverso se abre y visitantes villanos de realidades alternativas son llevados al universo de Parker.</p>",
+          "normalizedtitle": "Spider-Man: No Way Home"
+        },
+        {
+          "type": "standard",
+          "title": "Universo_cinematográfico_de_Marvel",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Universo cinematográfico de Marvel</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q642878",
+          "titles": {
+            "canonical": "Universo_cinematográfico_de_Marvel",
+            "normalized": "Universo cinematográfico de Marvel",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Universo cinematográfico de Marvel</span></span>"
+          },
+          "pageid": 2830688,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Marvel_Cinematic_Universe.png/330px-Marvel_Cinematic_Universe.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 135
+          },
+          "originalimage": {
+            "source": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Marvel_Cinematic_Universe.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "width": 800,
+            "height": 328
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "176691895",
+          "tid": "883a97b0-f4f2-11f1-9383-17deafd81873",
+          "timestamp": "2026-12-10T23:36:33Z",
+          "description": "universo cinematográfico ficticio compartido entre películas producidas por Marvel Studios",
+          "description_source": "central",
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Universo_cinematogr%C3%A1fico_de_Marvel",
+              "revisions": "https://es.wikipedia.org/wiki/Universo_cinematogr%C3%A1fico_de_Marvel?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Universo_cinematogr%C3%A1fico_de_Marvel?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Universo_cinematogr%C3%A1fico_de_Marvel"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Universo_cinematogr%C3%A1fico_de_Marvel",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Universo_cinematogr%C3%A1fico_de_Marvel",
+              "edit": "https://es.wikipedia.org/wiki/Universo_cinematogr%C3%A1fico_de_Marvel?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Universo_cinematogr%C3%A1fico_de_Marvel"
+            }
+          },
+          "extract": "El Universo cinematográfico de Marvel es una franquicia de medios y un universo compartido, centrada en una serie de películas de superhéroes producidas por Marvel Studios. Las películas están basadas en personajes que aparecen en los cómics estadounidenses publicados por Marvel Comics. La franquicia también incluye series de televisión, cortometrajes, series digitales y literatura. El universo compartido, al igual que el Universo Marvel original en los cómics, se estableció mediante cruce de elementos, escenarios, elenco y personajes comunes de la trama.",
+          "extract_html": "<p>El <b>Universo cinematográfico de Marvel</b> es una franquicia de medios y un universo compartido, centrada en una serie de películas de superhéroes producidas por Marvel Studios. Las películas están basadas en personajes que aparecen en los cómics estadounidenses publicados por Marvel Comics. La franquicia también incluye series de televisión, cortometrajes, series digitales y literatura. El universo compartido, al igual que el Universo Marvel original en los cómics, se estableció mediante cruce de elementos, escenarios, elenco y personajes comunes de la trama.</p>",
+          "normalizedtitle": "Universo cinematográfico de Marvel"
+        },
+        {
+          "type": "standard",
+          "title": "Tom_Holland",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Tom Holland</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q2023710",
+          "titles": {
+            "canonical": "Tom_Holland",
+            "normalized": "Tom Holland",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Tom Holland</span></span>"
+          },
+          "pageid": 5445513,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/TomHolland-byPhilipRomano.jpg/330px-TomHolland-byPhilipRomano.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 496
+          },
+          "originalimage": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/TomHolland-byPhilipRomano.jpg/3840px-TomHolland-byPhilipRomano.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 4024,
+            "height": 6048
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "176670249",
+          "tid": "b7f47dba-f3d6-11f1-9538-e4818dada5b9",
+          "timestamp": "2026-12-09T13:44:56Z",
+          "description": "Actor inglés (nacido en 1996)",
+          "description_source": "central",
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Tom_Holland",
+              "revisions": "https://es.wikipedia.org/wiki/Tom_Holland?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Tom_Holland?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Tom_Holland"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Tom_Holland",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Tom_Holland",
+              "edit": "https://es.wikipedia.org/wiki/Tom_Holland?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Tom_Holland"
+            }
+          },
+          "extract": "Thomas Stanley Holland, conocido simplemente como Tom Holland, es un actor, actor de voz y bailarín británico. Comenzó su carrera en el teatro en 2008 interpretando al personaje titular en el musical Billy Elliot. Posteriormente, tras graduarse de la BRIT School en 2012, debutó en el cine con la película Lo imposible (2012) y logró gran reconocimiento por parte de la crítica, tras haber sido nombrado por la National Board of Review como el actor revelación de ese año, además de haber sido nominado a los Premios de la Crítica Cinematográfica como mejor intérprete joven.",
+          "extract_html": "<p><b>Thomas Stanley Holland</b>, conocido simplemente como <b>Tom Holland</b>, es un actor, actor de voz y bailarín británico. Comenzó su carrera en el teatro en 2008 interpretando al personaje titular en el musical <i>Billy Elliot</i>. Posteriormente, tras graduarse de la BRIT School en 2012, debutó en el cine con la película <i>Lo imposible</i> (2012) y logró gran reconocimiento por parte de la crítica, tras haber sido nombrado por la National Board of Review como el actor revelación de ese año, además de haber sido nominado a los Premios de la Crítica Cinematográfica como mejor intérprete joven.</p>",
+          "normalizedtitle": "Tom Holland"
+        },
+        {
+          "type": "standard",
+          "title": "Andrew_Garfield",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Andrew Garfield</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q23891",
+          "titles": {
+            "canonical": "Andrew_Garfield",
+            "normalized": "Andrew Garfield",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Andrew Garfield</span></span>"
+          },
+          "pageid": 2090256,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Andrew_Garfield_at_the_2026_New_York_Film_Festival-18.jpg/330px-Andrew_Garfield_at_the_2026_New_York_Film_Festival-18.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 495
+          },
+          "originalimage": {
+            "source": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Andrew_Garfield_at_the_2026_New_York_Film_Festival-18.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "width": 3333,
+            "height": 5000
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "176685345",
+          "tid": "b2179f07-f4a1-11f1-bf8c-3b3f3cfd3133",
+          "timestamp": "2026-12-10T13:57:54Z",
+          "description": "Actor inglés y estadounidense (n. 1983)",
+          "description_source": "central",
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Andrew_Garfield",
+              "revisions": "https://es.wikipedia.org/wiki/Andrew_Garfield?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Andrew_Garfield?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Andrew_Garfield"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Andrew_Garfield",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Andrew_Garfield",
+              "edit": "https://es.wikipedia.org/wiki/Andrew_Garfield?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Andrew_Garfield"
+            }
+          },
+          "extract": "Andrew Russell Garfield es un actor y productor británico-estadonidense. Conocido por interpretar a Spider-Man en la franquicia cinematográfica The Amazing Spider-Man, de Marc Webb. Ha recibido varios galardones, incluido un premio Tony, un premio BAFTA y un Globo de Oro. Time incluyó a Garfield en su lista de las cien personas más influyentes del mundo en 2022.",
+          "extract_html": "<p><b>Andrew Russell Garfield</b> es un actor y productor británico-estadonidense. Conocido por interpretar a Spider-Man en la franquicia cinematográfica <i>The Amazing Spider-Man</i>, de Marc Webb. Ha recibido varios galardones, incluido un premio Tony, un premio BAFTA y un Globo de Oro. <i>Time</i> incluyó a Garfield en su lista de las cien personas más influyentes del mundo en 2022.</p>",
+          "normalizedtitle": "Andrew Garfield"
+        },
+        {
+          "type": "standard",
+          "title": "Tobey_Maguire",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Tobey Maguire</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q165524",
+          "titles": {
+            "canonical": "Tobey_Maguire",
+            "normalized": "Tobey Maguire",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Tobey Maguire</span></span>"
+          },
+          "pageid": 693802,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Tobey_Maguire_2014.jpg/330px-Tobey_Maguire_2014.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 439
+          },
+          "originalimage": {
+            "source": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Tobey_Maguire_2014.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "width": 769,
+            "height": 1024
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "176781614",
+          "tid": "3cc53415-f99b-11f1-8f4a-2e88ed662b89",
+          "timestamp": "2026-12-16T21:54:16Z",
+          "description": "actor y productor de cine estadounidense",
+          "description_source": "central",
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Tobey_Maguire",
+              "revisions": "https://es.wikipedia.org/wiki/Tobey_Maguire?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Tobey_Maguire?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Tobey_Maguire"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Tobey_Maguire",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Tobey_Maguire",
+              "edit": "https://es.wikipedia.org/wiki/Tobey_Maguire?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Tobey_Maguire"
+            }
+          },
+          "extract": "Tobias Vincent Maguire es un actor y productor de cine estadounidense, conocido principalmente por interpretar a Peter Parker en la trilogía de Spider-Man de Sam Raimi (2002-2007), y por supuesto por el papel que retomó en 2021 en Spider-Man: No Way Home.",
+          "extract_html": "<p><b>Tobias Vincent Maguire</b> es un actor y productor de cine estadounidense, conocido principalmente por interpretar a Peter Parker en la trilogía de Spider-Man de Sam Raimi (2002-2007), y por supuesto por el papel que retomó en 2021 en <i>Spider-Man: No Way Home</i>.</p>",
+          "normalizedtitle": "Tobey Maguire"
+        }
+      ],
+      "year": 2021
+    },
+    {
+      "text": "en Chile, Sebastián Piñera vuelve al poder tras ser elegido con el 54,57 % de los votos válidamente emitidos en la segunda vuelta presidencial frente a su contendiente Alejandro Guillier.",
+      "pages": [
+        {
+          "type": "standard",
+          "title": "Sebastián_Piñera",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Sebastián Piñera</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q306",
+          "titles": {
+            "canonical": "Sebastián_Piñera",
+            "normalized": "Sebastián Piñera",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Sebastián Piñera</span></span>"
+          },
+          "pageid": 133453,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Retrato_Oficial_Presidente_Pi%C3%B1era_2018.jpg/330px-Retrato_Oficial_Presidente_Pi%C3%B1era_2018.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 427
+          },
+          "originalimage": {
+            "source": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Retrato_Oficial_Presidente_Pi%C3%B1era_2018.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "width": 2008,
+            "height": 2598
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "176574759",
+          "tid": "61161122-eec5-11f1-abb8-5d63a8928a53",
+          "timestamp": "2026-12-03T02:58:13Z",
+          "description": "empresario y político chileno, presidente de Chile",
+          "description_source": "central",
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Sebasti%C3%A1n_Pi%C3%B1era",
+              "revisions": "https://es.wikipedia.org/wiki/Sebasti%C3%A1n_Pi%C3%B1era?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Sebasti%C3%A1n_Pi%C3%B1era?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Sebasti%C3%A1n_Pi%C3%B1era"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Sebasti%C3%A1n_Pi%C3%B1era",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Sebasti%C3%A1n_Pi%C3%B1era",
+              "edit": "https://es.wikipedia.org/wiki/Sebasti%C3%A1n_Pi%C3%B1era?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Sebasti%C3%A1n_Pi%C3%B1era"
+            }
+          },
+          "extract": "Miguel Juan Sebastián Piñera Echenique fue un político, ingeniero comercial y empresario chileno. Ejerció como presidente de la República de Chile en dos períodos no consecutivos entre 2010-2014 y 2018-2022; además fue el primer Presidente pro tempore de la CELAC (2011-2013), primer Presidente pro tempore de la Alianza del Pacifico y el primer Presidente pro tempore del PROSUR (2019-2020).",
+          "extract_html": "<p><b>Miguel Juan Sebastián Piñera Echenique</b> fue un político, ingeniero comercial y empresario chileno. Ejerció como presidente de la República de Chile en dos períodos no consecutivos entre 2010-2014 y 2018-2022; además fue el primer <span>Presidente <i>pro tempore</i> de la CELAC</span> (2011-2013), primer Presidente pro tempore de la Alianza del Pacifico y el primer Presidente pro tempore del PROSUR (2019-2020).</p>",
+          "normalizedtitle": "Sebastián Piñera"
+        }
+      ],
+      "year": 2017
+    }
+  ]
+}

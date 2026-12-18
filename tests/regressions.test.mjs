@@ -1,0 +1,60 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+
+const feedCollector = fs.readFileSync('scripts/collect-feeds.mjs', 'utf8');
+const onThisDay = fs.readFileSync('scripts/collect-on-this-day.mjs', 'utf8');
+const newsStatus = fs.readFileSync('api/status.ts', 'utf8');
+const app = fs.readFileSync('src/main.tsx', 'utf8');
+const bulletinWorkflow = fs.readFileSync('.github/workflows/generate.yml', 'utf8');
+const deploymentWorkflow = fs.readFileSync('.github/workflows/deploy.yml', 'utf8');
+
+test('las fuentes no españolas se traducen antes de validar el idioma', () => {
+  assert.match(feedCollector, /const sourceLanguage = this\.language \|\| 'en';/);
+  assert.doesNotMatch(feedCollector, /spanishWords/);
+  assert.match(feedCollector, /createdAt/);
+  assert.match(feedCollector, /translationRequestTimeout = 2_500/);
+  assert.match(feedCollector, /translationTitleTimeout = 8_000/);
+  assert.match(feedCollector, /withTimeout\(translateTitle\.call\(source, originalTitle\), translationTitleTimeout/);
+  assert.match(feedCollector, /deadline = Date\.now\(\) \+ 150_000/);
+});
+
+test('la sección de tecnología exige un tema tecnológico y el catálogo equilibra perfiles editoriales', () => {
+  assert.match(feedCollector, /isTechnologyTitle\(title\)/);
+  assert.match(feedCollector, /countryCount >= \(editorial\.maxItemsPerCountry \|\| 6\)/);
+  assert.match(feedCollector, /profileCount >= \(editorial\.maxItemsPerProfile \|\| 2\)/);
+  assert.match(app, /sorted\.slice\(0,10\)/);
+});
+
+test('las fuentes RSS se pueden abortar sin dejar peticiones colgadas', () => {
+  assert.match(feedCollector, /fetchFeedText = async url/);
+  assert.match(feedCollector, /AbortSignal\.timeout\(10_000\)/);
+  assert.match(feedCollector, /parser\.parseString\(xml\)/);
+  assert.doesNotMatch(feedCollector, /parser\.parseURL\(/);
+});
+
+test('un fallo de efemérides conserva la última edición válida', () => {
+  assert.match(onThisDay, /public\/data\/on-this-day\.json/);
+  assert.match(onThisDay, /Se conserva la última edición válida/);
+  assert.match(onThisDay, /new Map\(rawItems\.map/);
+});
+
+test('el estado de noticias se asocia a la solicitud actual y devuelve la conclusión real', () => {
+  assert.match(newsStatus, /searchParams\.get\('after'\)/);
+  assert.match(newsStatus, /conclusion:run\.conclusion/);
+  assert.match(app, /status\?after=/);
+});
+
+test('las ejecuciones no se cancelan entre sí y Pages usa el artefacto estándar', () => {
+  assert.match(bulletinWorkflow, /cancel-in-progress: false/);
+  assert.match(deploymentWorkflow, /actions\/upload-pages-artifact@v3/);
+  assert.doesNotMatch(deploymentWorkflow, /artifact_name:|name: github-pages-/);
+  assert.doesNotMatch(deploymentWorkflow, /workflow_run:/);
+});
+
+
+test('cada noticia transporta el perfil editorial de su fuente', () => {
+  assert.match(feedCollector, /editorialProfile: source\.editorialProfile/);
+  assert.match(app, /editorialProfiles:Record/);
+});
+

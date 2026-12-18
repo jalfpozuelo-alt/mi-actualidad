@@ -1,0 +1,157 @@
+/* Ajuste editorial: el estado de demostración es una banda compacta, no una imagen protagonista. */
+/* La contraseña del endpoint se actualizó en Vercel; este commit fuerza el nuevo despliegue. */
+.placeholder{height:22px!important;display:flex!important;align-items:center!important;justify-content:space-between!important;gap:12px!important;padding:14px 16px!important;font-size:12px!important;text-align:left!important}
+.placeholder small{font:700 8px 'DM Sans',sans-serif!important;letter-spacing:.1em!important;text-align:right!important;opacity:.85}
+.meta{font-size:1.1rem!important;font-weight:700!important;display:flex!important;align-items:center!important;gap:8px!important;margin-top:14px!important}.meta:first-letter{font-size:1.55rem!important}.pipelineStatus{font-size:.8rem;opacity:.72;margin:-8px 0 14px}
+
+/* Botón de actualización claramente identificable */
+.toolbar button{
+  border-radius:999px!important;
+  background:#b7643b!important;
+  color:#fff!important;
+  border:1px solid #9d4d2c!important;
+  padding:10px 18px!important;
+  font-weight:800!important;
+  letter-spacing:.04em!important;
+  box-shadow:0 6px 18px rgba(157,77,44,.22)!important;
+  transition:transform .18s ease,box-shadow .18s ease,background .18s ease!important
+}
+.toolbar button:hover:not(:disabled){transform:translateY(-1px);box-shadow:0 8px 22px rgba(157,77,44,.3)!important}
+.toolbar button:disabled{opacity:.72;cursor:wait!important}
+.dark .toolbar button{background:#d18a5d!important;border-color:#e0a37f!important;color:#211812!important}
+
+@media(max-width:600px){.placeholder{height:20px!important;font-size:11px!important}}
+
+.compliance{padding-bottom:20px}.compliance .sectionHead{padding:36px 0 24px}.complianceSummary{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:8px 0 18px}.complianceSummary div{background:#fffdf8;border:1px solid #e2ded5;padding:18px;display:flex;flex-direction:column;gap:4px}.complianceSummary strong{font:700 32px 'Playfair Display',serif;color:#b15f3f}.complianceSummary span,.commitmentMeta,.methodNote{font-size:12px;color:#66726b}.methodNote{background:#e8e4da;padding:14px 16px;line-height:1.5}.commitmentTable{display:grid;gap:12px}.commitment{background:#fffdf8;border:1px solid #e2ded5;padding:18px}.commitmentTop,.commitmentMeta{display:flex;justify-content:space-between;gap:12px;align-items:center}.area{font-size:11px;letter-spacing:.12em;text-transform:uppercase;font-weight:700;color:#8b5d3b}.status{font-size:11px;font-weight:700;padding:6px 10px;border-radius:999px;background:#e7e4dc}.commitment h3{font:700 22px/1.15 'Playfair Display',serif;margin:14px 0}.progress{height:8px;background:#e8e4da;border-radius:99px;overflow:hidden}.progress span{display:block;height:100%;background:#b15f3f;border-radius:99px}.commitmentMeta{margin-top:8px}.commitment p{font-size:14px;line-height:1.5;margin:14px 0 10px}.commitment a{font-size:12px;color:#b15f3f}.dark .complianceSummary div,.dark .commitment{background:#202b28;border-color:#43504b}.dark .methodNote{background:#2b3733}.dark .complianceSummary span,.dark .commitmentMeta{color:#b8c1ba}@media(max-width:700px){.complianceSummary{grid-template-columns:repeat(2,1fr)}.commitmentTop,.commitmentMeta{align-items:flex-start;flex-direction:column}}
+.areaList{display:grid;gap:10px}.areaBlock{border:1px solid #e2ded5;background:#fffdf8}.areaToggle{width:100%;border:0;background:transparent;color:inherit;padding:18px 20px;display:flex;justify-content:space-between;align-items:center;text-align:left;font:700 20px 'Playfair Display',serif;cursor:pointer}.areaToggle span:last-child{font:600 12px 'DM Sans',sans-serif;color:#66726b}.areaToggle b{font-size:22px;color:#b15f3f;margin-left:12px}.areaBlock .commitmentTable{padding:0 12px 12px}.dark .areaBlock{background:#202b28;border-color:#43504b}
+/* Resumen de cumplimiento compacto y premium */
+.compliance .areaToggle{padding:13px 16px;border-radius:10px;background:linear-gradient(135deg,rgba(255,253,248,.96),rgba(239,235,226,.8));box-shadow:0 4px 14px rgba(29,41,38,.06);font-size:17px}.compliance .areaToggle span:last-child{font-size:11px;letter-spacing:.01em}.compliance .areaToggle b{font-size:20px}.compliance .areaBlock{border-radius:12px;overflow:hidden;box-shadow:0 5px 16px rgba(29,41,38,.05)}.dark .compliance .areaToggle{background:linear-gradient(135deg,#26332f,#202b28);box-shadow:0 5px 18px rgba(0,0,0,.18)}.dark .compliance .areaBlock{box-shadow:0 5px 18px rgba(0,0,0,.16)}
+.areaDetail{padding:0 16px 16px}.areaSummary{display:flex;gap:18px;flex-wrap:wrap;padding:10px 0 14px;border-bottom:1px solid #e2ded5;color:#66726b;font-size:11px}.areaSummary b{color:#b15f3f;font-size:16px;margin-right:4px}.dark .areaSummary{border-color:#43504b;color:#b8c1ba}
+.compliance .sectionHead{padding-top:8px}.compliance .sectionHead h1{margin-top:6px}
+.compliance .sectionHead{padding-bottom:4px}.compliance .methodNote{margin-top:4px;margin-bottom:12px}
+.subgroupList{display:grid;gap:18px}.subgroup{padding:0 4px}.subgroupHeading{display:grid;grid-template-columns:auto 1fr auto;gap:10px;align-items:baseline;padding:12px 4px 10px;border-bottom:1px solid #d7d2c8}.subgroupHeading span{font-size:10px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:#9c5c3b}.subgroupHeading strong{font:700 18px/1.15 'Playfair Display',serif}.subgroupHeading em{font:normal 11px 'DM Sans',sans-serif;color:#66726b}.subgroup .commitmentTable{padding-top:10px}.dark .subgroupHeading{border-color:#43504b}.dark .subgroupHeading em{color:#c6d0c9}@media(max-width:600px){.subgroupHeading{grid-template-columns:1fr auto;gap:5px}.subgroupHeading strong{grid-column:1/-1;grid-row:2;font-size:16px}.subgroupHeading em{grid-column:2;grid-row:1}}
+.programmeBlocks .areaToggle{align-items:flex-start}.programmeBlocks .blockHeading{flex-direction:column;align-items:flex-start;gap:9px;max-width:72%}.programmeBlocks .blockHeading span{display:block;font-size:19px;line-height:1.1}.programmeBlocks .blockMeta{padding-top:10px}@media(max-width:600px){.programmeBlocks .blockHeading span{font-size:16px}.programmeBlocks .blockMeta{padding-top:7px}}
+.adminBox,.measureAdmin{display:grid;gap:8px;padding:12px;margin:10px 0;border:1px solid #d7d2c8;border-radius:10px;background:#eee8dc}.adminBox input,.measureAdmin input,.measureAdmin select{padding:9px;border:1px solid #cbbfad;border-radius:6px;background:#fffdf8;color:inherit}.measureAdmin button{padding:9px;border:0;border-radius:7px;background:#b15f3f;color:#fff;font-weight:800}.dark .adminBox,.dark .measureAdmin{background:#26332f;border-color:#43504b}.dark .adminBox input,.dark .measureAdmin input,.dark .measureAdmin select{background:#202b28;border-color:#43504b;color:#f3f0e9}
+.desktopMore{position:relative}.desktopMoreMenu{position:absolute;top:calc(100% + 8px);right:0;display:grid;min-width:180px;padding:8px;border:1px solid #d7d2c8;border-radius:10px;background:#fffdf8;box-shadow:0 12px 28px rgba(35,31,27,.14)}.desktopMoreMenu button{text-align:left}.dark .desktopMoreMenu{background:#202b28;border-color:#43504b}
+.tracking{padding-bottom:28px}.trackingTabs{display:flex;gap:8px;margin:20px 0 12px;border-bottom:1px solid #d7d2c8}.trackingTabs button,.measureActions button{border:1px solid #b15f3f;border-radius:8px;background:transparent;color:inherit;padding:9px 12px;font-size:11px;font-weight:800;letter-spacing:.04em;cursor:pointer}.trackingTabs .active,.measureActions button:last-child{background:#b15f3f;color:#fff}.trackingNotice{padding:12px 14px;background:#e6eee8;border-left:3px solid #5b866b;font-size:13px}.programmeChecks{display:flex;gap:10px;flex-wrap:wrap;margin:12px 0;font-size:12px;color:#66726b}.programmeChecks span{padding:6px 9px;border:1px solid #d7d2c8;border-radius:999px}.programmeMeasure{min-height:0}.measureSection{font-size:11px!important;color:#66726b;margin:-4px 0 12px!important}.measureText{white-space:pre-wrap;line-height:1.6}.measureActions{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}.manualPrompt{display:grid;gap:8px;margin-top:16px;font-size:12px;font-weight:700}.manualPrompt textarea{min-height:220px;width:100%;padding:12px;font:12px/1.5 ui-monospace,monospace}.dark .trackingTabs{border-color:#43504b}.dark .trackingNotice{background:#2b3733}@media(max-width:600px){.trackingTabs{overflow:auto}.trackingTabs button{white-space:nowrap}.measureActions button{width:100%}}
+.programmeBlocks .blockHeading>b,.programmeBlocks .areaBlock:nth-child(n) .blockHeading>b{background:#b15f3f!important;color:#fff!important;display:grid!important;place-items:center!important;width:48px!important;height:48px!important;border-radius:50%!important;box-shadow:0 5px 12px rgba(177,95,63,.24)!important}.dark .programmeBlocks .blockHeading>b,.dark .programmeBlocks .areaBlock:nth-child(n) .blockHeading>b{background:#d18a5d!important;color:#211812!important}@media(max-width:600px){.programmeBlocks .blockHeading>b,.programmeBlocks .areaBlock:nth-child(n) .blockHeading>b{width:40px!important;height:40px!important}}
+
+.savePopup{position:fixed;inset:1.5rem 1rem auto;z-index:50;display:flex;align-items:center;justify-content:space-between;gap:1rem;max-width:32rem;margin:auto;padding:.9rem 1.1rem;border:1px solid rgba(32,112,82,.25);border-radius:14px;background:#f0fbf5;color:#174b37;box-shadow:0 14px 40px rgba(15,35,25,.18);font-weight:600}.savePopup button{border:0;background:transparent;color:inherit;font-size:1.25rem;cursor:pointer}
+.programmeSearch{display:flex;flex-wrap:wrap;align-items:center;gap:.65rem;margin:1rem 0 1.35rem}.programmeSearch label{margin-right:.35rem}.programmeSearch input{min-width:18rem;padding:.7rem .85rem;border:1px solid var(--line,#d8d8d8);border-radius:10px}.programmeSearch small{flex-basis:100%;color:#68706d}
+.tracking + .settings{display:none!important}
+@media (max-width:700px){.programmeSearch input,.measureAdmin input,.measureAdmin select,.adminBox input{font-size:16px;line-height:1.2}.programmeSearch button,.measureAdmin button{font-size:16px;min-height:44px}}
+.indicatorToolbar{display:flex;flex-wrap:wrap;align-items:end;gap:1rem;margin:1.25rem 0}.indicatorToolbar label{display:grid;gap:.35rem}.indicatorToolbar button{min-height:44px}.indicatorToolbar select{min-height:44px;padding:.55rem .75rem}.indicatorGroups{display:grid;gap:1.5rem}.indicatorGroup h3{margin-bottom:.75rem}.indicatorGrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1rem}.indicatorCard{padding:1rem;border:1px solid var(--line,#ddd);border-radius:16px;background:var(--surface,#fff)}.indicatorCardTop{display:flex;justify-content:space-between;color:#68706d;font-size:.85rem}.indicatorCard h4{margin:.8rem 0 .5rem}.indicatorCard strong{display:block;font-size:1.2rem}.indicatorCard p{margin:.45rem 0;color:#68706d;font-size:.9rem}.indicatorCard a{font-size:.9rem}.indicatorPending{color:#8a5b00}.indicatorNotice{padding:.75rem 1rem;border-radius:10px;background:#fff6dd;color:#6b4b00}@media(max-width:700px){.indicatorToolbar{align-items:stretch;flex-direction:column}.indicatorToolbar select{font-size:16px}.indicatorToolbar button{font-size:16px}}
+.indicatorHistory{margin:.65rem 0;padding-left:1.1rem;color:#4e5b56}.indicatorCard button{margin-top:.4rem}
+.indicatorChart{margin:.85rem 0}.indicatorChart svg{display:block;width:100%;height:180px;color:#1f7660;overflow:visible}.chartLabels{display:flex;justify-content:space-between;color:#68706d;font-size:.8rem}
+.indicatorDescription{margin:.85rem 0;padding:.85rem 1rem;border-top:1px solid rgba(42,128,106,.25);border-bottom:1px solid rgba(42,128,106,.12);background:#f7fbf9;color:#40534c;line-height:1.5}.indicatorDescription h5{margin:0 0 .35rem;color:#1f6c59;font-size:.9rem;letter-spacing:.02em}
+.indicatorTrend{margin:.35rem 0;font-size:.78rem;font-weight:700}.indicatorTrend--positive{color:#18794e}.indicatorTrend--negative{color:#b42318}.indicatorTrend--neutral{color:#4b5563}
+
+
+.trackingKicker{font-size:15px!important;letter-spacing:.12em}
+
+
+.tracking .sectionHead{margin-bottom:10px}.indicatorsSectionHead{margin-top:0!important;padding-top:0!important}.indicatorsSectionHead h2{margin-top:4px}
+
+/* Modo noche coherente en seguimiento e indicadores */
+.dark .indicatorCard{background:#202b28;border-color:#43504b;box-shadow:0 6px 18px rgba(0,0,0,.16)}
+.dark .indicatorCardTop,.dark .indicatorCard p,.dark .indicatorHistory{color:#b8c1ba}
+.dark .indicatorCard h4{color:#f3f0e9}
+.dark .indicatorCard a{color:#f0b38f}
+.dark .indicatorDescription{background:#26332f;color:#d8e2db;border-color:#43504b}
+.dark .indicatorDescription summary,.dark .indicatorDescription h5{color:#f0b38f}
+.dark .indicatorComparison{background:#26332f;border-color:#43504b;color:#d8e2db}
+.dark .indicatorToolbar button,.dark .indicatorCard>button{background:#d18a5d;color:#211812;border-color:#e0a37f}
+.dark .indicatorNotice{background:#3a3325;color:#f6d58a;border-color:#b98c43}
+.dark .indicatorChart{background:#202b28;border-radius:12px;padding:.55rem;border:1px solid #43504b}
+.dark .indicatorChart svg{color:#8bd0bd}
+.dark .indicatorChart .chartGrid line{stroke:#43504b}
+.dark .indicatorCardTop .indicatorInitialToggle{background:transparent;color:#f0b38f;border:1px solid #b97959}
+.dark .euParliament{background:linear-gradient(145deg,#202b28,#17201e);border-color:#43504b;box-shadow:0 14px 36px rgba(0,0,0,.2)}
+.dark .euParliament .euTitle,.dark .euParliament .euTotal{color:#f3f0e9;border-color:#43504b}
+.dark .euParliament .euSubhead{color:#b8c1ba}
+.dark .euParliament svg{background:radial-gradient(circle at 50% 100%,rgba(255,255,255,.08),transparent 58%)}
+.dark .euParliament .euTotals{border-color:#43504b}
+
+/* Programa electoral: tarjetas editoriales premium */
+.programmeBlocks{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:18px}
+.programmeBlocks .areaBlock{border:1px solid rgba(177,95,63,.22);border-radius:18px;background:linear-gradient(145deg,#fffdfa 0%,#f3eee5 100%);box-shadow:0 12px 30px rgba(31,41,38,.08);overflow:hidden;transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease}
+.programmeBlocks .areaBlock:hover{transform:translateY(-2px);box-shadow:0 16px 34px rgba(31,41,38,.12);border-color:rgba(177,95,63,.45)}
+.programmeBlocks .areaToggle{min-height:148px;padding:24px;align-items:flex-start;background:transparent;gap:18px}
+.programmeBlocks .blockHeading{gap:16px;max-width:none;flex:1}.programmeBlocks .blockHeading>b{width:52px!important;height:52px!important;border-radius:15px!important;font:700 18px 'DM Sans',sans-serif!important;flex:0 0 auto;box-shadow:0 8px 18px rgba(177,95,63,.24)!important}
+.programmeBlocks .blockHeading span{font:700 clamp(20px,2.4vw,27px)/1.05 'Playfair Display',serif;letter-spacing:-.02em;color:#1d2926}
+.programmeBlocks .blockMeta{display:flex;flex-direction:column;align-items:flex-end;gap:12px;padding-top:4px}.programmeBlocks .blockMeta em{font:700 11px 'DM Sans',sans-serif;font-style:normal;letter-spacing:.08em;text-transform:uppercase;color:#7a8179;white-space:nowrap}.programmeBlocks .blockMeta>b{display:grid;place-items:center;width:34px;height:34px;border:1px solid rgba(177,95,63,.35);border-radius:50%;font:400 24px/1 'DM Sans',sans-serif;color:#b15f3f}
+.programmeBlocks .areaDetail{padding:0 24px 24px;border-top:1px solid rgba(177,95,63,.14)}.programmeBlocks .subgroupList{padding-top:10px;gap:10px}.programmeBlocks .subgroup{padding:0;border-bottom:1px solid rgba(177,95,63,.14)}.programmeBlocks .subgroupHeading{padding:16px 0;grid-template-columns:1fr auto;gap:5px;border:0}.programmeBlocks .subgroupHeading span{grid-column:1/-1;order:2;font-size:10px;color:#a26748}.programmeBlocks .subgroupHeading strong{grid-column:1;order:1;font-size:18px;color:#1d2926}.programmeBlocks .subgroupHeading em{grid-column:2;grid-row:1;order:3;align-self:center;color:#7a8179}.programmeBlocks .commitmentTable{padding:0 0 8px;gap:10px}.programmeBlocks .commitment{border-radius:14px;background:rgba(255,255,255,.62);border-color:rgba(177,95,63,.16);padding:16px;box-shadow:none}.programmeBlocks .commitment h3{font-size:20px;margin:11px 0;color:#1d2926}.programmeBlocks .measureActions button{border-radius:999px;font-size:10px;padding:9px 13px}
+.dark .programmeBlocks .areaBlock{background:linear-gradient(145deg,#26332f 0%,#1d2825 100%);border-color:rgba(209,138,93,.3);box-shadow:0 14px 34px rgba(0,0,0,.24)}.dark .programmeBlocks .blockHeading span,.dark .programmeBlocks .subgroupHeading strong,.dark .programmeBlocks .commitment h3{color:#f3f0e9}.dark .programmeBlocks .blockMeta em,.dark .programmeBlocks .subgroupHeading em{color:#b8c1ba}.dark .programmeBlocks .areaDetail{border-color:rgba(209,138,93,.18)}.dark .programmeBlocks .subgroup{border-color:rgba(209,138,93,.18)}.dark .programmeBlocks .commitment{background:rgba(12,19,17,.42);border-color:rgba(209,138,93,.22)}
+@media(max-width:760px){.programmeBlocks{grid-template-columns:1fr;gap:14px}.programmeBlocks .areaToggle{min-height:126px;padding:20px}.programmeBlocks .areaDetail{padding:0 20px 20px}.programmeBlocks .blockHeading span{font-size:22px}}
+/* Apartados intermedios: una banda propia, no una caja gris heredada. */
+.programmeBlocks .subgroupList{margin:0 -4px;padding:14px 0 2px;gap:10px}.programmeBlocks .subgroup{padding:0 14px;border:1px solid rgba(177,95,63,.18);border-radius:13px;background:#faf6ef;overflow:hidden}.programmeBlocks .subgroupHeading{min-height:72px;padding:14px 2px 13px;border:0;align-items:center}.programmeBlocks .subgroupHeading strong{font:700 19px/1.12 'Playfair Display',serif;color:#26322f}.programmeBlocks .subgroupHeading span{font-size:10px;line-height:1.2;color:#a35f42}.programmeBlocks .subgroupHeading em{font-size:11px;color:#66726b}.programmeBlocks .subgroupHeading em::first-letter{color:#b15f3f}.programmeBlocks .subgroup .commitmentTable{padding:0 0 14px}.dark .programmeBlocks .subgroup{background:#26332f;border-color:rgba(209,138,93,.3);box-shadow:inset 0 1px 0 rgba(255,255,255,.03)}.dark .programmeBlocks .subgroupHeading strong{color:#f5f1e9}.dark .programmeBlocks .subgroupHeading span{color:#e0a37f}.dark .programmeBlocks .subgroupHeading em{color:#d0d8d2}.dark .programmeBlocks .subgroup .commitment{background:#1d2825;border-color:rgba(209,138,93,.24)}
+@media(max-width:600px){.programmeBlocks .subgroupList{margin:0 -2px;padding-top:12px}.programmeBlocks .subgroup{padding:0 12px}.programmeBlocks .subgroupHeading{min-height:68px}.programmeBlocks .subgroupHeading strong{font-size:17px}}
+/* Variante editorial: los apartados se leen como índice, no como cajas anidadas. */
+.programmeBlocks .subgroupList{margin:0;padding:14px 0 0;gap:0}.programmeBlocks .subgroup{padding:0 0 0 16px;border:0;border-left:3px solid #c47a57;border-radius:0;background:transparent;overflow:visible}.programmeBlocks .subgroup + .subgroup{margin-top:4px}.programmeBlocks .subgroupHeading{min-height:66px;padding:13px 0 12px;position:relative}.programmeBlocks .subgroupHeading::after{content:'';position:absolute;left:0;right:0;bottom:0;height:1px;background:rgba(177,95,63,.18)}.programmeBlocks .subgroupHeading strong{font-size:20px}.programmeBlocks .subgroupHeading span{letter-spacing:.14em}.programmeBlocks .subgroupHeading em{font-weight:600}.programmeBlocks .subgroup .commitmentTable{padding:12px 0 10px}.dark .programmeBlocks .subgroup{background:transparent;border-left-color:#d18a5d}.dark .programmeBlocks .subgroupHeading::after{background:rgba(209,138,93,.22)}.dark .programmeBlocks .subgroup .commitment{background:#1d2825}
+@media(max-width:600px){.programmeBlocks .subgroup{padding-left:12px}.programmeBlocks .subgroupHeading{min-height:62px}.programmeBlocks .subgroupHeading strong{font-size:18px}}
+/* Corrección final de legibilidad nocturna y alineación de índice. */
+.programmeBlocks .subgroupHeading{text-align:left;justify-items:start}.programmeBlocks .subgroupHeading em{justify-self:end;text-align:right}.dark .programmeBlocks .areaDetail{background:transparent;color:#f3f0e9}.dark .programmeBlocks .subgroupHeading strong{color:#fff7ed!important;text-shadow:0 1px 8px rgba(0,0,0,.25)}.dark .programmeBlocks .subgroupHeading span{color:#efb08c!important}.dark .programmeBlocks .subgroupHeading em{color:#dbe5de!important}.dark .programmeBlocks .programmeMeasure{background:#202b28!important;border-color:#53635b!important;color:#f3f0e9}.dark .programmeBlocks .programmeMeasure .commitmentTop,.dark .programmeBlocks .programmeMeasure .commitmentMeta{color:#cdd8d0}.dark .programmeBlocks .programmeMeasure h3,.dark .programmeBlocks .measureText{color:#fff7ed!important}.dark .programmeBlocks .programmeMeasure .area{color:#efb08c!important}.dark .programmeBlocks .programmeMeasure .status{background:#3a4842;color:#fff7ed;border:1px solid #617269}.dark .programmeBlocks .measureActions button{background:#2b3934!important;color:#fff7ed!important;border:1px solid #d18a5d!important;box-shadow:none}.dark .programmeBlocks .measureActions button:last-child{background:#d18a5d!important;color:#211812!important}.dark .programmeBlocks .measureAdmin{background:#26332f;border-color:#53635b;color:#f3f0e9}
+/* Jerarquía del apartado: etiqueta y contador arriba; título debajo. */
+.programmeBlocks .subgroupHeading{grid-template-columns:1fr auto;grid-template-rows:auto auto;align-items:center}.programmeBlocks .subgroupHeading span{grid-column:1;grid-row:1;order:1}.programmeBlocks .subgroupHeading em{grid-column:2;grid-row:1;order:2}.programmeBlocks .subgroupHeading strong{grid-column:1/-1;grid-row:2;order:3;margin-top:3px}
+/* Menú de apartados nocturno: contraste directo y sin gris intermedio. */
+.dark .programmeBlocks .subgroupHeading{margin:0 -10px;padding:14px 12px 13px;background:#30423b;border-radius:10px;text-align:left;box-shadow:inset 0 0 0 1px rgba(209,138,93,.22)}.dark .programmeBlocks .subgroupHeading::after{display:none}.dark .programmeBlocks .subgroupHeading span{color:#ffc19d!important;font-weight:800}.dark .programmeBlocks .subgroupHeading strong{color:#ffffff!important;font-weight:800;text-shadow:none}.dark .programmeBlocks .subgroupHeading em{color:#ffffff!important;font-weight:700}
+/* Identidad azul institucional y aviso de cambios socioeconómicos. */
+:root{--accent:#15539a;--accent-deep:#0c376b;--accent-soft:#eaf2fb}
+.dark{--accent:#6ea6e6;--accent-deep:#8dbcf0;--accent-soft:#24384f}
+.trackingTabs button,.measureActions button,.programmeBlocks .blockMeta>b{border-color:var(--accent)!important}.trackingTabs .active,.measureActions button:last-child{background:var(--accent)!important}.programmeBlocks .blockHeading>b{background:var(--accent)!important;box-shadow:0 8px 18px rgba(21,83,154,.25)!important}.programmeBlocks .blockMeta>b{color:var(--accent)!important}.programmeBlocks .subgroup{border-left-color:var(--accent)!important}.programmeBlocks .subgroupHeading span,.programmeBlocks .subgroupHeading em{color:var(--accent)!important}.programmeBlocks .subgroupHeading::after{background:rgba(21,83,154,.2)!important}.dark .programmeBlocks .subgroupHeading span,.dark .programmeBlocks .subgroupHeading em{color:#a9cdf5!important}.dark .programmeBlocks .subgroupHeading::after{background:rgba(110,166,230,.28)!important}.indicatorChanges{display:flex;flex-wrap:wrap;gap:.45rem .8rem;align-items:baseline;margin:1rem 0;padding:.85rem 1rem;border-left:4px solid var(--accent);border-radius:10px;background:var(--accent-soft);color:inherit}.indicatorChanges strong{color:var(--accent-deep)}.indicatorCard--changed{border-color:var(--accent)!important;background:linear-gradient(145deg,var(--accent-soft),var(--surface,#fff))!important;box-shadow:0 0 0 2px rgba(21,83,154,.13),0 10px 24px rgba(21,83,154,.1)!important}.indicatorChangedBadge{display:inline-block;margin-left:.55rem;padding:.2rem .5rem;border-radius:999px;background:var(--accent);color:#fff;font:700 .65rem 'DM Sans',sans-serif;letter-spacing:.04em;text-transform:uppercase;vertical-align:middle}.dark .indicatorCard--changed{background:linear-gradient(145deg,#24384f,#202b28)!important;border-color:#6ea6e6!important;box-shadow:0 0 0 2px rgba(110,166,230,.22),0 10px 24px rgba(0,0,0,.2)!important}.dark .indicatorChanges{background:#24384f;border-left-color:#6ea6e6}.dark .indicatorChanges strong{color:#a9cdf5}
+/* Azul institucional: eliminar restos marrones en seguimiento e indicadores */
+.trackingTabs button,.measureActions button,.programmeBlocks .areaBlock,.programmeBlocks .areaToggle,.programmeBlocks .subgroup,.programmeBlocks .commitment,.programmeBlocks .subgroupHeading::after{border-color:var(--accent)!important}
+.programmeBlocks .areaBlock{background:linear-gradient(145deg,#fffdfa 0%,#eef4fb 100%)!important;box-shadow:0 12px 30px rgba(21,83,154,.10)!important}
+.programmeBlocks .subgroup{border-left-color:var(--accent)!important}
+.programmeBlocks .subgroupHeading span,.programmeBlocks .subgroupHeading em,.programmeBlocks .blockMeta>b{color:var(--accent)!important}
+.programmeBlocks .blockHeading>b{background:var(--accent)!important;color:#fff!important}
+.programmeBlocks .blockMeta>b{border-color:var(--accent)!important}
+.programmeBlocks .commitment{background:rgba(234,242,251,.72)!important;border-color:rgba(21,83,154,.22)!important}
+.trackingTabs .active,.measureActions button:last-child{background:var(--accent)!important;border-color:var(--accent)!important;color:#fff!important}
+.indicatorToolbar button,.indicatorCard>button{border-color:var(--accent)!important;color:var(--accent)!important}
+.indicatorToolbar button:hover,.indicatorCard>button:hover{background:var(--accent)!important;color:#fff!important}
+.dark .programmeBlocks .areaBlock{background:linear-gradient(145deg,#26384d 0%,#1d2938 100%)!important;border-color:rgba(110,166,230,.55)!important}
+.dark .programmeBlocks .subgroup{border-left-color:#6ea6e6!important}
+.dark .programmeBlocks .subgroupHeading span,.dark .programmeBlocks .subgroupHeading em,.dark .programmeBlocks .blockMeta>b{color:#a9cdf5!important}
+.dark .programmeBlocks .commitment{background:#202f40!important;border-color:rgba(110,166,230,.38)!important}
+.dark .programmeBlocks .blockHeading>b{background:#6ea6e6!important;color:#10243b!important}
+.dark .programmeBlocks .measureActions button{border-color:#6ea6e6!important}
+.dark .programmeBlocks .measureActions button:last-child{background:#6ea6e6!important;color:#10243b!important}
+.dark .indicatorToolbar button,.dark .indicatorCard>button{border-color:#6ea6e6!important;color:#a9cdf5!important;background:transparent!important}
+.dark .indicatorToolbar button:hover,.dark .indicatorCard>button:hover{background:#6ea6e6!important;color:#10243b!important}
+
+/* Los cuatro bloques principales del programa usan el azul institucional */
+.programmeBlocks .areaBlock .blockHeading>b,
+.programmeBlocks .areaBlock:nth-child(n) .blockHeading>b,
+.programmeBlocks .blockHeading>b{background:var(--accent)!important;color:#fff!important;box-shadow:0 8px 18px rgba(21,83,154,.25)!important}
+.dark .programmeBlocks .areaBlock .blockHeading>b,
+.dark .programmeBlocks .areaBlock:nth-child(n) .blockHeading>b,
+.dark .programmeBlocks .blockHeading>b{background:#6ea6e6!important;color:#10243b!important}
+
+/* Respuesta de la prueba OpenAI */
+.aiAnswer{margin:12px 0;padding:14px 16px;border:1px solid rgba(21,83,154,.3);border-left:4px solid var(--accent);border-radius:10px;background:var(--accent-soft);line-height:1.55}.aiAnswer strong{color:var(--accent-deep)}.aiAnswerHead{display:flex;align-items:center;justify-content:space-between;gap:12px}.aiAnswerHead button{border:1px solid currentColor;border-radius:999px;background:transparent;color:inherit;padding:4px 9px;font-size:.72rem;cursor:pointer}.aiAnswer p{white-space:pre-wrap;margin:.5rem 0}.aiAnswer small{opacity:.75}.dark .aiAnswer{background:#24384f;border-color:#6ea6e6}.dark .aiAnswer strong{color:#a9cdf5}
+
+.aiAnswer{box-sizing:border-box;max-width:100%;min-width:0;overflow:hidden;overflow-wrap:anywhere;word-break:break-word}.aiAnswer p{overflow-wrap:anywhere;word-break:break-word}
+@media(max-width:700px){.aiAnswer{font-size:16px;line-height:1.5;padding:12px;max-width:calc(100vw - 24px)}}
+
+.programmeBlocks .measureActions button:first-child{background:#fff3cf!important;border-color:#e0ad3b!important;color:#684b00!important;box-shadow:0 3px 8px rgba(224,173,59,.18)}
+.programmeBlocks .measureActions button:nth-child(2){background:#e5f6f2!important;border-color:#48a99a!important;color:#17685e!important;box-shadow:0 3px 8px rgba(72,169,154,.16)}
+.programmeBlocks .measureActions button:first-child:hover,.programmeBlocks .measureActions button:nth-child(2):hover{filter:brightness(.97);transform:translateY(-1px)}
+.dark .programmeBlocks .measureActions button:first-child{background:#55451f!important;border-color:#e6bc57!important;color:#fff4ce!important}
+.dark .programmeBlocks .measureActions button:nth-child(2){background:#1d4b46!important;border-color:#70cfc0!important;color:#e3fff9!important}
+.programmeBlocks .measureAdmin button{background:#15539a!important;border-color:#15539a!important;color:#fff!important;box-shadow:0 3px 8px rgba(21,83,154,.2)}
+.dark .programmeBlocks .measureAdmin button{background:#6ea6e6!important;border-color:#6ea6e6!important;color:#10243b!important}
+
+.indicatorChartScroll{width:100%;overflow-x:auto;overflow-y:hidden;-webkit-overflow-scrolling:touch;padding-bottom:4px}.indicatorChartScroll .indicatorChart{margin:0}.indicatorIcon{display:inline-block;font-size:1.05em;vertical-align:-.08em;margin-right:.2rem}.chartLabels{display:flex;justify-content:space-between;gap:12px;white-space:nowrap}.chartLabels span{font-variant-numeric:tabular-nums}
+
+.indicatorChart{background:linear-gradient(145deg,#fffdf8,#eef8f3);border:1px solid #d6e5dc;border-radius:16px;padding:.65rem .55rem .5rem;box-shadow:0 6px 18px rgba(31,118,96,.08)}
+.indicatorChart .chartPlot{position:relative}
+.indicatorChart .chartGrid line{stroke:#dbe8e0;stroke-width:.7}
+.indicatorChart .chartLabels{margin-top:.25rem;text-align:center;align-items:center;gap:0!important}
+.indicatorChart .chartLabels span{font-size:.72rem;color:#596b63;overflow:hidden;text-overflow:ellipsis}
+.chartPointDetails{display:flex;justify-content:center;gap:.55rem;margin:.45rem auto 0;padding:.38rem .7rem;width:max-content;max-width:90%;border-radius:999px;background:#1f7660;color:#fff;font-size:.82rem;box-shadow:0 3px 8px rgba(31,118,96,.2)}
+.dark .indicatorChart{background:linear-gradient(145deg,#24342f,#1d2825);border-color:#49685b}.dark .indicatorChart .chartGrid line{stroke:#476158}.dark .indicatorChart .chartLabels span{color:#b7c9c1}
+
+.chartScrollHint{display:flex;justify-content:center;color:#5a8173;font-size:.7rem;letter-spacing:.03em;margin-top:.35rem;opacity:.8}.indicatorChart .chartGrid line{stroke:#d7e5dd;stroke-dasharray:1.5 2}.dark .indicatorChart .chartGrid line{stroke:#476158}
+.chartAxisLabel{fill:#526b60;font-size:4.6px;font-weight:600}.dark .chartAxisLabel{fill:#c0d0c8}
+.indicatorChartEcharts{touch-action:pan-y;user-select:none;-webkit-user-select:none}.indicatorChartEcharts>div{touch-action:pan-y}

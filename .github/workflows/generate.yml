@@ -1,0 +1,81 @@
+name: Generación de boletín
+# source catalog changes
+on:
+  schedule:
+    - cron: '43 6 * * *'
+      timezone: Europe/Madrid
+  workflow_dispatch:
+    inputs:
+      countries:
+        description: Países seleccionados en la web (JSON)
+        required: false
+        default: ''
+      topics:
+        description: Temas seleccionados en la web (JSON)
+        required: false
+        default: ''
+      profiles:
+        description: Perfiles editoriales seleccionados en la web (JSON)
+        required: false
+        default: ''
+  push:
+    branches: [main]
+    paths: [config/**, scripts/**, .github/workflows/generate.yml]
+permissions: {contents: write, actions: write}
+concurrency: {group: editorial-generation, cancel-in-progress: false}
+jobs:
+  editorial:
+    timeout-minutes: 8
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with: {node-version: 22, cache: npm}
+      - run: npm ci
+      - name: Recopilar y traducir titulares
+        run: npm run collect-feeds
+        env:
+          NEWS_COUNTRIES: ${{ inputs.countries }}
+          NEWS_TOPICS: ${{ inputs.topics }}
+          NEWS_PROFILES: ${{ inputs.profiles }}
+          GOOGLE_TRANSLATE_API_KEY: ${{ secrets.GOOGLE_TRANSLATE_API_KEY }}
+          MYMEMORY_EMAIL: ${{ secrets.MYMEMORY_EMAIL }}
+      - name: Recopilar efemérides del día
+        run: node scripts/collect-on-this-day.mjs
+        env:
+          MYMEMORY_EMAIL: ${{ secrets.MYMEMORY_EMAIL }}
+      - run: node -e "const fs=require('fs'); const x=JSON.parse(fs.readFileSync('generated/news-feed.json')); if(!x.schemaVersion||!Array.isArray(x.stories)) process.exit(1)"
+      - id: gate
+        shell: bash
+        run: |
+          count=$(node -e "const fs=require('fs'); const x=JSON.parse(fs.readFileSync('generated/news-feed.json')); process.stdout.write(String(x.stories.length))")
+          if [ "$count" -gt 0 ]; then echo "has_stories=true" >> "$GITHUB_OUTPUT"; else echo "has_stories=false" >> "$GITHUB_OUTPUT"; echo "Sin titulares actuales; se conserva el último JSON válido."; fi
+      - if: steps.gate.outputs.has_stories == 'true'
+        run: mkdir -p public/data && cp generated/news-feed.json public/data/news-feed.json
+      - run: mkdir -p public/data && cp generated/on-this-day.json public/data/on-this-day.json
+      - id: publish
+        run: |
+          git config user.name "mi-actualidad-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add public/data/on-this-day.json generated/translation-cache.json generated/translation-diagnostics.json
+          if [ "${{ steps.gate.outputs.has_stories }}" = "true" ]; then git add public/data/news-feed.json; fi
+          if git diff --cached --quiet; then
+            echo "published=false" >> "$GITHUB_OUTPUT"
+          else
+            git commit -m "content: update free-source headlines"
+            for attempt in 1 2 3; do
+              if git pull --rebase origin main && git push; then
+                echo "published=true" >> "$GITHUB_OUTPUT"
+                exit 0
+              fi
+              git rebase --abort || true
+              sleep $((attempt * 3))
+            done
+            echo "No se pudo publicar tras tres intentos" >&2
+            exit 1
+          fi
+      - name: Publicar la edición en GitHub Pages
+        if: steps.publish.outputs.published == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run deploy.yml --ref main

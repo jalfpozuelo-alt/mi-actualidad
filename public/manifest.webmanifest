@@ -1,0 +1,19 @@
+{
+  "name": "Mi Actualidad",
+  "short_name": "Mi Actualidad",
+  "start_url": "https://mi-actualidad.vercel.app/",
+  "scope": "https://mi-actualidad.vercel.app/",
+  "id": "https://mi-actualidad.vercel.app/",
+  "display": "standalone",
+  "background_color": "#f4f1ea",
+  "theme_color": "#123e73",
+  "lang": "es",
+  "icons": [
+    {
+      "src": "./app-icon.png",
+      "sizes": "1024x1024",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

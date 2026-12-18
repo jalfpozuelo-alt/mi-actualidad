@@ -1,0 +1,66 @@
+import fs from 'node:fs/promises';
+
+const DATA='public/data/socioeconomic-indicators.json';
+const EURO='https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/';
+
+async function eurostat(path, params){
+  const url=EURO+path+'?'+new URLSearchParams(params);
+  const r=await fetch(url); if(!r.ok) throw new Error(`${path}: HTTP ${r.status}`);
+  return r.json();
+}
+function rows(j){
+  const ids=j.id, sizes=j.size, index=j.dimension.time.category.index||{};
+  const values=j.value||{}; const times=Object.entries(index).sort((a,b)=>a[1]-b[1]);
+  const fixedIds=ids.filter(x=>x!=='time');
+  const fixedSizes=ids.filter(x=>x!=='time').map(x=>j.size[ids.indexOf(x)]);
+  const wanted=[];
+  for(const [period,tidx] of times){
+    let offset=tidx;
+    for(let k=fixedIds.length-1;k>=0;k--) offset+=0*fixedSizes[k];
+    const value=values[offset]??values[String(offset)];
+    if(value!==undefined&&Number.isFinite(Number(value))) wanted.push({period,value:Number(value)});
+  }
+  return wanted;
+}
+async function fetchSeries(path,params){
+  const j=await eurostat(path,params); const index=j.dimension.time.category.index||{}; const values=j.value||{};
+  const entries=Object.entries(index).sort((a,b)=>a[1]-b[1]);
+  return entries.map(([period,idx])=>({period,value:Number(values[idx]??values[String(idx)])})).filter(x=>Number.isFinite(x.value));
+}
+function annual(rows){return rows.filter(x=>/^\d{4}$/.test(x.period));}
+function merge(indicator, incoming){
+  const map=new Map((indicator.observations||[]).map(x=>[x.period,x]));
+  for(const row of incoming) map.set(row.period,{...map.get(row.period),...row,publishedAt:new Date().toISOString().slice(0,10),provisional:false});
+  const observations=[...map.values()].sort((a,b)=>a.period.localeCompare(b.period));
+  const last=observations.at(-1); return {...indicator,value:last?.value??indicator.value,period:last?.period??indicator.period,publishedAt:last?.publishedAt??indicator.publishedAt,observations};
+}
+const desc={
+  'tasa-empleo':i=>`La tasa de empleo es del ${i.value} % en ${i.period}: indica qué proporción de las personas de 20 a 64 años está ocupada.`,
+  'tasa-temporalidad':i=>`La temporalidad es del ${i.value} % en ${i.period}: indica la proporción de asalariados con contrato temporal.`,
+  'pib-real-per-capita':i=>`El PIB real por habitante varía un ${i.value} % en ${i.period}; compara el volumen producido por persona con el año anterior.`,
+  'inversion':i=>`La formación bruta de capital fijo varía un ${i.value} % en ${i.period}; mide el crecimiento real de la inversión.`
+};
+const dataset=JSON.parse(await fs.readFile(DATA,'utf8'));
+const byId=new Map(dataset.indicators.map(i=>[i.id,i]));
+const employment=await fetchSeries('lfsi_emp_q',{geo:'ES',sex:'T',age:'Y20-64',unit:'PC_POP',sinceTimePeriod:'2000-Q1'});
+const temporary=await fetchSeries('lfsi_pt_q',{geo:'ES',wstatus:'EMP_TEMP',sex:'T',age:'Y15-64',unit:'PC_EMP',sinceTimePeriod:'2000-Q1'});
+const employmentAnnual=await fetchSeries('lfsi_emp_a',{geo:'ES',sex:'T',age:'Y20-64',unit:'PC_POP',sinceTimePeriod:'2000'});
+const temporaryAnnual=await fetchSeries('lfsi_pt_a',{geo:'ES',wstatus:'EMP_TEMP',sex:'T',age:'Y15-64',unit:'PC_EMP',sinceTimePeriod:'2000'});
+const gdpPc=await fetchSeries('nama_10_pc',{geo:'ES',na_item:'B1GQ',unit:'CLV_PCH_PRE_HAB',sinceTimePeriod:'2000'});
+const gdpReal=await fetchSeries('nama_10_gdp',{geo:'ES',na_item:'B1GQ',unit:'CLV_PCH_PRE',sinceTimePeriod:'2000'});
+const investment=await fetchSeries('nama_10_an6',{geo:'ES',asset10:'N11G',unit:'CLV_PCH_PRE',sinceTimePeriod:'2000'});
+const additions=[
+ {id:'tasa-empleo',group:'Empleo',name:'Tasa de empleo (20–64 años)',unit:'%',frequency:'Trimestral y anual',sourceName:'Eurostat · Labour Force Survey',sourceUrl:'https://ec.europa.eu/eurostat/databrowser/view/lfsi_emp_q/default/table?lang=es',query:{provider:'Eurostat',dataset:'lfsi_emp_q/lfsi_emp_a',definition:'20–64 años, sexo total, porcentaje de población'},observations:[...employmentAnnual,...employment]},
+ {id:'tasa-temporalidad',group:'Empleo',name:'Tasa de temporalidad laboral',unit:'%',frequency:'Trimestral y anual',sourceName:'Eurostat · Labour Force Survey',sourceUrl:'https://ec.europa.eu/eurostat/databrowser/view/lfsi_pt_q/default/table?lang=es',query:{provider:'Eurostat',dataset:'lfsi_pt_q/lfsi_pt_a',definition:'15–74 años, asalariados, sexo total'},observations:[...temporaryAnnual,...temporary]},
+ {id:'pib-real-per-capita',group:'Actividad económica',name:'PIB real por habitante',unit:'%',frequency:'Anual',sourceName:'Eurostat · National accounts',sourceUrl:'https://ec.europa.eu/eurostat/databrowser/view/nama_10_pc/default/table?lang=es',query:{provider:'Eurostat',dataset:'nama_10_pc',unit:'CLV_PCH_PRE'},observations:gdpPc},
+ {id:'inversion',group:'Actividad económica',name:'Inversión · formación bruta de capital fijo',unit:'%',frequency:'Anual',sourceName:'Eurostat · National accounts',sourceUrl:'https://ec.europa.eu/eurostat/databrowser/view/nama_10_an6/default/table?lang=es',query:{provider:'Eurostat',dataset:'nama_10_an6',asset10:'N11G',unit:'CLV_PCH_PRE'},observations:investment}
+];
+const realExisting=byId.get('pib-real');
+if(realExisting)byId.set('pib-real',merge(realExisting,gdpReal));
+for(const spec of additions){const existing=byId.get(spec.id);const base=existing||{...spec,value:null,previousValue:null,status:'verified',observations:[]};const merged=merge(base,spec.observations);merged.description=desc[spec.id](merged);byId.set(spec.id,merged);}
+for(const id of ['afiliacion','paro-registrado','tasa-paro-epa','tasa-empleo','tasa-temporalidad','pib-tasa-interanual','pib-real','pib-real-per-capita','inversion']){const i=byId.get(id);if(i&&Number.isFinite(i.value))i.description=`Dato ${i.value} ${i.unit} correspondiente a ${i.period}. La comparación debe hacerse respetando su frecuencia (${i.frequency}) y la modalidad indicada por la fuente oficial.`;}
+for(const id of ['produccion-industrial','comercio-minorista','productividad-hora'])byId.delete(id);
+const indicators=[...byId.values()];
+const snapshot=new Date().toISOString().slice(0,10);
+await fs.writeFile(DATA,JSON.stringify({...dataset,snapshotDate:snapshot,indicators},null,2)+'\n');
+console.log(JSON.stringify({snapshot,added:additions.map(x=>({id:x.id,observations:x.observations.length,first:x.observations[0]?.period,last:x.observations.at(-1)?.period})),removed:['produccion-industrial','comercio-minorista','productividad-hora']},null,2));

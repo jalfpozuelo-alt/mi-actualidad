@@ -1,0 +1,208 @@
+{
+  "version": 1,
+  "party": "Partido Popular",
+  "program": "Programa electoral PP 2026",
+  "programUrl": "https://www.pp.es/programa-electoral-pp-2026/",
+  "commitments": [
+    {
+      "id": "pp-viv-001",
+      "area": "Vivienda",
+      "proposal": "Construir un millón de viviendas en la próxima legislatura.",
+      "status": "Pendiente",
+      "progress": 0,
+      "source": "https://www.pp.es/wp-content/uploads/2026/11/PROGRAMA-ELECTORAL-PP-2026-RECONSTRUCCION-NACIONAL.pdf",
+      "evidence": "Compromiso 144 del programa oficial. Se comprobará con viviendas iniciadas y terminadas publicadas anualmente.",
+      "lastChecked": "29/11/2026"
+    },
+    {
+      "id": "pp-viv-002",
+      "area": "Vivienda",
+      "proposal": "Resolver las licencias de obra nueva y rehabilitación en tres meses, con silencio positivo.",
+      "status": "Pendiente",
+      "progress": 0,
+      "source": "https://www.pp.es/wp-content/uploads/2026/11/PROGRAMA-ELECTORAL-PP-2026-RECONSTRUCCION-NACIONAL.pdf",
+      "evidence": "Compromiso 144. Requiere verificar la norma aprobada y los plazos efectivos de tramitación.",
+      "lastChecked": "29/11/2026"
+    },
+    {
+      "id": "pp-viv-003",
+      "area": "Vivienda",
+      "proposal": "Publicar todas las parcelas públicas destinadas a vivienda.",
+      "status": "Pendiente",
+      "progress": 0,
+      "source": "https://www.pp.es/wp-content/uploads/2026/11/PROGRAMA-ELECTORAL-PP-2026-RECONSTRUCCION-NACIONAL.pdf",
+      "evidence": "Compromiso 144. Se verificará mediante un inventario o portal público operativo.",
+      "lastChecked": "29/11/2026"
+    },
+    {
+      "id": "pp-viv-004",
+      "area": "Vivienda",
+      "proposal": "Permitir vivienda social en suelo dotacional y transformar oficinas y locales en vivienda asequible.",
+      "status": "Pendiente",
+      "progress": 0,
+      "source": "https://www.pp.es/wp-content/uploads/2026/11/PROGRAMA-ELECTORAL-PP-2026-RECONSTRUCCION-NACIONAL.pdf",
+      "evidence": "Compromiso 144. Pendiente de desarrollo legal y aplicación territorial.",
+      "lastChecked": "29/11/2026"
+    },
+    {
+      "id": "pp-viv-005",
+      "area": "Vivienda",
+      "proposal": "Derogar la Ley de Vivienda y eliminar las zonas tensionadas y el índice de precios.",
+      "status": "Pendiente",
+      "progress": 0,
+      "source": "https://www.pp.es/wp-content/uploads/2026/11/PROGRAMA-ELECTORAL-PP-2026-RECONSTRUCCION-NACIONAL.pdf",
+      "evidence": "Compromiso 145. Se verificará en el BOE y en la aplicación efectiva de las medidas.",
+      "lastChecked": "29/11/2026"
+    },
+    {
+      "id": "pp-viv-006",
+      "area": "Vivienda",
+      "proposal": "Crear proyectos residenciales estratégicos para acortar trámites y acelerar grandes desarrollos.",
+      "status": "Pendiente",
+      "progress": 0,
+      "source": "https://www.pp.es/wp-content/uploads/2026/11/PROGRAMA-ELECTORAL-PP-2026-RECONSTRUCCION-NACIONAL.pdf",
+      "evidence": "Compromiso 146. Se comprobará si se crea la figura legal y si se usa en proyectos reales.",
+      "lastChecked": "29/11/2026"
+    },
+    {
+      "id": "pp-viv-007",
+      "area": "Vivienda",
+      "proposal": "Impulsar la vivienda industrializada para construir más rápido y con mayor eficiencia.",
+      "status": "Pendiente",
+      "progress": 0,
+      "source": "https://www.pp.es/wp-content/uploads/2026/11/PROGRAMA-ELECTORAL-PP-2026-RECONSTRUCCION-NACIONAL.pdf",
+      "evidence": "Compromiso 147. Pendiente de medidas, financiación e indicadores de ejecución.",
+      "lastChecked": "29/11/2026"
+    },
+    {
+      "id": "pp-viv-008",
+      "area": "Vivienda",
+      "proposal": "Ofrecer a los jóvenes ayudas fiscales, avales y apoyo para comprar o alquilar su primera vivienda.",
+      "status": "Pendiente",
+      "progress": 0,
+      "source": "https://www.pp.es/wp-content/uploads/2026/11/PROGRAMA-ELECTORAL-PP-2026-RECONSTRUCCION-NACIONAL.pdf",
+      "evidence": "El programa vincula estas medidas a la emancipación juvenil; se comprobarán importes, beneficiarios y ejecución presupuestaria.",
+      "lastChecked": "29/11/2026"
+    },
+    {
+      "id": "pp-001",
+      "area": "Instituciones",
+      "proposal": "Impulsar medidas de regeneración democrática y transparencia institucional.",
+      "status": "Pendiente",
+      "progress": 0,
+      "source": "https://www.pp.es/programa-electoral-pp-2026/",
+      "evidence": "Compromiso incorporado desde el programa oficial; pendiente de evidencia pública verificable.",
+      "lastChecked": "29/11/2026"
+    },
+    {
+      "id": "pp-002",
+      "area": "Economía",
+      "proposal": "Aplicar medidas para mejorar la competitividad y el crecimiento económico.",
+      "status": "Pendiente",
+      "progress": 0,
+      "source": "https://www.pp.es/programa-electoral-pp-2026/",
+      "evidence": "Pendiente de identificar una medida oficial concreta y un indicador público de seguimiento.",
+      "lastChecked": "29/11/2026"
+    },
+    {
+      "id": "pp-005",
+      "area": "Sanidad",
+      "proposal": "Reforzar la atención sanitaria y reducir las listas de espera.",
+      "status": "Pendiente",
+      "progress": 0,
+      "source": "https://www.pp.es/programa-electoral-pp-2026/",
+      "evidence": "Se medirá con decisiones oficiales y series públicas de los servicios de salud.",
+      "lastChecked": "29/11/2026"
+    },
+    {
+      "id": "pp-006",
+      "area": "Educación",
+      "proposal": "Mejorar la calidad educativa y el apoyo a las familias.",
+      "status": "Pendiente",
+      "progress": 0,
+      "source": "https://www.pp.es/programa-electoral-pp-2026/",
+      "evidence": "Pendiente de identificar medidas aprobadas y resultados publicados.",
+      "lastChecked": "29/11/2026"
+    },
+    {
+      "id": "pp-007",
+      "area": "Seguridad",
+      "proposal": "Reforzar la seguridad y la lucha contra la delincuencia organizada.",
+      "status": "Pendiente",
+      "progress": 0,
+      "source": "https://www.pp.es/programa-electoral-pp-2026/",
+      "evidence": "Pendiente de contraste con leyes, presupuestos y estadísticas oficiales.",
+      "lastChecked": "29/11/2026"
+    },
+    {
+      "id": "pp-008",
+      "area": "Medio ambiente",
+      "proposal": "Impulsar una transición energética compatible con la industria y el empleo.",
+      "status": "Pendiente",
+      "progress": 0,
+      "source": "https://www.pp.es/programa-electoral-pp-2026/",
+      "evidence": "Pendiente de evidencia pública y de indicadores de ejecución.",
+      "lastChecked": "29/11/2026"
+    },
+    {
+      "id": "pp-emp-170",
+      "area": "Empleo",
+      "proposal": "Eximir de la cuota a la Seguridad Social a los nuevos autónomos durante el primer año y también el segundo si no alcanzan el salario mínimo.",
+      "status": "Pendiente",
+      "progress": 0,
+      "source": "https://www.pp.es/wp-content/uploads/2026/11/PROGRAMA-ELECTORAL-PP-LA-RECONSTRUCCION-NACIONAL.pdf",
+      "evidence": "Medida 170 del programa oficial.",
+      "lastChecked": "29/11/2026"
+    },
+    {
+      "id": "pp-emp-171",
+      "area": "Empleo",
+      "proposal": "Eximir del IVA a los autónomos que facturen menos de 85.000 euros y simplificar sus declaraciones.",
+      "status": "Pendiente",
+      "progress": 0,
+      "source": "https://www.pp.es/wp-content/uploads/2026/11/PROGRAMA-ELECTORAL-PP-LA-RECONSTRUCCION-NACIONAL.pdf",
+      "evidence": "Medida 171 del programa oficial.",
+      "lastChecked": "29/11/2026"
+    },
+    {
+      "id": "pp-emp-172",
+      "area": "Empleo",
+      "proposal": "Ampliar la protección por enfermedad grave, cese de actividad y segunda oportunidad para autónomos.",
+      "status": "Pendiente",
+      "progress": 0,
+      "source": "https://www.pp.es/wp-content/uploads/2026/11/PROGRAMA-ELECTORAL-PP-LA-RECONSTRUCCION-NACIONAL.pdf",
+      "evidence": "Medida 172 del programa oficial.",
+      "lastChecked": "29/11/2026"
+    },
+    {
+      "id": "pp-emp-174",
+      "area": "Empleo",
+      "proposal": "Reducir la cotización por desempleo a las empresas que mantengan plantillas más estables que la media de su sector.",
+      "status": "Pendiente",
+      "progress": 0,
+      "source": "https://www.pp.es/wp-content/uploads/2026/11/PROGRAMA-ELECTORAL-PP-LA-RECONSTRUCCION-NACIONAL.pdf",
+      "evidence": "Medida 174 del programa oficial.",
+      "lastChecked": "29/11/2026"
+    },
+    {
+      "id": "pp-emp-175",
+      "area": "Empleo",
+      "proposal": "Mejorar la protección de los enfermos graves y combatir el absentismo fraudulento.",
+      "status": "Pendiente",
+      "progress": 0,
+      "source": "https://www.pp.es/wp-content/uploads/2026/11/PROGRAMA-ELECTORAL-PP-LA-RECONSTRUCCION-NACIONAL.pdf",
+      "evidence": "Medida 175 del programa oficial.",
+      "lastChecked": "29/11/2026"
+    },
+    {
+      "id": "pp-emp-176",
+      "area": "Empleo",
+      "proposal": "Fortalecer la economía social, las cooperativas, las sociedades laborales y los centros especiales de empleo.",
+      "status": "Pendiente",
+      "progress": 0,
+      "source": "https://www.pp.es/wp-content/uploads/2026/11/PROGRAMA-ELECTORAL-PP-LA-RECONSTRUCCION-NACIONAL.pdf",
+      "evidence": "Medida 176 del programa oficial.",
+      "lastChecked": "29/11/2026"
+    }
+  ]
+}

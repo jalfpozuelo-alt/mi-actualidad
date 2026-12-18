@@ -1,0 +1,461 @@
+{
+  "updatedAt": "2026-12-17",
+  "latestMonth": "2026-11",
+  "general": {
+    "yearly": 4,
+    "monthly": -0.6,
+    "ytd": null
+  },
+  "core": 1.5,
+  "groups": [
+    {
+      "name": "Alimentación y bebidas no alcohólicas",
+      "weight": 17.41,
+      "monthly": 0.3,
+      "yearly": 2.1,
+      "ytd": 2.1,
+      "contribution": 0.37,
+      "subgroups": [
+        {
+          "code": "01.1",
+          "name": "Alimentos.",
+          "weight": 15.921899999999999,
+          "yearly": 2.2,
+          "period": "2026-11"
+        },
+        {
+          "code": "01.2",
+          "name": "Bebidas no alcohólicas.",
+          "weight": 1.4858,
+          "yearly": 1,
+          "period": "2026-11"
+        }
+      ]
+    },
+    {
+      "name": "Bebidas alcohólicas y tabaco",
+      "weight": 3.51,
+      "monthly": 0,
+      "yearly": 4.2,
+      "ytd": 4.2,
+      "contribution": 0.15,
+      "subgroups": [
+        {
+          "code": "02.1",
+          "name": "Bebidas alcohólicas.",
+          "weight": 1.4851,
+          "yearly": 1.4,
+          "period": "2026-11"
+        },
+        {
+          "code": "02.3",
+          "name": "Tabaco.",
+          "weight": 2.0285,
+          "yearly": 4.8,
+          "period": "2026-11"
+        }
+      ]
+    },
+    {
+      "name": "Vestido y calzado",
+      "weight": 3.58,
+      "monthly": -1.4,
+      "yearly": 0.3,
+      "ytd": 0.3,
+      "contribution": 0.01,
+      "subgroups": [
+        {
+          "code": "03.1",
+          "name": "Vestido.",
+          "weight": 2.6568,
+          "yearly": -2,
+          "period": "2026-11"
+        },
+        {
+          "code": "03.2",
+          "name": "Calzado.",
+          "weight": 0.9249,
+          "yearly": -0.2,
+          "period": "2026-11"
+        }
+      ]
+    },
+    {
+      "name": "Vivienda, agua, electricidad y gas",
+      "weight": 12.26,
+      "monthly": 0.1,
+      "yearly": 5.8,
+      "ytd": 5.8,
+      "contribution": 0.71,
+      "subgroups": [
+        {
+          "code": "04.1",
+          "name": "Pagos reales efectuados de alquiler de la vivienda.",
+          "weight": 3.6442,
+          "yearly": 2.6,
+          "period": "2026-11"
+        },
+        {
+          "code": "04.3",
+          "name": "Mantenimiento, reparación y seguridad de la vivienda.",
+          "weight": 1.1154,
+          "yearly": 3.7,
+          "period": "2026-11"
+        },
+        {
+          "code": "04.4",
+          "name": "Suministro de agua y servicios diversos relacionados con la vivienda.",
+          "weight": 2.7195,
+          "yearly": 4.6,
+          "period": "2026-11"
+        },
+        {
+          "code": "04.5",
+          "name": "Electricidad, gas y otros combustibles.",
+          "weight": 4.7793,
+          "yearly": 15.5,
+          "period": "2026-11"
+        }
+      ]
+    },
+    {
+      "name": "Muebles y artículos del hogar",
+      "weight": 4.74,
+      "monthly": 0.1,
+      "yearly": 1.1,
+      "ytd": 1.1,
+      "contribution": 0.05,
+      "subgroups": [
+        {
+          "code": "05.1",
+          "name": "Muebles, accesorios y alfombras.",
+          "weight": 1.24,
+          "yearly": 2.3,
+          "period": "2026-11"
+        },
+        {
+          "code": "05.2",
+          "name": "Artículos textiles para el hogar.",
+          "weight": 0.2781,
+          "yearly": 0.5,
+          "period": "2026-11"
+        },
+        {
+          "code": "05.3",
+          "name": "Aparatos domésticos.",
+          "weight": 0.649,
+          "yearly": -1.5,
+          "period": "2026-11"
+        },
+        {
+          "code": "05.4",
+          "name": "Cristalería, vajilla y utensilios para el hogar.",
+          "weight": 0.11910000000000001,
+          "yearly": 0.7,
+          "period": "2026-11"
+        },
+        {
+          "code": "05.5",
+          "name": "Herramientas y equipos para el hogar y el jardín.",
+          "weight": 0.1807,
+          "yearly": -0.4,
+          "period": "2026-11"
+        },
+        {
+          "code": "05.6",
+          "name": "Bienes y servicios para el mantenimiento corriente del hogar.",
+          "weight": 2.2757,
+          "yearly": 2.4,
+          "period": "2026-11"
+        }
+      ]
+    },
+    {
+      "name": "Sanidad",
+      "weight": 5.23,
+      "monthly": 0.1,
+      "yearly": -2.8,
+      "ytd": -2.8,
+      "contribution": -0.15,
+      "subgroups": [
+        {
+          "code": "06.1",
+          "name": "Medicamentos y productos sanitarios.",
+          "weight": 2.0271999999999997,
+          "yearly": 0.3,
+          "period": "2026-11"
+        },
+        {
+          "code": "06.2",
+          "name": "Servicios de cuidados ambulatorios.",
+          "weight": 2.6688,
+          "yearly": 2.9,
+          "period": "2026-11"
+        },
+        {
+          "code": "06.3",
+          "name": "Servicios de cuidados hospitalarios.",
+          "weight": 0.479,
+          "yearly": 3.4,
+          "period": "2026-11"
+        },
+        {
+          "code": "06.4",
+          "name": "Otros servicios sanitarios.",
+          "weight": 0.0534,
+          "yearly": null,
+          "period": "2026-11"
+        }
+      ]
+    },
+    {
+      "name": "Transporte",
+      "weight": 15.47,
+      "monthly": -0.2,
+      "yearly": 4.9,
+      "ytd": 4.9,
+      "contribution": 0.76,
+      "subgroups": [
+        {
+          "code": "07.1",
+          "name": "Adquisición de vehículos.",
+          "weight": 4.4546,
+          "yearly": 2.8,
+          "period": "2026-11"
+        },
+        {
+          "code": "07.2",
+          "name": "Utilización de vehículos personales.",
+          "weight": 8.442,
+          "yearly": 10.4,
+          "period": "2026-11"
+        },
+        {
+          "code": "07.3",
+          "name": "Servicios de transporte de pasajeros.",
+          "weight": 2.3686,
+          "yearly": 0.5,
+          "period": "2026-11"
+        },
+        {
+          "code": "07.4",
+          "name": "Servicios de transporte de mercancías.",
+          "weight": 0.20390000000000003,
+          "yearly": null,
+          "period": "2026-11"
+        }
+      ]
+    },
+    {
+      "name": "Información y comunicaciones",
+      "weight": 3.75,
+      "monthly": 0,
+      "yearly": -1.6,
+      "ytd": -1.6,
+      "contribution": -0.06,
+      "subgroups": [
+        {
+          "code": "08.1",
+          "name": "Equipos de información y comunicaciones.",
+          "weight": 1.1382999999999999,
+          "yearly": 7.5,
+          "period": "2026-11"
+        },
+        {
+          "code": "08.3",
+          "name": "Servicios de información y comunicaciones.",
+          "weight": 2.6085000000000003,
+          "yearly": 2.8,
+          "period": "2026-11"
+        }
+      ]
+    },
+    {
+      "name": "Ocio, deporte y cultura",
+      "weight": 7.48,
+      "monthly": 2.2,
+      "yearly": 1.3,
+      "ytd": 1.3,
+      "contribution": 0.1,
+      "subgroups": [
+        {
+          "code": "09.1",
+          "name": "Equipos duraderos para fines recreativos.",
+          "weight": 0.10869999999999999,
+          "yearly": null,
+          "period": "2026-11"
+        },
+        {
+          "code": "09.2",
+          "name": "Otros artículos para fines recreativos.",
+          "weight": 0.5277000000000001,
+          "yearly": -2.5,
+          "period": "2026-11"
+        },
+        {
+          "code": "09.3",
+          "name": "Productos de jardinería y mascotas.",
+          "weight": 0.5797,
+          "yearly": 1.4,
+          "period": "2026-11"
+        },
+        {
+          "code": "09.4",
+          "name": "Servicios para fines recreativos.",
+          "weight": 3.5116,
+          "yearly": 4,
+          "period": "2026-11"
+        },
+        {
+          "code": "09.6",
+          "name": "Servicios culturales.",
+          "weight": 0.5686,
+          "yearly": 2.5,
+          "period": "2026-11"
+        },
+        {
+          "code": "09.7",
+          "name": "Periódicos, libros y artículos de papelería.",
+          "weight": 0.4868,
+          "yearly": 1.6,
+          "period": "2026-11"
+        },
+        {
+          "code": "09.8",
+          "name": "Paquetes turísticos.",
+          "weight": 1.693,
+          "yearly": 3.9,
+          "period": "2026-11"
+        }
+      ]
+    },
+    {
+      "name": "Educación",
+      "weight": 1.61,
+      "monthly": 0,
+      "yearly": 2.8,
+      "ytd": 2.8,
+      "contribution": 0.05,
+      "subgroups": [
+        {
+          "code": "10.1",
+          "name": "Educación Infantil y Primaria.",
+          "weight": 0.3001,
+          "yearly": 2.7,
+          "period": "2026-11"
+        },
+        {
+          "code": "10.2",
+          "name": "Educación Secundaria.",
+          "weight": 0.2412,
+          "yearly": 2.5,
+          "period": "2026-11"
+        },
+        {
+          "code": "10.4",
+          "name": "Educación Superior.",
+          "weight": 0.4821,
+          "yearly": 1.7,
+          "period": "2026-11"
+        },
+        {
+          "code": "10.5",
+          "name": "Educación no reglada y no formal.",
+          "weight": 0.5852,
+          "yearly": 2.3,
+          "period": "2026-11"
+        }
+      ]
+    },
+    {
+      "name": "Restaurantes y alojamiento",
+      "weight": 17.03,
+      "monthly": 0.2,
+      "yearly": 1.2,
+      "ytd": 1.2,
+      "contribution": 0.2,
+      "subgroups": [
+        {
+          "code": "11.1",
+          "name": "Servicios de comidas y bebidas.",
+          "weight": 15.541599999999999,
+          "yearly": 4.3,
+          "period": "2026-11"
+        },
+        {
+          "code": "11.2",
+          "name": "Servicios de alojamiento.",
+          "weight": 1.4910999999999999,
+          "yearly": 5.6,
+          "period": "2026-11"
+        }
+      ]
+    },
+    {
+      "name": "Seguros y servicios financieros",
+      "weight": 2.27,
+      "monthly": 0.2,
+      "yearly": 2.7,
+      "ytd": 2.7,
+      "contribution": 0.06,
+      "subgroups": [
+        {
+          "code": "12.1",
+          "name": "Seguros.",
+          "weight": 1.0329000000000002,
+          "yearly": 6.2,
+          "period": "2026-11"
+        },
+        {
+          "code": "12.2",
+          "name": "Servicios financieros.",
+          "weight": 1.2338,
+          "yearly": 1.4,
+          "period": "2026-11"
+        }
+      ]
+    },
+    {
+      "name": "Cuidado personal y otros servicios",
+      "weight": 5.67,
+      "monthly": 0.2,
+      "yearly": 2.7,
+      "ytd": 2.7,
+      "contribution": 0.15,
+      "subgroups": [
+        {
+          "code": "13.1",
+          "name": "Cuidado personal.",
+          "weight": 3.0755,
+          "yearly": 2.1,
+          "period": "2026-11"
+        },
+        {
+          "code": "13.2",
+          "name": "Otros efectos personales.",
+          "weight": 0.4829,
+          "yearly": 5.8,
+          "period": "2026-11"
+        },
+        {
+          "code": "13.3",
+          "name": "Protección social.",
+          "weight": 1.2267,
+          "yearly": 4.3,
+          "period": "2026-11"
+        },
+        {
+          "code": "13.9",
+          "name": "Otros servicios.",
+          "weight": 0.8823000000000001,
+          "yearly": 1.5,
+          "period": "2026-11"
+        }
+      ]
+    }
+  ],
+  "sourceName": "INE · Índice de precios de consumo",
+  "sourceUrl": "https://www.ine.es/dyngs/INEbase/es/operacion.htm?c=Estadistica_C&cid=1254736176802&menu=ultiDatos&idp=1254735976607",
+  "available": true,
+  "note": "Subgrupos, ponderaciones y general descargados de las tablas vigentes 76157 y 76126 del INE."
+}
