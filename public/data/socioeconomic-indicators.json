@@ -3928,11 +3928,12 @@
         },
         {
           "period": "2026 T1–T3 acumulado",
-          "value": 0.6,
+          "value": 2.6626045022322575,
           "publishedAt": "2026-12-18",
-          "provisional": true,
-          "ingestedAt": "2026-12-18T19:34:09.900Z",
-          "revised": false
+          "provisional": false,
+          "ingestedAt": "2026-12-18T20:35:30.171Z",
+          "revised": true,
+          "statisticalChangeAt": "2026-12-18"
         },
         {
           "period": "2026 T3",
