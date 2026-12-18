@@ -75,6 +75,18 @@ const euSpecs={
  'inversion':['nama_10_an6',{geo:'EU27_2020',asset10:'N11G',unit:'CLV_PCH_PRE',sinceTimePeriod:'2000'}]
 };
 for(const [id,[path,params]] of Object.entries(euSpecs)){const i=byId.get(id);if(!i)continue;const eu=await fetchSeries(path,params);const last=eu.at(-1);if(last){i.euReference={value:last.value,period:last.period,geo:'EU27_2020',source:'Eurostat'};}}
+const explanations={
+ 'afiliacion':i=>`Mide cuántas personas figuran afiliadas a la Seguridad Social. El último dato es ${i.value} personas (${i.period}); no equivale necesariamente a empleo medio mensual porque procede de la fuente administrativa publicada.`,
+ 'paro-registrado':i=>`Mide las personas inscritas como demandantes paradas al cierre de ${i.period}: ${i.value}. No es la tasa EPA y puede verse afectado por cambios administrativos y metodológicos.`,
+ 'tasa-paro-epa':i=>`La tasa de paro es ${i.value} % en ${i.period}: aproximadamente esa proporción de la población activa no tiene empleo y lo busca. Se compara con otros trimestres en puntos porcentuales.`,
+ 'tasa-empleo':i=>`La tasa de empleo es ${i.value} % en ${i.period}: aproximadamente ${Math.round(i.value)} de cada 100 personas de 20 a 64 años están ocupadas. Un valor mayor indica mayor participación laboral, aunque no describe por sí solo la calidad del empleo.`,
+ 'tasa-temporalidad':i=>`La temporalidad es ${i.value} % en ${i.period}: esa proporción de asalariados tiene contrato temporal. Un descenso suele indicar mayor estabilidad, pero debe interpretarse junto con empleo y salarios.`,
+ 'pib-tasa-interanual':i=>`El PIB nominal creció ${i.value} % en ${i.period} frente al mismo trimestre anterior. Incluye el efecto de los precios; para medir producción real debe consultarse el PIB real.`,
+ 'pib-real':i=>`El PIB real creció ${i.value} % en ${i.period} frente al mismo trimestre del año anterior. Mide el volumen de producción descontando el efecto de los precios.`,
+ 'pib-real-per-capita':i=>`El PIB real por habitante varió ${i.value} % en ${i.period}. Ayuda a valorar la producción media por persona, pero no equivale a la renta disponible de cada ciudadano.`,
+ 'inversion':i=>`La formación bruta de capital fijo real varió ${i.value} % en ${i.period}. Incluye inversión en equipos, construcción y propiedad intelectual; no es un importe nominal.`,
+};
+for(const id of Object.keys(explanations)){const i=byId.get(id);if(i&&Number.isFinite(i.value))i.description=explanations[id](i);}
 for(const id of ['afiliacion','paro-registrado','tasa-paro-epa','tasa-empleo','tasa-temporalidad','pib-tasa-interanual','pib-real','pib-real-per-capita','inversion']){const i=byId.get(id);if(i&&Number.isFinite(i.value))i.description=`Dato ${i.value} ${i.unit} correspondiente a ${i.period}. La comparación debe hacerse respetando su frecuencia (${i.frequency}) y la modalidad indicada por la fuente oficial.`;}
 for(const id of ['produccion-industrial','comercio-minorista','productividad-hora'])byId.delete(id);
 const indicators=[...byId.values()];
