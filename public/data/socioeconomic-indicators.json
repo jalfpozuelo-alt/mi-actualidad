@@ -3435,13 +3435,7 @@
       "description": "Dato 2.6 % correspondiente a 2026-Q3. La comparación debe hacerse respetando su frecuencia (Trimestral) y la modalidad indicada por la fuente oficial.",
       "interpretation": "Un valor positivo indica que la producción real fue mayor que un año antes; uno negativo indica una disminución. El PIB real sirve para medir el crecimiento de la actividad sin confundirlo con la subida de precios. El gráfico anual compara cada año con el anterior y el dato trimestral se compara con el mismo trimestre del año anterior.",
       "initialValue": null,
-      "initialPeriod": null,
-      "euReference": {
-        "value": 1.4,
-        "period": "2025",
-        "geo": "EU27_2020",
-        "source": "Eurostat"
-      }
+      "initialPeriod": null
     },
     {
       "id": "ipc-general",
@@ -4507,13 +4501,7 @@
       "status": "verified",
       "period": "2026-Q3",
       "publishedAt": "2026-12-18",
-      "description": "Dato 73.2 % correspondiente a 2026-Q3. La comparación debe hacerse respetando su frecuencia (Trimestral) y la modalidad indicada por la fuente oficial.",
-      "euReference": {
-        "value": 76.6,
-        "period": "2026-Q3",
-        "geo": "EU27_2020",
-        "source": "Eurostat"
-      }
+      "description": "Dato 73.2 % correspondiente a 2026-Q3. La comparación debe hacerse respetando su frecuencia (Trimestral) y la modalidad indicada por la fuente oficial."
     },
     {
       "id": "tasa-temporalidad",
@@ -5063,13 +5051,7 @@
       "status": "verified",
       "period": "2026-Q3",
       "publishedAt": "2026-12-18",
-      "description": "Dato 13.4 % correspondiente a 2026-Q3. La comparación debe hacerse respetando su frecuencia (Trimestral) y la modalidad indicada por la fuente oficial.",
-      "euReference": {
-        "value": 11.1,
-        "period": "2026-Q3",
-        "geo": "EU27_2020",
-        "source": "Eurostat"
-      }
+      "description": "Dato 13.4 % correspondiente a 2026-Q3. La comparación debe hacerse respetando su frecuencia (Trimestral) y la modalidad indicada por la fuente oficial."
     },
     {
       "id": "pib-real-per-capita",
@@ -5247,13 +5229,7 @@
       "status": "verified",
       "description": "Dato 1.6 % correspondiente a 2025. La comparación debe hacerse respetando su frecuencia (Anual) y la modalidad indicada por la fuente oficial.",
       "period": "2025",
-      "publishedAt": "2026-12-18",
-      "euReference": {
-        "value": 1.2,
-        "period": "2025",
-        "geo": "EU27_2020",
-        "source": "Eurostat"
-      }
+      "publishedAt": "2026-12-18"
     },
     {
       "id": "inversion",
@@ -5432,13 +5408,7 @@
       "status": "verified",
       "period": "2025",
       "publishedAt": "2026-12-18",
-      "description": "Dato 5.4 % correspondiente a 2025. La comparación debe hacerse respetando su frecuencia (Anual) y la modalidad indicada por la fuente oficial.",
-      "euReference": {
-        "value": 2.7,
-        "period": "2025",
-        "geo": "EU27_2020",
-        "source": "Eurostat"
-      }
+      "description": "Dato 5.4 % correspondiente a 2025. La comparación debe hacerse respetando su frecuencia (Anual) y la modalidad indicada por la fuente oficial."
     }
   ],
   "updatePlan": {

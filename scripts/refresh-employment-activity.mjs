@@ -67,14 +67,10 @@ if(realExisting){const realMerged=merge(realExisting,gdpReal);realMerged.query={
 const nominalExisting=byId.get('pib-tasa-interanual');
 if(nominalExisting){const nominalMerged=merge(nominalExisting, gdpNominalQuarterly);nominalMerged.query={provider:'INE',seriesId:'CNTR6551',definition:'PIB a precios corrientes, variación anual, datos no ajustados'};byId.set('pib-tasa-interanual',nominalMerged);}
 for(const spec of additions){const existing=byId.get(spec.id);const base=existing||{...spec,value:null,previousValue:null,status:'verified',observations:[]};const merged=merge(base,spec.observations);merged.description=desc[spec.id](merged);byId.set(spec.id,merged);}
-const euSpecs={
- 'tasa-empleo':['lfsi_emp_q',{geo:'EU27_2020',indic_em:'EMP_LFS',s_adj:'NSA',sex:'T',age:'Y20-64',unit:'PC_POP',sinceTimePeriod:'2000-Q1'}],
- 'tasa-temporalidad':['lfsi_pt_q',{geo:'EU27_2020',wstatus:'EMP_TEMP',s_adj:'NSA',sex:'T',age:'Y15-64',unit:'PC_EMP',sinceTimePeriod:'2000-Q1'}],
- 'pib-real':['nama_10_gdp',{geo:'EU27_2020',na_item:'B1GQ',unit:'CLV_PCH_PRE',sinceTimePeriod:'2000'}],
- 'pib-real-per-capita':['nama_10_pc',{geo:'EU27_2020',na_item:'B1GQ',unit:'CLV_PCH_PRE_HAB',sinceTimePeriod:'2000'}],
- 'inversion':['nama_10_an6',{geo:'EU27_2020',asset10:'N11G',unit:'CLV_PCH_PRE',sinceTimePeriod:'2000'}]
-};
-for(const [id,[path,params]] of Object.entries(euSpecs)){const i=byId.get(id);if(!i)continue;const eu=await fetchSeries(path,params);const last=eu.at(-1);if(last){i.euReference={value:last.value,period:last.period,geo:'EU27_2020',source:'Eurostat'};}}
+// Esta versión se centra exclusivamente en España. No se descargan ni se
+// calculan referencias comparativas de la UE para evitar mezclar ámbitos
+// geográficos en las fichas nacionales.
+for (const indicator of byId.values()) delete indicator.euReference;
 const explanations={
  'afiliacion':i=>`Mide cuántas personas figuran afiliadas a la Seguridad Social. El último dato es ${i.value} personas (${i.period}); no equivale necesariamente a empleo medio mensual porque procede de la fuente administrativa publicada.`,
  'paro-registrado':i=>`Mide las personas inscritas como demandantes paradas al cierre de ${i.period}: ${i.value}. No es la tasa EPA y puede verse afectado por cambios administrativos y metodológicos.`,
