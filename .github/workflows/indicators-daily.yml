@@ -2,8 +2,6 @@ name: Actualización diaria de indicadores socioeconómicos
 on:
   schedule:
     - cron: '15 5 * * *'
-  repository_dispatch:
-    types: [refresh-indicators]
   workflow_dispatch:
 permissions:
   contents: write
