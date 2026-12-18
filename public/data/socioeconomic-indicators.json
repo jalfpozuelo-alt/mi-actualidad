@@ -1134,7 +1134,7 @@
       "name": "PIB nominal · variación anual",
       "unit": "%",
       "frequency": "Anual y trimestral",
-      "value": 5.8365570287323365,
+      "value": 5.7393,
       "previousValue": 2.6,
       "status": "verificado",
       "sourceName": "INE · Contabilidad Nacional",
@@ -1149,7 +1149,7 @@
         "nextWindow": "Primer trimestre de 2027, según calendario del INE",
         "scheduleNote": "Avances y revisiones trimestrales"
       },
-      "period": "2026 T1–T3 acumulado",
+      "period": "2026 T3",
       "publishedAt": "2026-12-18",
       "observations": [
         {
@@ -2996,7 +2996,7 @@
       "name": "PIB real · crecimiento en volumen",
       "unit": "%",
       "frequency": "Trimestral y anual",
-      "value": 2.6622586339096754,
+      "value": 2.6,
       "previousValue": 2.6,
       "status": "verificado",
       "sourceName": "INE · Contabilidad Nacional",
@@ -3013,7 +3013,7 @@
         "nextWindow": "Primer trimestre de 2027, según calendario del INE",
         "scheduleNote": "Avances y revisiones trimestrales"
       },
-      "period": "2026 T1–T3 acumulado",
+      "period": "2026-Q3",
       "publishedAt": "2026-12-18",
       "observations": [
         {
@@ -3925,6 +3925,14 @@
           "publishedAt": "2026-12-18",
           "provisional": false,
           "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2026 T1–T3 acumulado",
+          "value": 0.6,
+          "publishedAt": "2026-12-18",
+          "provisional": true,
+          "ingestedAt": "2026-12-18T19:34:09.900Z",
+          "revised": false
         },
         {
           "period": "2026 T3",
@@ -6758,10 +6766,10 @@
           "ingestedAt": "2026-12-18"
         }
       ],
-      "value": 4.251949179825343,
+      "value": 5.4,
       "previousValue": null,
       "status": "verified",
-      "period": "2026 T1–T3 acumulado",
+      "period": "2025",
       "publishedAt": "2026-12-18",
       "description": "Variación real de la formación bruta de capital fijo, que recoge inversión en equipos, construcción y propiedad intelectual.",
       "accumulation": {
