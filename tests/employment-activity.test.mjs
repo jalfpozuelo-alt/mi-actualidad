@@ -21,3 +21,15 @@ test('la tasa de empleo usa España, 20-64 y empleo total',()=>{
 test('la temporalidad identifica contratos temporales y no parcialidad',()=>{
   const q=byId('tasa-temporalidad').query; assert.match(q.definition,/asalariados/); assert.match(q.dataset,/lfsi_pt_q/);
 });
+test('todos los indicadores tienen definición e interpretación específicas',()=>{
+  for(const i of data.indicators){
+    assert.ok(i.description&&i.description.length>40,i.id);
+    assert.ok(i.interpretation&&i.interpretation.length>40,i.id);
+    assert.doesNotMatch(`${i.description} ${i.interpretation}`,/Mejora frente a|Empeora frente a|Sin cambios frente a/);
+  }
+});
+test('los históricos destinados a gráficos solo contienen ejercicios completos',()=>{
+  for(const id of ['tasa-paro-epa','pib-tasa-interanual','pib-real','pib-real-per-capita','inversion','tasa-empleo','tasa-temporalidad']){
+    assert.ok(annual(byId(id)).every(o=>/^\d{4}$/.test(o.period)),id);
+  }
+});
