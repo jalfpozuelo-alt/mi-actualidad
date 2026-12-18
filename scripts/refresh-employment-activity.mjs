@@ -42,9 +42,9 @@ const desc={
 };
 const dataset=JSON.parse(await fs.readFile(DATA,'utf8'));
 const byId=new Map(dataset.indicators.map(i=>[i.id,i]));
-const employment=await fetchSeries('lfsi_emp_q',{geo:'ES',sex:'T',age:'Y20-64',unit:'PC_POP',sinceTimePeriod:'2000-Q1'});
-const temporary=await fetchSeries('lfsi_pt_q',{geo:'ES',wstatus:'EMP_TEMP',sex:'T',age:'Y15-64',unit:'PC_EMP',sinceTimePeriod:'2000-Q1'});
-const employmentAnnual=await fetchSeries('lfsi_emp_a',{geo:'ES',sex:'T',age:'Y20-64',unit:'PC_POP',sinceTimePeriod:'2000'});
+const employment=await fetchSeries('lfsi_emp_q',{geo:'ES',indic_em:'EMP_LFS',s_adj:'NSA',sex:'T',age:'Y20-64',unit:'PC_POP',sinceTimePeriod:'2000-Q1'});
+const temporary=await fetchSeries('lfsi_pt_q',{geo:'ES',wstatus:'EMP_TEMP',s_adj:'NSA',sex:'T',age:'Y15-64',unit:'PC_EMP',sinceTimePeriod:'2000-Q1'});
+const employmentAnnual=await fetchSeries('lfsi_emp_a',{geo:'ES',indic_em:'EMP_LFS',sex:'T',age:'Y20-64',unit:'PC_POP',sinceTimePeriod:'2000'});
 const temporaryAnnual=await fetchSeries('lfsi_pt_a',{geo:'ES',wstatus:'EMP_TEMP',sex:'T',age:'Y15-64',unit:'PC_EMP',sinceTimePeriod:'2000'});
 const gdpPc=await fetchSeries('nama_10_pc',{geo:'ES',na_item:'B1GQ',unit:'CLV_PCH_PRE_HAB',sinceTimePeriod:'2000'});
 const gdpReal=await fetchSeries('nama_10_gdp',{geo:'ES',na_item:'B1GQ',unit:'CLV_PCH_PRE',sinceTimePeriod:'2000'});
@@ -58,6 +58,14 @@ const additions=[
 const realExisting=byId.get('pib-real');
 if(realExisting)byId.set('pib-real',merge(realExisting,gdpReal));
 for(const spec of additions){const existing=byId.get(spec.id);const base=existing||{...spec,value:null,previousValue:null,status:'verified',observations:[]};const merged=merge(base,spec.observations);merged.description=desc[spec.id](merged);byId.set(spec.id,merged);}
+const euSpecs={
+ 'tasa-empleo':['lfsi_emp_q',{geo:'EU27_2020',indic_em:'EMP_LFS',s_adj:'NSA',sex:'T',age:'Y20-64',unit:'PC_POP',sinceTimePeriod:'2000-Q1'}],
+ 'tasa-temporalidad':['lfsi_pt_q',{geo:'EU27_2020',wstatus:'EMP_TEMP',s_adj:'NSA',sex:'T',age:'Y15-64',unit:'PC_EMP',sinceTimePeriod:'2000-Q1'}],
+ 'pib-real':['nama_10_gdp',{geo:'EU27_2020',na_item:'B1GQ',unit:'CLV_PCH_PRE',sinceTimePeriod:'2000'}],
+ 'pib-real-per-capita':['nama_10_pc',{geo:'EU27_2020',na_item:'B1GQ',unit:'CLV_PCH_PRE_HAB',sinceTimePeriod:'2000'}],
+ 'inversion':['nama_10_an6',{geo:'EU27_2020',asset10:'N11G',unit:'CLV_PCH_PRE',sinceTimePeriod:'2000'}]
+};
+for(const [id,[path,params]] of Object.entries(euSpecs)){const i=byId.get(id);if(!i)continue;const eu=await fetchSeries(path,params);const last=eu.at(-1);if(last){i.euReference={value:last.value,period:last.period,geo:'EU27_2020',source:'Eurostat'};}}
 for(const id of ['afiliacion','paro-registrado','tasa-paro-epa','tasa-empleo','tasa-temporalidad','pib-tasa-interanual','pib-real','pib-real-per-capita','inversion']){const i=byId.get(id);if(i&&Number.isFinite(i.value))i.description=`Dato ${i.value} ${i.unit} correspondiente a ${i.period}. La comparación debe hacerse respetando su frecuencia (${i.frequency}) y la modalidad indicada por la fuente oficial.`;}
 for(const id of ['produccion-industrial','comercio-minorista','productividad-hora'])byId.delete(id);
 const indicators=[...byId.values()];

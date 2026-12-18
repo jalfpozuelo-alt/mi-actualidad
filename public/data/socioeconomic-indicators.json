@@ -2157,7 +2157,13 @@
       "description": "Dato 0.6 % correspondiente a 2026 T3. La comparación debe hacerse respetando su frecuencia (Trimestral) y la modalidad indicada por la fuente oficial.",
       "interpretation": "Un valor positivo indica que la producción real fue mayor que un año antes; uno negativo indica una disminución. El PIB real sirve para medir el crecimiento de la actividad sin confundirlo con la subida de precios. El gráfico anual compara cada año con el anterior y el dato trimestral se compara con el mismo trimestre del año anterior.",
       "initialValue": null,
-      "initialPeriod": null
+      "initialPeriod": null,
+      "euReference": {
+        "value": 1.4,
+        "period": "2025",
+        "geo": "EU27_2020",
+        "source": "Eurostat"
+      }
     },
     {
       "id": "ipc-general",
@@ -2691,539 +2697,545 @@
       "observations": [
         {
           "period": "2009",
-          "value": 77.2,
+          "value": 64,
           "publishedAt": "2026-12-18",
           "provisional": false
         },
         {
           "period": "2009-Q1",
-          "value": 77.4,
+          "value": 64.5,
           "publishedAt": "2026-12-18",
           "provisional": false
         },
         {
           "period": "2009-Q2",
-          "value": 77.3,
+          "value": 64.1,
           "publishedAt": "2026-12-18",
           "provisional": false
         },
         {
           "period": "2009-Q3",
-          "value": 77,
+          "value": 63.8,
           "publishedAt": "2026-12-18",
           "provisional": false
         },
         {
           "period": "2009-Q4",
-          "value": 77.3,
+          "value": 63.3,
           "publishedAt": "2026-12-18",
           "provisional": false
         },
         {
           "period": "2010",
-          "value": 77.8,
+          "value": 62.8,
           "publishedAt": "2026-12-18",
           "provisional": false
         },
         {
           "period": "2010-Q1",
-          "value": 77.5,
+          "value": 62.6,
           "publishedAt": "2026-12-18",
           "provisional": false
         },
         {
           "period": "2010-Q2",
-          "value": 77.9,
+          "value": 62.9,
           "publishedAt": "2026-12-18",
           "provisional": false
         },
         {
           "period": "2010-Q3",
-          "value": 77.9,
+          "value": 63.1,
           "publishedAt": "2026-12-18",
           "provisional": false
         },
         {
           "period": "2010-Q4",
-          "value": 78.1,
+          "value": 62.8,
           "publishedAt": "2026-12-18",
           "provisional": false
         },
         {
           "period": "2011",
-          "value": 78.3,
+          "value": 62,
           "publishedAt": "2026-12-18",
           "provisional": false
         },
         {
           "period": "2011-Q1",
-          "value": 78.1,
+          "value": 62,
           "publishedAt": "2026-12-18",
           "provisional": false
         },
         {
           "period": "2011-Q2",
-          "value": 78.4,
+          "value": 62.6,
           "publishedAt": "2026-12-18",
           "provisional": false
         },
         {
           "period": "2011-Q3",
-          "value": 78.3,
+          "value": 62.1,
           "publishedAt": "2026-12-18",
           "provisional": false
         },
         {
           "period": "2011-Q4",
-          "value": 78.5,
+          "value": 61.1,
           "publishedAt": "2026-12-18",
           "provisional": false
         },
         {
           "period": "2012",
-          "value": 78.8,
+          "value": 59.6,
           "publishedAt": "2026-12-18",
           "provisional": false
         },
         {
           "period": "2012-Q1",
-          "value": 78.6,
+          "value": 59.9,
           "publishedAt": "2026-12-18",
           "provisional": false
         },
         {
           "period": "2012-Q2",
-          "value": 78.8,
+          "value": 60,
           "publishedAt": "2026-12-18",
           "provisional": false
         },
         {
           "period": "2012-Q3",
-          "value": 78.9,
+          "value": 59.7,
           "publishedAt": "2026-12-18",
           "provisional": false
         },
         {
           "period": "2012-Q4",
-          "value": 78.8,
+          "value": 58.8,
           "publishedAt": "2026-12-18",
           "provisional": false
         },
         {
           "period": "2013",
-          "value": 78.8,
+          "value": 58.6,
           "publishedAt": "2026-12-18",
           "provisional": false
         },
         {
           "period": "2013-Q1",
-          "value": 78.9,
+          "value": 58,
           "publishedAt": "2026-12-18",
           "provisional": false
         },
         {
           "period": "2013-Q2",
-          "value": 78.7,
+          "value": 58.6,
           "publishedAt": "2026-12-18",
           "provisional": false
         },
         {
           "period": "2013-Q3",
-          "value": 78.8,
+          "value": 59,
           "publishedAt": "2026-12-18",
           "provisional": false
         },
         {
           "period": "2013-Q4",
-          "value": 78.9,
+          "value": 59,
           "publishedAt": "2026-12-18",
           "provisional": false
         },
         {
           "period": "2014",
-          "value": 78.9,
+          "value": 59.9,
           "publishedAt": "2026-12-18",
           "provisional": false
         },
         {
           "period": "2014-Q1",
-          "value": 78.6,
+          "value": 58.5,
           "publishedAt": "2026-12-18",
           "provisional": false
         },
         {
           "period": "2014-Q2",
-          "value": 78.9,
+          "value": 59.9,
           "publishedAt": "2026-12-18",
           "provisional": false
         },
         {
           "period": "2014-Q3",
-          "value": 78.7,
+          "value": 60.4,
           "publishedAt": "2026-12-18",
           "provisional": false
         },
         {
           "period": "2014-Q4",
-          "value": 79.3,
+          "value": 60.8,
           "publishedAt": "2026-12-18",
           "provisional": false
         },
         {
           "period": "2015",
-          "value": 79.1,
+          "value": 62,
           "publishedAt": "2026-12-18",
           "provisional": false
         },
         {
           "period": "2015-Q1",
-          "value": 78.9,
+          "value": 60.5,
           "publishedAt": "2026-12-18",
           "provisional": false
         },
         {
           "period": "2015-Q2",
-          "value": 79.4,
+          "value": 62,
           "publishedAt": "2026-12-18",
           "provisional": false
         },
         {
           "period": "2015-Q3",
-          "value": 79,
+          "value": 62.6,
           "publishedAt": "2026-12-18",
           "provisional": false
         },
         {
           "period": "2015-Q4",
-          "value": 79.1,
+          "value": 62.9,
           "publishedAt": "2026-12-18",
           "provisional": false
         },
         {
           "period": "2016",
-          "value": 79.2,
+          "value": 63.9,
           "publishedAt": "2026-12-18",
           "provisional": false
         },
         {
           "period": "2016-Q1",
-          "value": 79.1,
+          "value": 62.8,
           "publishedAt": "2026-12-18",
           "provisional": false
         },
         {
           "period": "2016-Q2",
-          "value": 79.3,
+          "value": 63.7,
           "publishedAt": "2026-12-18",
           "provisional": false
         },
         {
           "period": "2016-Q3",
-          "value": 79.2,
+          "value": 64.5,
           "publishedAt": "2026-12-18",
           "provisional": false
         },
         {
           "period": "2016-Q4",
-          "value": 79,
+          "value": 64.5,
           "publishedAt": "2026-12-18",
           "provisional": false
         },
         {
           "period": "2017",
-          "value": 78.9,
+          "value": 65.5,
           "publishedAt": "2026-12-18",
           "provisional": false
         },
         {
           "period": "2017-Q1",
-          "value": 78.8,
+          "value": 64.3,
           "publishedAt": "2026-12-18",
           "provisional": false
         },
         {
           "period": "2017-Q2",
-          "value": 78.9,
+          "value": 65.5,
           "publishedAt": "2026-12-18",
           "provisional": false
         },
         {
           "period": "2017-Q3",
-          "value": 78.9,
+          "value": 66.2,
           "publishedAt": "2026-12-18",
           "provisional": false
         },
         {
           "period": "2017-Q4",
-          "value": 78.9,
+          "value": 66.1,
           "publishedAt": "2026-12-18",
           "provisional": false
         },
         {
           "period": "2018",
-          "value": 78.8,
+          "value": 67,
           "publishedAt": "2026-12-18",
           "provisional": false
         },
         {
           "period": "2018-Q1",
-          "value": 78.6,
+          "value": 65.7,
           "publishedAt": "2026-12-18",
           "provisional": false
         },
         {
           "period": "2018-Q2",
-          "value": 78.9,
+          "value": 67.1,
           "publishedAt": "2026-12-18",
           "provisional": false
         },
         {
           "period": "2018-Q3",
-          "value": 78.8,
+          "value": 67.6,
           "publishedAt": "2026-12-18",
           "provisional": false
         },
         {
           "period": "2018-Q4",
-          "value": 78.8,
+          "value": 67.7,
           "publishedAt": "2026-12-18",
           "provisional": false
         },
         {
           "period": "2019",
-          "value": 78.9,
+          "value": 68,
           "publishedAt": "2026-12-18",
           "provisional": false
         },
         {
           "period": "2019-Q1",
-          "value": 78.6,
+          "value": 67.3,
           "publishedAt": "2026-12-18",
           "provisional": false
         },
         {
           "period": "2019-Q2",
-          "value": 79,
+          "value": 68.2,
           "publishedAt": "2026-12-18",
           "provisional": false
         },
         {
           "period": "2019-Q3",
-          "value": 78.9,
+          "value": 68.2,
           "publishedAt": "2026-12-18",
           "provisional": false
         },
         {
           "period": "2019-Q4",
-          "value": 79.2,
+          "value": 68.5,
           "publishedAt": "2026-12-18",
           "provisional": false
         },
         {
           "period": "2020",
-          "value": 77.5,
+          "value": 65.7,
           "publishedAt": "2026-12-18",
           "provisional": false
         },
         {
           "period": "2020-Q1",
-          "value": 78.5,
+          "value": 67.4,
           "publishedAt": "2026-12-18",
           "provisional": false
         },
         {
           "period": "2020-Q2",
-          "value": 75.1,
+          "value": 63.7,
           "publishedAt": "2026-12-18",
           "provisional": false
         },
         {
           "period": "2020-Q3",
-          "value": 78,
+          "value": 65.6,
           "publishedAt": "2026-12-18",
           "provisional": false
         },
         {
           "period": "2020-Q4",
-          "value": 78.7,
+          "value": 66.2,
           "publishedAt": "2026-12-18",
           "provisional": false
         },
         {
           "period": "2021",
-          "value": 79,
+          "value": 67.5,
           "publishedAt": "2026-12-18",
           "provisional": false
         },
         {
           "period": "2021-Q1",
-          "value": 78,
+          "value": 65.6,
           "publishedAt": "2026-12-18",
           "provisional": false
         },
         {
           "period": "2021-Q2",
-          "value": 79,
+          "value": 67.1,
           "publishedAt": "2026-12-18",
           "provisional": false
         },
         {
           "period": "2021-Q3",
-          "value": 79.7,
+          "value": 68.3,
           "publishedAt": "2026-12-18",
           "provisional": false
         },
         {
           "period": "2021-Q4",
-          "value": 79.4,
+          "value": 69,
           "publishedAt": "2026-12-18",
           "provisional": false
         },
         {
           "period": "2022",
-          "value": 79.4,
+          "value": 69.3,
           "publishedAt": "2026-12-18",
           "provisional": false
         },
         {
           "period": "2022-Q1",
-          "value": 79.2,
+          "value": 68.5,
           "publishedAt": "2026-12-18",
           "provisional": false
         },
         {
           "period": "2022-Q2",
-          "value": 79.4,
+          "value": 69.7,
           "publishedAt": "2026-12-18",
           "provisional": false
         },
         {
           "period": "2022-Q3",
-          "value": 79.6,
+          "value": 69.8,
           "publishedAt": "2026-12-18",
           "provisional": false
         },
         {
           "period": "2022-Q4",
-          "value": 79.4,
+          "value": 69.3,
           "publishedAt": "2026-12-18",
           "provisional": false
         },
         {
           "period": "2023",
-          "value": 80.1,
+          "value": 70.5,
           "publishedAt": "2026-12-18",
           "provisional": false
         },
         {
           "period": "2023-Q1",
-          "value": 79.5,
+          "value": 69.1,
           "publishedAt": "2026-12-18",
           "provisional": false
         },
         {
           "period": "2023-Q2",
-          "value": 80,
+          "value": 70.9,
           "publishedAt": "2026-12-18",
           "provisional": false
         },
         {
           "period": "2023-Q3",
-          "value": 80.4,
+          "value": 71.2,
           "publishedAt": "2026-12-18",
           "provisional": false
         },
         {
           "period": "2023-Q4",
-          "value": 80.3,
+          "value": 71,
           "publishedAt": "2026-12-18",
           "provisional": false
         },
         {
           "period": "2024",
-          "value": 80.2,
+          "value": 71.4,
           "publishedAt": "2026-12-18",
           "provisional": false
         },
         {
           "period": "2024-Q1",
-          "value": 80,
+          "value": 70.4,
           "publishedAt": "2026-12-18",
           "provisional": false
         },
         {
           "period": "2024-Q2",
-          "value": 80.3,
+          "value": 71.6,
           "publishedAt": "2026-12-18",
           "provisional": false
         },
         {
           "period": "2024-Q3",
-          "value": 80.5,
+          "value": 71.7,
           "publishedAt": "2026-12-18",
           "provisional": false
         },
         {
           "period": "2024-Q4",
-          "value": 80,
+          "value": 71.8,
           "publishedAt": "2026-12-18",
           "provisional": false
         },
         {
           "period": "2025",
-          "value": 80.7,
+          "value": 72.4,
           "publishedAt": "2026-12-18",
           "provisional": false
         },
         {
           "period": "2025-Q1",
-          "value": 80.3,
+          "value": 71.3,
           "publishedAt": "2026-12-18",
           "provisional": false
         },
         {
           "period": "2025-Q2",
-          "value": 80.7,
+          "value": 72.6,
           "publishedAt": "2026-12-18",
           "provisional": false
         },
         {
           "period": "2025-Q3",
-          "value": 80.9,
+          "value": 72.7,
           "publishedAt": "2026-12-18",
           "provisional": false
         },
         {
           "period": "2025-Q4",
-          "value": 80.8,
+          "value": 72.9,
           "publishedAt": "2026-12-18",
           "provisional": false
         },
         {
           "period": "2026-Q1",
-          "value": 80.6,
+          "value": 72,
           "publishedAt": "2026-12-18",
           "provisional": false
         },
         {
           "period": "2026-Q2",
-          "value": 81,
+          "value": 73.3,
           "publishedAt": "2026-12-18",
           "provisional": false
         },
         {
           "period": "2026-Q3",
-          "value": 81.2,
+          "value": 73.2,
           "publishedAt": "2026-12-18",
           "provisional": false
         }
       ],
-      "value": 81.2,
+      "value": 73.2,
       "previousValue": null,
       "status": "verified",
       "period": "2026-Q3",
       "publishedAt": "2026-12-18",
-      "description": "Dato 81.2 % correspondiente a 2026-Q3. La comparación debe hacerse respetando su frecuencia (Trimestral) y la modalidad indicada por la fuente oficial."
+      "description": "Dato 73.2 % correspondiente a 2026-Q3. La comparación debe hacerse respetando su frecuencia (Trimestral) y la modalidad indicada por la fuente oficial.",
+      "euReference": {
+        "value": 76.6,
+        "period": "2026-Q3",
+        "geo": "EU27_2020",
+        "source": "Eurostat"
+      }
     },
     {
       "id": "tasa-temporalidad",
@@ -3773,7 +3785,13 @@
       "status": "verified",
       "period": "2026-Q3",
       "publishedAt": "2026-12-18",
-      "description": "Dato 13.4 % correspondiente a 2026-Q3. La comparación debe hacerse respetando su frecuencia (Trimestral) y la modalidad indicada por la fuente oficial."
+      "description": "Dato 13.4 % correspondiente a 2026-Q3. La comparación debe hacerse respetando su frecuencia (Trimestral) y la modalidad indicada por la fuente oficial.",
+      "euReference": {
+        "value": 11.1,
+        "period": "2026-Q3",
+        "geo": "EU27_2020",
+        "source": "Eurostat"
+      }
     },
     {
       "id": "pib-real-per-capita",
@@ -3951,7 +3969,13 @@
       "status": "verified",
       "description": "Dato 1.6 % correspondiente a 2025. La comparación debe hacerse respetando su frecuencia (Anual) y la modalidad indicada por la fuente oficial.",
       "period": "2025",
-      "publishedAt": "2026-12-18"
+      "publishedAt": "2026-12-18",
+      "euReference": {
+        "value": 1.2,
+        "period": "2025",
+        "geo": "EU27_2020",
+        "source": "Eurostat"
+      }
     },
     {
       "id": "inversion",
@@ -4130,7 +4154,13 @@
       "status": "verified",
       "period": "2025",
       "publishedAt": "2026-12-18",
-      "description": "Dato 5.4 % correspondiente a 2025. La comparación debe hacerse respetando su frecuencia (Anual) y la modalidad indicada por la fuente oficial."
+      "description": "Dato 5.4 % correspondiente a 2025. La comparación debe hacerse respetando su frecuencia (Anual) y la modalidad indicada por la fuente oficial.",
+      "euReference": {
+        "value": 2.7,
+        "period": "2025",
+        "geo": "EU27_2020",
+        "source": "Eurostat"
+      }
     }
   ],
   "updatePlan": {
