@@ -21,7 +21,9 @@
           "value": 22596757,
           "publishedAt": "2026-11-30",
           "provisional": false,
-          "revised": true
+          "revised": true,
+          "ingestedAt": "2026-11-30",
+          "officialPublishedAt": "2026-11-30"
         }
       ],
       "query": {
@@ -36,11 +38,14 @@
         "nextWindow": "Primeros días hábiles de enero de 2027",
         "scheduleNote": "Avance temprano y publicación mensual completa según calendario de Seguridad Social"
       },
-      "description": "Mide cuántas personas están de alta en la Seguridad Social y ayuda a seguir el volumen de empleo registrado.",
-      "interpretation": "Si sube, significa que hay más personas trabajando y cotizando. Si baja, hay menos empleo registrado. No equivale exactamente a puestos de trabajo porque una persona puede tener más de un alta.",
+      "description": "Número de personas que figuran de alta y cotizando en la Seguridad Social. Sirve para seguir el empleo registrado, aunque no equivale exactamente al número de puestos de trabajo.",
+      "interpretation": "El dato de Mitad de noviembre de 2026 muestra 22596757 personas afiliadas. Un aumento suele indicar más empleo registrado y cotización; una caída, menos altas. La serie administrativa puede diferir del empleo EPA y una persona puede tener varias relaciones laborales.",
       "initialValue": 22596757,
       "initialPeriod": "Mitad de noviembre de 2026",
-      "initialPublishedAt": "2026-11-30"
+      "initialPublishedAt": "2026-11-30",
+      "officialPublishedAt": "2026-11-30",
+      "ingestedAt": "2026-12-18",
+      "publicationEvidenceUrl": "https://revista.seg-social.es/-/la-afiliacion-a-la-seguridad-social-gana-788.965-ocupados-en-el-%C3%BAltimo-ano"
     },
     {
       "id": "paro-registrado",
@@ -73,14 +78,19 @@
           "value": 2355918,
           "publishedAt": "2026-11-30",
           "provisional": false,
-          "revised": true
+          "revised": true,
+          "ingestedAt": "2026-11-30",
+          "officialPublishedAt": "2026-11-30"
         }
       ],
-      "description": "Mide las personas inscritas como demandantes en situación de paro según la estadística administrativa del SEPE.",
-      "interpretation": "Si baja, normalmente es una señal favorable porque hay menos personas inscritas como desempleadas. Si sube, indica más paro registrado. No mide a todas las personas sin empleo: solo a quienes constan administrativamente en el SEPE.",
+      "description": "Personas inscritas como demandantes de empleo y clasificadas administrativamente como paradas por el SEPE. Mide desempleo registrado, no toda la falta de empleo.",
+      "interpretation": "En Agosto de 2026 hay 2355918 personas registradas como paradas. Un descenso suele ser favorable porque implica menos desempleo administrativo; un aumento, desfavorable. No incluye a todas las personas sin trabajo y depende de la inscripción y de los criterios del SEPE.",
       "initialValue": 2355918,
       "initialPeriod": "Agosto de 2026",
-      "initialPublishedAt": "2026-11-30"
+      "initialPublishedAt": "2026-11-30",
+      "officialPublishedAt": "2026-11-30",
+      "ingestedAt": "2026-12-18",
+      "publicationEvidenceUrl": "https://www.sepe.es/noticia/SEPE/2026/Septiembre/paro-registrado-sube-agosto-44419-personas"
     },
     {
       "id": "tasa-paro-epa",
@@ -101,840 +111,960 @@
           "value": 11.61,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": true
+          "revised": true,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2002 1009839600000",
           "value": 11.55,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": false
+          "revised": false,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2002 1017612000000",
           "value": 11.15,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": false
+          "revised": false,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2002 1025474400000",
           "value": 11.49,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": false
+          "revised": false,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2002 1033423200000",
           "value": 11.61,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": false
+          "revised": false,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2003",
           "value": 11.37,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": true
+          "revised": true,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2003 1041375600000",
           "value": 11.99,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": false
+          "revised": false,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2003 1049148000000",
           "value": 11.28,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": false
+          "revised": false,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2003 1057010400000",
           "value": 11.3,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": false
+          "revised": false,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2003 1064959200000",
           "value": 11.37,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": false
+          "revised": false,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2004",
           "value": 10.53,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": true
+          "revised": true,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2004 1072911600000",
           "value": 11.5,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": false
+          "revised": false,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2004 1080770400000",
           "value": 11.09,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": false
+          "revised": false,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2004 1088632800000",
           "value": 10.74,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": false
+          "revised": false,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2004 1096581600000",
           "value": 10.53,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": false
+          "revised": false,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2005",
           "value": 8.71,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": true
+          "revised": true,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2005 1104534000000",
           "value": 10.17,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": false
+          "revised": false,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2005 1112306400000",
           "value": 9.32,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": false
+          "revised": false,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2005 1120168800000",
           "value": 8.41,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": false
+          "revised": false,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2005 1128117600000",
           "value": 8.71,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": false
+          "revised": false,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2006",
           "value": 8.26,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": true
+          "revised": true,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2006 1136070000000",
           "value": 9.03,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": false
+          "revised": false,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2006 1143842400000",
           "value": 8.44,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": false
+          "revised": false,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2006 1151704800000",
           "value": 8.08,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": false
+          "revised": false,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2006 1159653600000",
           "value": 8.26,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": false
+          "revised": false,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2007",
           "value": 8.57,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": true
+          "revised": true,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2007 1167606000000",
           "value": 8.42,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": false
+          "revised": false,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2007 1175378400000",
           "value": 7.93,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": false
+          "revised": false,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2007 1183240800000",
           "value": 8.01,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": false
+          "revised": false,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2007 1191189600000",
           "value": 8.57,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": false
+          "revised": false,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2008",
           "value": 13.79,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": true
+          "revised": true,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2008 1199142000000",
           "value": 9.6,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": false
+          "revised": false,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2008 1207000800000",
           "value": 10.36,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": false
+          "revised": false,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2008 1214863200000",
           "value": 11.23,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": false
+          "revised": false,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2008 1222812000000",
           "value": 13.79,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": false
+          "revised": false,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2009",
           "value": 18.66,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": true
+          "revised": true,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2009 1230764400000",
           "value": 17.24,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": false
+          "revised": false,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2009 1238536800000",
           "value": 17.77,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": false
+          "revised": false,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2009 1246399200000",
           "value": 17.75,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": false
+          "revised": false,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2009 1254348000000",
           "value": 18.66,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": false
+          "revised": false,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2010",
           "value": 20.11,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": true
+          "revised": true,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2010 1262300400000",
           "value": 19.84,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": false
+          "revised": false,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2010 1270072800000",
           "value": 19.89,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": false
+          "revised": false,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2010 1277935200000",
           "value": 19.59,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": false
+          "revised": false,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2010 1285884000000",
           "value": 20.11,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": false
+          "revised": false,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2011",
           "value": 22.56,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": true
+          "revised": true,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2011 1293836400000",
           "value": 21.08,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": false
+          "revised": false,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2011 1301608800000",
           "value": 20.64,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": false
+          "revised": false,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2011 1309471200000",
           "value": 21.28,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": false
+          "revised": false,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2011 1317420000000",
           "value": 22.56,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": false
+          "revised": false,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2012",
           "value": 25.77,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": true
+          "revised": true,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2012 1325372400000",
           "value": 24.19,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": false
+          "revised": false,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2012 1333231200000",
           "value": 24.4,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": false
+          "revised": false,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2012 1341093600000",
           "value": 24.79,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": false
+          "revised": false,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2012 1349042400000",
           "value": 25.77,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": false
+          "revised": false,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2013",
           "value": 25.73,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": true
+          "revised": true,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2013 1356994800000",
           "value": 26.94,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": false
+          "revised": false,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2013 1364767200000",
           "value": 26.06,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": false
+          "revised": false,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2013 1372629600000",
           "value": 25.65,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": false
+          "revised": false,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2013 1380578400000",
           "value": 25.73,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": false
+          "revised": false,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2014",
           "value": 23.7,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": true
+          "revised": true,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2014 1388530800000",
           "value": 25.93,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": false
+          "revised": false,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2014 1396303200000",
           "value": 24.47,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": false
+          "revised": false,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2014 1404165600000",
           "value": 23.67,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": false
+          "revised": false,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2014 1412114400000",
           "value": 23.7,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": false
+          "revised": false,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2015",
           "value": 20.9,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": true
+          "revised": true,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2015 1420066800000",
           "value": 23.78,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": false
+          "revised": false,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2015 1427839200000",
           "value": 22.37,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": false
+          "revised": false,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2015 1435701600000",
           "value": 21.18,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": false
+          "revised": false,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2015 1443650400000",
           "value": 20.9,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": false
+          "revised": false,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2016",
           "value": 18.63,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": true
+          "revised": true,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2016 1451602800000",
           "value": 21,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": false
+          "revised": false,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2016 1459461600000",
           "value": 20,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": false
+          "revised": false,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2016 1467324000000",
           "value": 18.91,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": false
+          "revised": false,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2016 1475272800000",
           "value": 18.63,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": false
+          "revised": false,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2017",
           "value": 16.55,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": true
+          "revised": true,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2017 1483225200000",
           "value": 18.75,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": false
+          "revised": false,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2017 1490997600000",
           "value": 17.22,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": false
+          "revised": false,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2017 1498860000000",
           "value": 16.38,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": false
+          "revised": false,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2017 1506808800000",
           "value": 16.55,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": false
+          "revised": false,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2018",
           "value": 14.45,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": true
+          "revised": true,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2018 1514761200000",
           "value": 16.74,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": false
+          "revised": false,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2018 1522533600000",
           "value": 15.28,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": false
+          "revised": false,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2018 1530396000000",
           "value": 14.55,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": false
+          "revised": false,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2018 1538344800000",
           "value": 14.45,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": false
+          "revised": false,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2019",
           "value": 13.78,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": true
+          "revised": true,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2019 1546297200000",
           "value": 14.7,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": false
+          "revised": false,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2019 1554069600000",
           "value": 14.02,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": false
+          "revised": false,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2019 1561932000000",
           "value": 13.92,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": false
+          "revised": false,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2019 1569880800000",
           "value": 13.78,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": false
+          "revised": false,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2020",
           "value": 16.13,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": true
+          "revised": true,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2020 1577833200000",
           "value": 14.41,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": false
+          "revised": false,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2020 1585692000000",
           "value": 15.33,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": false
+          "revised": false,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2020 1593554400000",
           "value": 16.26,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": false
+          "revised": false,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2020 1601503200000",
           "value": 16.13,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": false
+          "revised": false,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2021",
           "value": 13.44,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": true
+          "revised": true,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2021 1609455600000",
           "value": 16.14,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": false
+          "revised": false,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2021 1617228000000",
           "value": 15.39,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": false
+          "revised": false,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2021 1625090400000",
           "value": 14.71,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": false
+          "revised": false,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2021 1633039200000",
           "value": 13.44,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": false
+          "revised": false,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2022",
           "value": 12.99,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": true
+          "revised": true,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2022 1640991600000",
           "value": 13.73,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": false
+          "revised": false,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2022 1648764000000",
           "value": 12.69,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": false
+          "revised": false,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2022 1656626400000",
           "value": 12.73,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": false
+          "revised": false,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2022 1664575200000",
           "value": 12.99,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": false
+          "revised": false,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2023",
           "value": 11.8,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": true
+          "revised": true,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2023 1672527600000",
           "value": 13.38,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": false
+          "revised": false,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2023 1680300000000",
           "value": 11.67,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": false
+          "revised": false,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2023 1688162400000",
           "value": 11.89,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": false
+          "revised": false,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2023 1696111200000",
           "value": 11.8,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": false
+          "revised": false,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2024",
           "value": 10.61,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": true
+          "revised": true,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2024 1704063600000",
           "value": 12.29,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": false
+          "revised": false,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2024 1711922400000",
           "value": 11.27,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": false
+          "revised": false,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2024 1719784800000",
           "value": 11.21,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": false
+          "revised": false,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2024 1727733600000",
           "value": 10.61,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": false
+          "revised": false,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2025",
           "value": 9.93,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": true
+          "revised": true,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2025 1735686000000",
           "value": 11.36,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": false
+          "revised": false,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2025 1743458400000",
           "value": 10.29,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": false
+          "revised": false,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2025 1751320800000",
           "value": 10.45,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": false
+          "revised": false,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2025 1759269600000",
           "value": 9.93,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": false
+          "revised": false,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2026",
@@ -948,27 +1078,32 @@
           "value": 10.83,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": false
+          "revised": false,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2026 1774994400000",
           "value": 9.87,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": false
+          "revised": false,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2026 1782856800000",
           "value": 10.18,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": false
+          "revised": false,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2026 T3",
           "value": 10.18,
           "publishedAt": "2026-10-27",
-          "provisional": false
+          "provisional": false,
+          "ingestedAt": "2026-10-27",
+          "officialPublishedAt": "2026-10-27"
         }
       ],
       "query": {
@@ -983,11 +1118,15 @@
         "nextWindow": "Enero de 2027, según calendario del INE",
         "scheduleNote": "Publicación trimestral de la EPA"
       },
-      "description": "Mide el porcentaje de la población activa que está desempleada según la encuesta de hogares del INE.",
-      "interpretation": "Es el porcentaje de personas activas que no tienen trabajo y lo buscan. Cuanto más baja, mejor. La EPA es una encuesta y no coincide exactamente con el paro registrado.",
+      "description": "Porcentaje de la población activa que no tiene empleo y lo busca, según la Encuesta de Población Activa del INE.",
+      "interpretation": "El 2026 T3, el 10,18 % de la población activa estaba en paro según la EPA. Un valor más bajo suele ser favorable y uno más alto desfavorable, pero la encuesta tiene márgenes y no coincide exactamente con el paro registrado.",
       "initialValue": 10.18,
       "initialPeriod": "2026 T3",
-      "initialPublishedAt": "2026-11-30"
+      "initialPublishedAt": "2026-11-30",
+      "officialPublishedAt": "2026-10-27",
+      "ingestedAt": "2026-12-18",
+      "publicationEvidenceUrl": "https://www.ine.es/dyngs/Prensa/EPA3T26.htm",
+      "publicationEvidenceNote": "Nota de prensa EPA: tercer trimestre 2026."
     },
     {
       "id": "pib-tasa-interanual",
@@ -995,934 +1134,1791 @@
       "name": "PIB nominal · variación anual",
       "unit": "%",
       "frequency": "Anual y trimestral",
-      "value": 2.7,
+      "value": 5.8365570287323365,
       "previousValue": 2.6,
       "status": "verificado",
       "sourceName": "INE · Contabilidad Nacional",
       "sourceUrl": "https://www.ine.es/dyngs/Prensa/avCNTR3T26.htm",
       "query": {
         "provider": "INE",
-        "cadence": "quarterly",
-        "method": "official-growth",
-        "seriesId": "CNTR6551"
+        "seriesId": "CNTR6551",
+        "definition": "PIB a precios corrientes, variación anual, datos no ajustados"
       },
       "schedule": {
         "nextReference": "Cuarto trimestre de 2026",
         "nextWindow": "Primer trimestre de 2027, según calendario del INE",
         "scheduleNote": "Avances y revisiones trimestrales"
       },
-      "period": "2026 T3",
-      "publishedAt": "2026-11-30",
+      "period": "2026 T1–T3 acumulado",
+      "publishedAt": "2026-12-18",
       "observations": [
         {
           "period": "2000",
           "value": 8.4099,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": true
+          "revised": true,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2000 946681200000",
           "value": 9.0682,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": false
+          "revised": false,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2000 954540000000",
           "value": 8.7498,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": false
+          "revised": false,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2000 962402400000",
           "value": 8.9801,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": false
+          "revised": false,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2000 970351200000",
           "value": 8.4099,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": false
+          "revised": false,
+          "ingestedAt": "2026-12-16"
+        },
+        {
+          "period": "2000 T1",
+          "value": 9.0682,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2000 T2",
+          "value": 8.7498,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2000 T3",
+          "value": 8.9801,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2000 T4",
+          "value": 8.4099,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
         },
         {
           "period": "2001",
           "value": 8.0474,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": true
+          "revised": true,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2001 1001887200000",
           "value": 8.0474,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": false
+          "revised": false,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2001 978303600000",
           "value": 8.3526,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": false
+          "revised": false,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2001 986076000000",
           "value": 8.3743,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": false
+          "revised": false,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2001 993938400000",
           "value": 8.2206,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": false
+          "revised": false,
+          "ingestedAt": "2026-12-16"
+        },
+        {
+          "period": "2001 T1",
+          "value": 8.3526,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2001 T2",
+          "value": 8.3743,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2001 T3",
+          "value": 8.2206,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2001 T4",
+          "value": 8.0474,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
         },
         {
           "period": "2002",
           "value": 6.7507,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": true
+          "revised": true,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2002 1009839600000",
           "value": 6.7717,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": false
+          "revised": false,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2002 1017612000000",
           "value": 7.5702,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": false
+          "revised": false,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2002 1025474400000",
           "value": 6.7419,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": false
+          "revised": false,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2002 1033423200000",
           "value": 6.7507,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": false
+          "revised": false,
+          "ingestedAt": "2026-12-16"
+        },
+        {
+          "period": "2002 T1",
+          "value": 6.7717,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2002 T2",
+          "value": 7.5702,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2002 T3",
+          "value": 6.7419,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2002 T4",
+          "value": 6.7507,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
         },
         {
           "period": "2003",
           "value": 6.8864,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": true
+          "revised": true,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2003 1041375600000",
           "value": 7.4235,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": false
+          "revised": false,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2003 1049148000000",
           "value": 6.8632,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": false
+          "revised": false,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2003 1057010400000",
           "value": 7.1033,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": false
+          "revised": false,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2003 1064959200000",
           "value": 6.8864,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": false
+          "revised": false,
+          "ingestedAt": "2026-12-16"
+        },
+        {
+          "period": "2003 T1",
+          "value": 7.4235,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2003 T2",
+          "value": 6.8632,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2003 T3",
+          "value": 7.1033,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2003 T4",
+          "value": 6.8864,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
         },
         {
           "period": "2004",
           "value": 7.549,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": true
+          "revised": true,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2004 1072911600000",
           "value": 6.777,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": false
+          "revised": false,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2004 1080770400000",
           "value": 7.103,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": false
+          "revised": false,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2004 1088632800000",
           "value": 7.122,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": false
+          "revised": false,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2004 1096581600000",
           "value": 7.549,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": false
+          "revised": false,
+          "ingestedAt": "2026-12-16"
+        },
+        {
+          "period": "2004 T1",
+          "value": 6.777,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2004 T2",
+          "value": 7.103,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2004 T3",
+          "value": 7.122,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2004 T4",
+          "value": 7.549,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
         },
         {
           "period": "2005",
           "value": 7.8344,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": true
+          "revised": true,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2005 1104534000000",
           "value": 7.8227,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": false
+          "revised": false,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2005 1112306400000",
           "value": 8.2628,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": false
+          "revised": false,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2005 1120168800000",
           "value": 7.7278,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": false
+          "revised": false,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2005 1128117600000",
           "value": 7.8344,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": false
+          "revised": false,
+          "ingestedAt": "2026-12-16"
+        },
+        {
+          "period": "2005 T1",
+          "value": 7.8227,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2005 T2",
+          "value": 8.2628,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2005 T3",
+          "value": 7.7278,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2005 T4",
+          "value": 7.8344,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
         },
         {
           "period": "2006",
           "value": 8.3317,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": true
+          "revised": true,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2006 1136070000000",
           "value": 8.5098,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": false
+          "revised": false,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2006 1143842400000",
           "value": 8.1545,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": false
+          "revised": false,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2006 1151704800000",
           "value": 8.1339,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": false
+          "revised": false,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2006 1159653600000",
           "value": 8.3317,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": false
+          "revised": false,
+          "ingestedAt": "2026-12-16"
+        },
+        {
+          "period": "2006 T1",
+          "value": 8.5098,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2006 T2",
+          "value": 8.1545,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2006 T3",
+          "value": 8.1339,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2006 T4",
+          "value": 8.3317,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
         },
         {
           "period": "2007",
           "value": 7.3316,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": true
+          "revised": true,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2007 1167606000000",
           "value": 7.5955,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": false
+          "revised": false,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2007 1175378400000",
           "value": 7.388,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": false
+          "revised": false,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2007 1183240800000",
           "value": 6.5617,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": false
+          "revised": false,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2007 1191189600000",
           "value": 7.3316,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": false
+          "revised": false,
+          "ingestedAt": "2026-12-16"
+        },
+        {
+          "period": "2007 T1",
+          "value": 7.5955,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2007 T2",
+          "value": 7.388,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2007 T3",
+          "value": 6.5617,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2007 T4",
+          "value": 7.3316,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
         },
         {
           "period": "2008",
           "value": 0.4532,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": true
+          "revised": true,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2008 1199142000000",
           "value": 4.6089,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": false
+          "revised": false,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2008 1207000800000",
           "value": 4.6236,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": false
+          "revised": false,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2008 1214863200000",
           "value": 3.4927,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": false
+          "revised": false,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2008 1222812000000",
           "value": 0.4532,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": false
+          "revised": false,
+          "ingestedAt": "2026-12-16"
+        },
+        {
+          "period": "2008 T1",
+          "value": 4.6089,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2008 T2",
+          "value": 4.6236,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2008 T3",
+          "value": 3.4927,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2008 T4",
+          "value": 0.4532,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
         },
         {
           "period": "2009",
           "value": -2.7802,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": true
+          "revised": true,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2009 1230764400000",
           "value": -3.5853,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": false
+          "revised": false,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2009 1238536800000",
           "value": -4.4717,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": false
+          "revised": false,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2009 1246399200000",
           "value": -3.3408,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": false
+          "revised": false,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2009 1254348000000",
           "value": -2.7802,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": false
+          "revised": false,
+          "ingestedAt": "2026-12-16"
+        },
+        {
+          "period": "2009 T1",
+          "value": -3.5853,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2009 T2",
+          "value": -4.4717,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2009 T3",
+          "value": -3.3408,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2009 T4",
+          "value": -2.7802,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
         },
         {
           "period": "2010",
           "value": 0.5982,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": true
+          "revised": true,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2010 1262300400000",
           "value": -0.1395,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": false
+          "revised": false,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2010 1270072800000",
           "value": 0.5749,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": false
+          "revised": false,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2010 1277935200000",
           "value": 0.4871,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": false
+          "revised": false,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2010 1285884000000",
           "value": 0.5982,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": false
+          "revised": false,
+          "ingestedAt": "2026-12-16"
+        },
+        {
+          "period": "2010 T1",
+          "value": -0.1395,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2010 T2",
+          "value": 0.5749,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2010 T3",
+          "value": 0.4871,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2010 T4",
+          "value": 0.5982,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
         },
         {
           "period": "2011",
           "value": -2.433,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": true
+          "revised": true,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2011 1293836400000",
           "value": 0.5269,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": false
+          "revised": false,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2011 1301608800000",
           "value": -0.3051,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": false
+          "revised": false,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2011 1309471200000",
           "value": -0.8136,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": false
+          "revised": false,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2011 1317420000000",
           "value": -2.433,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": false
+          "revised": false,
+          "ingestedAt": "2026-12-16"
+        },
+        {
+          "period": "2011 T1",
+          "value": 0.5269,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2011 T2",
+          "value": -0.3051,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2011 T3",
+          "value": -0.8136,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2011 T4",
+          "value": -2.433,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
         },
         {
           "period": "2012",
           "value": -3.6896,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": true
+          "revised": true,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2012 1325372400000",
           "value": -2.474,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": false
+          "revised": false,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2012 1333231200000",
           "value": -3.6555,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": false
+          "revised": false,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2012 1341093600000",
           "value": -2.3652,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": false
+          "revised": false,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2012 1349042400000",
           "value": -3.6896,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": false
+          "revised": false,
+          "ingestedAt": "2026-12-16"
+        },
+        {
+          "period": "2012 T1",
+          "value": -2.474,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2012 T2",
+          "value": -3.6555,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2012 T3",
+          "value": -2.3652,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2012 T4",
+          "value": -3.6896,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
         },
         {
           "period": "2013",
           "value": 0.0855,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": true
+          "revised": true,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2013 1356994800000",
           "value": -2.1241,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": false
+          "revised": false,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2013 1364767200000",
           "value": -1.2057,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": false
+          "revised": false,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2013 1372629600000",
           "value": -0.7757,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": false
+          "revised": false,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2013 1380578400000",
           "value": 0.0855,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": false
+          "revised": false,
+          "ingestedAt": "2026-12-16"
+        },
+        {
+          "period": "2013 T1",
+          "value": -2.1241,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2013 T2",
+          "value": -1.2057,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2013 T3",
+          "value": -0.7757,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2013 T4",
+          "value": 0.0855,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
         },
         {
           "period": "2014",
           "value": 2.2682,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": true
+          "revised": true,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2014 1388530800000",
           "value": 0.616,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": false
+          "revised": false,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2014 1396303200000",
           "value": 0.699,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": false
+          "revised": false,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2014 1404165600000",
           "value": 1.5638,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": false
+          "revised": false,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2014 1412114400000",
           "value": 2.2682,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": false
+          "revised": false,
+          "ingestedAt": "2026-12-16"
+        },
+        {
+          "period": "2014 T1",
+          "value": 0.616,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2014 T2",
+          "value": 0.699,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2014 T3",
+          "value": 1.5638,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2014 T4",
+          "value": 2.2682,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
         },
         {
           "period": "2015",
           "value": 5.1505,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": true
+          "revised": true,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2015 1420066800000",
           "value": 3.9203,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": false
+          "revised": false,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2015 1427839200000",
           "value": 4.6242,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": false
+          "revised": false,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2015 1435701600000",
           "value": 4.801,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": false
+          "revised": false,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2015 1443650400000",
           "value": 5.1505,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": false
+          "revised": false,
+          "ingestedAt": "2026-12-16"
+        },
+        {
+          "period": "2015 T1",
+          "value": 3.9203,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2015 T2",
+          "value": 4.6242,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2015 T3",
+          "value": 4.801,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2015 T4",
+          "value": 5.1505,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
         },
         {
           "period": "2016",
           "value": 2.9117,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": true
+          "revised": true,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2016 1451602800000",
           "value": 3.4123,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": false
+          "revised": false,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2016 1459461600000",
           "value": 3.4945,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": false
+          "revised": false,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2016 1467324000000",
           "value": 3.3964,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": false
+          "revised": false,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2016 1475272800000",
           "value": 2.9117,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": false
+          "revised": false,
+          "ingestedAt": "2026-12-16"
+        },
+        {
+          "period": "2016 T1",
+          "value": 3.4123,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2016 T2",
+          "value": 3.4945,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2016 T3",
+          "value": 3.3964,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2016 T4",
+          "value": 2.9117,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
         },
         {
           "period": "2017",
           "value": 4.5317,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": true
+          "revised": true,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2017 1483225200000",
           "value": 3.8369,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": false
+          "revised": false,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2017 1490997600000",
           "value": 4.2287,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": false
+          "revised": false,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2017 1498860000000",
           "value": 4.133,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": false
+          "revised": false,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2017 1506808800000",
           "value": 4.5317,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": false
+          "revised": false,
+          "ingestedAt": "2026-12-16"
+        },
+        {
+          "period": "2017 T1",
+          "value": 3.8369,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2017 T2",
+          "value": 4.2287,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2017 T3",
+          "value": 4.133,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2017 T4",
+          "value": 4.5317,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
         },
         {
           "period": "2018",
           "value": 3.7478,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": true
+          "revised": true,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2018 1514761200000",
           "value": 3.6151,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": false
+          "revised": false,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2018 1522533600000",
           "value": 3.6919,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": false
+          "revised": false,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2018 1530396000000",
           "value": 3.3805,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": false
+          "revised": false,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2018 1538344800000",
           "value": 3.7478,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": false
+          "revised": false,
+          "ingestedAt": "2026-12-16"
+        },
+        {
+          "period": "2018 T1",
+          "value": 3.6151,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2018 T2",
+          "value": 3.6919,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2018 T3",
+          "value": 3.3805,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2018 T4",
+          "value": 3.7478,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
         },
         {
           "period": "2019",
           "value": 2.9372,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": true
+          "revised": true,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2019 1546297200000",
           "value": 4.3699,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": false
+          "revised": false,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2019 1554069600000",
           "value": 3.4673,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": false
+          "revised": false,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2019 1561932000000",
           "value": 2.9588,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": false
+          "revised": false,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2019 1569880800000",
           "value": 2.9372,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": false
+          "revised": false,
+          "ingestedAt": "2026-12-16"
+        },
+        {
+          "period": "2019 T1",
+          "value": 4.3699,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2019 T2",
+          "value": 3.4673,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2019 T3",
+          "value": 2.9588,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2019 T4",
+          "value": 2.9372,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
         },
         {
           "period": "2020",
           "value": -7.4384,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": true
+          "revised": true,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2020 1577833200000",
           "value": -3.4528,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": false
+          "revised": false,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2020 1585692000000",
           "value": -20.6588,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": false
+          "revised": false,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2020 1593554400000",
           "value": -7.8375,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": false
+          "revised": false,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2020 1601503200000",
           "value": -7.4384,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": false
+          "revised": false,
+          "ingestedAt": "2026-12-16"
+        },
+        {
+          "period": "2020 T1",
+          "value": -3.4528,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2020 T2",
+          "value": -20.6588,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2020 T3",
+          "value": -7.8375,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2020 T4",
+          "value": -7.4384,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
         },
         {
           "period": "2021",
           "value": 11.3496,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": true
+          "revised": true,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2021 1609455600000",
           "value": -1.9974,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": false
+          "revised": false,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2021 1617228000000",
           "value": 21.5877,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": false
+          "revised": false,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2021 1625090400000",
           "value": 8.2123,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": false
+          "revised": false,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2021 1633039200000",
           "value": 11.3496,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": false
+          "revised": false,
+          "ingestedAt": "2026-12-16"
+        },
+        {
+          "period": "2021 T1",
+          "value": -1.9974,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2021 T2",
+          "value": 21.5877,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2021 T3",
+          "value": 8.2123,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2021 T4",
+          "value": 11.3496,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
         },
         {
           "period": "2022",
           "value": 9.5017,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": true
+          "revised": true,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2022 1640991600000",
           "value": 12.4606,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": false
+          "revised": false,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2022 1648764000000",
           "value": 12.2786,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": false
+          "revised": false,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2022 1656626400000",
           "value": 11.4719,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": false
+          "revised": false,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2022 1664575200000",
           "value": 9.5017,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": false
+          "revised": false,
+          "ingestedAt": "2026-12-16"
+        },
+        {
+          "period": "2022 T1",
+          "value": 12.4606,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2022 T2",
+          "value": 12.2786,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2022 T3",
+          "value": 11.4719,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2022 T4",
+          "value": 9.5017,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
         },
         {
           "period": "2023",
           "value": 7.2791,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": true
+          "revised": true,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2023 1672527600000",
           "value": 11.0032,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": false
+          "revised": false,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2023 1680300000000",
           "value": 9.11,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": false
+          "revised": false,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2023 1688162400000",
           "value": 7.8707,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": false
+          "revised": false,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2023 1696111200000",
           "value": 7.2791,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": false
+          "revised": false,
+          "ingestedAt": "2026-12-16"
+        },
+        {
+          "period": "2023 T1",
+          "value": 11.0032,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2023 T2",
+          "value": 9.11,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2023 T3",
+          "value": 7.8707,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2023 T4",
+          "value": 7.2791,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
         },
         {
           "period": "2024",
           "value": 6.582,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": true
+          "revised": true,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2024 1704063600000",
           "value": 6.5283,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": false
+          "revised": false,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2024 1711922400000",
           "value": 7.2743,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": false
+          "revised": false,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2024 1719784800000",
           "value": 6.9656,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": false
+          "revised": false,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2024 1727733600000",
           "value": 6.582,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": false
+          "revised": false,
+          "ingestedAt": "2026-12-16"
+        },
+        {
+          "period": "2024 T1",
+          "value": 6.5283,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2024 T2",
+          "value": 7.2743,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2024 T3",
+          "value": 6.9656,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2024 T4",
+          "value": 6.582,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
         },
         {
           "period": "2025",
           "value": 7.0406,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": true
+          "revised": true,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2025 1735686000000",
           "value": 4.9595,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": false
+          "revised": false,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2025 1743458400000",
           "value": 5.2087,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": false
+          "revised": false,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2025 1751320800000",
           "value": 5.5579,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": false
+          "revised": false,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2025 1759269600000",
           "value": 7.0406,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": false
+          "revised": false,
+          "ingestedAt": "2026-12-16"
+        },
+        {
+          "period": "2025 T1",
+          "value": 4.9595,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2025 T2",
+          "value": 5.2087,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2025 T3",
+          "value": 5.5579,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2025 T4",
+          "value": 7.0406,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
         },
         {
           "period": "2026",
@@ -1936,78 +2932,1051 @@
           "value": 6.257,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": false
+          "revised": false,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2026 1774994400000",
           "value": 5.5377,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": false
+          "revised": false,
+          "ingestedAt": "2026-12-16"
         },
         {
           "period": "2026 1782856800000",
           "value": 5.7393,
           "publishedAt": "2026-12-16",
           "provisional": false,
-          "revised": false
+          "revised": false,
+          "ingestedAt": "2026-12-16"
+        },
+        {
+          "period": "2026 T1",
+          "value": 6.257,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2026 T2",
+          "value": 5.5377,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
         },
         {
           "period": "2026 T3",
-          "value": 2.7,
-          "publishedAt": "2026-11-30",
-          "provisional": true
+          "value": 5.7393,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
         }
       ],
-      "description": "Mide la evolución del PIB a precios corrientes. El gráfico anual compara cada año con el anterior; el dato trimestral compara el mismo trimestre con el año anterior.",
-      "interpretation": "Un valor positivo indica un aumento del PIB nominal y uno negativo una disminución. Al estar a precios corrientes, también incorpora el efecto de los precios: no equivale por sí solo al crecimiento real de la producción.",
+      "description": "Variación del producto interior bruto a precios corrientes. Mide el valor monetario de la producción e incorpora tanto cambios de volumen como de precios.",
+      "interpretation": "El PIB nominal acumulado 2026 T1–T3 acumulado creció 5,84 % frente al mismo periodo anterior. Es positivo para el valor monetario de la actividad, pero puede deberse en parte a precios más altos y no demuestra por sí solo más producción física.",
       "initialValue": 2.7,
       "initialPeriod": "2026 T3",
-      "initialPublishedAt": "2026-11-30"
+      "initialPublishedAt": "2026-11-30",
+      "accumulation": {
+        "value": 5.8365570287323365,
+        "period": "2026 T1–T3 acumulado",
+        "quarters": 3,
+        "source": "Eurostat magnitudes trimestrales oficiales",
+        "comparison": "mismo periodo acumulado del año anterior"
+      },
+      "ingestedAt": "2026-12-18",
+      "officialPublishedAt": "2026-10-30",
+      "publicationEvidenceUrl": "https://www.ine.es/dyngs/Prensa/avCNTR3T26.htm",
+      "publicationEvidenceNote": "Nota de prensa CNTR: tercer trimestre 2026, avance."
     },
     {
       "id": "pib-real",
       "group": "Actividad económica",
       "name": "PIB real · crecimiento en volumen",
       "unit": "%",
-      "frequency": "Trimestral",
-      "value": 0.6,
+      "frequency": "Trimestral y anual",
+      "value": 2.6622586339096754,
       "previousValue": 2.6,
       "status": "verificado",
       "sourceName": "INE · Contabilidad Nacional",
       "sourceUrl": "https://www.ine.es/dyngs/Prensa/avCNTR3T26.htm",
       "query": {
-        "provider": "INE",
-        "cadence": "quarterly",
-        "method": "official-growth",
-        "seriesId": "CNTR6654"
+        "provider": "Eurostat",
+        "dataset": "namq_10_gdp/nama_10_gdp",
+        "unitQuarterly": "CLV_PCH_SM",
+        "unitAnnual": "CLV_PCH_PRE",
+        "na_item": "B1GQ"
       },
       "schedule": {
         "nextReference": "Cuarto trimestre de 2026",
         "nextWindow": "Primer trimestre de 2027, según calendario del INE",
         "scheduleNote": "Avances y revisiones trimestrales"
       },
-      "period": "2026 T3",
-      "publishedAt": "2026-12-16",
+      "period": "2026 T1–T3 acumulado",
+      "publishedAt": "2026-12-18",
       "observations": [
+        {
+          "period": "2000",
+          "value": 5.2,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2000-Q1",
+          "value": 6,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2000-Q2",
+          "value": 5.5,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2000-Q3",
+          "value": 4.9,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2000-Q4",
+          "value": 4.6,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2001",
+          "value": 3.9,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2001-Q1",
+          "value": 4.3,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2001-Q2",
+          "value": 3.8,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2001-Q3",
+          "value": 3.8,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2001-Q4",
+          "value": 3.8,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2002",
+          "value": 2.8,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2002-Q1",
+          "value": 2.6,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2002-Q2",
+          "value": 3.1,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2002-Q3",
+          "value": 2.6,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2002-Q4",
+          "value": 2.7,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2003",
+          "value": 2.9,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2003-Q1",
+          "value": 3.7,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2003-Q2",
+          "value": 2.6,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2003-Q3",
+          "value": 2.8,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2003-Q4",
+          "value": 2.7,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2004",
+          "value": 3.1,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2004-Q1",
+          "value": 2.6,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2004-Q2",
+          "value": 3.2,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2004-Q3",
+          "value": 3.4,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2004-Q4",
+          "value": 3.1,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2005",
+          "value": 3.6,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2005-Q1",
+          "value": 3.2,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2005-Q2",
+          "value": 3.8,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2005-Q3",
+          "value": 3.6,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2005-Q4",
+          "value": 3.7,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2006",
+          "value": 4,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2006-Q1",
+          "value": 4.7,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2006-Q2",
+          "value": 3.8,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2006-Q3",
+          "value": 3.7,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2006-Q4",
+          "value": 4,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2007",
+          "value": 3.5,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2007-Q1",
+          "value": 3.5,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2007-Q2",
+          "value": 3.5,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2007-Q3",
+          "value": 3.5,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2007-Q4",
+          "value": 3.6,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2008",
+          "value": 0.8,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2008-Q1",
+          "value": 2.2,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2008-Q2",
+          "value": 1.8,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2008-Q3",
+          "value": 0.9,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2008-Q4",
+          "value": -1.7,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2009",
+          "value": -3.8,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2009-Q1",
+          "value": -4.7,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2009-Q2",
+          "value": -4.5,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2009-Q3",
+          "value": -3.5,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2009-Q4",
+          "value": -2.4,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2010",
+          "value": 0.1,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2010-Q1",
+          "value": 0,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2010-Q2",
+          "value": 0.2,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2010-Q3",
+          "value": 0.1,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2010-Q4",
+          "value": 0,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2011",
+          "value": -0.6,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2011-Q1",
+          "value": 0.3,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2011-Q2",
+          "value": -0.4,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2011-Q3",
+          "value": -0.5,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2011-Q4",
+          "value": -1.9,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2012",
+          "value": -2.9,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2012-Q1",
+          "value": -2.1,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2012-Q2",
+          "value": -3.2,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2012-Q3",
+          "value": -2.8,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2012-Q4",
+          "value": -3.4,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2013",
+          "value": -1.4,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2013-Q1",
+          "value": -3,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2013-Q2",
+          "value": -1.3,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2013-Q3",
+          "value": -1,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2013-Q4",
+          "value": -0.5,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2014",
+          "value": 1.5,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2014-Q1",
+          "value": 0.8,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2014-Q2",
+          "value": 0.9,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2014-Q3",
+          "value": 1.8,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2014-Q4",
+          "value": 2.5,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2015",
+          "value": 4.1,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2015-Q1",
+          "value": 3.5,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2015-Q2",
+          "value": 4.2,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2015-Q3",
+          "value": 4.4,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2015-Q4",
+          "value": 4.2,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2016",
+          "value": 2.9,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2016-Q1",
+          "value": 3.6,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2016-Q2",
+          "value": 3.2,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2016-Q3",
+          "value": 2.9,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2016-Q4",
+          "value": 2.1,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2017",
+          "value": 2.9,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2017-Q1",
+          "value": 2.3,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2017-Q2",
+          "value": 3.2,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2017-Q3",
+          "value": 2.9,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2017-Q4",
+          "value": 3.1,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2018",
+          "value": 2.4,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2018-Q1",
+          "value": 2.6,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2018-Q2",
+          "value": 2.5,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2018-Q3",
+          "value": 2,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2018-Q4",
+          "value": 2.5,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2019",
+          "value": 2,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2019-Q1",
+          "value": 2.8,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2019-Q2",
+          "value": 1.8,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2019-Q3",
+          "value": 1.8,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2019-Q4",
+          "value": 1.5,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2020",
+          "value": -10.9,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2020-Q1",
+          "value": -4.1,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2020-Q2",
+          "value": -21.7,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2020-Q3",
+          "value": -8.8,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2020-Q4",
+          "value": -8.8,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2021",
+          "value": 6.7,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2021-Q1",
+          "value": -3.5,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2021-Q2",
+          "value": 19.4,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2021-Q3",
+          "value": 5.5,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2021-Q4",
+          "value": 7.1,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2022",
+          "value": 6.4,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2022-Q1",
+          "value": 7.6,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2022-Q2",
+          "value": 7.4,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2022-Q3",
+          "value": 6.2,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2022-Q4",
+          "value": 4.4,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2023",
+          "value": 2.4,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2023-Q1",
+          "value": 4.1,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2023-Q2",
+          "value": 1.8,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2023-Q3",
+          "value": 1.5,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2023-Q4",
+          "value": 2.1,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2024",
+          "value": 3.7,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2024-Q1",
+          "value": 3.1,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2024-Q2",
+          "value": 4.1,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2024-Q3",
+          "value": 3.8,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2024-Q4",
+          "value": 3.7,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2025",
+          "value": 2.6,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2025-Q1",
+          "value": 2.5,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2025-Q2",
+          "value": 2.5,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2025-Q3",
+          "value": 2.5,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2025-Q4",
+          "value": 2.8,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
         {
           "period": "2026 T3",
           "value": 0.6,
           "publishedAt": "2026-12-16",
           "provisional": true,
-          "revised": false
+          "revised": false,
+          "ingestedAt": "2026-12-16"
+        },
+        {
+          "period": "2026-Q1",
+          "value": 2.6,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2026-Q2",
+          "value": 2.7,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2026-Q3",
+          "value": 2.6,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
         }
       ],
-      "description": "Mide el crecimiento del PIB en volumen, eliminando el efecto de los precios. El gráfico muestra la evolución anual; el dato trimestral compara el mismo trimestre con el año anterior.",
-      "interpretation": "Un valor positivo indica que la producción real fue mayor que un año antes; uno negativo indica una disminución. El PIB real sirve para medir el crecimiento de la actividad sin confundirlo con la subida de precios. El gráfico anual compara cada año con el anterior y el dato trimestral se compara con el mismo trimestre del año anterior.",
+      "description": "Variación del producto interior bruto en volumen, descontando el efecto de los precios. Mide la evolución de la producción real de la economía.",
+      "interpretation": "El PIB real acumulado 2026 T1–T3 acumulado creció 2,66 % frente al mismo periodo anterior. Es una señal generalmente favorable de mayor producción, aunque no mide por sí solo bienestar, empleo ni distribución de la renta.",
       "initialValue": null,
-      "initialPeriod": null
+      "initialPeriod": null,
+      "accumulation": {
+        "value": 2.6622586339096754,
+        "period": "2026 T1–T3 acumulado",
+        "quarters": 3,
+        "source": "Eurostat magnitudes trimestrales oficiales",
+        "comparison": "mismo periodo acumulado del año anterior"
+      },
+      "ingestedAt": "2026-12-18",
+      "officialPublishedAt": "2026-10-30",
+      "publicationEvidenceUrl": "https://www.ine.es/dyngs/Prensa/avCNTR3T26.htm",
+      "publicationEvidenceNote": "Nota de prensa CNTR: tercer trimestre 2026, avance."
     },
     {
       "id": "ipc-general",
       "group": "Precios y poder adquisitivo",
       "name": "IPC general · Inflación",
-      "unit": "índice / %",
+      "unit": "% interanual",
       "frequency": "Mensual",
       "value": 4.9,
       "previousValue": null,
@@ -2041,14 +4010,19 @@
           "period": "Octubre de 2026",
           "value": 4.9,
           "publishedAt": "2026-11-13",
-          "provisional": false
+          "provisional": false,
+          "ingestedAt": "2026-11-13",
+          "officialPublishedAt": "2026-11-13"
         }
       ],
       "description": "Mide la evolución media de los precios que pagan los hogares por una cesta de bienes y servicios.",
       "interpretation": "Un 4,9 % significa que los precios son, de media, un 4,9 % más altos que un año antes. No significa que todo haya subido exactamente eso. Una inflación más baja implica que los precios suben más despacio, no que bajen.",
       "initialValue": 4.9,
       "initialPeriod": "Octubre de 2026",
-      "initialPublishedAt": "2026-11-30"
+      "initialPublishedAt": "2026-11-30",
+      "officialPublishedAt": "2026-11-13",
+      "ingestedAt": "2026-12-18",
+      "publicationEvidenceUrl": "https://www.ine.es/dyngs/Prensa/IPC1026.htm"
     },
     {
       "id": "coste-salarial-real",
@@ -2082,18 +4056,23 @@
           "period": "Segundo trimestre de 2026",
           "value": 4,
           "publishedAt": "2026-09-17",
-          "provisional": false
+          "provisional": false,
+          "ingestedAt": "2026-09-17",
+          "officialPublishedAt": "2026-09-17"
         }
       ],
       "initialValue": 4,
       "initialPeriod": "Segundo trimestre de 2026",
-      "initialPublishedAt": "2026-11-30"
+      "initialPublishedAt": "2026-11-30",
+      "officialPublishedAt": "2026-09-17",
+      "ingestedAt": "2026-12-18",
+      "publicationEvidenceUrl": "https://www.ine.es/dyngs/Prensa/ETCL2T26.htm"
     },
     {
       "id": "vivienda",
       "group": "Vivienda",
       "name": "Precio de la vivienda",
-      "unit": "índice / %",
+      "unit": "% interanual",
       "frequency": "Trimestral",
       "value": 12.2,
       "previousValue": null,
@@ -2119,14 +4098,19 @@
           "period": "2026 T2",
           "value": 12.2,
           "publishedAt": "2026-09-07",
-          "provisional": false
+          "provisional": false,
+          "ingestedAt": "2026-09-07",
+          "officialPublishedAt": "2026-09-07"
         }
       ],
       "description": "Mide la evolución de los precios de compraventa de vivienda libre, nueva y usada.",
       "interpretation": "Un 12,2 % significa que el precio de compraventa de la vivienda libre fue, de media, un 12,2 % más alto que un año antes. Una subida facilita la revalorización de quien ya tiene vivienda, pero encarece el acceso para quien quiere comprar.",
       "initialValue": 12.2,
       "initialPeriod": "2026 T2",
-      "initialPublishedAt": "2026-11-30"
+      "initialPublishedAt": "2026-11-30",
+      "officialPublishedAt": "2026-09-07",
+      "ingestedAt": "2026-12-18",
+      "publicationEvidenceUrl": "https://ine.es/dyngs/Prensa/IPV2T26.htm"
     },
     {
       "id": "deuda-publica",
@@ -2158,14 +4142,19 @@
           "period": "Septiembre de 2026",
           "value": 100.3,
           "publishedAt": "2026-11-17",
-          "provisional": true
+          "provisional": true,
+          "ingestedAt": "2026-11-17",
+          "officialPublishedAt": "2026-11-17"
         }
       ],
       "description": "Mide la deuda de las Administraciones Públicas en relación con el PIB.",
       "interpretation": "Indica cuánto debe el conjunto de las Administraciones en relación con el tamaño de la economía. Una bajada suele mejorar la sostenibilidad de las cuentas públicas; una subida aumenta la carga financiera futura.",
       "initialValue": 100.3,
       "initialPeriod": "Septiembre de 2026",
-      "initialPublishedAt": "2026-11-30"
+      "initialPublishedAt": "2026-11-30",
+      "officialPublishedAt": "2026-11-17",
+      "ingestedAt": "2026-12-18",
+      "publicationEvidenceUrl": "https://www.bde.es/f/webbe/GAP/Secciones/SalaPrensa/NotasInformativas/26/presbe2026-106.pdf"
     },
     {
       "id": "produccion-industrial",
@@ -2265,7 +4254,9 @@
           "value": 1580.6,
           "publishedAt": "2026-12-03",
           "provisional": true,
-          "revised": true
+          "revised": true,
+          "ingestedAt": "2026-12-03",
+          "officialPublishedAt": "2026-12-03"
         }
       ],
       "query": {
@@ -2283,7 +4274,10 @@
       "initialValue": 1580.6,
       "initialPeriod": "Noviembre de 2026",
       "initialPublishedAt": "2026-11-30",
-      "provisional": false
+      "provisional": false,
+      "officialPublishedAt": "2026-12-03",
+      "ingestedAt": "2026-12-18",
+      "publicationEvidenceUrl": "https://revista.seg-social.es/-/nomina-pensiones-noviembre-2026"
     },
     {
       "id": "pension-media",
@@ -2303,7 +4297,9 @@
           "period": "Noviembre de 2026",
           "value": 1379.1,
           "publishedAt": "2026-11-27",
-          "provisional": false
+          "provisional": false,
+          "ingestedAt": "2026-11-27",
+          "officialPublishedAt": "2026-11-27"
         }
       ],
       "query": {
@@ -2322,7 +4318,10 @@
       "interpretation": "Es un importe medio mensual bruto del conjunto de pensiones del sistema, antes de retenciones de IRPF u otras deducciones. Incluye jubilación, viudedad, incapacidad, orfandad y favor de familiares; no es lo que necesariamente recibe cada persona en neto.",
       "initialValue": 1379.1,
       "initialPeriod": "Noviembre de 2026",
-      "initialPublishedAt": "2026-11-30"
+      "initialPublishedAt": "2026-11-30",
+      "officialPublishedAt": "2026-11-27",
+      "ingestedAt": "2026-12-18",
+      "publicationEvidenceUrl": "https://revista.seg-social.es/-/nomina-pensiones-noviembre-2026?redirect=%2F"
     },
     {
       "id": "smi",
@@ -2343,7 +4342,9 @@
           "value": 1221,
           "publishedAt": "2026-12-03",
           "provisional": true,
-          "revised": true
+          "revised": true,
+          "ingestedAt": "2026-12-03",
+          "officialPublishedAt": "2026-12-03"
         }
       ],
       "query": {
@@ -2363,7 +4364,10 @@
       "initialValue": 1221,
       "initialPeriod": "2026",
       "initialPublishedAt": "2026-11-30",
-      "provisional": false
+      "provisional": false,
+      "officialPublishedAt": "2026-12-03",
+      "ingestedAt": "2026-12-18",
+      "publicationEvidenceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-3815&lang=es"
     },
     {
       "id": "arope",
@@ -2374,24 +4378,98 @@
       "value": 25.7,
       "previousValue": null,
       "status": "verificado",
-      "sourceName": "INE · Encuesta de Condiciones de Vida",
-      "sourceUrl": "https://www.ine.es/dyngs/Prensa/ECV2025.htm",
+      "sourceName": "Eurostat · EU-SILC",
+      "sourceUrl": "https://ec.europa.eu/eurostat/databrowser/view/ilc_peps01n/default/table?lang=es",
       "period": "2025",
       "publishedAt": "2026-02-05",
       "observations": [
         {
+          "period": "2015",
+          "value": 28.7,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2016",
+          "value": 28.8,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2017",
+          "value": 27.5,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2018",
+          "value": 27.3,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2019",
+          "value": 26.2,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2020",
+          "value": 27,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2021",
+          "value": 27.8,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2022",
+          "value": 26,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2023",
+          "value": 26.5,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2024",
+          "value": 25.8,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
           "period": "2025",
           "value": 25.7,
           "publishedAt": "2026-02-05",
-          "provisional": false
+          "provisional": false,
+          "ingestedAt": "2026-02-05",
+          "officialPublishedAt": "2026-02-05"
         }
       ],
       "query": {
-        "provider": "INE",
-        "cadence": "annual",
-        "endpoint": "https://www.ine.es/consul/serie.do?d=true&s=ECV5309",
-        "seriesId": "ECV5309",
-        "method": "ine-series"
+        "provider": "Eurostat",
+        "dataset": "ilc_peps01n",
+        "geo": "ES",
+        "freq": "A",
+        "unit": "PC",
+        "age": "TOTAL",
+        "sex": "T"
       },
       "schedule": {
         "nextReference": "2026",
@@ -2402,7 +4480,10 @@
       "interpretation": "Un 25,7 % significa que aproximadamente una de cada cuatro personas está en esa situación. Cuanto más baja sea la cifra, mejor; no equivale exactamente a estar por debajo de un único nivel de ingresos.",
       "initialValue": 25.7,
       "initialPeriod": "2025",
-      "initialPublishedAt": "2026-11-30"
+      "initialPublishedAt": "2026-11-30",
+      "officialPublishedAt": "2026-02-05",
+      "ingestedAt": "2026-12-18",
+      "publicationEvidenceUrl": "https://ec.europa.eu/eurostat/databrowser/view/ilc_peps01n/default/table?lang=es"
     },
     {
       "id": "productividad-hora",
@@ -2453,24 +4534,202 @@
       "value": -2.4,
       "previousValue": null,
       "status": "verificado",
-      "sourceName": "Eurostat",
-      "sourceUrl": "https://ec.europa.eu/eurostat/en/web/products-euro-indicators/w/2-21102026-ap",
+      "sourceName": "Eurostat · Government finance statistics",
+      "sourceUrl": "https://ec.europa.eu/eurostat/databrowser/view/gov_10dd_edpt1/default/table?lang=es",
       "period": "2025",
       "publishedAt": "2026-10-21",
       "observations": [
         {
+          "period": "2000",
+          "value": -1.2,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2001",
+          "value": -0.5,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2002",
+          "value": -0.3,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2003",
+          "value": -0.4,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2004",
+          "value": -0.1,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2005",
+          "value": 1.2,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2006",
+          "value": 2.1,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2007",
+          "value": 1.9,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2008",
+          "value": -4.6,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2009",
+          "value": -11.2,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2010",
+          "value": -9.5,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2011",
+          "value": -9.7,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2012",
+          "value": -11.5,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2013",
+          "value": -7.5,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2014",
+          "value": -6,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2015",
+          "value": -5.3,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2016",
+          "value": -4.2,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2017",
+          "value": -3.1,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2018",
+          "value": -2.6,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2019",
+          "value": -3.1,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2020",
+          "value": -9.9,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2021",
+          "value": -6.7,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2022",
+          "value": -4.6,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2023",
+          "value": -3.3,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2024",
+          "value": -3.2,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
           "period": "2025",
           "value": -2.4,
           "publishedAt": "2026-10-21",
-          "provisional": false
+          "provisional": false,
+          "ingestedAt": "2026-10-21",
+          "officialPublishedAt": "2026-10-21"
         }
       ],
       "query": {
         "provider": "Eurostat",
-        "cadence": "annual",
-        "endpoint": "https://ec.europa.eu/eurostat/databrowser/view/gov_10dd_edpt1/default/table?lang=es",
-        "seriesId": "gov_10dd_edpt1",
-        "method": "eurostat"
+        "dataset": "gov_10dd_edpt1",
+        "geo": "ES",
+        "unit": "PC_GDP",
+        "na_item": "B9",
+        "sector": "S13"
       },
       "schedule": {
         "nextReference": "2026",
@@ -2481,7 +4740,10 @@
       "interpretation": "Un -2,4 % significa que las Administraciones tuvieron un déficit equivalente al 2,4 % del PIB. Cuanto más cerca de cero, menor necesidad de endeudarse; no debe confundirse con la deuda acumulada.",
       "initialValue": -2.4,
       "initialPeriod": "2025",
-      "initialPublishedAt": "2026-11-30"
+      "initialPublishedAt": "2026-11-30",
+      "officialPublishedAt": "2026-10-21",
+      "ingestedAt": "2026-12-18",
+      "publicationEvidenceUrl": "https://ec.europa.eu/eurostat/databrowser/view/gov_10dd_edpt1/default/table?lang=es"
     },
     {
       "id": "salario-medio",
@@ -2501,7 +4763,9 @@
           "period": "2025",
           "value": 2497.2,
           "publishedAt": "2026-11-25",
-          "provisional": false
+          "provisional": false,
+          "ingestedAt": "2026-11-25",
+          "officialPublishedAt": "2026-11-25"
         }
       ],
       "query": {
@@ -2520,7 +4784,10 @@
       "interpretation": "2.497,20 euros es una media: no significa que todo el mundo cobre eso. Para saber si el salario gana poder de compra hay que compararlo con la inflación del mismo periodo.",
       "initialValue": 2497.2,
       "initialPeriod": "2025",
-      "initialPublishedAt": "2026-11-30"
+      "initialPublishedAt": "2026-11-30",
+      "officialPublishedAt": "2026-11-25",
+      "ingestedAt": "2026-12-18",
+      "publicationEvidenceUrl": "https://www.ine.es/dyngs/Prensa/dsEPA2025.htm"
     },
     {
       "id": "gini",
@@ -2537,19 +4804,169 @@
       "publishedAt": "2026-11-30",
       "observations": [
         {
+          "period": "2004",
+          "value": 31,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2005",
+          "value": 32.2,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2006",
+          "value": 31.9,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2007",
+          "value": 31.9,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2008",
+          "value": 32.4,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2009",
+          "value": 32.9,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2010",
+          "value": 33.5,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2011",
+          "value": 34,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2012",
+          "value": 34.2,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2013",
+          "value": 33.7,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2014",
+          "value": 34.7,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2015",
+          "value": 34.6,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2016",
+          "value": 34.5,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2017",
+          "value": 34.1,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2018",
+          "value": 33.2,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2019",
+          "value": 33,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2020",
+          "value": 32.1,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2021",
+          "value": 33,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2022",
+          "value": 32,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2023",
+          "value": 31.5,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2024",
+          "value": 31.2,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
           "period": "2025",
           "value": 30.8,
           "publishedAt": "2026-11-30",
           "provisional": false,
-          "revised": true
+          "revised": true,
+          "ingestedAt": "2026-11-30",
+          "officialPublishedAt": "2026-11-30"
         }
       ],
       "query": {
-        "provider": "INE",
-        "cadence": "annual",
-        "endpoint": "https://www.ine.es/dyngs/ODS/indicador.htm?id=7741",
-        "seriesId": null,
-        "method": "ine-series"
+        "provider": "Eurostat",
+        "dataset": "ilc_di12",
+        "geo": "ES",
+        "freq": "A",
+        "age": "TOTAL",
+        "statinfo": "GINI_HND"
       },
       "schedule": {
         "nextReference": "2026",
@@ -2560,7 +4977,10 @@
       "interpretation": "Un 30,8 indica una desigualdad de renta moderada en la escala del índice: 0 sería igualdad total y 100 desigualdad máxima. Una bajada mejora la distribución; una subida la empeora.",
       "initialValue": 30.8,
       "initialPeriod": "2025",
-      "initialPublishedAt": "2026-11-30"
+      "initialPublishedAt": "2026-11-30",
+      "officialPublishedAt": "2026-11-30",
+      "ingestedAt": "2026-12-18",
+      "publicationEvidenceUrl": "https://www.ine.es/dyngs/ODS/indicador.htm?id=7741"
     },
     {
       "id": "pensionistas-total",
@@ -2580,7 +5000,9 @@
           "period": "Pensionistas en alta a 1 de noviembre de 2026",
           "value": 9555064,
           "publishedAt": "2026-11-30",
-          "provisional": false
+          "provisional": false,
+          "ingestedAt": "2026-11-30",
+          "officialPublishedAt": "2026-11-30"
         }
       ],
       "query": {
@@ -2599,7 +5021,10 @@
       "interpretation": "La tabla oficial cuenta personas, no pensiones. En noviembre de 2026 son 9.555.064. Incluye pensionistas de incapacidad permanente, jubilación, viudedad, orfandad y favor de familiares; una misma persona se cuenta una sola vez aunque pueda cobrar más de una pensión. No es solo jubilación ni equivale al número de pensiones.",
       "initialValue": 9555064,
       "initialPeriod": "Pensionistas en alta a 1 de noviembre de 2026",
-      "initialPublishedAt": "2026-11-30"
+      "initialPublishedAt": "2026-11-30",
+      "officialPublishedAt": "2026-11-30",
+      "ingestedAt": "2026-12-18",
+      "publicationEvidenceUrl": "https://www.seg-social.es/wps/wcm/connect/wss/a59fc4a1-faa7-48dd-9a0e-a20302891ae3/PTAS202610.pdf"
     },
     {
       "id": "coste-pensiones-mensual",
@@ -2619,7 +5044,9 @@
           "period": "Noviembre de 2026",
           "value": 14573.9,
           "publishedAt": "2026-11-27",
-          "provisional": true
+          "provisional": true,
+          "ingestedAt": "2026-11-27",
+          "officialPublishedAt": "2026-11-27"
         }
       ],
       "query": {
@@ -2636,7 +5063,1716 @@
       "interpretation": "Es el gasto bruto mensual de la nómina de pensiones, expresado en millones de euros. La variación interanual podrá calcularse cuando exista el mes comparable del año anterior.",
       "initialValue": 14573.9,
       "initialPeriod": "Noviembre de 2026",
-      "initialPublishedAt": "2026-11-30"
+      "initialPublishedAt": "2026-11-30",
+      "officialPublishedAt": "2026-11-27",
+      "ingestedAt": "2026-12-18",
+      "publicationEvidenceUrl": "https://revista.seg-social.es/-/nomina-pensiones-noviembre-2026"
+    },
+    {
+      "id": "tasa-empleo",
+      "group": "Empleo",
+      "name": "Tasa de empleo (20–64 años)",
+      "unit": "%",
+      "frequency": "Trimestral",
+      "sourceName": "Eurostat · Labour Force Survey",
+      "sourceUrl": "https://ec.europa.eu/eurostat/databrowser/view/lfsi_emp_q/default/table?lang=es",
+      "query": {
+        "provider": "Eurostat",
+        "dataset": "lfsi_emp_q",
+        "definition": "20–64 años, sexo total, porcentaje de población"
+      },
+      "observations": [
+        {
+          "period": "2009",
+          "value": 64,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2009-Q1",
+          "value": 64.5,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2009-Q2",
+          "value": 64.1,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2009-Q3",
+          "value": 63.8,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2009-Q4",
+          "value": 63.3,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2010",
+          "value": 62.8,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2010-Q1",
+          "value": 62.6,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2010-Q2",
+          "value": 62.9,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2010-Q3",
+          "value": 63.1,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2010-Q4",
+          "value": 62.8,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2011",
+          "value": 62,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2011-Q1",
+          "value": 62,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2011-Q2",
+          "value": 62.6,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2011-Q3",
+          "value": 62.1,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2011-Q4",
+          "value": 61.1,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2012",
+          "value": 59.6,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2012-Q1",
+          "value": 59.9,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2012-Q2",
+          "value": 60,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2012-Q3",
+          "value": 59.7,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2012-Q4",
+          "value": 58.8,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2013",
+          "value": 58.6,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2013-Q1",
+          "value": 58,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2013-Q2",
+          "value": 58.6,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2013-Q3",
+          "value": 59,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2013-Q4",
+          "value": 59,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2014",
+          "value": 59.9,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2014-Q1",
+          "value": 58.5,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2014-Q2",
+          "value": 59.9,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2014-Q3",
+          "value": 60.4,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2014-Q4",
+          "value": 60.8,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2015",
+          "value": 62,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2015-Q1",
+          "value": 60.5,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2015-Q2",
+          "value": 62,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2015-Q3",
+          "value": 62.6,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2015-Q4",
+          "value": 62.9,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2016",
+          "value": 63.9,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2016-Q1",
+          "value": 62.8,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2016-Q2",
+          "value": 63.7,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2016-Q3",
+          "value": 64.5,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2016-Q4",
+          "value": 64.5,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2017",
+          "value": 65.5,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2017-Q1",
+          "value": 64.3,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2017-Q2",
+          "value": 65.5,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2017-Q3",
+          "value": 66.2,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2017-Q4",
+          "value": 66.1,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2018",
+          "value": 67,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2018-Q1",
+          "value": 65.7,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2018-Q2",
+          "value": 67.1,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2018-Q3",
+          "value": 67.6,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2018-Q4",
+          "value": 67.7,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2019",
+          "value": 68,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2019-Q1",
+          "value": 67.3,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2019-Q2",
+          "value": 68.2,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2019-Q3",
+          "value": 68.2,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2019-Q4",
+          "value": 68.5,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2020",
+          "value": 65.7,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2020-Q1",
+          "value": 67.4,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2020-Q2",
+          "value": 63.7,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2020-Q3",
+          "value": 65.6,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2020-Q4",
+          "value": 66.2,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2021",
+          "value": 67.5,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2021-Q1",
+          "value": 65.6,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2021-Q2",
+          "value": 67.1,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2021-Q3",
+          "value": 68.3,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2021-Q4",
+          "value": 69,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2022",
+          "value": 69.3,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2022-Q1",
+          "value": 68.5,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2022-Q2",
+          "value": 69.7,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2022-Q3",
+          "value": 69.8,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2022-Q4",
+          "value": 69.3,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2023",
+          "value": 70.5,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2023-Q1",
+          "value": 69.1,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2023-Q2",
+          "value": 70.9,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2023-Q3",
+          "value": 71.2,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2023-Q4",
+          "value": 71,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2024",
+          "value": 71.4,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2024-Q1",
+          "value": 70.4,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2024-Q2",
+          "value": 71.6,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2024-Q3",
+          "value": 71.7,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2024-Q4",
+          "value": 71.8,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2025",
+          "value": 72.4,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2025-Q1",
+          "value": 71.3,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2025-Q2",
+          "value": 72.6,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2025-Q3",
+          "value": 72.7,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2025-Q4",
+          "value": 72.9,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2026-Q1",
+          "value": 72,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2026-Q2",
+          "value": 73.3,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2026-Q3",
+          "value": 73.2,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        }
+      ],
+      "value": 73.2,
+      "previousValue": null,
+      "status": "verified",
+      "period": "2026-Q3",
+      "publishedAt": "2026-12-18",
+      "description": "Porcentaje de personas de 20 a 64 años que están ocupadas. Permite seguir qué parte de ese grupo participa efectivamente en el empleo.",
+      "interpretation": "En 2026-Q3, el 73,2 % de las personas de 20 a 64 años estaba ocupada. Un valor más alto suele ser favorable para la participación laboral, aunque no informa por sí solo de salarios, jornada o calidad del empleo.",
+      "ingestedAt": "2026-12-18",
+      "officialPublishedAt": "2026-10-27",
+      "publicationEvidenceUrl": "https://www.ine.es/dyngs/Prensa/EPA3T26.htm",
+      "publicationEvidenceNote": "La EPA publica el trimestre de referencia y sus tasas de empleo."
+    },
+    {
+      "id": "tasa-temporalidad",
+      "group": "Empleo",
+      "name": "Tasa de temporalidad laboral",
+      "unit": "%",
+      "frequency": "Trimestral",
+      "sourceName": "Eurostat · Labour Force Survey",
+      "sourceUrl": "https://ec.europa.eu/eurostat/databrowser/view/lfsi_pt_q/default/table?lang=es",
+      "query": {
+        "provider": "Eurostat",
+        "dataset": "lfsi_pt_q",
+        "definition": "15–74 años, asalariados, sexo total"
+      },
+      "observations": [
+        {
+          "period": "2009",
+          "value": 21.1,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2009-Q1",
+          "value": 21,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2009-Q2",
+          "value": 20.9,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2009-Q3",
+          "value": 21.4,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2009-Q4",
+          "value": 20.9,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2010",
+          "value": 20.7,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2010-Q1",
+          "value": 20.2,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2010-Q2",
+          "value": 20.7,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2010-Q3",
+          "value": 21.3,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2010-Q4",
+          "value": 20.7,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2011",
+          "value": 21.1,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2011-Q1",
+          "value": 20.6,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2011-Q2",
+          "value": 21.3,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2011-Q3",
+          "value": 21.7,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2011-Q4",
+          "value": 20.8,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2012",
+          "value": 19.5,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2012-Q1",
+          "value": 19.6,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2012-Q2",
+          "value": 19.5,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2012-Q3",
+          "value": 19.8,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2012-Q4",
+          "value": 18.9,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2013",
+          "value": 19.1,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2013-Q1",
+          "value": 18.1,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2013-Q2",
+          "value": 18.9,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2013-Q3",
+          "value": 19.8,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2013-Q4",
+          "value": 19.6,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2014",
+          "value": 19.9,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2014-Q1",
+          "value": 19.1,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2014-Q2",
+          "value": 19.9,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2014-Q3",
+          "value": 20.4,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2014-Q4",
+          "value": 20.1,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2015",
+          "value": 20.9,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2015-Q1",
+          "value": 19.6,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2015-Q2",
+          "value": 20.9,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2015-Q3",
+          "value": 21.8,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2015-Q4",
+          "value": 21.4,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2016",
+          "value": 21.8,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2016-Q1",
+          "value": 20.9,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2016-Q2",
+          "value": 21.5,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2016-Q3",
+          "value": 22.6,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2016-Q4",
+          "value": 22.2,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2017",
+          "value": 22.4,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2017-Q1",
+          "value": 21.6,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2017-Q2",
+          "value": 22.5,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2017-Q3",
+          "value": 23,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2017-Q4",
+          "value": 22.5,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2018",
+          "value": 22.7,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2018-Q1",
+          "value": 22,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2018-Q2",
+          "value": 22.7,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2018-Q3",
+          "value": 23.3,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2018-Q4",
+          "value": 22.8,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2019",
+          "value": 22.3,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2019-Q1",
+          "value": 21.9,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2019-Q2",
+          "value": 22.4,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2019-Q3",
+          "value": 22.7,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2019-Q4",
+          "value": 22.2,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2020",
+          "value": 20.4,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2020-Q1",
+          "value": 21.2,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2020-Q2",
+          "value": 18.8,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2020-Q3",
+          "value": 20.5,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2020-Q4",
+          "value": 20.9,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2021",
+          "value": 21.4,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2021-Q1",
+          "value": 20.3,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2021-Q2",
+          "value": 21.4,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2021-Q3",
+          "value": 22.3,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2021-Q4",
+          "value": 21.7,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2022",
+          "value": 18.2,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2022-Q1",
+          "value": 20.7,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2022-Q2",
+          "value": 19.2,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2022-Q3",
+          "value": 17.5,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2022-Q4",
+          "value": 15.5,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2023",
+          "value": 14.8,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2023-Q1",
+          "value": 15,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2023-Q2",
+          "value": 14.9,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2023-Q3",
+          "value": 14.9,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2023-Q4",
+          "value": 14.2,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2024",
+          "value": 13.7,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2024-Q1",
+          "value": 13.5,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2024-Q2",
+          "value": 13.7,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2024-Q3",
+          "value": 14.2,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2024-Q4",
+          "value": 13.3,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2025",
+          "value": 13.2,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2025-Q1",
+          "value": 13,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2025-Q2",
+          "value": 13.3,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2025-Q3",
+          "value": 13.4,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2025-Q4",
+          "value": 13.1,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2026-Q1",
+          "value": 12.8,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2026-Q2",
+          "value": 13.2,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2026-Q3",
+          "value": 13.4,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        }
+      ],
+      "value": 13.4,
+      "previousValue": null,
+      "status": "verified",
+      "period": "2026-Q3",
+      "publishedAt": "2026-12-18",
+      "description": "Porcentaje de asalariados cuyo contrato es temporal. Ayuda a observar la estabilidad contractual del empleo asalariado.",
+      "interpretation": "En 2026-Q3, el 13,4 % de los asalariados tenía contrato temporal. Un descenso suele apuntar a mayor estabilidad contractual, pero debe interpretarse junto con el nivel de empleo y el resto de condiciones laborales.",
+      "ingestedAt": "2026-12-18",
+      "officialPublishedAt": "2026-10-27",
+      "publicationEvidenceUrl": "https://www.ine.es/dyngs/Prensa/EPA3T26.htm",
+      "publicationEvidenceNote": "La EPA publica el trimestre de referencia y la temporalidad."
+    },
+    {
+      "id": "pib-real-per-capita",
+      "group": "Actividad económica",
+      "name": "PIB real por habitante",
+      "unit": "%",
+      "frequency": "Anual",
+      "sourceName": "Eurostat · National accounts",
+      "sourceUrl": "https://ec.europa.eu/eurostat/databrowser/view/nama_10_pc/default/table?lang=es",
+      "query": {
+        "provider": "Eurostat",
+        "dataset": "nama_10_pc",
+        "unit": "CLV_PCH_PRE"
+      },
+      "observations": [
+        {
+          "period": "2000",
+          "value": 4.7,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2001",
+          "value": 3.4,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2002",
+          "value": 1.1,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2003",
+          "value": 1.1,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2004",
+          "value": 1.5,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2005",
+          "value": 1.6,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2006",
+          "value": 2.4,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2007",
+          "value": 1.5,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2008",
+          "value": -0.9,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2009",
+          "value": -4.6,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2010",
+          "value": -0.3,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2011",
+          "value": -1,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2012",
+          "value": -2.9,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2013",
+          "value": -1.1,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2014",
+          "value": 1.8,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2015",
+          "value": 4.2,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2016",
+          "value": 2.8,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2017",
+          "value": 2.7,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2018",
+          "value": 1.9,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2019",
+          "value": 1.2,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2020",
+          "value": -11.4,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2021",
+          "value": 6.7,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2022",
+          "value": 5.4,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2023",
+          "value": 1.2,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2024",
+          "value": 2.6,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2025",
+          "value": 1.6,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        }
+      ],
+      "value": 1.6,
+      "previousValue": null,
+      "status": "verified",
+      "description": "Variación de la producción real media por habitante. Relaciona el volumen de producción con la población, pero no mide directamente la renta de cada persona.",
+      "period": "2025",
+      "publishedAt": "2026-12-18",
+      "interpretation": "El crecimiento del 1,6 % en 2025 indica más producción real media por habitante que el ejercicio anterior. Es una señal favorable, pero no significa que los ingresos de todos hayan crecido en esa proporción.",
+      "ingestedAt": "2026-12-18"
+    },
+    {
+      "id": "inversion",
+      "group": "Actividad económica",
+      "name": "Inversión · formación bruta de capital fijo",
+      "unit": "%",
+      "frequency": "Trimestral y anual",
+      "sourceName": "Eurostat · National accounts",
+      "sourceUrl": "https://ec.europa.eu/eurostat/databrowser/view/nama_10_an6/default/table?lang=es",
+      "query": {
+        "provider": "Eurostat",
+        "dataset": "nama_10_an6",
+        "asset10": "N11G",
+        "unit": "CLV_PCH_PRE"
+      },
+      "observations": [
+        {
+          "period": "2000",
+          "value": 7.7,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2001",
+          "value": 4.2,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2002",
+          "value": 4.1,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2003",
+          "value": 6.6,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2004",
+          "value": 4.6,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2005",
+          "value": 7,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2006",
+          "value": 7.3,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2007",
+          "value": 4,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2008",
+          "value": -4.2,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2009",
+          "value": -17.1,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2010",
+          "value": -5.1,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2011",
+          "value": -7.3,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2012",
+          "value": -7.1,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2013",
+          "value": -3.5,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2014",
+          "value": 4.4,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2015",
+          "value": 5.3,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2016",
+          "value": 2,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2017",
+          "value": 6.8,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2018",
+          "value": 6.5,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2019",
+          "value": 4.9,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2020",
+          "value": -8.9,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2021",
+          "value": 2.6,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2022",
+          "value": 4.2,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2023",
+          "value": 5.3,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2024",
+          "value": 4.9,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        },
+        {
+          "period": "2025",
+          "value": 5.4,
+          "publishedAt": "2026-12-18",
+          "provisional": false,
+          "ingestedAt": "2026-12-18"
+        }
+      ],
+      "value": 4.251949179825343,
+      "previousValue": null,
+      "status": "verified",
+      "period": "2026 T1–T3 acumulado",
+      "publishedAt": "2026-12-18",
+      "description": "Variación real de la formación bruta de capital fijo, que recoge inversión en equipos, construcción y propiedad intelectual.",
+      "accumulation": {
+        "value": 4.251949179825343,
+        "period": "2026 T1–T3 acumulado",
+        "quarters": 3,
+        "source": "Eurostat magnitudes trimestrales oficiales",
+        "comparison": "mismo periodo acumulado del año anterior"
+      },
+      "interpretation": "La inversión real acumulada 2026 T1–T3 acumulado creció 4,25 % frente al mismo periodo anterior. Es una señal generalmente favorable de mayor formación de capital, aunque no garantiza por sí sola más empleo, productividad o bienestar.",
+      "ingestedAt": "2026-12-18"
     }
   ],
   "updatePlan": {
@@ -2666,5 +6802,9 @@
       "keepLastValidOnError": true
     },
     "lastCatalogReview": "2026-11-30"
+  },
+  "metadataPolicy": {
+    "officialPublishedAt": "Solo fecha oficial verificable; si no consta, null",
+    "ingestedAt": "Fecha de incorporación interna, nunca se presenta como fecha oficial"
   }
 }
