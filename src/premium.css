@@ -159,3 +159,4 @@
 .indicatorRefreshButton{background:linear-gradient(135deg,#1769c2,#2f8ee8);border-color:#1857a6;box-shadow:0 6px 16px rgba(24,87,166,.24)}
 .indicatorRefreshButton:disabled{opacity:.82}
 .indicatorToolbar .indicatorRefreshButton{background:#15539a!important;color:#fff!important;border:1px solid #15539a!important;min-height:38px!important;width:auto!important;min-width:0!important;padding:.5rem .85rem!important;font-size:.78rem!important;box-shadow:0 4px 12px rgba(21,83,154,.2)!important}
+.indicatorToolbar .indicatorRefreshButton{align-self:flex-start!important;width:max-content!important;max-width:100%!important}
