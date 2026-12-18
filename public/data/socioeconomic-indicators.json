@@ -2996,7 +2996,7 @@
       "name": "PIB real · crecimiento en volumen",
       "unit": "%",
       "frequency": "Trimestral y anual",
-      "value": 2.6,
+      "value": 0.6,
       "previousValue": 2.6,
       "status": "verificado",
       "sourceName": "INE · Contabilidad Nacional",
@@ -3958,10 +3958,12 @@
         },
         {
           "period": "2026-Q3",
-          "value": 2.6,
+          "value": 0.6,
           "publishedAt": "2026-12-18",
-          "provisional": false,
-          "ingestedAt": "2026-12-18"
+          "provisional": true,
+          "ingestedAt": "2026-12-18T20:02:18.263Z",
+          "revised": true,
+          "statisticalChangeAt": "2026-12-18"
         }
       ],
       "description": "Variación del producto interior bruto en volumen, descontando el efecto de los precios. Mide la evolución de la producción real de la economía.",
