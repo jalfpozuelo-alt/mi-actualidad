@@ -13,7 +13,8 @@
     "refresh-indicators": "node scripts/refresh-socioeconomic.mjs",
     "audit:socioeconomic": "node scripts/audit-socioeconomic.mjs",
     "migrate:publication-metadata": "node scripts/migrate-publication-metadata.mjs",
-    "enrich:official-dates": "node scripts/enrich-official-publication-dates.mjs"
+    "enrich:official-dates": "node scripts/enrich-official-publication-dates.mjs",
+    "correct:annual-graphs": "node scripts/correct-annual-graph-eligibility.mjs"
   },
   "dependencies": {
     "@vitejs/plugin-react": "latest",

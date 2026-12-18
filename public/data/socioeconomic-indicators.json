@@ -1067,14 +1067,6 @@
           "ingestedAt": "2026-12-16"
         },
         {
-          "period": "2026",
-          "value": 10.18,
-          "publishedAt": "2026-12-16",
-          "provisional": false,
-          "revised": true,
-          "ingestedAt": "2026-12-16"
-        },
-        {
           "period": "2026 1767222000000",
           "value": 10.83,
           "publishedAt": "2026-12-16",
@@ -2922,14 +2914,6 @@
           "ingestedAt": "2026-12-18"
         },
         {
-          "period": "2026",
-          "value": 5.7393,
-          "publishedAt": "2026-12-16",
-          "provisional": false,
-          "revised": true,
-          "ingestedAt": "2026-12-16"
-        },
-        {
           "period": "2026 1767222000000",
           "value": 6.257,
           "publishedAt": "2026-12-16",
@@ -3978,7 +3962,7 @@
       "id": "ipc-general",
       "group": "Precios y poder adquisitivo",
       "name": "IPC general · Inflación",
-      "unit": "índice / %",
+      "unit": "% interanual",
       "frequency": "Mensual",
       "value": 4.9,
       "previousValue": null,
@@ -4074,7 +4058,7 @@
       "id": "vivienda",
       "group": "Vivienda",
       "name": "Precio de la vivienda",
-      "unit": "índice / %",
+      "unit": "% interanual",
       "frequency": "Trimestral",
       "value": 12.2,
       "previousValue": null,
@@ -6448,7 +6432,7 @@
       "group": "Actividad económica",
       "name": "Inversión · formación bruta de capital fijo",
       "unit": "%",
-      "frequency": "Anual",
+      "frequency": "Trimestral y anual",
       "sourceName": "Eurostat · National accounts",
       "sourceUrl": "https://ec.europa.eu/eurostat/databrowser/view/nama_10_an6/default/table?lang=es",
       "query": {

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T15:14:36.911Z",
+  "generatedAt": "2026-12-18T15:28:34.687Z",
   "sourceSnapshot": "2026-12-18",
   "indicators": [
     {
@@ -50,8 +50,8 @@
       "sourceUrl": "https://www.ine.es/dyngs/Prensa/EPA3T26.htm",
       "seriesId": "EPA423474",
       "firstAnnual": "2002",
-      "lastAnnual": "2026",
-      "annualObservations": 25,
+      "lastAnnual": "2025",
+      "annualObservations": 24,
       "graph": true,
       "historyStatus": "validado",
       "limitation": null
@@ -68,8 +68,8 @@
       "sourceUrl": "https://www.ine.es/dyngs/Prensa/avCNTR3T26.htm",
       "seriesId": "CNTR6551",
       "firstAnnual": "2000",
-      "lastAnnual": "2026",
-      "annualObservations": 27,
+      "lastAnnual": "2025",
+      "annualObservations": 26,
       "graph": true,
       "historyStatus": "validado",
       "limitation": null
@@ -96,7 +96,7 @@
       "id": "ipc-general",
       "name": "IPC general · Inflación",
       "value": 4.9,
-      "unit": "índice / %",
+      "unit": "% interanual",
       "period": "Octubre de 2026",
       "frequency": "Mensual",
       "officialPublishedAt": "2026-11-13",
@@ -132,7 +132,7 @@
       "id": "vivienda",
       "name": "Precio de la vivienda",
       "value": 12.2,
-      "unit": "índice / %",
+      "unit": "% interanual",
       "period": "2026 T2",
       "frequency": "Trimestral",
       "officialPublishedAt": "2026-09-07",
@@ -386,7 +386,7 @@
       "value": 4.251949179825343,
       "unit": "%",
       "period": "2026 T1–T3 acumulado",
-      "frequency": "Anual",
+      "frequency": "Trimestral y anual",
       "officialPublishedAt": null,
       "sourceName": "Eurostat · National accounts",
       "sourceUrl": "https://ec.europa.eu/eurostat/databrowser/view/nama_10_an6/default/table?lang=es",
