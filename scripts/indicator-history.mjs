@@ -6,7 +6,7 @@ export function mergeIndicatorObservations(indicator, incoming) {
     const previous = byPeriod.get(item.period);
     byPeriod.set(item.period, previous && previous.value === item.value
       ? previous
-      : { ...previous, ...item, revised: Boolean(previous && previous.value !== item.value) });
+      : { ...previous, ...item, ingestedAt: item.ingestedAt || new Date().toISOString(), revised: Boolean(previous && previous.value !== item.value) });
   }
   const observations = [...byPeriod.values()].sort((a, b) => String(a.period).localeCompare(String(b.period), 'es'));
   const latest = observations.at(-1);
@@ -19,7 +19,7 @@ export function mergeIndicatorDataset(dataset, incomingById) {
   );
   const incomingDates = Object.values(incomingById || {})
     .flat()
-    .map(item => item?.publishedAt)
+    .map(item => item?.ingestedAt || item?.publishedAt)
     .filter(Boolean)
     .sort();
   return {
