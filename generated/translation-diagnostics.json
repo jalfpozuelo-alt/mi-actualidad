@@ -1,19 +1,31 @@
 {
-  "generatedAt": "2026-12-18T11:39:05.873Z",
+  "generatedAt": "2026-12-18T15:46:16.421Z",
   "stats": {
     "googleAttempts": 0,
     "googleSuccess": 0,
     "googleErrors": 0,
     "googleHttpErrors": 0,
     "googleInvalidResponses": 0,
-    "myMemoryAttempts": 75,
-    "myMemorySuccess": 69,
+    "myMemoryAttempts": 76,
+    "myMemorySuccess": 68,
     "myMemoryErrors": 0,
     "myMemoryHttpErrors": 0,
-    "myMemoryInvalidResponses": 13,
+    "myMemoryInvalidResponses": 16,
     "skippedNoProvider": 0,
-    "fallbackOriginal": 6,
+    "fallbackOriginal": 8,
     "diagnostics": [
+      {
+        "provider": "mymemory",
+        "kind": "invalid",
+        "status": 200,
+        "message": "traducción rechazada por validación"
+      },
+      {
+        "provider": "mymemory",
+        "kind": "invalid",
+        "status": 200,
+        "message": "traducción rechazada por validación"
+      },
       {
         "provider": "mymemory",
         "kind": "invalid",
@@ -52,6 +64,6 @@
       }
     ]
   },
-  "publishedStories": 43,
+  "publishedStories": 42,
   "untranslated": []
 }
