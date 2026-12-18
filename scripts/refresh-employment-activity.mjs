@@ -27,6 +27,11 @@ async function fetchSeries(path,params){
   const entries=Object.entries(index).sort((a,b)=>a[1]-b[1]);
   return entries.map(([period,idx])=>({period,value:Number(values[idx]??values[String(idx)])})).filter(x=>Number.isFinite(x.value));
 }
+async function fetchIneQuarterly(seriesId){
+  const r=await fetch(`https://servicios.ine.es/wstempus/js/ES/DATOS_SERIE/${seriesId}?date=20000101:`);if(!r.ok)throw new Error(`INE ${seriesId}: HTTP ${r.status}`);
+  const j=await r.json();const data=(Array.isArray(j)?j[0]:j)?.Data||[];const q={19:'T1',20:'T2',21:'T3',22:'T4'};
+  return data.map(x=>({period:`${x.Anyo} ${q[x.FK_Periodo]||''}`.trim(),value:Number(x.Valor)})).filter(x=>x.period&&!Number.isNaN(x.value));
+}
 function annual(rows){return rows.filter(x=>/^\d{4}$/.test(x.period));}
 function merge(indicator, incoming){
   const map=new Map((indicator.observations||[]).map(x=>[x.period,x]));
@@ -48,6 +53,8 @@ const employmentAnnual=await fetchSeries('lfsi_emp_a',{geo:'ES',indic_em:'EMP_LF
 const temporaryAnnual=await fetchSeries('lfsi_pt_a',{geo:'ES',wstatus:'EMP_TEMP',sex:'T',age:'Y15-64',unit:'PC_EMP',sinceTimePeriod:'2000'});
 const gdpPc=await fetchSeries('nama_10_pc',{geo:'ES',na_item:'B1GQ',unit:'CLV_PCH_PRE_HAB',sinceTimePeriod:'2000'});
 const gdpReal=await fetchSeries('nama_10_gdp',{geo:'ES',na_item:'B1GQ',unit:'CLV_PCH_PRE',sinceTimePeriod:'2000'});
+const gdpRealQuarterly=await fetchSeries('namq_10_gdp',{geo:'ES',na_item:'B1GQ',unit:'CLV_PCH_SM',sinceTimePeriod:'2000-Q1'});
+const gdpNominalQuarterly=await fetchIneQuarterly('CNTR6551');
 const investment=await fetchSeries('nama_10_an6',{geo:'ES',asset10:'N11G',unit:'CLV_PCH_PRE',sinceTimePeriod:'2000'});
 const additions=[
  {id:'tasa-empleo',group:'Empleo',name:'Tasa de empleo (20–64 años)',unit:'%',frequency:'Trimestral y anual',sourceName:'Eurostat · Labour Force Survey',sourceUrl:'https://ec.europa.eu/eurostat/databrowser/view/lfsi_emp_q/default/table?lang=es',query:{provider:'Eurostat',dataset:'lfsi_emp_q/lfsi_emp_a',definition:'20–64 años, sexo total, porcentaje de población'},observations:[...employmentAnnual,...employment]},
@@ -56,7 +63,9 @@ const additions=[
  {id:'inversion',group:'Actividad económica',name:'Inversión · formación bruta de capital fijo',unit:'%',frequency:'Anual',sourceName:'Eurostat · National accounts',sourceUrl:'https://ec.europa.eu/eurostat/databrowser/view/nama_10_an6/default/table?lang=es',query:{provider:'Eurostat',dataset:'nama_10_an6',asset10:'N11G',unit:'CLV_PCH_PRE'},observations:investment}
 ];
 const realExisting=byId.get('pib-real');
-if(realExisting)byId.set('pib-real',merge(realExisting,gdpReal));
+if(realExisting){const realMerged=merge(realExisting,gdpReal);realMerged.query={provider:'Eurostat',dataset:'namq_10_gdp/nama_10_gdp',unitQuarterly:'CLV_PCH_SM',unitAnnual:'CLV_PCH_PRE',na_item:'B1GQ'};byId.set('pib-real',merge(realMerged,gdpRealQuarterly));}
+const nominalExisting=byId.get('pib-tasa-interanual');
+if(nominalExisting){const nominalMerged=merge(nominalExisting, gdpNominalQuarterly);nominalMerged.query={provider:'INE',seriesId:'CNTR6551',definition:'PIB a precios corrientes, variación anual, datos no ajustados'};byId.set('pib-tasa-interanual',nominalMerged);}
 for(const spec of additions){const existing=byId.get(spec.id);const base=existing||{...spec,value:null,previousValue:null,status:'verified',observations:[]};const merged=merge(base,spec.observations);merged.description=desc[spec.id](merged);byId.set(spec.id,merged);}
 const euSpecs={
  'tasa-empleo':['lfsi_emp_q',{geo:'EU27_2020',indic_em:'EMP_LFS',s_adj:'NSA',sex:'T',age:'Y20-64',unit:'PC_POP',sinceTimePeriod:'2000-Q1'}],
