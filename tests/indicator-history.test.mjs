@@ -25,4 +25,5 @@ test('marks a revised period without duplicating it', () => {
   assert.equal(result.observations.length, 1);
   assert.equal(result.observations[0].revised, true);
   assert.equal(result.observations[0].value, 3.3);
+  assert.match(result.observations[0].statisticalChangeAt, /^\d{4}-\d{2}-\d{2}/);
 });
