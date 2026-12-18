@@ -1,0 +1,28 @@
+name: Actualización diaria de indicadores socioeconómicos
+on:
+  schedule:
+    - cron: '15 5 * * *'
+  repository_dispatch:
+    types: [refresh-indicators]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm run refresh-indicators
+      - run: node scripts/refresh-ipc.mjs
+      - run: npm run check
+      - name: Guardar cambios solo si existen
+        run: |
+          git config user.name "mi-actualidad-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add public/data/socioeconomic-indicators.json public/data/ipc.json
+          if git diff --cached --quiet; then echo "Sin cambios nuevos"; else git commit -m "data: refresh socioeconomic indicators"; git pull --rebase origin main; git push; fi
