@@ -12,7 +12,8 @@
     "check": "npm run test && npm run build",
     "refresh-indicators": "node scripts/refresh-socioeconomic.mjs",
     "audit:socioeconomic": "node scripts/audit-socioeconomic.mjs",
-    "migrate:publication-metadata": "node scripts/migrate-publication-metadata.mjs"
+    "migrate:publication-metadata": "node scripts/migrate-publication-metadata.mjs",
+    "enrich:official-dates": "node scripts/enrich-official-publication-dates.mjs"
   },
   "dependencies": {
     "@vitejs/plugin-react": "latest",

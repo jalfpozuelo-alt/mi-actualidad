@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T14:58:07.678Z",
+  "generatedAt": "2026-12-18T15:14:36.911Z",
   "sourceSnapshot": "2026-12-18",
   "indicators": [
     {
@@ -16,7 +16,9 @@
       "firstAnnual": null,
       "lastAnnual": null,
       "annualObservations": 0,
-      "graph": false
+      "graph": false,
+      "historyStatus": "pendiente",
+      "limitation": "La fuente configurada no entrega una serie anual completa en la respuesta actual; requiere investigación documental específica antes de incorporarla."
     },
     {
       "id": "paro-registrado",
@@ -32,7 +34,9 @@
       "firstAnnual": null,
       "lastAnnual": null,
       "annualObservations": 0,
-      "graph": false
+      "graph": false,
+      "historyStatus": "pendiente",
+      "limitation": "La fuente configurada no entrega una serie anual completa en la respuesta actual; requiere investigación documental específica antes de incorporarla."
     },
     {
       "id": "tasa-paro-epa",
@@ -48,7 +52,9 @@
       "firstAnnual": "2002",
       "lastAnnual": "2026",
       "annualObservations": 25,
-      "graph": true
+      "graph": true,
+      "historyStatus": "validado",
+      "limitation": null
     },
     {
       "id": "pib-tasa-interanual",
@@ -57,14 +63,16 @@
       "unit": "%",
       "period": "2026 T1–T3 acumulado",
       "frequency": "Anual y trimestral",
-      "officialPublishedAt": null,
+      "officialPublishedAt": "2026-10-30",
       "sourceName": "INE · Contabilidad Nacional",
       "sourceUrl": "https://www.ine.es/dyngs/Prensa/avCNTR3T26.htm",
       "seriesId": "CNTR6551",
       "firstAnnual": "2000",
       "lastAnnual": "2026",
       "annualObservations": 27,
-      "graph": true
+      "graph": true,
+      "historyStatus": "validado",
+      "limitation": null
     },
     {
       "id": "pib-real",
@@ -73,14 +81,16 @@
       "unit": "%",
       "period": "2026 T1–T3 acumulado",
       "frequency": "Trimestral y anual",
-      "officialPublishedAt": null,
+      "officialPublishedAt": "2026-10-30",
       "sourceName": "INE · Contabilidad Nacional",
       "sourceUrl": "https://www.ine.es/dyngs/Prensa/avCNTR3T26.htm",
       "seriesId": "namq_10_gdp/nama_10_gdp",
       "firstAnnual": "2000",
       "lastAnnual": "2025",
       "annualObservations": 26,
-      "graph": true
+      "graph": true,
+      "historyStatus": "validado",
+      "limitation": null
     },
     {
       "id": "ipc-general",
@@ -96,7 +106,9 @@
       "firstAnnual": null,
       "lastAnnual": null,
       "annualObservations": 0,
-      "graph": false
+      "graph": false,
+      "historyStatus": "pendiente",
+      "limitation": "La fuente configurada no entrega una serie anual completa en la respuesta actual; requiere investigación documental específica antes de incorporarla."
     },
     {
       "id": "coste-salarial-real",
@@ -112,7 +124,9 @@
       "firstAnnual": null,
       "lastAnnual": null,
       "annualObservations": 0,
-      "graph": false
+      "graph": false,
+      "historyStatus": "pendiente",
+      "limitation": "La fuente configurada no entrega una serie anual completa en la respuesta actual; requiere investigación documental específica antes de incorporarla."
     },
     {
       "id": "vivienda",
@@ -128,7 +142,9 @@
       "firstAnnual": null,
       "lastAnnual": null,
       "annualObservations": 0,
-      "graph": false
+      "graph": false,
+      "historyStatus": "pendiente",
+      "limitation": "La fuente configurada no entrega una serie anual completa en la respuesta actual; requiere investigación documental específica antes de incorporarla."
     },
     {
       "id": "deuda-publica",
@@ -144,7 +160,9 @@
       "firstAnnual": null,
       "lastAnnual": null,
       "annualObservations": 0,
-      "graph": false
+      "graph": false,
+      "historyStatus": "pendiente",
+      "limitation": "La fuente configurada no entrega una serie anual completa en la respuesta actual; requiere investigación documental específica antes de incorporarla."
     },
     {
       "id": "pension-jubilacion-media",
@@ -160,7 +178,9 @@
       "firstAnnual": null,
       "lastAnnual": null,
       "annualObservations": 0,
-      "graph": false
+      "graph": false,
+      "historyStatus": "pendiente",
+      "limitation": "La fuente configurada no entrega una serie anual completa en la respuesta actual; requiere investigación documental específica antes de incorporarla."
     },
     {
       "id": "pension-media",
@@ -176,7 +196,9 @@
       "firstAnnual": null,
       "lastAnnual": null,
       "annualObservations": 0,
-      "graph": false
+      "graph": false,
+      "historyStatus": "pendiente",
+      "limitation": "La fuente configurada no entrega una serie anual completa en la respuesta actual; requiere investigación documental específica antes de incorporarla."
     },
     {
       "id": "smi",
@@ -192,7 +214,9 @@
       "firstAnnual": "2026",
       "lastAnnual": "2026",
       "annualObservations": 1,
-      "graph": false
+      "graph": false,
+      "historyStatus": "pendiente",
+      "limitation": "La fuente configurada no entrega una serie anual completa en la respuesta actual; requiere investigación documental específica antes de incorporarla."
     },
     {
       "id": "arope",
@@ -208,7 +232,9 @@
       "firstAnnual": "2015",
       "lastAnnual": "2025",
       "annualObservations": 11,
-      "graph": true
+      "graph": true,
+      "historyStatus": "validado",
+      "limitation": null
     },
     {
       "id": "deficit-publico",
@@ -224,7 +250,9 @@
       "firstAnnual": "2000",
       "lastAnnual": "2025",
       "annualObservations": 26,
-      "graph": true
+      "graph": true,
+      "historyStatus": "validado",
+      "limitation": null
     },
     {
       "id": "salario-medio",
@@ -240,7 +268,9 @@
       "firstAnnual": "2025",
       "lastAnnual": "2025",
       "annualObservations": 1,
-      "graph": false
+      "graph": false,
+      "historyStatus": "pendiente",
+      "limitation": "La fuente configurada no entrega una serie anual completa en la respuesta actual; requiere investigación documental específica antes de incorporarla."
     },
     {
       "id": "gini",
@@ -256,7 +286,9 @@
       "firstAnnual": "2004",
       "lastAnnual": "2025",
       "annualObservations": 22,
-      "graph": true
+      "graph": true,
+      "historyStatus": "validado",
+      "limitation": null
     },
     {
       "id": "pensionistas-total",
@@ -272,7 +304,9 @@
       "firstAnnual": null,
       "lastAnnual": null,
       "annualObservations": 0,
-      "graph": false
+      "graph": false,
+      "historyStatus": "pendiente",
+      "limitation": "La fuente configurada no entrega una serie anual completa en la respuesta actual; requiere investigación documental específica antes de incorporarla."
     },
     {
       "id": "coste-pensiones-mensual",
@@ -288,7 +322,9 @@
       "firstAnnual": null,
       "lastAnnual": null,
       "annualObservations": 0,
-      "graph": false
+      "graph": false,
+      "historyStatus": "pendiente",
+      "limitation": "La fuente configurada no entrega una serie anual completa en la respuesta actual; requiere investigación documental específica antes de incorporarla."
     },
     {
       "id": "tasa-empleo",
@@ -297,14 +333,16 @@
       "unit": "%",
       "period": "2026-Q3",
       "frequency": "Trimestral",
-      "officialPublishedAt": null,
+      "officialPublishedAt": "2026-10-27",
       "sourceName": "Eurostat · Labour Force Survey",
       "sourceUrl": "https://ec.europa.eu/eurostat/databrowser/view/lfsi_emp_q/default/table?lang=es",
       "seriesId": "lfsi_emp_q",
       "firstAnnual": "2009",
       "lastAnnual": "2025",
       "annualObservations": 17,
-      "graph": true
+      "graph": true,
+      "historyStatus": "validado",
+      "limitation": null
     },
     {
       "id": "tasa-temporalidad",
@@ -313,14 +351,16 @@
       "unit": "%",
       "period": "2026-Q3",
       "frequency": "Trimestral",
-      "officialPublishedAt": null,
+      "officialPublishedAt": "2026-10-27",
       "sourceName": "Eurostat · Labour Force Survey",
       "sourceUrl": "https://ec.europa.eu/eurostat/databrowser/view/lfsi_pt_q/default/table?lang=es",
       "seriesId": "lfsi_pt_q",
       "firstAnnual": "2009",
       "lastAnnual": "2025",
       "annualObservations": 17,
-      "graph": true
+      "graph": true,
+      "historyStatus": "validado",
+      "limitation": null
     },
     {
       "id": "pib-real-per-capita",
@@ -336,7 +376,9 @@
       "firstAnnual": "2000",
       "lastAnnual": "2025",
       "annualObservations": 26,
-      "graph": true
+      "graph": true,
+      "historyStatus": "validado",
+      "limitation": null
     },
     {
       "id": "inversion",
@@ -352,7 +394,9 @@
       "firstAnnual": "2000",
       "lastAnnual": "2025",
       "annualObservations": 26,
-      "graph": true
+      "graph": true,
+      "historyStatus": "validado",
+      "limitation": null
     }
   ]
 }

@@ -44,7 +44,8 @@
       "initialPeriod": "Mitad de noviembre de 2026",
       "initialPublishedAt": "2026-11-30",
       "officialPublishedAt": "2026-11-30",
-      "ingestedAt": "2026-12-18"
+      "ingestedAt": "2026-12-18",
+      "publicationEvidenceUrl": "https://revista.seg-social.es/-/la-afiliacion-a-la-seguridad-social-gana-788.965-ocupados-en-el-%C3%BAltimo-ano"
     },
     {
       "id": "paro-registrado",
@@ -88,7 +89,8 @@
       "initialPeriod": "Agosto de 2026",
       "initialPublishedAt": "2026-11-30",
       "officialPublishedAt": "2026-11-30",
-      "ingestedAt": "2026-12-18"
+      "ingestedAt": "2026-12-18",
+      "publicationEvidenceUrl": "https://www.sepe.es/noticia/SEPE/2026/Septiembre/paro-registrado-sube-agosto-44419-personas"
     },
     {
       "id": "tasa-paro-epa",
@@ -1123,7 +1125,9 @@
       "initialPeriod": "2026 T3",
       "initialPublishedAt": "2026-11-30",
       "officialPublishedAt": "2026-10-27",
-      "ingestedAt": "2026-12-18"
+      "ingestedAt": "2026-12-18",
+      "publicationEvidenceUrl": "https://www.ine.es/dyngs/Prensa/EPA3T26.htm",
+      "publicationEvidenceNote": "Nota de prensa EPA: tercer trimestre 2026."
     },
     {
       "id": "pib-tasa-interanual",
@@ -2983,7 +2987,10 @@
         "source": "Eurostat magnitudes trimestrales oficiales",
         "comparison": "mismo periodo acumulado del año anterior"
       },
-      "ingestedAt": "2026-12-18"
+      "ingestedAt": "2026-12-18",
+      "officialPublishedAt": "2026-10-30",
+      "publicationEvidenceUrl": "https://www.ine.es/dyngs/Prensa/avCNTR3T26.htm",
+      "publicationEvidenceNote": "Nota de prensa CNTR: tercer trimestre 2026, avance."
     },
     {
       "id": "pib-real",
@@ -3962,7 +3969,10 @@
         "source": "Eurostat magnitudes trimestrales oficiales",
         "comparison": "mismo periodo acumulado del año anterior"
       },
-      "ingestedAt": "2026-12-18"
+      "ingestedAt": "2026-12-18",
+      "officialPublishedAt": "2026-10-30",
+      "publicationEvidenceUrl": "https://www.ine.es/dyngs/Prensa/avCNTR3T26.htm",
+      "publicationEvidenceNote": "Nota de prensa CNTR: tercer trimestre 2026, avance."
     },
     {
       "id": "ipc-general",
@@ -4013,7 +4023,8 @@
       "initialPeriod": "Octubre de 2026",
       "initialPublishedAt": "2026-11-30",
       "officialPublishedAt": "2026-11-13",
-      "ingestedAt": "2026-12-18"
+      "ingestedAt": "2026-12-18",
+      "publicationEvidenceUrl": "https://www.ine.es/dyngs/Prensa/IPC1026.htm"
     },
     {
       "id": "coste-salarial-real",
@@ -4056,7 +4067,8 @@
       "initialPeriod": "Segundo trimestre de 2026",
       "initialPublishedAt": "2026-11-30",
       "officialPublishedAt": "2026-09-17",
-      "ingestedAt": "2026-12-18"
+      "ingestedAt": "2026-12-18",
+      "publicationEvidenceUrl": "https://www.ine.es/dyngs/Prensa/ETCL2T26.htm"
     },
     {
       "id": "vivienda",
@@ -4099,7 +4111,8 @@
       "initialPeriod": "2026 T2",
       "initialPublishedAt": "2026-11-30",
       "officialPublishedAt": "2026-09-07",
-      "ingestedAt": "2026-12-18"
+      "ingestedAt": "2026-12-18",
+      "publicationEvidenceUrl": "https://ine.es/dyngs/Prensa/IPV2T26.htm"
     },
     {
       "id": "deuda-publica",
@@ -4142,7 +4155,8 @@
       "initialPeriod": "Septiembre de 2026",
       "initialPublishedAt": "2026-11-30",
       "officialPublishedAt": "2026-11-17",
-      "ingestedAt": "2026-12-18"
+      "ingestedAt": "2026-12-18",
+      "publicationEvidenceUrl": "https://www.bde.es/f/webbe/GAP/Secciones/SalaPrensa/NotasInformativas/26/presbe2026-106.pdf"
     },
     {
       "id": "pension-jubilacion-media",
@@ -4185,7 +4199,8 @@
       "initialPublishedAt": "2026-11-30",
       "provisional": false,
       "officialPublishedAt": "2026-12-03",
-      "ingestedAt": "2026-12-18"
+      "ingestedAt": "2026-12-18",
+      "publicationEvidenceUrl": "https://revista.seg-social.es/-/nomina-pensiones-noviembre-2026"
     },
     {
       "id": "pension-media",
@@ -4228,7 +4243,8 @@
       "initialPeriod": "Noviembre de 2026",
       "initialPublishedAt": "2026-11-30",
       "officialPublishedAt": "2026-11-27",
-      "ingestedAt": "2026-12-18"
+      "ingestedAt": "2026-12-18",
+      "publicationEvidenceUrl": "https://revista.seg-social.es/-/nomina-pensiones-noviembre-2026?redirect=%2F"
     },
     {
       "id": "smi",
@@ -4273,7 +4289,8 @@
       "initialPublishedAt": "2026-11-30",
       "provisional": false,
       "officialPublishedAt": "2026-12-03",
-      "ingestedAt": "2026-12-18"
+      "ingestedAt": "2026-12-18",
+      "publicationEvidenceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-3815&lang=es"
     },
     {
       "id": "arope",
@@ -4388,7 +4405,8 @@
       "initialPeriod": "2025",
       "initialPublishedAt": "2026-11-30",
       "officialPublishedAt": "2026-02-05",
-      "ingestedAt": "2026-12-18"
+      "ingestedAt": "2026-12-18",
+      "publicationEvidenceUrl": "https://ec.europa.eu/eurostat/databrowser/view/ilc_peps01n/default/table?lang=es"
     },
     {
       "id": "deficit-publico",
@@ -4607,7 +4625,8 @@
       "initialPeriod": "2025",
       "initialPublishedAt": "2026-11-30",
       "officialPublishedAt": "2026-10-21",
-      "ingestedAt": "2026-12-18"
+      "ingestedAt": "2026-12-18",
+      "publicationEvidenceUrl": "https://ec.europa.eu/eurostat/databrowser/view/gov_10dd_edpt1/default/table?lang=es"
     },
     {
       "id": "salario-medio",
@@ -4650,7 +4669,8 @@
       "initialPeriod": "2025",
       "initialPublishedAt": "2026-11-30",
       "officialPublishedAt": "2026-11-25",
-      "ingestedAt": "2026-12-18"
+      "ingestedAt": "2026-12-18",
+      "publicationEvidenceUrl": "https://www.ine.es/dyngs/Prensa/dsEPA2025.htm"
     },
     {
       "id": "gini",
@@ -4842,7 +4862,8 @@
       "initialPeriod": "2025",
       "initialPublishedAt": "2026-11-30",
       "officialPublishedAt": "2026-11-30",
-      "ingestedAt": "2026-12-18"
+      "ingestedAt": "2026-12-18",
+      "publicationEvidenceUrl": "https://www.ine.es/dyngs/ODS/indicador.htm?id=7741"
     },
     {
       "id": "pensionistas-total",
@@ -4885,7 +4906,8 @@
       "initialPeriod": "Pensionistas en alta a 1 de noviembre de 2026",
       "initialPublishedAt": "2026-11-30",
       "officialPublishedAt": "2026-11-30",
-      "ingestedAt": "2026-12-18"
+      "ingestedAt": "2026-12-18",
+      "publicationEvidenceUrl": "https://www.seg-social.es/wps/wcm/connect/wss/a59fc4a1-faa7-48dd-9a0e-a20302891ae3/PTAS202610.pdf"
     },
     {
       "id": "coste-pensiones-mensual",
@@ -4926,7 +4948,8 @@
       "initialPeriod": "Noviembre de 2026",
       "initialPublishedAt": "2026-11-30",
       "officialPublishedAt": "2026-11-27",
-      "ingestedAt": "2026-12-18"
+      "ingestedAt": "2026-12-18",
+      "publicationEvidenceUrl": "https://revista.seg-social.es/-/nomina-pensiones-noviembre-2026"
     },
     {
       "id": "tasa-empleo",
@@ -5566,7 +5589,10 @@
       "publishedAt": "2026-12-18",
       "description": "Porcentaje de personas de 20 a 64 años que están ocupadas. Permite seguir qué parte de ese grupo participa efectivamente en el empleo.",
       "interpretation": "En 2026-Q3, el 73,2 % de las personas de 20 a 64 años estaba ocupada. Un valor más alto suele ser favorable para la participación laboral, aunque no informa por sí solo de salarios, jornada o calidad del empleo.",
-      "ingestedAt": "2026-12-18"
+      "ingestedAt": "2026-12-18",
+      "officialPublishedAt": "2026-10-27",
+      "publicationEvidenceUrl": "https://www.ine.es/dyngs/Prensa/EPA3T26.htm",
+      "publicationEvidenceNote": "La EPA publica el trimestre de referencia y sus tasas de empleo."
     },
     {
       "id": "tasa-temporalidad",
@@ -6206,7 +6232,10 @@
       "publishedAt": "2026-12-18",
       "description": "Porcentaje de asalariados cuyo contrato es temporal. Ayuda a observar la estabilidad contractual del empleo asalariado.",
       "interpretation": "En 2026-Q3, el 13,4 % de los asalariados tenía contrato temporal. Un descenso suele apuntar a mayor estabilidad contractual, pero debe interpretarse junto con el nivel de empleo y el resto de condiciones laborales.",
-      "ingestedAt": "2026-12-18"
+      "ingestedAt": "2026-12-18",
+      "officialPublishedAt": "2026-10-27",
+      "publicationEvidenceUrl": "https://www.ine.es/dyngs/Prensa/EPA3T26.htm",
+      "publicationEvidenceNote": "La EPA publica el trimestre de referencia y la temporalidad."
     },
     {
       "id": "pib-real-per-capita",
