@@ -36,7 +36,7 @@
         "nextWindow": "Primeros días hábiles de enero de 2027",
         "scheduleNote": "Avance temprano y publicación mensual completa según calendario de Seguridad Social"
       },
-      "description": "Dato 22596757 personas correspondiente a Mitad de noviembre de 2026. La comparación debe hacerse respetando su frecuencia (Mensual) y la modalidad indicada por la fuente oficial.",
+      "description": "Mide cuántas personas figuran afiliadas a la Seguridad Social. El último dato es 22596757 personas (Mitad de noviembre de 2026); no equivale necesariamente a empleo medio mensual porque procede de la fuente administrativa publicada.",
       "interpretation": "Si sube, significa que hay más personas trabajando y cotizando. Si baja, hay menos empleo registrado. No equivale exactamente a puestos de trabajo porque una persona puede tener más de un alta.",
       "initialValue": 22596757,
       "initialPeriod": "Mitad de noviembre de 2026",
@@ -76,7 +76,7 @@
           "revised": true
         }
       ],
-      "description": "Dato 2355918 personas correspondiente a Agosto de 2026. La comparación debe hacerse respetando su frecuencia (Mensual) y la modalidad indicada por la fuente oficial.",
+      "description": "Mide las personas inscritas como demandantes paradas al cierre de Agosto de 2026: 2355918. No es la tasa EPA y puede verse afectado por cambios administrativos y metodológicos.",
       "interpretation": "Si baja, normalmente es una señal favorable porque hay menos personas inscritas como desempleadas. Si sube, indica más paro registrado. No mide a todas las personas sin empleo: solo a quienes constan administrativamente en el SEPE.",
       "initialValue": 2355918,
       "initialPeriod": "Agosto de 2026",
@@ -983,7 +983,7 @@
         "nextWindow": "Enero de 2027, según calendario del INE",
         "scheduleNote": "Publicación trimestral de la EPA"
       },
-      "description": "Dato 10.18 % correspondiente a 2026 T3. La comparación debe hacerse respetando su frecuencia (Trimestral) y la modalidad indicada por la fuente oficial.",
+      "description": "La tasa de paro es 10.18 % en 2026 T3: aproximadamente esa proporción de la población activa no tiene empleo y lo busca. Se compara con otros trimestres en puntos porcentuales.",
       "interpretation": "Es el porcentaje de personas activas que no tienen trabajo y lo buscan. Cuanto más baja, mejor. La EPA es una encuesta y no coincide exactamente con el paro registrado.",
       "initialValue": 10.18,
       "initialPeriod": "2026 T3",
@@ -995,7 +995,7 @@
       "name": "PIB nominal · variación anual",
       "unit": "%",
       "frequency": "Anual y trimestral",
-      "value": 5.7393,
+      "value": 5.8365570287323365,
       "previousValue": 2.6,
       "status": "verificado",
       "sourceName": "INE · Contabilidad Nacional",
@@ -1010,7 +1010,7 @@
         "nextWindow": "Primer trimestre de 2027, según calendario del INE",
         "scheduleNote": "Avances y revisiones trimestrales"
       },
-      "period": "2026 T3",
+      "period": "2026 T1–T3 acumulado",
       "publishedAt": "2026-12-18",
       "observations": [
         {
@@ -2594,11 +2594,18 @@
           "provisional": false
         }
       ],
-      "description": "Dato 5.7393 % correspondiente a 2026 T3. La comparación debe hacerse respetando su frecuencia (Anual y trimestral) y la modalidad indicada por la fuente oficial.",
+      "description": "El PIB nominal acumulado 2026 T1–T3 acumulado varió 5,84 % frente al mismo periodo acumulado del año anterior. Incluye el efecto de los precios, por lo que un aumento no implica necesariamente más producción física. Su principal limitación es que no separa crecimiento real e inflación.",
       "interpretation": "Un valor positivo indica un aumento del PIB nominal y uno negativo una disminución. Al estar a precios corrientes, también incorpora el efecto de los precios: no equivale por sí solo al crecimiento real de la producción.",
       "initialValue": 2.7,
       "initialPeriod": "2026 T3",
-      "initialPublishedAt": "2026-11-30"
+      "initialPublishedAt": "2026-11-30",
+      "accumulation": {
+        "value": 5.8365570287323365,
+        "period": "2026 T1–T3 acumulado",
+        "quarters": 3,
+        "source": "Eurostat magnitudes trimestrales oficiales",
+        "comparison": "mismo periodo acumulado del año anterior"
+      }
     },
     {
       "id": "pib-real",
@@ -2606,7 +2613,7 @@
       "name": "PIB real · crecimiento en volumen",
       "unit": "%",
       "frequency": "Trimestral",
-      "value": 2.6,
+      "value": 2.6622586339096754,
       "previousValue": 2.6,
       "status": "verificado",
       "sourceName": "INE · Contabilidad Nacional",
@@ -2623,7 +2630,7 @@
         "nextWindow": "Primer trimestre de 2027, según calendario del INE",
         "scheduleNote": "Avances y revisiones trimestrales"
       },
-      "period": "2026-Q3",
+      "period": "2026 T1–T3 acumulado",
       "publishedAt": "2026-12-18",
       "observations": [
         {
@@ -3432,10 +3439,17 @@
           "provisional": false
         }
       ],
-      "description": "Dato 2.6 % correspondiente a 2026-Q3. La comparación debe hacerse respetando su frecuencia (Trimestral) y la modalidad indicada por la fuente oficial.",
+      "description": "El PIB real acumulado 2026 T1–T3 acumulado varió 2,66 % frente al mismo periodo acumulado del año anterior. Es una señal generalmente favorable si es positivo porque refleja más producción descontando los precios, aunque no mide por sí solo el bienestar ni cómo se reparte la renta.",
       "interpretation": "Un valor positivo indica que la producción real fue mayor que un año antes; uno negativo indica una disminución. El PIB real sirve para medir el crecimiento de la actividad sin confundirlo con la subida de precios. El gráfico anual compara cada año con el anterior y el dato trimestral se compara con el mismo trimestre del año anterior.",
       "initialValue": null,
-      "initialPeriod": null
+      "initialPeriod": null,
+      "accumulation": {
+        "value": 2.6622586339096754,
+        "period": "2026 T1–T3 acumulado",
+        "quarters": 3,
+        "source": "Eurostat magnitudes trimestrales oficiales",
+        "comparison": "mismo periodo acumulado del año anterior"
+      }
     },
     {
       "id": "ipc-general",
@@ -4501,7 +4515,7 @@
       "status": "verified",
       "period": "2026-Q3",
       "publishedAt": "2026-12-18",
-      "description": "Dato 73.2 % correspondiente a 2026-Q3. La comparación debe hacerse respetando su frecuencia (Trimestral) y la modalidad indicada por la fuente oficial."
+      "description": "La tasa de empleo es 73.2 % en 2026-Q3: aproximadamente 73 de cada 100 personas de 20 a 64 años están ocupadas. Un valor mayor indica mayor participación laboral, aunque no describe por sí solo la calidad del empleo."
     },
     {
       "id": "tasa-temporalidad",
@@ -5051,7 +5065,7 @@
       "status": "verified",
       "period": "2026-Q3",
       "publishedAt": "2026-12-18",
-      "description": "Dato 13.4 % correspondiente a 2026-Q3. La comparación debe hacerse respetando su frecuencia (Trimestral) y la modalidad indicada por la fuente oficial."
+      "description": "La temporalidad es 13.4 % en 2026-Q3: esa proporción de asalariados tiene contrato temporal. Un descenso suele indicar mayor estabilidad, pero debe interpretarse junto con empleo y salarios."
     },
     {
       "id": "pib-real-per-capita",
@@ -5227,7 +5241,7 @@
       "value": 1.6,
       "previousValue": null,
       "status": "verified",
-      "description": "Dato 1.6 % correspondiente a 2025. La comparación debe hacerse respetando su frecuencia (Anual) y la modalidad indicada por la fuente oficial.",
+      "description": "El PIB real por habitante varió 1,6 % en 2025. Un crecimiento positivo indica más producción real media por persona, aunque no significa que la renta de cada ciudadano haya aumentado en esa proporción ni recoge la distribución.",
       "period": "2025",
       "publishedAt": "2026-12-18"
     },
@@ -5403,12 +5417,19 @@
           "provisional": false
         }
       ],
-      "value": 5.4,
+      "value": 4.251949179825343,
       "previousValue": null,
       "status": "verified",
-      "period": "2025",
+      "period": "2026 T1–T3 acumulado",
       "publishedAt": "2026-12-18",
-      "description": "Dato 5.4 % correspondiente a 2025. La comparación debe hacerse respetando su frecuencia (Anual) y la modalidad indicada por la fuente oficial."
+      "description": "La formación bruta de capital fijo real acumulada 2026 T1–T3 acumulado varió 4,25 % frente al mismo periodo acumulado del año anterior. Un aumento suele indicar más inversión productiva, pero no garantiza por sí solo más empleo o productividad y excluye otros componentes de la demanda.",
+      "accumulation": {
+        "value": 4.251949179825343,
+        "period": "2026 T1–T3 acumulado",
+        "quarters": 3,
+        "source": "Eurostat magnitudes trimestrales oficiales",
+        "comparison": "mismo periodo acumulado del año anterior"
+      }
     }
   ],
   "updatePlan": {

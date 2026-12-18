@@ -27,6 +27,20 @@ async function fetchSeries(path,params){
   const entries=Object.entries(index).sort((a,b)=>a[1]-b[1]);
   return entries.map(([period,idx])=>({period,value:Number(values[idx]??values[String(idx)])})).filter(x=>Number.isFinite(x.value));
 }
+async function fetchLevelSeries(path,params){
+  const j=await eurostat(path,params); const index=j.dimension?.time?.category?.index||{}; const values=j.value||{};
+  return Object.entries(index).sort((a,b)=>a[1]-b[1]).map(([period,idx])=>({period,value:Number(values[idx]??values[String(idx)])})).filter(x=>Number.isFinite(x.value));
+}
+function currentYearAccumulation(levels){
+  const q=levels.filter(x=>/^\d{4}-Q[1-4]$/.test(x.period)); if(!q.length)return null;
+  const latestYear=Math.max(...q.map(x=>Number(x.period.slice(0,4))));
+  const latest=q.filter(x=>x.period.startsWith(`${latestYear}-`)).sort((a,b)=>a.period.localeCompare(b.period));
+  const previous=q.filter(x=>x.period.startsWith(`${latestYear-1}-`)).sort((a,b)=>a.period.localeCompare(b.period)).slice(0,latest.length);
+  if(latest.length<2||previous.length!==latest.length)return null;
+  const total=latest.reduce((s,x)=>s+x.value,0), prior=previous.reduce((s,x)=>s+x.value,0);
+  if(!prior)return null;
+  return {value:(total/prior-1)*100,period:`${latestYear} T1–T${latest.length} acumulado`,quarters:latest.length};
+}
 async function fetchIneQuarterly(seriesId){
   const r=await fetch(`https://servicios.ine.es/wstempus/js/ES/DATOS_SERIE/${seriesId}?date=20000101:`);if(!r.ok)throw new Error(`INE ${seriesId}: HTTP ${r.status}`);
   const j=await r.json();const data=(Array.isArray(j)?j[0]:j)?.Data||[];const q={19:'T1',20:'T2',21:'T3',22:'T4'};
@@ -56,6 +70,9 @@ const gdpReal=await fetchSeries('nama_10_gdp',{geo:'ES',na_item:'B1GQ',unit:'CLV
 const gdpRealQuarterly=await fetchSeries('namq_10_gdp',{geo:'ES',na_item:'B1GQ',unit:'CLV_PCH_SM',sinceTimePeriod:'2000-Q1'});
 const gdpNominalQuarterly=await fetchIneQuarterly('CNTR6551');
 const investment=await fetchSeries('nama_10_an6',{geo:'ES',asset10:'N11G',unit:'CLV_PCH_PRE',sinceTimePeriod:'2000'});
+const nominalLevels=await fetchLevelSeries('namq_10_gdp',{geo:'ES',na_item:'B1GQ',unit:'CP_MEUR',s_adj:'NSA',sinceTimePeriod:'2000-Q1'});
+const realLevels=await fetchLevelSeries('namq_10_gdp',{geo:'ES',na_item:'B1GQ',unit:'CLV10_MEUR',s_adj:'NSA',sinceTimePeriod:'2000-Q1'});
+const investmentLevels=await fetchLevelSeries('namq_10_an6',{geo:'ES',asset10:'N11G',unit:'CLV10_MEUR',s_adj:'NSA',sinceTimePeriod:'2000-Q1'});
 const additions=[
  {id:'tasa-empleo',group:'Empleo',name:'Tasa de empleo (20–64 años)',unit:'%',frequency:'Trimestral y anual',sourceName:'Eurostat · Labour Force Survey',sourceUrl:'https://ec.europa.eu/eurostat/databrowser/view/lfsi_emp_q/default/table?lang=es',query:{provider:'Eurostat',dataset:'lfsi_emp_q/lfsi_emp_a',definition:'20–64 años, sexo total, porcentaje de población'},observations:[...employmentAnnual,...employment]},
  {id:'tasa-temporalidad',group:'Empleo',name:'Tasa de temporalidad laboral',unit:'%',frequency:'Trimestral y anual',sourceName:'Eurostat · Labour Force Survey',sourceUrl:'https://ec.europa.eu/eurostat/databrowser/view/lfsi_pt_q/default/table?lang=es',query:{provider:'Eurostat',dataset:'lfsi_pt_q/lfsi_pt_a',definition:'15–74 años, asalariados, sexo total'},observations:[...temporaryAnnual,...temporary]},
@@ -67,6 +84,7 @@ if(realExisting){const realMerged=merge(realExisting,gdpReal);realMerged.query={
 const nominalExisting=byId.get('pib-tasa-interanual');
 if(nominalExisting){const nominalMerged=merge(nominalExisting, gdpNominalQuarterly);nominalMerged.query={provider:'INE',seriesId:'CNTR6551',definition:'PIB a precios corrientes, variación anual, datos no ajustados'};byId.set('pib-tasa-interanual',nominalMerged);}
 for(const spec of additions){const existing=byId.get(spec.id);const base=existing||{...spec,value:null,previousValue:null,status:'verified',observations:[]};const merged=merge(base,spec.observations);merged.description=desc[spec.id](merged);byId.set(spec.id,merged);}
+for(const [id,levels] of [['pib-tasa-interanual',nominalLevels],['pib-real',realLevels],['inversion',investmentLevels]]){const i=byId.get(id);const accumulated=currentYearAccumulation(levels);if(i&&accumulated){i.value=accumulated.value;i.period=accumulated.period;i.accumulation={...accumulated,source:'Eurostat magnitudes trimestrales oficiales',comparison:'mismo periodo acumulado del año anterior'};}}
 // Esta versión se centra exclusivamente en España. No se descargan ni se
 // calculan referencias comparativas de la UE para evitar mezclar ámbitos
 // geográficos en las fichas nacionales.
@@ -77,13 +95,13 @@ const explanations={
  'tasa-paro-epa':i=>`La tasa de paro es ${i.value} % en ${i.period}: aproximadamente esa proporción de la población activa no tiene empleo y lo busca. Se compara con otros trimestres en puntos porcentuales.`,
  'tasa-empleo':i=>`La tasa de empleo es ${i.value} % en ${i.period}: aproximadamente ${Math.round(i.value)} de cada 100 personas de 20 a 64 años están ocupadas. Un valor mayor indica mayor participación laboral, aunque no describe por sí solo la calidad del empleo.`,
  'tasa-temporalidad':i=>`La temporalidad es ${i.value} % en ${i.period}: esa proporción de asalariados tiene contrato temporal. Un descenso suele indicar mayor estabilidad, pero debe interpretarse junto con empleo y salarios.`,
- 'pib-tasa-interanual':i=>`El PIB nominal creció ${i.value} % en ${i.period} frente al mismo trimestre anterior. Incluye el efecto de los precios; para medir producción real debe consultarse el PIB real.`,
- 'pib-real':i=>`El PIB real creció ${i.value} % en ${i.period} frente al mismo trimestre del año anterior. Mide el volumen de producción descontando el efecto de los precios.`,
- 'pib-real-per-capita':i=>`El PIB real por habitante varió ${i.value} % en ${i.period}. Ayuda a valorar la producción media por persona, pero no equivale a la renta disponible de cada ciudadano.`,
- 'inversion':i=>`La formación bruta de capital fijo real varió ${i.value} % en ${i.period}. Incluye inversión en equipos, construcción y propiedad intelectual; no es un importe nominal.`,
+ 'pib-tasa-interanual':i=>`El PIB nominal acumulado ${i.period} varió ${format(i.value)} % frente al mismo periodo acumulado del año anterior. Incluye el efecto de los precios, por lo que un aumento no implica necesariamente más producción física. Su principal limitación es que no separa crecimiento real e inflación.`,
+ 'pib-real':i=>`El PIB real acumulado ${i.period} varió ${format(i.value)} % frente al mismo periodo acumulado del año anterior. Es una señal generalmente favorable si es positivo porque refleja más producción descontando los precios, aunque no mide por sí solo el bienestar ni cómo se reparte la renta.`,
+ 'pib-real-per-capita':i=>`El PIB real por habitante varió ${format(i.value)} % en ${i.period}. Un crecimiento positivo indica más producción real media por persona, aunque no significa que la renta de cada ciudadano haya aumentado en esa proporción ni recoge la distribución.`,
+ 'inversion':i=>`La formación bruta de capital fijo real acumulada ${i.period} varió ${format(i.value)} % frente al mismo periodo acumulado del año anterior. Un aumento suele indicar más inversión productiva, pero no garantiza por sí solo más empleo o productividad y excluye otros componentes de la demanda.`,
 };
+function format(v){return Number(v).toLocaleString('es-ES',{maximumFractionDigits:2});}
 for(const id of Object.keys(explanations)){const i=byId.get(id);if(i&&Number.isFinite(i.value))i.description=explanations[id](i);}
-for(const id of ['afiliacion','paro-registrado','tasa-paro-epa','tasa-empleo','tasa-temporalidad','pib-tasa-interanual','pib-real','pib-real-per-capita','inversion']){const i=byId.get(id);if(i&&Number.isFinite(i.value))i.description=`Dato ${i.value} ${i.unit} correspondiente a ${i.period}. La comparación debe hacerse respetando su frecuencia (${i.frequency}) y la modalidad indicada por la fuente oficial.`;}
 for(const id of ['produccion-industrial','comercio-minorista','productividad-hora'])byId.delete(id);
 const indicators=[...byId.values()];
 const snapshot=new Date().toISOString().slice(0,10);
