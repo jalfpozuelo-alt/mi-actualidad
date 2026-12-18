@@ -1,285 +1,90 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "source": "Wikimedia",
   "items": [
     {
-      "text": "En Vanuatu, tiene lugar un potente   terremoto, de 7,3 grados en la escala de Richter, con cuantiosos daños materiales y hasta el momento, decenas de personas fallecidas.",
+      "text": "la Selección de Argentina se consagra campeón del mundo después de 36 años al derrotar en tanda de penaltis a la selección francesa por 4 a 2, en la final de Catar 2022.",
       "pages": [
         {
           "type": "standard",
-          "title": "Vanuatu",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Vanuatu</span></span>",
+          "title": "Selección_de_fútbol_de_Argentina",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Selección de fútbol de Argentina</span></span>",
           "namespace": {
             "id": 0,
             "text": ""
           },
-          "wikibase_item": "Q686",
+          "wikibase_item": "Q79800",
           "titles": {
-            "canonical": "Vanuatu",
-            "normalized": "Vanuatu",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Vanuatu</span></span>"
+            "canonical": "Selección_de_fútbol_de_Argentina",
+            "normalized": "Selección de fútbol de Argentina",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Selección de fútbol de Argentina</span></span>"
           },
-          "pageid": 32402,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Flag_of_Vanuatu.svg/langes-330px-Flag_of_Vanuatu.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 198
-          },
-          "originalimage": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Flag_of_Vanuatu.svg/langes-960px-Flag_of_Vanuatu.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 600,
-            "height": 360
-          },
+          "pageid": 52935,
           "lang": "es",
           "dir": "ltr",
-          "revision": "176572838",
-          "tid": "2904d49a-eeb1-11f1-8bd8-6bf3580c6003",
-          "timestamp": "2026-12-03T00:33:29Z",
-          "description": "país insular de Oceanía",
+          "revision": "176609692",
+          "tid": "dabd2408-f0ae-11f1-b297-aa807b6e3a16",
+          "timestamp": "2026-12-05T13:22:01Z",
+          "description": "equipo de fútbol que representa a Argentina en competiciones oficiales",
           "description_source": "central",
           "content_urls": {
             "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Vanuatu",
-              "revisions": "https://es.wikipedia.org/wiki/Vanuatu?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Vanuatu?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Vanuatu"
+              "page": "https://es.wikipedia.org/wiki/Selecci%C3%B3n_de_f%C3%BAtbol_de_Argentina",
+              "revisions": "https://es.wikipedia.org/wiki/Selecci%C3%B3n_de_f%C3%BAtbol_de_Argentina?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Selecci%C3%B3n_de_f%C3%BAtbol_de_Argentina?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Selecci%C3%B3n_de_f%C3%BAtbol_de_Argentina"
             },
             "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Vanuatu",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Vanuatu",
-              "edit": "https://es.wikipedia.org/wiki/Vanuatu?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Vanuatu"
+              "page": "https://es.wikipedia.org/wiki/Selecci%C3%B3n_de_f%C3%BAtbol_de_Argentina",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Selecci%C3%B3n_de_f%C3%BAtbol_de_Argentina",
+              "edit": "https://es.wikipedia.org/wiki/Selecci%C3%B3n_de_f%C3%BAtbol_de_Argentina?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Selecci%C3%B3n_de_f%C3%BAtbol_de_Argentina"
             }
           },
-          "extract": "Vanuatu, oficialmente la República de Vanuatu, es un país soberano insular ubicado en Oceanía, localizado en el océano Pacífico Sur. El archipiélago, que es de origen volcánico, se encuentra a unos 1750 km al este de Australia, 500 km al noreste de Nueva Caledonia, al oeste de Fiyi y al sur de las Islas Salomón, cerca de Nueva Guinea. Su nombre inicial fue Austrialia del Espíritu Santo, y posteriormente los ingleses le cambiaron el nombre al de Nuevas Hébridas.",
-          "extract_html": "<p><b>Vanuatu</b>, oficialmente la <b>República de Vanuatu</b>, es un país soberano insular ubicado en Oceanía, localizado en el océano Pacífico Sur. El archipiélago, que es de origen volcánico, se encuentra a unos 1750 km al este de Australia, 500 km al noreste de Nueva Caledonia, al oeste de Fiyi y al sur de las Islas Salomón, cerca de Nueva Guinea. Su nombre inicial fue <i>Austrialia del Espíritu Santo</i>, y posteriormente los ingleses le cambiaron el nombre al de <i>Nuevas Hébridas.</i></p>",
-          "normalizedtitle": "Vanuatu"
+          "extract": "La selección masculina de fútbol de Argentina es el equipo formado por jugadores de nacionalidad argentina que representa a la Asociación del Fútbol Argentino (AFA) en las competiciones oficiales organizadas por la Confederación Sudamericana de Fútbol (Conmebol), ente rector de ese deporte en América del Sur, y por la Federación Internacional de Fútbol Asociación (FIFA). Es campeona vigente a nivel confederativo e interconfederativo, así como subcampeona a nivel mundial.",
+          "extract_html": "<p>La <b>selección masculina de fútbol de Argentina</b> es el equipo formado por jugadores de nacionalidad argentina que representa a la Asociación del Fútbol Argentino (AFA) en las competiciones oficiales organizadas por la Confederación Sudamericana de Fútbol (Conmebol), ente rector de ese deporte en América del Sur, y por la Federación Internacional de Fútbol Asociación (FIFA). Es campeona vigente a nivel confederativo e interconfederativo, así como subcampeona a nivel mundial.</p>",
+          "normalizedtitle": "Selección de fútbol de Argentina"
         },
         {
           "type": "standard",
-          "title": "Terremoto_de_Port_Vila_de_2024",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Terremoto de Port Vila de 2024</span></span>",
+          "title": "Selección_de_fútbol_de_Francia",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Selección de fútbol de Francia</span></span>",
           "namespace": {
             "id": 0,
             "text": ""
           },
-          "wikibase_item": "Q131457095",
+          "wikibase_item": "Q47774",
           "titles": {
-            "canonical": "Terremoto_de_Port_Vila_de_2024",
-            "normalized": "Terremoto de Port Vila de 2024",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Terremoto de Port Vila de 2024</span></span>"
+            "canonical": "Selección_de_fútbol_de_Francia",
+            "normalized": "Selección de fútbol de Francia",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Selección de fútbol de Francia</span></span>"
           },
-          "pageid": 11070417,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/2024-12-17_Port-Vila%2C_Vanuatu_M7.3_earthquake_shakemap_%28USGS%29.jpg/330px-2024-12-17_Port-Vila%2C_Vanuatu_M7.3_earthquake_shakemap_%28USGS%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 409
-          },
-          "originalimage": {
-            "source": "https://upload.wikimedia.org/wikipedia/commons/d/d7/2024-12-17_Port-Vila%2C_Vanuatu_M7.3_earthquake_shakemap_%28USGS%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-            "width": 787,
-            "height": 975
-          },
+          "pageid": 48480,
           "lang": "es",
           "dir": "ltr",
-          "revision": "176724770",
-          "tid": "021e7da1-f6bd-11f1-9c82-a876a9ee27c8",
-          "timestamp": "2026-12-13T06:18:27Z",
-          "description": "movimiento telúrico violento, de 7.3 Mw, ocurrido en la capital de Vanuatu",
-          "description_source": "central",
-          "coordinates": {
-            "lat": -17.686,
-            "lon": 168.034
-          },
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Terremoto_de_Port_Vila_de_2024",
-              "revisions": "https://es.wikipedia.org/wiki/Terremoto_de_Port_Vila_de_2024?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Terremoto_de_Port_Vila_de_2024?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Terremoto_de_Port_Vila_de_2024"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Terremoto_de_Port_Vila_de_2024",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Terremoto_de_Port_Vila_de_2024",
-              "edit": "https://es.wikipedia.org/wiki/Terremoto_de_Port_Vila_de_2024?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Terremoto_de_Port_Vila_de_2024"
-            }
-          },
-          "extract": "El terremoto de Port Vila fue un sismo, ocurrido a las 12:47:26 del 17 de diciembre de 2024, que afectó a dicho puerto, la capital de Vanuatu, con una magnitud de 7.3. El movimiento telúrico provocó 16 muertos y más de 200 heridos, siendo este el más mortífero en la historia de Vanuatu.",
-          "extract_html": "<p>El <b>terremoto de Port Vila</b> fue un sismo, ocurrido a las 12:47:26 del 17 de diciembre de 2024, que afectó a dicho puerto, la capital de Vanuatu, con una magnitud de 7.3. El movimiento telúrico provocó 16 muertos y más de 200 heridos, siendo este el más mortífero en la historia de Vanuatu.</p>",
-          "normalizedtitle": "Terremoto de Port Vila de 2024"
-        }
-      ],
-      "year": 2024
-    },
-    {
-      "text": "RBD da su último concierto en Ciudad de México definitivamente.",
-      "pages": [
-        {
-          "type": "standard",
-          "title": "RBD",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">RBD</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q211528",
-          "titles": {
-            "canonical": "RBD",
-            "normalized": "RBD",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">RBD</span></span>"
-          },
-          "pageid": 235284,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/RBD_in_Brazil_in_February_2006_01_%28cropped%29.jpg/330px-RBD_in_Brazil_in_February_2006_01_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 330
-          },
-          "originalimage": {
-            "source": "https://upload.wikimedia.org/wikipedia/commons/c/c5/RBD_in_Brazil_in_February_2006_01_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-            "width": 1500,
-            "height": 1500
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "176275894",
-          "tid": "ab812063-df11-11f1-82e6-64c8e552b2e5",
-          "timestamp": "2026-11-13T03:24:01Z",
-          "description": "grupo musical mexicano",
+          "revision": "176779382",
+          "tid": "46da39d7-f981-11f1-8e68-6df37b1694e3",
+          "timestamp": "2026-12-16T18:48:26Z",
+          "description": "equipo de fútbol que representa a Francia en competiciones oficiales",
           "description_source": "central",
           "content_urls": {
             "desktop": {
-              "page": "https://es.wikipedia.org/wiki/RBD",
-              "revisions": "https://es.wikipedia.org/wiki/RBD?action=history",
-              "edit": "https://es.wikipedia.org/wiki/RBD?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:RBD"
+              "page": "https://es.wikipedia.org/wiki/Selecci%C3%B3n_de_f%C3%BAtbol_de_Francia",
+              "revisions": "https://es.wikipedia.org/wiki/Selecci%C3%B3n_de_f%C3%BAtbol_de_Francia?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Selecci%C3%B3n_de_f%C3%BAtbol_de_Francia?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Selecci%C3%B3n_de_f%C3%BAtbol_de_Francia"
             },
             "mobile": {
-              "page": "https://es.wikipedia.org/wiki/RBD",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/RBD",
-              "edit": "https://es.wikipedia.org/wiki/RBD?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:RBD"
+              "page": "https://es.wikipedia.org/wiki/Selecci%C3%B3n_de_f%C3%BAtbol_de_Francia",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Selecci%C3%B3n_de_f%C3%BAtbol_de_Francia",
+              "edit": "https://es.wikipedia.org/wiki/Selecci%C3%B3n_de_f%C3%BAtbol_de_Francia?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Selecci%C3%B3n_de_f%C3%BAtbol_de_Francia"
             }
           },
-          "extract": "RBD fue un grupo mexicano que ganó popularidad de la telenovela Rebelde (2004-2006). Fue formado originalmente por Anahí, Dulce María, Maite Perroni, Alfonso Herrera, Christopher Uckermann y Christian Chávez. Creado por Pedro Damián, dentro de la telenovela Rebelde, el grupo consiguió fama internacional desde su formación en 2004 hasta su separación en 2009, vendiendo más de 15 millones de récords, convirtiéndose en uno de los actos latinos con mayores ventas de todos los tiempos.",
-          "extract_html": "<p><b>RBD</b> fue un grupo mexicano que ganó popularidad de la telenovela <i>Rebelde</i> (2004-2006). Fue formado originalmente por Anahí, Dulce María, Maite Perroni, Alfonso Herrera, Christopher Uckermann y Christian Chávez. Creado por Pedro Damián, dentro de la telenovela <i>Rebelde</i>, el grupo consiguió fama internacional desde su formación en 2004 hasta su separación en 2009, vendiendo más de 15 millones de récords, convirtiéndose en uno de los actos latinos con mayores ventas de todos los tiempos.</p>",
-          "normalizedtitle": "RBD"
-        },
-        {
-          "type": "standard",
-          "title": "Ciudad_de_México",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Ciudad de México</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q1489",
-          "titles": {
-            "canonical": "Ciudad_de_México",
-            "normalized": "Ciudad de México",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Ciudad de México</span></span>"
-          },
-          "pageid": 122118,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Catedral_Metropolitana_de_la_Ciudad_de_M%C3%A9xico_1.jpg/330px-Catedral_Metropolitana_de_la_Ciudad_de_M%C3%A9xico_1.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 186
-          },
-          "originalimage": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Catedral_Metropolitana_de_la_Ciudad_de_M%C3%A9xico_1.jpg/3840px-Catedral_Metropolitana_de_la_Ciudad_de_M%C3%A9xico_1.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 3921,
-            "height": 2206
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "176694592",
-          "tid": "ea0ff73a-f51c-11f1-8e9c-767bd00fdba5",
-          "timestamp": "2026-12-11T04:39:56Z",
-          "description": "capital de México",
-          "description_source": "central",
-          "coordinates": {
-            "lat": 19.353773,
-            "lon": -99.13589
-          },
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Ciudad_de_M%C3%A9xico",
-              "revisions": "https://es.wikipedia.org/wiki/Ciudad_de_M%C3%A9xico?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Ciudad_de_M%C3%A9xico?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Ciudad_de_M%C3%A9xico"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Ciudad_de_M%C3%A9xico",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Ciudad_de_M%C3%A9xico",
-              "edit": "https://es.wikipedia.org/wiki/Ciudad_de_M%C3%A9xico?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Ciudad_de_M%C3%A9xico"
-            }
-          },
-          "extract": "La Ciudad de México, antes denominada también México, Distrito Federal, es la capital de los Estados Unidos Mexicanos, sede de los Poderes de la Unión y una de las entidades federativas que, junto con los treinta y un estados, conforman el país. Está dividida en dieciséis demarcaciones territoriales. Se localiza en el valle de México en la región centro sur del país; colinda al norte, oeste y este con el Estado de México y al sur con Morelos. Tiene una extensión territorial de 1495 km², lo que representa el 0.1 % del territorio nacional, siendo la entidad más pequeña del país.",
-          "extract_html": "<p>La <b>Ciudad de México</b>, antes denominada también <b>México, Distrito Federal</b>, es la capital de los Estados Unidos Mexicanos, sede de los Poderes de la Unión y una de las entidades federativas que, junto con los treinta y un estados, conforman el país. Está dividida en dieciséis demarcaciones territoriales. Se localiza en el valle de México en la región centro sur del país; colinda al norte, oeste y este con el Estado de México y al sur con Morelos. Tiene una extensión territorial de 1495 km², lo que representa el 0.1 % del territorio nacional, siendo la entidad más pequeña del país.</p>",
-          "normalizedtitle": "Ciudad de México"
-        }
-      ],
-      "year": 2023
-    },
-    {
-      "text": "En la Exhacienda de Salvatierra en Guanajuato un grupo de jóvenes celebraba una posada al momento en que un grupo armado ingresó al lugar y disparó en contra de ellos Como saldo 11 personas fallecidas en el lugar.",
-      "pages": [],
-      "year": 2023
-    },
-    {
-      "text": "en Catar, se disputó el tercer lugar de la Copa Mundial de Fútbol de Catar 2022 donde la Selección de Croacia le ganó a la Selección Marroquí 2 a 1 quedando así el tercer puesto del torneo.",
-      "pages": [
-        {
-          "type": "standard",
-          "title": "Copa_Mundial_de_Fútbol",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Copa Mundial de Fútbol</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q19317",
-          "titles": {
-            "canonical": "Copa_Mundial_de_Fútbol",
-            "normalized": "Copa Mundial de Fútbol",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Copa Mundial de Fútbol</span></span>"
-          },
-          "pageid": 8915,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/FIFA_World_Cup_Trophy_photo_by_Djuradj_Vujcic.jpg/330px-FIFA_World_Cup_Trophy_photo_by_Djuradj_Vujcic.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 447
-          },
-          "originalimage": {
-            "source": "https://upload.wikimedia.org/wikipedia/commons/c/ce/FIFA_World_Cup_Trophy_photo_by_Djuradj_Vujcic.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-            "width": 723,
-            "height": 980
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "176064928",
-          "tid": "adc38576-d411-11f1-b0ea-97a157f8c650",
-          "timestamp": "2026-10-30T03:26:22Z",
-          "description": "torneo internacional de fútbol masculino a nivel de selecciones nacionales",
-          "description_source": "central",
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Copa_Mundial_de_F%C3%BAtbol",
-              "revisions": "https://es.wikipedia.org/wiki/Copa_Mundial_de_F%C3%BAtbol?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Copa_Mundial_de_F%C3%BAtbol?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Copa_Mundial_de_F%C3%BAtbol"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Copa_Mundial_de_F%C3%BAtbol",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Copa_Mundial_de_F%C3%BAtbol",
-              "edit": "https://es.wikipedia.org/wiki/Copa_Mundial_de_F%C3%BAtbol?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Copa_Mundial_de_F%C3%BAtbol"
-            }
-          },
-          "extract": "La Copa Mundial de la FIFA, también conocida como Copa Mundial de Fútbol, Copa del Mundo o simplemente Mundial, es el principal torneo internacional oficial de fútbol masculino a nivel de selecciones nacionales en el mundo.",
-          "extract_html": "<p>La <b>Copa Mundial de la FIFA</b>, también conocida como <b>Copa Mundial de Fútbol</b>, <b>Copa del Mundo</b> o simplemente <b>Mundial</b>, es el principal torneo internacional oficial de fútbol masculino a nivel de selecciones nacionales en el mundo.</p>",
-          "normalizedtitle": "Copa Mundial de Fútbol"
+          "extract": "La selección masculina de fútbol de Francia también conocido como Les Bleus, es el equipo representativo del país en las competiciones oficiales de fútbol masculino. Su organización está a cargo de la Federación Francesa de Fútbol (FFF) fundada en 1919 y miembro de la UEFA por lo cual participan en las competencias organizadas por la UEFA y la FIFA. Su debut se produjo el 1 de mayo de 1904 ante la selección de Bélgica en un encuentro amistoso.",
+          "extract_html": "<p>La <b>selección masculina de fútbol de Francia</b> también conocido como <i><b>Les Bleus</b></i>, es el equipo representativo del país en las competiciones oficiales de fútbol masculino. Su organización está a cargo de la Federación Francesa de Fútbol (FFF) fundada en 1919 y miembro de la UEFA por lo cual participan en las competencias organizadas por la UEFA y la FIFA. Su debut se produjo el 1 de mayo de 1904 ante la selección de Bélgica en un encuentro amistoso.</p>",
+          "normalizedtitle": "Selección de fútbol de Francia"
         },
         {
           "type": "standard",
@@ -330,438 +135,527 @@
           "extract": "La Copa Mundial de la FIFA Catar 2022 fue la vigésima segunda edición de la Copa Mundial de Fútbol masculino organizada por la FIFA. Esta edición del evento se desarrolló del 20 de noviembre al 18 de diciembre en el otoño de Catar, que consiguió los derechos de organización el 2 de diciembre de 2010.",
           "extract_html": "<p>La <b>Copa Mundial de la FIFA Catar 2022</b> fue la vigésima segunda edición de la Copa Mundial de Fútbol masculino organizada por la FIFA. Esta edición del evento se desarrolló del 20 de noviembre al 18 de diciembre en el otoño de Catar, que consiguió los derechos de organización el 2 de diciembre de 2010.</p>",
           "normalizedtitle": "Copa Mundial de Fútbol de 2022"
-        },
-        {
-          "type": "standard",
-          "title": "Selección_de_fútbol_de_Croacia",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Selección de fútbol de Croacia</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q134479",
-          "titles": {
-            "canonical": "Selección_de_fútbol_de_Croacia",
-            "normalized": "Selección de fútbol de Croacia",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Selección de fútbol de Croacia</span></span>"
-          },
-          "pageid": 153426,
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "176366067",
-          "tid": "c275b6ac-e3dc-11f1-ac64-32429e1fd74f",
-          "timestamp": "2026-11-19T05:47:52Z",
-          "description": "Equipo de fútbol masculino representativo de la República de Croacia",
-          "description_source": "central",
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Selecci%C3%B3n_de_f%C3%BAtbol_de_Croacia",
-              "revisions": "https://es.wikipedia.org/wiki/Selecci%C3%B3n_de_f%C3%BAtbol_de_Croacia?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Selecci%C3%B3n_de_f%C3%BAtbol_de_Croacia?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Selecci%C3%B3n_de_f%C3%BAtbol_de_Croacia"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Selecci%C3%B3n_de_f%C3%BAtbol_de_Croacia",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Selecci%C3%B3n_de_f%C3%BAtbol_de_Croacia",
-              "edit": "https://es.wikipedia.org/wiki/Selecci%C3%B3n_de_f%C3%BAtbol_de_Croacia?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Selecci%C3%B3n_de_f%C3%BAtbol_de_Croacia"
-            }
-          },
-          "extract": "La selección masculina de fútbol de Croacia es el equipo representativo de ese país. Desde 1940 es controlado por la Federación Croata de Fútbol en las competiciones oficiales organizadas por la UEFA y la FIFA.",
-          "extract_html": "<p>La <b>selección masculina de fútbol de Croacia</b> es el equipo representativo de ese país. Desde 1940 es controlado por la Federación Croata de Fútbol en las competiciones oficiales organizadas por la UEFA y la FIFA.</p>",
-          "normalizedtitle": "Selección de fútbol de Croacia"
-        },
-        {
-          "type": "standard",
-          "title": "Selección_de_fútbol_de_Marruecos",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Selección de fútbol de Marruecos</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q207337",
-          "titles": {
-            "canonical": "Selección_de_fútbol_de_Marruecos",
-            "normalized": "Selección de fútbol de Marruecos",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Selección de fútbol de Marruecos</span></span>"
-          },
-          "pageid": 6422890,
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "176484584",
-          "tid": "984a754c-ea22-11f1-898d-14c218e260e3",
-          "timestamp": "2026-11-27T05:22:53Z",
-          "description": "equipo de fútbol representativo de Marruecos",
-          "description_source": "central",
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Selecci%C3%B3n_de_f%C3%BAtbol_de_Marruecos",
-              "revisions": "https://es.wikipedia.org/wiki/Selecci%C3%B3n_de_f%C3%BAtbol_de_Marruecos?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Selecci%C3%B3n_de_f%C3%BAtbol_de_Marruecos?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Selecci%C3%B3n_de_f%C3%BAtbol_de_Marruecos"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Selecci%C3%B3n_de_f%C3%BAtbol_de_Marruecos",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Selecci%C3%B3n_de_f%C3%BAtbol_de_Marruecos",
-              "edit": "https://es.wikipedia.org/wiki/Selecci%C3%B3n_de_f%C3%BAtbol_de_Marruecos?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Selecci%C3%B3n_de_f%C3%BAtbol_de_Marruecos"
-            }
-          },
-          "extract": "La selección de fútbol de Marruecos es el equipo representativo del país de Marruecos perteneciente a la Real Federación de Fútbol de Marruecos (FRMF), participa en las competiciones oficiales organizadas por la Federación Internacional de Fútbol Asociación (FIFA) y la Confederación Africana de Fútbol (CAF).",
-          "extract_html": "<p>La <b>selección de fútbol de Marruecos</b> es el equipo representativo del país de Marruecos perteneciente a la Real Federación de Fútbol de Marruecos (FRMF), participa en las competiciones oficiales organizadas por la Federación Internacional de Fútbol Asociación (FIFA) y la Confederación Africana de Fútbol (CAF).</p>",
-          "normalizedtitle": "Selección de fútbol de Marruecos"
-        },
-        {
-          "type": "no-extract",
-          "title": "Anexo:Semifinales_de_la_Copa_Mundial_de_Fútbol_de_2022",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-namespace\">Anexo</span><span class=\"mw-page-title-separator\">:</span><span class=\"mw-page-title-main\">Semifinales de la Copa Mundial de Fútbol de 2022</span></span>",
-          "namespace": {
-            "id": 104,
-            "text": "Anexo"
-          },
-          "titles": {
-            "canonical": "Anexo:Semifinales_de_la_Copa_Mundial_de_Fútbol_de_2022",
-            "normalized": "Anexo:Semifinales de la Copa Mundial de Fútbol de 2022",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-namespace\">Anexo</span><span class=\"mw-page-title-separator\">:</span><span class=\"mw-page-title-main\">Semifinales de la Copa Mundial de Fútbol de 2022</span></span>"
-          },
-          "pageid": 10401544,
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "175036708",
-          "tid": "4f6de41d-a0fc-11f1-83f8-2da91379a6e6",
-          "timestamp": "2026-08-26T03:14:55Z",
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Anexo%3ASemifinales_de_la_Copa_Mundial_de_F%C3%BAtbol_de_2022",
-              "revisions": "https://es.wikipedia.org/wiki/Anexo%3ASemifinales_de_la_Copa_Mundial_de_F%C3%BAtbol_de_2022?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Anexo%3ASemifinales_de_la_Copa_Mundial_de_F%C3%BAtbol_de_2022?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Anexo_discusi%C3%B3n:Semifinales_de_la_Copa_Mundial_de_F%C3%BAtbol_de_2022"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Anexo%3ASemifinales_de_la_Copa_Mundial_de_F%C3%BAtbol_de_2022",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Anexo%3ASemifinales_de_la_Copa_Mundial_de_F%C3%BAtbol_de_2022",
-              "edit": "https://es.wikipedia.org/wiki/Anexo%3ASemifinales_de_la_Copa_Mundial_de_F%C3%BAtbol_de_2022?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Anexo_discusi%C3%B3n:Semifinales_de_la_Copa_Mundial_de_F%C3%BAtbol_de_2022"
-            }
-          },
-          "extract": "",
-          "extract_html": "",
-          "normalizedtitle": "Anexo:Semifinales de la Copa Mundial de Fútbol de 2022"
         }
       ],
       "year": 2022
     },
     {
-      "text": "se estrena a nivel mundial, Spider-Man: No Way Home, vigesimoséptima película del UCM, protagonizada por Tom Holland, que marca el regreso de Andrew Garfield y Tobey Maguire como sus respectivos Spider-Man, tras 7 y 14 años de haber dejado el papel, respectivamente.",
+      "text": "en Bruselas (Bélgica) dimite el primer ministro Charles Michel después de la ruptura del pacto de gobierno que tenía con los independentistas flamencos de la N‑VA (Nueva Alianza Flamenca) provocada por la ratificación por parte de Bélgica del Pacto Mundial sobre Migración.",
       "pages": [
         {
           "type": "standard",
-          "title": "Spider-Man:_No_Way_Home",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Spider-Man: No Way Home</span></span>",
+          "title": "Charles_Michel",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Charles Michel</span></span>",
           "namespace": {
             "id": 0,
             "text": ""
           },
-          "wikibase_item": "Q68934496",
+          "wikibase_item": "Q950958",
           "titles": {
-            "canonical": "Spider-Man:_No_Way_Home",
-            "normalized": "Spider-Man: No Way Home",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Spider-Man: No Way Home</span></span>"
+            "canonical": "Charles_Michel",
+            "normalized": "Charles Michel",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Charles Michel</span></span>"
           },
-          "pageid": 9717004,
+          "pageid": 6461429,
           "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Spider_Man_No_Way_Home_Logo.svg/langes-330px-Spider_Man_No_Way_Home_Logo.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 121
-          },
-          "originalimage": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Spider_Man_No_Way_Home_Logo.svg/langes-960px-Spider_Man_No_Way_Home_Logo.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 512,
-            "height": 187
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "176785531",
-          "tid": "67ce7b87-f9d9-11f1-a47b-1d126b76dcf2",
-          "timestamp": "2026-12-17T05:19:17Z",
-          "description": "película de 2021 dirigida por Jon Watts",
-          "description_source": "central",
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Spider-Man%3A_No_Way_Home",
-              "revisions": "https://es.wikipedia.org/wiki/Spider-Man%3A_No_Way_Home?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Spider-Man%3A_No_Way_Home?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Spider-Man%3A_No_Way_Home"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Spider-Man%3A_No_Way_Home",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Spider-Man%3A_No_Way_Home",
-              "edit": "https://es.wikipedia.org/wiki/Spider-Man%3A_No_Way_Home?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Spider-Man%3A_No_Way_Home"
-            }
-          },
-          "extract": "Spider-Man: No Way Home es una película estadounidense de superhéroes basada en el personaje Spider-Man, de Marvel Comics, coproducida por Columbia Pictures y Marvel Studios, y distribuida por Sony Pictures Releasing. Es la secuela de Spider-Man: Homecoming (2017) y Spider-Man: Lejos de casa (2019), y la película número 27 en el Universo cinematográfico de Marvel (UCM). La película está dirigida por Jon Watts, escrita por Chris McKenna y Erik Sommers, y protagonizada por Tom Holland como Peter Parker / Spider-Man, junto a un elenco conformado por Zendaya, Benedict Cumberbatch, Jacob Batalon, Jon Favreau, Jamie Foxx, Willem Dafoe, Alfred Molina, Benedict Wong, Tony Revolori, Marisa Tomei, Andrew Garfield y Tobey Maguire. En la película, Peter Parker le pide al Dr. Stephen Strange (Cumberbatch) que lo ayude a hacer de su identidad como Spider-Man un secreto después de que esto fue revelado al mundo por Mysterio al final de Far From Home. Cuando el hechizo sale mal debido a las acciones arriesgadas de Parker, el multiverso se abre y visitantes villanos de realidades alternativas son llevados al universo de Parker.",
-          "extract_html": "<p><i><b>Spider-Man: No Way Home</b></i> es una película estadounidense de superhéroes basada en el personaje Spider-Man, de Marvel Comics, coproducida por Columbia Pictures y Marvel Studios, y distribuida por Sony Pictures Releasing. Es la secuela de <i>Spider-Man: Homecoming</i> (2017) y <i>Spider-Man: Lejos de casa</i> (2019), y la película número 27 en el Universo cinematográfico de Marvel (UCM). La película está dirigida por Jon Watts, escrita por Chris McKenna y Erik Sommers, y protagonizada por Tom Holland como Peter Parker / Spider-Man, junto a un elenco conformado por Zendaya, Benedict Cumberbatch, Jacob Batalon, Jon Favreau, Jamie Foxx, Willem Dafoe, Alfred Molina, Benedict Wong, Tony Revolori, Marisa Tomei, Andrew Garfield y Tobey Maguire. En la película, Peter Parker le pide al Dr. Stephen Strange (Cumberbatch) que lo ayude a hacer de su identidad como Spider-Man un secreto después de que esto fue revelado al mundo por Mysterio al final de <i>Far From Home</i>. Cuando el hechizo sale mal debido a las acciones arriesgadas de Parker, el multiverso se abre y visitantes villanos de realidades alternativas son llevados al universo de Parker.</p>",
-          "normalizedtitle": "Spider-Man: No Way Home"
-        },
-        {
-          "type": "standard",
-          "title": "Universo_cinematográfico_de_Marvel",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Universo cinematográfico de Marvel</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q642878",
-          "titles": {
-            "canonical": "Universo_cinematográfico_de_Marvel",
-            "normalized": "Universo cinematográfico de Marvel",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Universo cinematográfico de Marvel</span></span>"
-          },
-          "pageid": 2830688,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Marvel_Cinematic_Universe.png/330px-Marvel_Cinematic_Universe.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 135
-          },
-          "originalimage": {
-            "source": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Marvel_Cinematic_Universe.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-            "width": 800,
-            "height": 328
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "176691895",
-          "tid": "883a97b0-f4f2-11f1-9383-17deafd81873",
-          "timestamp": "2026-12-10T23:36:33Z",
-          "description": "universo cinematográfico ficticio compartido entre películas producidas por Marvel Studios",
-          "description_source": "central",
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Universo_cinematogr%C3%A1fico_de_Marvel",
-              "revisions": "https://es.wikipedia.org/wiki/Universo_cinematogr%C3%A1fico_de_Marvel?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Universo_cinematogr%C3%A1fico_de_Marvel?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Universo_cinematogr%C3%A1fico_de_Marvel"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Universo_cinematogr%C3%A1fico_de_Marvel",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Universo_cinematogr%C3%A1fico_de_Marvel",
-              "edit": "https://es.wikipedia.org/wiki/Universo_cinematogr%C3%A1fico_de_Marvel?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Universo_cinematogr%C3%A1fico_de_Marvel"
-            }
-          },
-          "extract": "El Universo cinematográfico de Marvel es una franquicia de medios y un universo compartido, centrada en una serie de películas de superhéroes producidas por Marvel Studios. Las películas están basadas en personajes que aparecen en los cómics estadounidenses publicados por Marvel Comics. La franquicia también incluye series de televisión, cortometrajes, series digitales y literatura. El universo compartido, al igual que el Universo Marvel original en los cómics, se estableció mediante cruce de elementos, escenarios, elenco y personajes comunes de la trama.",
-          "extract_html": "<p>El <b>Universo cinematográfico de Marvel</b> es una franquicia de medios y un universo compartido, centrada en una serie de películas de superhéroes producidas por Marvel Studios. Las películas están basadas en personajes que aparecen en los cómics estadounidenses publicados por Marvel Comics. La franquicia también incluye series de televisión, cortometrajes, series digitales y literatura. El universo compartido, al igual que el Universo Marvel original en los cómics, se estableció mediante cruce de elementos, escenarios, elenco y personajes comunes de la trama.</p>",
-          "normalizedtitle": "Universo cinematográfico de Marvel"
-        },
-        {
-          "type": "standard",
-          "title": "Tom_Holland",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Tom Holland</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q2023710",
-          "titles": {
-            "canonical": "Tom_Holland",
-            "normalized": "Tom Holland",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Tom Holland</span></span>"
-          },
-          "pageid": 5445513,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/TomHolland-byPhilipRomano.jpg/330px-TomHolland-byPhilipRomano.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 496
-          },
-          "originalimage": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/TomHolland-byPhilipRomano.jpg/3840px-TomHolland-byPhilipRomano.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 4024,
-            "height": 6048
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "176670249",
-          "tid": "b7f47dba-f3d6-11f1-9538-e4818dada5b9",
-          "timestamp": "2026-12-09T13:44:56Z",
-          "description": "Actor inglés (nacido en 1996)",
-          "description_source": "central",
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Tom_Holland",
-              "revisions": "https://es.wikipedia.org/wiki/Tom_Holland?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Tom_Holland?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Tom_Holland"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Tom_Holland",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Tom_Holland",
-              "edit": "https://es.wikipedia.org/wiki/Tom_Holland?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Tom_Holland"
-            }
-          },
-          "extract": "Thomas Stanley Holland, conocido simplemente como Tom Holland, es un actor, actor de voz y bailarín británico. Comenzó su carrera en el teatro en 2008 interpretando al personaje titular en el musical Billy Elliot. Posteriormente, tras graduarse de la BRIT School en 2012, debutó en el cine con la película Lo imposible (2012) y logró gran reconocimiento por parte de la crítica, tras haber sido nombrado por la National Board of Review como el actor revelación de ese año, además de haber sido nominado a los Premios de la Crítica Cinematográfica como mejor intérprete joven.",
-          "extract_html": "<p><b>Thomas Stanley Holland</b>, conocido simplemente como <b>Tom Holland</b>, es un actor, actor de voz y bailarín británico. Comenzó su carrera en el teatro en 2008 interpretando al personaje titular en el musical <i>Billy Elliot</i>. Posteriormente, tras graduarse de la BRIT School en 2012, debutó en el cine con la película <i>Lo imposible</i> (2012) y logró gran reconocimiento por parte de la crítica, tras haber sido nombrado por la National Board of Review como el actor revelación de ese año, además de haber sido nominado a los Premios de la Crítica Cinematográfica como mejor intérprete joven.</p>",
-          "normalizedtitle": "Tom Holland"
-        },
-        {
-          "type": "standard",
-          "title": "Andrew_Garfield",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Andrew Garfield</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q23891",
-          "titles": {
-            "canonical": "Andrew_Garfield",
-            "normalized": "Andrew Garfield",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Andrew Garfield</span></span>"
-          },
-          "pageid": 2090256,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Andrew_Garfield_at_the_2026_New_York_Film_Festival-18.jpg/330px-Andrew_Garfield_at_the_2026_New_York_Film_Festival-18.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Charles_Michel_%2849467991288%29.jpg/330px-Charles_Michel_%2849467991288%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
             "width": 330,
             "height": 495
           },
           "originalimage": {
-            "source": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Andrew_Garfield_at_the_2026_New_York_Film_Festival-18.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-            "width": 3333,
-            "height": 5000
+            "source": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Charles_Michel_%2849467991288%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "width": 2667,
+            "height": 4000
           },
           "lang": "es",
           "dir": "ltr",
-          "revision": "176685345",
-          "tid": "b2179f07-f4a1-11f1-bf8c-3b3f3cfd3133",
-          "timestamp": "2026-12-10T13:57:54Z",
-          "description": "Actor inglés y estadounidense (n. 1983)",
+          "revision": "175274764",
+          "tid": "b659d339-ac8a-11f1-9cc7-abd957a8876c",
+          "timestamp": "2026-09-09T20:11:59Z",
+          "description": "político belga",
           "description_source": "central",
           "content_urls": {
             "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Andrew_Garfield",
-              "revisions": "https://es.wikipedia.org/wiki/Andrew_Garfield?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Andrew_Garfield?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Andrew_Garfield"
+              "page": "https://es.wikipedia.org/wiki/Charles_Michel",
+              "revisions": "https://es.wikipedia.org/wiki/Charles_Michel?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Charles_Michel?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Charles_Michel"
             },
             "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Andrew_Garfield",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Andrew_Garfield",
-              "edit": "https://es.wikipedia.org/wiki/Andrew_Garfield?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Andrew_Garfield"
+              "page": "https://es.wikipedia.org/wiki/Charles_Michel",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Charles_Michel",
+              "edit": "https://es.wikipedia.org/wiki/Charles_Michel?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Charles_Michel"
             }
           },
-          "extract": "Andrew Russell Garfield es un actor y productor británico-estadonidense. Conocido por interpretar a Spider-Man en la franquicia cinematográfica The Amazing Spider-Man, de Marc Webb. Ha recibido varios galardones, incluido un premio Tony, un premio BAFTA y un Globo de Oro. Time incluyó a Garfield en su lista de las cien personas más influyentes del mundo en 2022.",
-          "extract_html": "<p><b>Andrew Russell Garfield</b> es un actor y productor británico-estadonidense. Conocido por interpretar a Spider-Man en la franquicia cinematográfica <i>The Amazing Spider-Man</i>, de Marc Webb. Ha recibido varios galardones, incluido un premio Tony, un premio BAFTA y un Globo de Oro. <i>Time</i> incluyó a Garfield en su lista de las cien personas más influyentes del mundo en 2022.</p>",
-          "normalizedtitle": "Andrew Garfield"
+          "extract": "Charles Michel es un político belga. Desde el 1 de diciembre de 2019 hasta el 30 de noviembre de 2024 fue el presidente del Consejo Europeo. Desde el 11 de octubre de 2014 hasta el 27 de octubre de 2019 fue primer ministro de Bélgica.",
+          "extract_html": "<p><b>Charles Michel</b> es un político belga. Desde el 1 de diciembre de 2019 hasta el 30 de noviembre de 2024 fue el presidente del Consejo Europeo. Desde el 11 de octubre de 2014 hasta el 27 de octubre de 2019 fue primer ministro de Bélgica.</p>",
+          "normalizedtitle": "Charles Michel"
         },
         {
           "type": "standard",
-          "title": "Tobey_Maguire",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Tobey Maguire</span></span>",
+          "title": "Nueva_Alianza_Flamenca",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Nueva Alianza Flamenca</span></span>",
           "namespace": {
             "id": 0,
             "text": ""
           },
-          "wikibase_item": "Q165524",
+          "wikibase_item": "Q28982",
           "titles": {
-            "canonical": "Tobey_Maguire",
-            "normalized": "Tobey Maguire",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Tobey Maguire</span></span>"
+            "canonical": "Nueva_Alianza_Flamenca",
+            "normalized": "Nueva Alianza Flamenca",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Nueva Alianza Flamenca</span></span>"
           },
-          "pageid": 693802,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Tobey_Maguire_2014.jpg/330px-Tobey_Maguire_2014.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 439
-          },
-          "originalimage": {
-            "source": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Tobey_Maguire_2014.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-            "width": 769,
-            "height": 1024
-          },
+          "pageid": 3947187,
           "lang": "es",
           "dir": "ltr",
-          "revision": "176781614",
-          "tid": "3cc53415-f99b-11f1-8f4a-2e88ed662b89",
-          "timestamp": "2026-12-16T21:54:16Z",
-          "description": "actor y productor de cine estadounidense",
+          "revision": "176358355",
+          "tid": "98dc6e9b-e383-11f1-8008-b277a3ea6509",
+          "timestamp": "2026-11-18T19:09:37Z",
+          "description": "partido político en Bélgica",
           "description_source": "central",
           "content_urls": {
             "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Tobey_Maguire",
-              "revisions": "https://es.wikipedia.org/wiki/Tobey_Maguire?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Tobey_Maguire?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Tobey_Maguire"
+              "page": "https://es.wikipedia.org/wiki/Nueva_Alianza_Flamenca",
+              "revisions": "https://es.wikipedia.org/wiki/Nueva_Alianza_Flamenca?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Nueva_Alianza_Flamenca?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Nueva_Alianza_Flamenca"
             },
             "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Tobey_Maguire",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Tobey_Maguire",
-              "edit": "https://es.wikipedia.org/wiki/Tobey_Maguire?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Tobey_Maguire"
+              "page": "https://es.wikipedia.org/wiki/Nueva_Alianza_Flamenca",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Nueva_Alianza_Flamenca",
+              "edit": "https://es.wikipedia.org/wiki/Nueva_Alianza_Flamenca?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Nueva_Alianza_Flamenca"
             }
           },
-          "extract": "Tobias Vincent Maguire es un actor y productor de cine estadounidense, conocido principalmente por interpretar a Peter Parker en la trilogía de Spider-Man de Sam Raimi (2002-2007), y por supuesto por el papel que retomó en 2021 en Spider-Man: No Way Home.",
-          "extract_html": "<p><b>Tobias Vincent Maguire</b> es un actor y productor de cine estadounidense, conocido principalmente por interpretar a Peter Parker en la trilogía de Spider-Man de Sam Raimi (2002-2007), y por supuesto por el papel que retomó en 2021 en <i>Spider-Man: No Way Home</i>.</p>",
-          "normalizedtitle": "Tobey Maguire"
+          "extract": "Nieuw-Vlaamse Alliantie es un partido político flamenco conservador y de derecha fundado en otoño de 2001, que enfatiza su carácter no revolucionario, en oposición al carácter de ultraderechista del Vlaams Belang. Forma parte del movimiento flamenco, que promueve el independentismo y apuesta por la separación de Flandes de Bélgica.",
+          "extract_html": "<p><b>Nieuw-Vlaamse Alliantie</b> es un partido político flamenco conservador y de derecha fundado en otoño de 2001, que enfatiza su carácter no revolucionario, en oposición al carácter de ultraderechista del Vlaams Belang. Forma parte del movimiento flamenco, que promueve el independentismo y apuesta por la separación de Flandes de Bélgica.</p>",
+          "normalizedtitle": "Nueva Alianza Flamenca"
+        },
+        {
+          "type": "standard",
+          "title": "Pacto_Mundial_sobre_Migración",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Pacto Mundial sobre Migración</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q55612707",
+          "titles": {
+            "canonical": "Pacto_Mundial_sobre_Migración",
+            "normalized": "Pacto Mundial sobre Migración",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Pacto Mundial sobre Migración</span></span>"
+          },
+          "pageid": 8754720,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Pacto_Mundial_Para_La_Migraci%C3%B3n_%28Imagotipo%29.svg/langes-330px-Pacto_Mundial_Para_La_Migraci%C3%B3n_%28Imagotipo%29.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 360
+          },
+          "originalimage": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Pacto_Mundial_Para_La_Migraci%C3%B3n_%28Imagotipo%29.svg/langes-330px-Pacto_Mundial_Para_La_Migraci%C3%B3n_%28Imagotipo%29.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 328,
+            "height": 358
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "165606919",
+          "tid": "2c532705-f153-11ef-b55f-4a9d9a22253a",
+          "timestamp": "2025-02-22T19:28:20Z",
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Pacto_Mundial_sobre_Migraci%C3%B3n",
+              "revisions": "https://es.wikipedia.org/wiki/Pacto_Mundial_sobre_Migraci%C3%B3n?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Pacto_Mundial_sobre_Migraci%C3%B3n?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Pacto_Mundial_sobre_Migraci%C3%B3n"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Pacto_Mundial_sobre_Migraci%C3%B3n",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Pacto_Mundial_sobre_Migraci%C3%B3n",
+              "edit": "https://es.wikipedia.org/wiki/Pacto_Mundial_sobre_Migraci%C3%B3n?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Pacto_Mundial_sobre_Migraci%C3%B3n"
+            }
+          },
+          "extract": "El Pacto Mundial para la Migración Segura, Ordenada y Regular o Pacto Mundial sobre Migración es un acuerdo intergubernamental promovido por la Organización de las Naciones Unidas que busca «mejorar la gobernabilidad de la migración y afrontar los desafíos asociados con la migración actual, así como para reforzar la contribución de los migrantes y la migración al desarrollo sostenible». Fue firmado por 164 países, en una conferencia de las Naciones Unidas celebrada en Marrakech (Marruecos), los días 10 y 11 de diciembre de 2018.",
+          "extract_html": "<p>El <b>Pacto Mundial para la Migración Segura, Ordenada y Regular</b> o <b>Pacto Mundial sobre Migración</b> es un acuerdo intergubernamental promovido por la Organización de las Naciones Unidas que busca «mejorar la gobernabilidad de la <span class=\"mw-disambig\">migración</span> y afrontar los desafíos asociados con la migración actual, así como para reforzar la contribución de los migrantes y la migración al desarrollo sostenible». Fue firmado por 164 países, en una conferencia de las Naciones Unidas celebrada en Marrakech (Marruecos), los días 10 y 11 de diciembre de 2018.</p>",
+          "normalizedtitle": "Pacto Mundial sobre Migración"
         }
       ],
-      "year": 2021
+      "year": 2018
     },
     {
-      "text": "en Chile, Sebastián Piñera vuelve al poder tras ser elegido con el 54,57 % de los votos válidamente emitidos en la segunda vuelta presidencial frente a su contendiente Alejandro Guillier.",
+      "text": "la cantante Camila Cabello sale de la banda Fifth Harmony después de estar cuatro años y medio en la banda.",
       "pages": [
         {
           "type": "standard",
-          "title": "Sebastián_Piñera",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Sebastián Piñera</span></span>",
+          "title": "Camila_Cabello",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Camila Cabello</span></span>",
           "namespace": {
             "id": 0,
             "text": ""
           },
-          "wikibase_item": "Q306",
+          "wikibase_item": "Q18810940",
           "titles": {
-            "canonical": "Sebastián_Piñera",
-            "normalized": "Sebastián Piñera",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Sebastián Piñera</span></span>"
+            "canonical": "Camila_Cabello",
+            "normalized": "Camila Cabello",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Camila Cabello</span></span>"
           },
-          "pageid": 133453,
+          "pageid": 7715558,
           "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Retrato_Oficial_Presidente_Pi%C3%B1era_2018.jpg/330px-Retrato_Oficial_Presidente_Pi%C3%B1era_2018.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/27th_Latin_GRAMMY_Awards_-_Red_Carpet_0261_-_Camila_Cabello_%28cropped%29.jpg/330px-27th_Latin_GRAMMY_Awards_-_Red_Carpet_0261_-_Camila_Cabello_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
             "width": 330,
-            "height": 427
+            "height": 500
           },
           "originalimage": {
-            "source": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Retrato_Oficial_Presidente_Pi%C3%B1era_2018.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-            "width": 2008,
-            "height": 2598
+            "source": "https://upload.wikimedia.org/wikipedia/commons/c/ce/27th_Latin_GRAMMY_Awards_-_Red_Carpet_0261_-_Camila_Cabello_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "width": 3271,
+            "height": 4958
           },
           "lang": "es",
           "dir": "ltr",
-          "revision": "176574759",
-          "tid": "61161122-eec5-11f1-abb8-5d63a8928a53",
-          "timestamp": "2026-12-03T02:58:13Z",
-          "description": "empresario y político chileno, presidente de Chile",
+          "revision": "176401701",
+          "tid": "383c76a2-e5c5-11f1-8581-db08daa1bd85",
+          "timestamp": "2026-11-21T16:04:24Z",
+          "description": "cantante, compositora y actriz cubanomexicana",
           "description_source": "central",
           "content_urls": {
             "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Sebasti%C3%A1n_Pi%C3%B1era",
-              "revisions": "https://es.wikipedia.org/wiki/Sebasti%C3%A1n_Pi%C3%B1era?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Sebasti%C3%A1n_Pi%C3%B1era?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Sebasti%C3%A1n_Pi%C3%B1era"
+              "page": "https://es.wikipedia.org/wiki/Camila_Cabello",
+              "revisions": "https://es.wikipedia.org/wiki/Camila_Cabello?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Camila_Cabello?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Camila_Cabello"
             },
             "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Sebasti%C3%A1n_Pi%C3%B1era",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Sebasti%C3%A1n_Pi%C3%B1era",
-              "edit": "https://es.wikipedia.org/wiki/Sebasti%C3%A1n_Pi%C3%B1era?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Sebasti%C3%A1n_Pi%C3%B1era"
+              "page": "https://es.wikipedia.org/wiki/Camila_Cabello",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Camila_Cabello",
+              "edit": "https://es.wikipedia.org/wiki/Camila_Cabello?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Camila_Cabello"
             }
           },
-          "extract": "Miguel Juan Sebastián Piñera Echenique fue un político, ingeniero comercial y empresario chileno. Ejerció como presidente de la República de Chile en dos períodos no consecutivos entre 2010-2014 y 2018-2022; además fue el primer Presidente pro tempore de la CELAC (2011-2013), primer Presidente pro tempore de la Alianza del Pacifico y el primer Presidente pro tempore del PROSUR (2019-2020).",
-          "extract_html": "<p><b>Miguel Juan Sebastián Piñera Echenique</b> fue un político, ingeniero comercial y empresario chileno. Ejerció como presidente de la República de Chile en dos períodos no consecutivos entre 2010-2014 y 2018-2022; además fue el primer <span>Presidente <i>pro tempore</i> de la CELAC</span> (2011-2013), primer Presidente pro tempore de la Alianza del Pacifico y el primer Presidente pro tempore del PROSUR (2019-2020).</p>",
-          "normalizedtitle": "Sebastián Piñera"
+          "extract": "Karla Camila Cabello Estrabao es una cantante, compositora y actriz cubana-mexicana-estadounidense. Saltó a la fama por haber sido miembro del grupo musical femenino Fifth Harmony, del que se separó en diciembre de 2016.",
+          "extract_html": "<p><b>Karla Camila Cabello Estrabao</b> es una cantante, compositora y actriz cubana-mexicana-estadounidense. Saltó a la fama por haber sido miembro del grupo musical femenino Fifth Harmony, del que se separó en diciembre de 2016.</p>",
+          "normalizedtitle": "Camila Cabello"
+        },
+        {
+          "type": "standard",
+          "title": "Fifth_Harmony",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Fifth Harmony</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q3087893",
+          "titles": {
+            "canonical": "Fifth_Harmony",
+            "normalized": "Fifth Harmony",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Fifth Harmony</span></span>"
+          },
+          "pageid": 5524724,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Fifth_harmony3_%2827753244929%29.jpg/330px-Fifth_harmony3_%2827753244929%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 220
+          },
+          "originalimage": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Fifth_harmony3_%2827753244929%29.jpg/3840px-Fifth_harmony3_%2827753244929%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 5472,
+            "height": 3648
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "176699369",
+          "tid": "4353460a-f56c-11f1-9b73-a2de0b2b93d0",
+          "timestamp": "2026-12-11T14:07:56Z",
+          "description": "grupo musical femenino estadounidense",
+          "description_source": "central",
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Fifth_Harmony",
+              "revisions": "https://es.wikipedia.org/wiki/Fifth_Harmony?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Fifth_Harmony?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Fifth_Harmony"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Fifth_Harmony",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Fifth_Harmony",
+              "edit": "https://es.wikipedia.org/wiki/Fifth_Harmony?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Fifth_Harmony"
+            }
+          },
+          "extract": "Fifth Harmony, a menudo abreviado como 5H, es un grupo musical femenino estadounidense, compuesto por Ally Brooke, Normani, Dinah Jane, Lauren Jauregui y Camila Cabello hasta su salida del grupo en diciembre de 2016. El grupo firmó un contrato discográfico conjunto con el sello Syco Records de Simon Cowell y el sello Epic Records de L. A. Reid después de formar parte en la segunda temporada de la serie de competencia de canto estadounidense The X Factor en 2012 y terminar en tercer lugar. El 1 de septiembre confirmaron su regreso para 2026. Anteriormente se iban a llamar LYLAS, pero descartaron la idea al haber ya un grupo registrado con ese nombre.",
+          "extract_html": "<p><b>Fifth Harmony</b>, a menudo abreviado como <b>5H</b>, es un grupo musical femenino estadounidense, compuesto por Ally Brooke, Normani, Dinah Jane, Lauren Jauregui y Camila Cabello hasta su salida del grupo en diciembre de 2016. El grupo firmó un contrato discográfico conjunto con el sello Syco Records de Simon Cowell y el sello Epic Records de L. A. Reid después de formar parte en la segunda temporada de la serie de competencia de canto estadounidense <i>The X Factor</i> en 2012 y terminar en tercer lugar. El 1 de septiembre confirmaron su regreso para 2026. Anteriormente se iban a llamar LYLAS, pero descartaron la idea al haber ya un grupo registrado con ese nombre.</p>",
+          "normalizedtitle": "Fifth Harmony"
         }
       ],
-      "year": 2017
+      "year": 2016
+    },
+    {
+      "text": "en Irak, fin de la guerra que había comenzado en 2003.",
+      "pages": [
+        {
+          "type": "standard",
+          "title": "Irak",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Irak</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q796",
+          "titles": {
+            "canonical": "Irak",
+            "normalized": "Irak",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Irak</span></span>"
+          },
+          "pageid": 1484252,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Flag_of_Iraq.svg/langes-330px-Flag_of_Iraq.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 220
+          },
+          "originalimage": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Flag_of_Iraq.svg/langes-960px-Flag_of_Iraq.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 900,
+            "height": 600
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "176573135",
+          "tid": "c234e89f-eeb3-11f1-b855-e80c4a8ebe99",
+          "timestamp": "2026-12-03T00:52:05Z",
+          "description": "país de Asia Occidental",
+          "description_source": "central",
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Irak",
+              "revisions": "https://es.wikipedia.org/wiki/Irak?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Irak?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Irak"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Irak",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Irak",
+              "edit": "https://es.wikipedia.org/wiki/Irak?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Irak"
+            }
+          },
+          "extract": "Irak o Iraq, oficialmente la República de Iraq, también conocida históricamente en Occidente como Mesopotamia, es un país asiático de Oriente Próximo que abarca la mayor parte del noroeste de la cadena montañosa de Zagros, la parte oriental del desierto de Siria y la septentrional del desierto de Arabia. Comparte fronteras con Kuwait y Arabia Saudita al sur, Jordania al oeste, Siria al noroeste, Turquía al norte e Irán al este. Tiene una estrecha franja de costa en el golfo Pérsico. Hay dos grandes ríos: el Tigris y el Éufrates. Estos proporcionan tierras en donde se desarrolla la agricultura, en contraste con el paisaje desértico que abarca la mayor parte de Oriente Próximo.",
+          "extract_html": "<p><b>Irak</b> o <b>Iraq</b>, oficialmente la <b>República de Iraq</b>, también conocida históricamente en Occidente como <b>Mesopotamia</b>, es un país asiático de Oriente Próximo que abarca la mayor parte del noroeste de la cadena montañosa de Zagros, la parte oriental del desierto de Siria y la septentrional del desierto de Arabia. Comparte fronteras con Kuwait y Arabia Saudita al sur, Jordania al oeste, Siria al noroeste, Turquía al norte e Irán al este. Tiene una estrecha franja de costa en el golfo Pérsico. Hay dos grandes ríos: el Tigris y el Éufrates. Estos proporcionan tierras en donde se desarrolla la agricultura, en contraste con el paisaje desértico que abarca la mayor parte de Oriente Próximo.</p>",
+          "normalizedtitle": "Irak"
+        },
+        {
+          "type": "standard",
+          "title": "Guerra_de_Irak",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Guerra de Irak</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q545449",
+          "titles": {
+            "canonical": "Guerra_de_Irak",
+            "normalized": "Guerra de Irak",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Guerra de Irak</span></span>"
+          },
+          "pageid": 1672175,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Iraq_War_montage.png/330px-Iraq_War_montage.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 424
+          },
+          "originalimage": {
+            "source": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Iraq_War_montage.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "width": 492,
+            "height": 632
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "176730976",
+          "tid": "71798a5b-f720-11f1-adaf-21f2153fd682",
+          "timestamp": "2026-12-13T18:10:14Z",
+          "description": "campaña militar entre Irak y una coalición dirigida por los Estados Unidos (2003-2011)",
+          "description_source": "central",
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Guerra_de_Irak",
+              "revisions": "https://es.wikipedia.org/wiki/Guerra_de_Irak?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Guerra_de_Irak?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Guerra_de_Irak"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Guerra_de_Irak",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Guerra_de_Irak",
+              "edit": "https://es.wikipedia.org/wiki/Guerra_de_Irak?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Guerra_de_Irak"
+            }
+          },
+          "extract": "La guerra de Irak fue un conflicto bélico prolongado que se desarrolló en Irak entre 2003 a 2011. El conflicto comenzó con la invasión de Irak por parte de la coalición liderada por Estados Unidos que derrocó al gobierno baazista de Sadam Huseín. El conflicto continuó durante gran parte de la década siguiente, cuando surgió una insurgencia para oponerse a las fuerzas de la coalición y al gobierno iraquí posterior a la invasión. Las tropas estadounidenses se retiraron oficialmente a finales de 2011. En 2014, Estados Unidos volvió a involucrarse en Irak, liderando una nueva coalición bajo la Fuerza de Tarea Conjunta Combinada – Operación Resolución Inherente, a medida que el conflicto evolucionaba hacia la insurgencia en curso del Estado Islámico.",
+          "extract_html": "<p>La <b>guerra de Irak</b> fue un conflicto bélico prolongado que se desarrolló en Irak entre 2003 a 2011. El conflicto comenzó con la invasión de Irak por parte de la coalición liderada por Estados Unidos que derrocó al gobierno baazista de Sadam Huseín. El conflicto continuó durante gran parte de la década siguiente, cuando surgió una insurgencia para oponerse a las fuerzas de la coalición y al gobierno iraquí posterior a la invasión. Las tropas estadounidenses se retiraron oficialmente a finales de 2011. En 2014, Estados Unidos volvió a involucrarse en Irak, liderando una nueva coalición bajo la Fuerza de Tarea Conjunta Combinada – Operación Resolución Inherente, a medida que el conflicto evolucionaba hacia la insurgencia en curso del Estado Islámico.</p>",
+          "normalizedtitle": "Guerra de Irak"
+        }
+      ],
+      "year": 2011
+    },
+    {
+      "text": "en Túnez comienzan las protestas antigubernamentales que iniciarán la Primavera Árabe.",
+      "pages": [
+        {
+          "type": "standard",
+          "title": "Túnez",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Túnez</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q948",
+          "titles": {
+            "canonical": "Túnez",
+            "normalized": "Túnez",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Túnez</span></span>"
+          },
+          "pageid": 12089,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Flag_of_Tunisia.svg/langes-330px-Flag_of_Tunisia.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 220
+          },
+          "originalimage": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Flag_of_Tunisia.svg/langes-1280px-Flag_of_Tunisia.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 1200,
+            "height": 800
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "176573409",
+          "tid": "248eebe1-eeb6-11f1-8dbd-7670c0dfa71c",
+          "timestamp": "2026-12-03T01:09:09Z",
+          "description": "país de África del Norte",
+          "description_source": "central",
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/T%C3%BAnez",
+              "revisions": "https://es.wikipedia.org/wiki/T%C3%BAnez?action=history",
+              "edit": "https://es.wikipedia.org/wiki/T%C3%BAnez?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:T%C3%BAnez"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/T%C3%BAnez",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/T%C3%BAnez",
+              "edit": "https://es.wikipedia.org/wiki/T%C3%BAnez?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:T%C3%BAnez"
+            }
+          },
+          "extract": "Túnez, oficialmente República de Túnez o República Tunecina, es un país soberano situado en el norte de África, más concretamente en la costa mediterránea. Su territorio está organizado en 24 gobernaciones o wilayat. La capital es Túnez, la ciudad más poblada, que le da el nombre al país. El idioma oficial de Túnez es el árabe. Limita con Argelia al oeste, Libia al sureste y con el mar Mediterráneo al este y al norte. También comparte fronteras marítimas con Italia a través de las islas de Sicilia y Cerdeña al norte y Malta al este. Túnez es el país más pequeño del Magreb, ubicado entre las estribaciones orientales de la cordillera del Atlas y el mar Mediterráneo. La superficie de Túnez es de 163 610 km², con una población estimada en 11,8 millones de habitantes. Aproximadamente el 40 % de este país está compuesto por el Sahara, mientras que el resto es suelo fértil y adecuado para la agricultura; además, tiene 1148 km de costa. Conocido por su arquitectura antigua, zocos y costas azules, en su interior se encuentran también los sitios arqueológicos de la antigua Cartago que datan del siglo IX a. C., así como la Gran Mezquita de Cairuán. La gran mayoría de la población tunecina es árabe y musulmana. El árabe tunecino vernáculo es el idioma más hablado, y el francés se utiliza como lengua administrativa y educativa en algunos contextos, aunque no tiene carácter oficial.",
+          "extract_html": "<p><b>Túnez</b>, oficialmente <b>República de Túnez</b> o <b>República Tunecina</b>, es un país soberano situado en el norte de África, más concretamente en la costa mediterránea. Su territorio está organizado en 24 gobernaciones o <i>wilayat</i>. La capital es Túnez, la ciudad más poblada, que le da el nombre al país. El idioma oficial de Túnez es el árabe. Limita con Argelia al oeste, Libia al sureste y con el mar Mediterráneo al este y al norte. También comparte fronteras marítimas con Italia a través de las islas de Sicilia y Cerdeña al norte y Malta al este. Túnez es el país más pequeño del Magreb, ubicado entre las estribaciones orientales de la cordillera del Atlas y el mar Mediterráneo. La superficie de Túnez es de 163 610 km², con una población estimada en 11,8 millones de habitantes. Aproximadamente el 40 % de este país está compuesto por el Sahara, mientras que el resto es suelo fértil y adecuado para la agricultura; además, tiene 1148 km de costa. Conocido por su arquitectura antigua, zocos y costas azules, en su interior se encuentran también los sitios arqueológicos de la antigua Cartago que datan del siglo <span style=\"text-transform:lowercase\">IX</span> a. C., así como la Gran Mezquita de Cairuán. La gran mayoría de la población tunecina es árabe y musulmana. El árabe tunecino vernáculo es el idioma más hablado, y el francés se utiliza como lengua administrativa y educativa en algunos contextos, aunque no tiene carácter oficial.</p>",
+          "normalizedtitle": "Túnez"
+        },
+        {
+          "type": "standard",
+          "title": "Primavera_Árabe",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Primavera Árabe</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q33761",
+          "titles": {
+            "canonical": "Primavera_Árabe",
+            "normalized": "Primavera Árabe",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Primavera Árabe</span></span>"
+          },
+          "pageid": 4440330,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Infobox_collage_for_MENA_protests.PNG/330px-Infobox_collage_for_MENA_protests.PNG?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 248
+          },
+          "originalimage": {
+            "source": "https://upload.wikimedia.org/wikipedia/commons/1/14/Infobox_collage_for_MENA_protests.PNG?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "width": 1500,
+            "height": 1125
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "175956507",
+          "tid": "4096781e-ce7e-11f1-a646-f5c580b12f32",
+          "timestamp": "2026-10-23T01:08:27Z",
+          "description": "serie de protestas populares y revoluciones en los países árabes acontecidos en la década de 2010",
+          "description_source": "central",
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Primavera_%C3%81rabe",
+              "revisions": "https://es.wikipedia.org/wiki/Primavera_%C3%81rabe?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Primavera_%C3%81rabe?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Primavera_%C3%81rabe"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Primavera_%C3%81rabe",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Primavera_%C3%81rabe",
+              "edit": "https://es.wikipedia.org/wiki/Primavera_%C3%81rabe?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Primavera_%C3%81rabe"
+            }
+          },
+          "extract": "La Primavera Árabe fue una serie de manifestaciones populares, levantamientos y rebeliones armadas antigubernamentales a favor de la democracia que se extendieron por gran parte del mundo árabe a principios de la década de 2010, en clamor de, según los manifestantes, la democracia y los derechos sociales organizada por la población árabe.",
+          "extract_html": "<p>La <b>Primavera Árabe</b> fue una serie de manifestaciones populares, levantamientos y rebeliones armadas antigubernamentales a favor de la democracia que se extendieron por gran parte del mundo árabe a principios de la década de 2010, en clamor de, según los manifestantes, la democracia y los derechos sociales organizada por la población árabe.</p>",
+          "normalizedtitle": "Primavera Árabe"
+        }
+      ],
+      "year": 2010
+    },
+    {
+      "text": "los Emiratos Árabes Unidos celebran sus primeras elecciones.",
+      "pages": [
+        {
+          "type": "standard",
+          "title": "Emiratos_Árabes_Unidos",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Emiratos Árabes Unidos</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q878",
+          "titles": {
+            "canonical": "Emiratos_Árabes_Unidos",
+            "normalized": "Emiratos Árabes Unidos",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Emiratos Árabes Unidos</span></span>"
+          },
+          "pageid": 10125,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Flag_of_the_United_Arab_Emirates.svg/langes-330px-Flag_of_the_United_Arab_Emirates.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 165
+          },
+          "originalimage": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Flag_of_the_United_Arab_Emirates.svg/langes-1280px-Flag_of_the_United_Arab_Emirates.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 1200,
+            "height": 600
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "176604694",
+          "tid": "cd6e4cbd-f04a-11f1-933a-ccd0e335e2d3",
+          "timestamp": "2026-12-05T01:25:49Z",
+          "description": "país de Asia Occidental",
+          "description_source": "central",
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Emiratos_%C3%81rabes_Unidos",
+              "revisions": "https://es.wikipedia.org/wiki/Emiratos_%C3%81rabes_Unidos?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Emiratos_%C3%81rabes_Unidos?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Emiratos_%C3%81rabes_Unidos"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Emiratos_%C3%81rabes_Unidos",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Emiratos_%C3%81rabes_Unidos",
+              "edit": "https://es.wikipedia.org/wiki/Emiratos_%C3%81rabes_Unidos?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Emiratos_%C3%81rabes_Unidos"
+            }
+          },
+          "extract": "Emiratos Árabes Unidos (EAU) es un país soberano constituido en una monarquía federal de Oriente Próximo, situado en la península de Arabia. Está compuesto por siete emiratos: Abu Dabi, Ajman, Dubái, Fuyaira, Ras al Jaima, Sarja y Umm al-Qaywayn. Limita con Omán al sureste, con el golfo Pérsico al norte y con Arabia Saudita al oeste y sur. Su capital es Abu Dabi y la ciudad más grande y poblada es Dubái.",
+          "extract_html": "<p><b>Emiratos Árabes Unidos</b> (<b>EAU</b>) es un país soberano constituido en una monarquía federal de Oriente Próximo, situado en la península de Arabia. Está compuesto por siete emiratos: Abu Dabi, Ajman, Dubái, Fuyaira, Ras al Jaima, Sarja y Umm al-Qaywayn. Limita con Omán al sureste, con el golfo Pérsico al norte y con Arabia Saudita al oeste y sur. Su capital es Abu Dabi y la ciudad más grande y poblada es Dubái.</p>",
+          "normalizedtitle": "Emiratos Árabes Unidos"
+        }
+      ],
+      "year": 2006
     }
   ]
 }
