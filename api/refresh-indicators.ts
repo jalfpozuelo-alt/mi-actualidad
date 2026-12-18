@@ -15,7 +15,7 @@ export default async function handler(req: VercelRequest, res: VercelResponse) {
   const response = await fetch('https://api.github.com/repos/jalfpozuelo-alt/mi-actualidad/actions/workflows/indicators.yml/dispatches', {
     method: 'POST',
     headers: { Authorization: `Bearer ${token}`, Accept: 'application/vnd.github+json', 'X-GitHub-Api-Version': '2022-11-28', 'Content-Type': 'application/json' },
-    body: JSON.stringify({ ref: 'main' })
+    body: JSON.stringify({ ref: 'codex/employment-activity-preview' })
   });
   if (!response.ok) return res.status(502).json({ error: 'GitHub rechazó el lanzamiento', githubStatus: response.status });
   return res.status(202).json({ started: true });

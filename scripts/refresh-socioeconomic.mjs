@@ -4,13 +4,16 @@ import { mergeIndicatorDataset } from './indicator-history.mjs';
 const DATA='public/data/socioeconomic-indicators.json';
 
 async function fetchEurostatDeficit(indicator){
-  const url='https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10dd_edpt1?geo=ES&unit=PC_GDP&na_item=B9&sector=S13&time=2025';
-  const response=await fetch(url);
-  if(!response.ok) throw new Error('Eurostat no disponible');
-  const json=await response.json();
-  const value=Number(json.value?.[0]);
-  if(!Number.isFinite(value)) throw new Error('Eurostat devolvió un valor no numérico');
-  return [{period:'2025',value,publishedAt:new Date().toISOString().slice(0,10),provisional:false}];
+  return fetchEurostatSeries('gov_10dd_edpt1',{geo:'ES',unit:'PC_GDP',na_item:'B9',sector:'S13',sinceTimePeriod:'2000'});
+}
+async function fetchEurostatSeries(dataset,params){
+  const response=await fetch(`https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/${dataset}?${new URLSearchParams(params)}`);
+  if(!response.ok) throw new Error(`Eurostat ${dataset} no disponible`);
+  const json=await response.json(); const index=json.dimension?.time?.category?.index||{}; const raw=json.value||{};
+  const get=(n)=>Number(Array.isArray(raw)?raw[n]:raw[String(n)]);
+  const publishedAt=new Date().toISOString().slice(0,10);
+  const rows=Object.entries(index).sort((a,b)=>a[1]-b[1]).map(([period,n])=>({period,value:get(n),publishedAt,provisional:false})).filter(x=>Number.isFinite(x.value));
+  if(!rows.length) throw new Error(`Eurostat ${dataset} no devolvió observaciones`); return rows;
 }
 
 
@@ -39,10 +42,9 @@ const PAGE_RULES = {
   'pensionistas-total': { label: 'personas pensionistas', pattern: /([\d.,]+)\s+millones de personas pensionistas/i },
   'coste-pensiones-mensual': { label: 'coste mensual de pensiones', pattern: /nómina[^\d]{0,80}([\d.,]+)\s+millones de euros/i },
   'pension-jubilacion-media': { label: 'pensión media de jubilación', pattern: /pensi[oó]n media de jubilaci[oó]n[\s\S]{0,500}?([\d.]+(?:,[\d]+)?)\s*(?:euros?|€)/i },  'smi': { label: 'SMI', pattern: /salario m[ií]nimo[\s\S]{0,800}?([\d.]+(?:,\d+)?)\s*(?:euros?|€)/i },
-  'arope': { label: 'AROPE', pattern: /(?:AROPE|riesgo de pobreza)[\s\S]{0,500}?([+-]?\d+(?:[.,]\d+)?)\s*%/i },
   'productividad-hora': { label: 'productividad', pattern: /productividad[\s\S]{0,500}?([+-]?\d+(?:[.,]\d+)?)\s*%/i },
   'salario-medio': { label: 'salario medio', pattern: /salario medio[\s\S]{0,500}?([\d.]+(?:,\d+)?)/i },
-  'gini': { label: 'Gini', pattern: /(?:Gini|desigualdad)[\s\S]{0,500}?([+-]?\d+(?:[.,]\d+)?)/i }
+  // El Gini se obtiene mediante la tabla estructurada ilc_di12.
 };
 
 const VALUE_RANGES = {
@@ -158,6 +160,8 @@ async function fetchIpcAnnual(indicator){
 
 const adapters={
   'deficit-publico': fetchEurostatDeficit,
+  'arope': indicator=>fetchEurostatSeries('ilc_peps01n',{geo:'ES',freq:'A',unit:'PC',age:'TOTAL',sex:'T',sinceTimePeriod:'2000'}),
+  'gini': indicator=>fetchEurostatSeries('ilc_di12',{geo:'ES',freq:'A',age:'TOTAL',statinfo:'GINI_HND',sinceTimePeriod:'2000'}),
   'tasa-paro-epa': fetchIneSeries,
   'pib-tasa-interanual': fetchIneSeries,
   'pib-real': fetchRealGdpAnnual,
@@ -181,6 +185,9 @@ async function checkSource(indicator){
 for(const indicator of dataset.indicators){
   const adapter=adapters[indicator.id] || checkSource;
   try {
+    if(indicator.id==='deficit-publico') indicator.query={provider:'Eurostat',dataset:'gov_10dd_edpt1',geo:'ES',unit:'PC_GDP',na_item:'B9',sector:'S13'};
+    if(indicator.id==='arope') indicator.query={provider:'Eurostat',dataset:'ilc_peps01n',geo:'ES',freq:'A',unit:'PC',age:'TOTAL',sex:'T'};
+    if(indicator.id==='gini') indicator.query={provider:'Eurostat',dataset:'ilc_di12',geo:'ES',freq:'A',age:'TOTAL',statinfo:'GINI_HND'};
     const observations=await adapter(indicator);
     checked.push({id:indicator.id,status:observations.length?'dato disponible':'sin dato nuevo'});
     if(observations.length) incoming[indicator.id]=observations;

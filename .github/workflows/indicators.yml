@@ -34,6 +34,6 @@ jobs:
             echo "Sin cambios nuevos"
           else
             git commit -m "data: refresh socioeconomic indicators"
-            git pull --rebase origin main
+            git pull --rebase origin codex/employment-activity-preview
             git push
           fi

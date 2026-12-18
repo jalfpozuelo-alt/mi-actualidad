@@ -3743,11 +3743,71 @@
       "value": 25.7,
       "previousValue": null,
       "status": "verificado",
-      "sourceName": "INE · Encuesta de Condiciones de Vida",
-      "sourceUrl": "https://www.ine.es/dyngs/Prensa/ECV2025.htm",
+      "sourceName": "Eurostat · EU-SILC",
+      "sourceUrl": "https://ec.europa.eu/eurostat/databrowser/view/ilc_peps01n/default/table?lang=es",
       "period": "2025",
       "publishedAt": "2026-02-05",
       "observations": [
+        {
+          "period": "2015",
+          "value": 28.7,
+          "publishedAt": "2026-12-18",
+          "provisional": false
+        },
+        {
+          "period": "2016",
+          "value": 28.8,
+          "publishedAt": "2026-12-18",
+          "provisional": false
+        },
+        {
+          "period": "2017",
+          "value": 27.5,
+          "publishedAt": "2026-12-18",
+          "provisional": false
+        },
+        {
+          "period": "2018",
+          "value": 27.3,
+          "publishedAt": "2026-12-18",
+          "provisional": false
+        },
+        {
+          "period": "2019",
+          "value": 26.2,
+          "publishedAt": "2026-12-18",
+          "provisional": false
+        },
+        {
+          "period": "2020",
+          "value": 27,
+          "publishedAt": "2026-12-18",
+          "provisional": false
+        },
+        {
+          "period": "2021",
+          "value": 27.8,
+          "publishedAt": "2026-12-18",
+          "provisional": false
+        },
+        {
+          "period": "2022",
+          "value": 26,
+          "publishedAt": "2026-12-18",
+          "provisional": false
+        },
+        {
+          "period": "2023",
+          "value": 26.5,
+          "publishedAt": "2026-12-18",
+          "provisional": false
+        },
+        {
+          "period": "2024",
+          "value": 25.8,
+          "publishedAt": "2026-12-18",
+          "provisional": false
+        },
         {
           "period": "2025",
           "value": 25.7,
@@ -3756,11 +3816,13 @@
         }
       ],
       "query": {
-        "provider": "INE",
-        "cadence": "annual",
-        "endpoint": "https://www.ine.es/consul/serie.do?d=true&s=ECV5309",
-        "seriesId": "ECV5309",
-        "method": "ine-series"
+        "provider": "Eurostat",
+        "dataset": "ilc_peps01n",
+        "geo": "ES",
+        "freq": "A",
+        "unit": "PC",
+        "age": "TOTAL",
+        "sex": "T"
       },
       "schedule": {
         "nextReference": "2026",
@@ -3782,11 +3844,161 @@
       "value": -2.4,
       "previousValue": null,
       "status": "verificado",
-      "sourceName": "Eurostat",
-      "sourceUrl": "https://ec.europa.eu/eurostat/en/web/products-euro-indicators/w/2-21102026-ap",
+      "sourceName": "Eurostat · Government finance statistics",
+      "sourceUrl": "https://ec.europa.eu/eurostat/databrowser/view/gov_10dd_edpt1/default/table?lang=es",
       "period": "2025",
       "publishedAt": "2026-10-21",
       "observations": [
+        {
+          "period": "2000",
+          "value": -1.2,
+          "publishedAt": "2026-12-18",
+          "provisional": false
+        },
+        {
+          "period": "2001",
+          "value": -0.5,
+          "publishedAt": "2026-12-18",
+          "provisional": false
+        },
+        {
+          "period": "2002",
+          "value": -0.3,
+          "publishedAt": "2026-12-18",
+          "provisional": false
+        },
+        {
+          "period": "2003",
+          "value": -0.4,
+          "publishedAt": "2026-12-18",
+          "provisional": false
+        },
+        {
+          "period": "2004",
+          "value": -0.1,
+          "publishedAt": "2026-12-18",
+          "provisional": false
+        },
+        {
+          "period": "2005",
+          "value": 1.2,
+          "publishedAt": "2026-12-18",
+          "provisional": false
+        },
+        {
+          "period": "2006",
+          "value": 2.1,
+          "publishedAt": "2026-12-18",
+          "provisional": false
+        },
+        {
+          "period": "2007",
+          "value": 1.9,
+          "publishedAt": "2026-12-18",
+          "provisional": false
+        },
+        {
+          "period": "2008",
+          "value": -4.6,
+          "publishedAt": "2026-12-18",
+          "provisional": false
+        },
+        {
+          "period": "2009",
+          "value": -11.2,
+          "publishedAt": "2026-12-18",
+          "provisional": false
+        },
+        {
+          "period": "2010",
+          "value": -9.5,
+          "publishedAt": "2026-12-18",
+          "provisional": false
+        },
+        {
+          "period": "2011",
+          "value": -9.7,
+          "publishedAt": "2026-12-18",
+          "provisional": false
+        },
+        {
+          "period": "2012",
+          "value": -11.5,
+          "publishedAt": "2026-12-18",
+          "provisional": false
+        },
+        {
+          "period": "2013",
+          "value": -7.5,
+          "publishedAt": "2026-12-18",
+          "provisional": false
+        },
+        {
+          "period": "2014",
+          "value": -6,
+          "publishedAt": "2026-12-18",
+          "provisional": false
+        },
+        {
+          "period": "2015",
+          "value": -5.3,
+          "publishedAt": "2026-12-18",
+          "provisional": false
+        },
+        {
+          "period": "2016",
+          "value": -4.2,
+          "publishedAt": "2026-12-18",
+          "provisional": false
+        },
+        {
+          "period": "2017",
+          "value": -3.1,
+          "publishedAt": "2026-12-18",
+          "provisional": false
+        },
+        {
+          "period": "2018",
+          "value": -2.6,
+          "publishedAt": "2026-12-18",
+          "provisional": false
+        },
+        {
+          "period": "2019",
+          "value": -3.1,
+          "publishedAt": "2026-12-18",
+          "provisional": false
+        },
+        {
+          "period": "2020",
+          "value": -9.9,
+          "publishedAt": "2026-12-18",
+          "provisional": false
+        },
+        {
+          "period": "2021",
+          "value": -6.7,
+          "publishedAt": "2026-12-18",
+          "provisional": false
+        },
+        {
+          "period": "2022",
+          "value": -4.6,
+          "publishedAt": "2026-12-18",
+          "provisional": false
+        },
+        {
+          "period": "2023",
+          "value": -3.3,
+          "publishedAt": "2026-12-18",
+          "provisional": false
+        },
+        {
+          "period": "2024",
+          "value": -3.2,
+          "publishedAt": "2026-12-18",
+          "provisional": false
+        },
         {
           "period": "2025",
           "value": -2.4,
@@ -3796,10 +4008,11 @@
       ],
       "query": {
         "provider": "Eurostat",
-        "cadence": "annual",
-        "endpoint": "https://ec.europa.eu/eurostat/databrowser/view/gov_10dd_edpt1/default/table?lang=es",
-        "seriesId": "gov_10dd_edpt1",
-        "method": "eurostat"
+        "dataset": "gov_10dd_edpt1",
+        "geo": "ES",
+        "unit": "PC_GDP",
+        "na_item": "B9",
+        "sector": "S13"
       },
       "schedule": {
         "nextReference": "2026",
@@ -3866,6 +4079,132 @@
       "publishedAt": "2026-11-30",
       "observations": [
         {
+          "period": "2004",
+          "value": 31,
+          "publishedAt": "2026-12-18",
+          "provisional": false
+        },
+        {
+          "period": "2005",
+          "value": 32.2,
+          "publishedAt": "2026-12-18",
+          "provisional": false
+        },
+        {
+          "period": "2006",
+          "value": 31.9,
+          "publishedAt": "2026-12-18",
+          "provisional": false
+        },
+        {
+          "period": "2007",
+          "value": 31.9,
+          "publishedAt": "2026-12-18",
+          "provisional": false
+        },
+        {
+          "period": "2008",
+          "value": 32.4,
+          "publishedAt": "2026-12-18",
+          "provisional": false
+        },
+        {
+          "period": "2009",
+          "value": 32.9,
+          "publishedAt": "2026-12-18",
+          "provisional": false
+        },
+        {
+          "period": "2010",
+          "value": 33.5,
+          "publishedAt": "2026-12-18",
+          "provisional": false
+        },
+        {
+          "period": "2011",
+          "value": 34,
+          "publishedAt": "2026-12-18",
+          "provisional": false
+        },
+        {
+          "period": "2012",
+          "value": 34.2,
+          "publishedAt": "2026-12-18",
+          "provisional": false
+        },
+        {
+          "period": "2013",
+          "value": 33.7,
+          "publishedAt": "2026-12-18",
+          "provisional": false
+        },
+        {
+          "period": "2014",
+          "value": 34.7,
+          "publishedAt": "2026-12-18",
+          "provisional": false
+        },
+        {
+          "period": "2015",
+          "value": 34.6,
+          "publishedAt": "2026-12-18",
+          "provisional": false
+        },
+        {
+          "period": "2016",
+          "value": 34.5,
+          "publishedAt": "2026-12-18",
+          "provisional": false
+        },
+        {
+          "period": "2017",
+          "value": 34.1,
+          "publishedAt": "2026-12-18",
+          "provisional": false
+        },
+        {
+          "period": "2018",
+          "value": 33.2,
+          "publishedAt": "2026-12-18",
+          "provisional": false
+        },
+        {
+          "period": "2019",
+          "value": 33,
+          "publishedAt": "2026-12-18",
+          "provisional": false
+        },
+        {
+          "period": "2020",
+          "value": 32.1,
+          "publishedAt": "2026-12-18",
+          "provisional": false
+        },
+        {
+          "period": "2021",
+          "value": 33,
+          "publishedAt": "2026-12-18",
+          "provisional": false
+        },
+        {
+          "period": "2022",
+          "value": 32,
+          "publishedAt": "2026-12-18",
+          "provisional": false
+        },
+        {
+          "period": "2023",
+          "value": 31.5,
+          "publishedAt": "2026-12-18",
+          "provisional": false
+        },
+        {
+          "period": "2024",
+          "value": 31.2,
+          "publishedAt": "2026-12-18",
+          "provisional": false
+        },
+        {
           "period": "2025",
           "value": 30.8,
           "publishedAt": "2026-11-30",
@@ -3874,11 +4213,12 @@
         }
       ],
       "query": {
-        "provider": "INE",
-        "cadence": "annual",
-        "endpoint": "https://www.ine.es/dyngs/ODS/indicador.htm?id=7741",
-        "seriesId": null,
-        "method": "ine-series"
+        "provider": "Eurostat",
+        "dataset": "ilc_di12",
+        "geo": "ES",
+        "freq": "A",
+        "age": "TOTAL",
+        "statinfo": "GINI_HND"
       },
       "schedule": {
         "nextReference": "2026",

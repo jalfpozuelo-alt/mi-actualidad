@@ -32,5 +32,5 @@ jobs:
           git add public/data/socioeconomic-indicators.json
           if git diff --cached --quiet; then exit 0; fi
           git commit -m "data: update socioeconomic histories"
-          git pull --rebase origin main
+          git pull --rebase origin codex/employment-activity-preview
           git push

@@ -1,6 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
+import path from 'node:path';
 
 const data=JSON.parse(fs.readFileSync('public/data/socioeconomic-indicators.json','utf8'));
 const byId=id=>data.indicators.find(i=>i.id===id);
@@ -32,4 +33,19 @@ test('los históricos destinados a gráficos solo contienen ejercicios completos
   for(const id of ['tasa-paro-epa','pib-tasa-interanual','pib-real','pib-real-per-capita','inversion','tasa-empleo','tasa-temporalidad']){
     assert.ok(annual(byId(id)).every(o=>/^\d{4}$/.test(o.period)),id);
   }
+});
+test('la actualización manual está protegida y permanece en la rama de pruebas',()=>{
+  const component=fs.readFileSync(path.join('src','IndicadoresSocioeconomicos.tsx'),'utf8');
+  const endpoint=fs.readFileSync(path.join('api','refresh-indicators.ts'),'utf8');
+  const workflow=fs.readFileSync(path.join('.github','workflows','indicators.yml'),'utf8');
+  assert.match(component,/ACTUALIZAR INDICADORES/);
+  assert.match(endpoint,/validSession/);
+  assert.match(endpoint,/codex\/employment-activity-preview/);
+  assert.match(workflow,/origin codex\/employment-activity-preview/);
+});
+test('AROPE, déficit y Gini usan series estructuradas oficiales con histórico',()=>{
+  const a=byId('arope'),d=byId('deficit-publico'),g=byId('gini');
+  assert.equal(a.query.provider,'Eurostat'); assert.equal(a.query.dataset,'ilc_peps01n'); assert.ok(annual(a).length>=10);
+  assert.equal(d.query.provider,'Eurostat'); assert.equal(d.query.dataset,'gov_10dd_edpt1'); assert.ok(annual(d).length>=20);
+  assert.equal(g.query.provider,'Eurostat'); assert.equal(g.query.dataset,'ilc_di12'); assert.ok(annual(g).length>=15);
 });
