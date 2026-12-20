@@ -420,6 +420,17 @@ function collectObjects(value, out = []) {
   return out;
 }
 async function fetchIpcAnnual(indicator) {
+  const table = await fetch("https://servicios.ine.es/wstempus/js/ES/DATOS_TABLA/76134");
+  if (!table.ok) throw new Error(`INE IPC tabla 76134 no disponible (${table.status})`);
+  const series = await table.json();
+  const annualSeries = series.find((item) => /Nacional\. Índice general\. Variación anual/i.test(item.Nombre || ""));
+  if (annualSeries?.Data?.length) {
+    const months = ["", "enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre", "octubre", "noviembre", "diciembre"];
+    const rows = annualSeries.Data.map((item) => ({ period: String(item.Anyo), value: Number(item.Valor), publishedAt: new Date(item.Fecha).toISOString().slice(0, 10), officialPublishedAt: new Date(item.Fecha).toISOString().slice(0, 10), provisional: false })).filter((row) => /^\d{4}$/.test(row.period) && Number.isFinite(row.value));
+    const latest = annualSeries.Data[0];
+    if (latest) rows.push({ period: `${months[latest.FK_Periodo] || "mes"} de ${latest.Anyo}`, value: Number(latest.Valor), publishedAt: new Date(latest.Fecha).toISOString().slice(0, 10), officialPublishedAt: new Date(latest.Fecha).toISOString().slice(0, 10), provisional: false });
+    return rows;
+  }
   // Discover the latest definitive INE release instead of relying on a fixed month.
   const indexResponse = await fetch("https://www.ine.es/dyngs/Prensa/notasPrensa.htm?cid=1254736176802");
   if (!indexResponse.ok) throw new Error(`INE IPC índice no disponible (${indexResponse.status})`);
