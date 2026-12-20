@@ -225,8 +225,8 @@ function AffiliationDetail({ indicator }: { indicator: Indicator }) {
 }
 function FinancialAutonomyDetail({ indicator }: { indicator: Indicator }) {
   const [showData, setShowData] = useState(false);
-  const rows = (indicator.observations || []).filter((o) =>
-    /^\d{4}$/.test(o.period),
+  const rows = (indicator.observations || []).filter(
+    (o) => /^\d{4}$/.test(o.period) && Number(o.period) >= 2003,
   );
   const series = (
     key: "autonomyPct" | "dependencePct" | "contributionCoveragePct",
