@@ -3480,7 +3480,7 @@
     {
       "id": "equilibrio-financiero-seguridad-social",
       "group": "Empleo",
-      "name": "Equilibrio financiero de la Seguridad Social",
+      "name": "Autonomía financiera de la Seguridad Social",
       "unit": "millones de euros",
       "frequency": "Mensual acumulada",
       "value": 7207,
@@ -3503,7 +3503,14 @@
           "deviationPct": 3.5536949650646195,
           "coveragePct": 77.91945878512645,
           "transferSharePct": 21.7208704347412,
-          "balanceWithoutTransfers": -38409
+          "balanceWithoutTransfers": -38409,
+          "autonomyPct": 81.0609310513158,
+          "uncoveredPct": 18.939068948684195,
+          "dependencePct": 21.7208704347412,
+          "contributionCoveragePct": 77.91945878512645,
+          "contributionSharePct": 75.24546450169039,
+          "otherIncome": 6371,
+          "otherIncomeSharePct": 3.0336650635684017
         }
       ],
       "sourceName": "Seguridad Social · Ejecución presupuestaria",
@@ -3513,8 +3520,8 @@
         "method": "official-execution",
         "accounting": "derechos reconocidos netos y obligaciones reconocidas netas"
       },
-      "description": "Diferencia entre los ingresos y los gastos no financieros reconocidos del sistema en el periodo acumulado.",
-      "interpretation": "El saldo positivo indica que los ingresos no financieros reconocidos superan los gastos del periodo. La dependencia de transferencias y la cobertura mediante cotizaciones son magnitudes analíticas y no equivalen por sí solas a eficiencia o causalidad política."
+      "description": "Porcentaje del gasto no financiero que puede cubrirse con ingresos propios, excluyendo las transferencias estatales.",
+      "interpretation": "La autonomía financiera se calcula excluyendo las transferencias del Estado. Una mayor dependencia no implica necesariamente menor eficiencia: también puede responder a cambios legales y a obligaciones que se financian mediante impuestos."
     },
     {
       "id": "paro-registrado",

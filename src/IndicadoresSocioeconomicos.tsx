@@ -626,6 +626,52 @@ export default function IndicadoresSocioeconomicos(props: {
                       </p>
                     )}
                     <p>{publicationLabel(i)}</p>
+                    {i.id === "equilibrio-financiero-seguridad-social" &&
+                      i.observations?.[0] && (
+                        <div className="indicatorFinancialSummary">
+                          <p>
+                            <strong>Autonomía financiera:</strong>{" "}
+                            {formatNumber(
+                              (
+                                i.observations[0] as Observation & {
+                                  autonomyPct: number;
+                                }
+                              ).autonomyPct,
+                            )}{" "}
+                            % del gasto cubierto sin transferencias estatales.
+                          </p>
+                          <p>
+                            <strong>Dependencia estatal:</strong>{" "}
+                            {formatNumber(
+                              (
+                                i.observations[0] as Observation & {
+                                  dependencePct: number;
+                                }
+                              ).dependencePct,
+                            )}{" "}
+                            % de los ingresos.
+                          </p>
+                          <p>
+                            <strong>Cotizaciones:</strong>{" "}
+                            {formatNumber(
+                              (
+                                i.observations[0] as Observation & {
+                                  contributions: number;
+                                }
+                              ).contributions,
+                            )}{" "}
+                            M€ · cobertura por cotizaciones:{" "}
+                            {formatNumber(
+                              (
+                                i.observations[0] as Observation & {
+                                  contributionCoveragePct: number;
+                                }
+                              ).contributionCoveragePct,
+                            )}{" "}
+                            %.
+                          </p>
+                        </div>
+                      )}
                     <details className="indicatorDescription">
                       <summary>Cómo interpretarlo</summary>
                       <div>
