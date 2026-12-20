@@ -170,38 +170,11 @@ function annualAffiliation(observations: Observation[]): Observation[] {
     provisional: rows.length < 12,
   }));
 }
-function affiliationCsv(observations: Observation[]) {
-  const head =
-    "Periodo,Afiliación media,Variación mensual,Variación interanual\n";
-  return (
-    head +
-    observations
-      .map((o) =>
-        [
-          o.period,
-          o.value,
-          o.monthlyChange ?? "",
-          o.yearlyChangePct ?? "",
-        ].join(","),
-      )
-      .join("\n")
-  );
-}
 function AffiliationDetail({ indicator }: { indicator: Indicator }) {
   const rows = indicator.originalObservations || [];
   const annual = annualAffiliation(rows);
   const latest = rows.at(-1);
-  const download = () => {
-    const blob = new Blob([affiliationCsv(rows)], {
-      type: "text/csv;charset=utf-8",
-    });
-    const url = URL.createObjectURL(blob);
-    const a = document.createElement("a");
-    a.href = url;
-    a.download = "afiliacion-seguridad-social.csv";
-    a.click();
-    URL.revokeObjectURL(url);
-  };
+  const [showData, setShowData] = useState(false);
   return (
     <div
       className="affiliationDetail"
@@ -227,57 +200,25 @@ function AffiliationDetail({ indicator }: { indicator: Indicator }) {
           .
         </p>
       )}
-      <h5>Evolución mensual</h5>
-      <LineChart observations={rows.slice(-60)} />
-      <h5>Media anual</h5>
+      <h5>Media anual de afiliación</h5>
       <LineChart observations={annual} />
-      <h5>Variación interanual</h5>
-      <LineChart
-        observations={rows
-          .filter((o) => o.yearlyChangePct != null)
-          .slice(-60)
-          .map((o) => ({ ...o, value: o.yearlyChangePct as number }))}
-      />
-      <h5>Variación mensual (personas)</h5>
-      <LineChart
-        observations={rows
-          .filter((o) => o.monthlyChange != null)
-          .slice(-60)
-          .map((o) => ({ ...o, value: o.monthlyChange as number }))}
-      />
-      <h5>Estacionalidad · últimos cinco años</h5>
-      <LineChart observations={rows.slice(-60)} />
-      <button type="button" className="indicatorDataToggle" onClick={download}>
-        DESCARGAR CSV
+      <button
+        type="button"
+        className="indicatorDataToggle"
+        onClick={() => setShowData((value) => !value)}
+      >
+        {showData ? "OCULTAR DATOS" : "VER DATOS"}
       </button>
-      <table className="indicatorHistoryTable">
-        <thead>
-          <tr>
-            <th>Periodo</th>
-            <th>Afiliados</th>
-            <th>Mensual</th>
-            <th>Interanual</th>
-          </tr>
-        </thead>
-        <tbody>
-          {rows.slice(-24).map((o) => (
-            <tr key={o.period}>
-              <td>{o.period}</td>
-              <td>{formatNumber(o.value)}</td>
-              <td>
-                {o.monthlyChangePct == null
-                  ? "—"
-                  : `${formatNumber(o.monthlyChangePct)} %`}
-              </td>
-              <td>
-                {o.yearlyChangePct == null
-                  ? "—"
-                  : `${formatNumber(o.yearlyChangePct)} %`}
-              </td>
-            </tr>
+      {showData && (
+        <ul className="indicatorHistory">
+          {annual.map((o) => (
+            <li key={o.period}>
+              {o.period}: <strong>{formatNumber(o.value)}</strong>
+              {o.provisional ? " · provisional" : ""}
+            </li>
           ))}
-        </tbody>
-      </table>
+        </ul>
+      )}
     </div>
   );
 }
