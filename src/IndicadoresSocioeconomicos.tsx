@@ -685,14 +685,19 @@ export default function IndicadoresSocioeconomicos(props: {
                     )}
                     <p>{publicationLabel(i)}</p>
                     {i.id === "equilibrio-financiero-seguridad-social" &&
-                      i.observations?.[0] && (
+                      (i.observations?.find((o) =>
+                        /2026/.test(String(o.period)),
+                      ) ||
+                        i.observations?.at(-1)) && (
                         <div className="indicatorFinancialSummary">
                           <p>
                             <strong>Autonomía financiera</strong>
                             <br />
                             {formatNumber(
                               (
-                                i.observations[0] as Observation & {
+                                (i.observations.find((o) =>
+                                  /2026/.test(String(o.period)),
+                                ) || i.observations.at(-1)) as Observation & {
                                   autonomyPct: number;
                                 }
                               ).autonomyPct,
@@ -707,7 +712,9 @@ export default function IndicadoresSocioeconomicos(props: {
                             <br />
                             {formatNumber(
                               (
-                                i.observations[0] as Observation & {
+                                (i.observations.find((o) =>
+                                  /2026/.test(String(o.period)),
+                                ) || i.observations.at(-1)) as Observation & {
                                   dependencePct: number;
                                 }
                               ).dependencePct,
@@ -720,7 +727,9 @@ export default function IndicadoresSocioeconomicos(props: {
                             <br />
                             {formatNumber(
                               (
-                                i.observations[0] as Observation & {
+                                (i.observations.find((o) =>
+                                  /2026/.test(String(o.period)),
+                                ) || i.observations.at(-1)) as Observation & {
                                   contributionCoveragePct: number;
                                 }
                               ).contributionCoveragePct,
