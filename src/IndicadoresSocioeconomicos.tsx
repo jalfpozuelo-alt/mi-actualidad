@@ -39,6 +39,7 @@ type Indicator = {
   description?: string;
   interpretation?: string;
   originalObservations?: Observation[];
+  comparison?: { period: string; ipc: number; pensionRevaluation: number; provisional?: boolean }[];
   historicalCoverage?: {
     first: string;
     last: string;
@@ -78,6 +79,7 @@ const GRAPHABLE_IDS = new Set([
   "tasa-empleo",
   "tasa-temporalidad",
   "ipc-general",
+  "ipc-pensiones-comparativa",
   "ipc-general",
   "coste-salarial-real",
   "vivienda",
@@ -173,6 +175,19 @@ function annualAffiliation(observations: Observation[]): Observation[] {
     provisional: rows.length < 12,
   }));
 }
+function PensionIpcComparison({ indicator }: { indicator: Indicator }) {
+  const rows = [...(indicator.comparison || [])].sort((a, b) => Number(a.period) - Number(b.period));
+  const host = useRef<HTMLDivElement>(null);
+  useEffect(() => {
+    if (!host.current || !rows.length) return;
+    const chart = echarts.init(host.current);
+    chart.setOption({ animation: false, tooltip: { trigger: "axis" }, legend: { data: ["IPC", "Revalorización de pensiones"] }, xAxis: { type: "category", data: rows.map(r => r.period) }, yAxis: { type: "value", axisLabel: { formatter: "{value}%" } }, series: [{ name: "IPC", type: "line", data: rows.map(r => r.ipc), lineStyle: { color: "#1e5fae", width: 3 }, itemStyle: { color: "#1e5fae" } }, { name: "Revalorización de pensiones", type: "line", data: rows.map(r => r.pensionRevaluation), lineStyle: { color: "#c73d4b", width: 3 }, itemStyle: { color: "#c73d4b" } }] });
+    const resize = () => chart.resize(); window.addEventListener("resize", resize);
+    return () => { window.removeEventListener("resize", resize); chart.dispose(); };
+  }, [rows]);
+  return <><div ref={host} style={{ width: "100%", height: 300 }} /><ul className="indicatorHistory">{rows.map(r => <li key={r.period}>{r.period}: IPC <strong>{formatNumber(r.ipc)}%</strong> · pensiones <strong>{formatNumber(r.pensionRevaluation)}%</strong>{r.provisional ? " · provisional" : ""}</li>)}</ul></>;
+}
+
 function AffiliationDetail({ indicator }: { indicator: Indicator }) {
   const rows = indicator.originalObservations || [];
   const annual = annualAffiliation(rows);
@@ -792,7 +807,7 @@ export default function IndicadoresSocioeconomicos(props: {
                             <FinancialAutonomyDetail indicator={i} />
                           ) : historyOpen[i.id] ? (
                             <>
-                              <LineChart observations={historyFor(i)} />
+                              {i.id === "ipc-pensiones-comparativa" ? <PensionIpcComparison indicator={i} /> : <LineChart observations={historyFor(i)} />}
                               <button
                                 type="button"
                                 className="indicatorDataToggle"
