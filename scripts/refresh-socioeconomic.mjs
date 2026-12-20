@@ -420,6 +420,24 @@ function collectObjects(value, out = []) {
   return out;
 }
 async function fetchIpcAnnual(indicator) {
+  // Discover the latest definitive INE release instead of relying on a fixed month.
+  const indexResponse = await fetch("https://www.ine.es/dyngs/Prensa/notasPrensa.htm?cid=1254736176802");
+  if (!indexResponse.ok) throw new Error(`INE IPC índice no disponible (${indexResponse.status})`);
+  const indexHtml = await indexResponse.text();
+  const releases = [...indexHtml.matchAll(/href=["']([^"']*IPC\d{4}\.htm[^"']*)["']/gi)].map((m) => new URL(m[1], "https://www.ine.es").href);
+  const releaseUrl = [...new Set(releases)].sort().at(-1);
+  if (releaseUrl) {
+    const release = await fetch(releaseUrl);
+    if (!release.ok) throw new Error(`INE IPC nota no disponible (${release.status})`);
+    const text = (await release.text()).replace(/<[^>]+>/g, " ").replace(/&nbsp;/g, " ").replace(/\s+/g, " ");
+    const match = text.match(/tasa de variaci[oó]n anual del IPC[\s\S]{0,180}?se situ[oó] en el\s*([\d.,]+)%/i);
+    const title = releaseUrl.match(/IPC(\d{2})(\d{2})\.htm/i);
+    if (match && title) {
+      const month = Number(title[1]); const year = `20${title[2]}`;
+      const names = ["", "enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre", "octubre", "noviembre", "diciembre"];
+      return [{ period: `${names[month]} de ${year}`, value: parseLocalizedNumber(match[1]), publishedAt: new Date().toISOString().slice(0, 10), officialPublishedAt: new Date().toISOString().slice(0, 10), provisional: false, sourceUrl: releaseUrl }];
+    }
+  }
   const pages = await Promise.all(
     [1, 2, 3, 4].map(async (page) => {
       const response = await fetch(

@@ -1,0 +1,18 @@
+import fs from "node:fs/promises";
+const index = await (await fetch("https://www.ine.es/dyngs/Prensa/notasPrensa.htm?cid=1254736176802")).text();
+const urls = [...index.matchAll(/href=["']([^"']*IPC\d{4}\.htm[^"']*)["']/gi)].map((m) => new URL(m[1], "https://www.ine.es").href);
+const url = [...new Set(urls)].sort().at(-1);
+const text = (await (await fetch(url)).text()).replace(/<[^>]+>/g, " ").replace(/&nbsp;/g, " ").replace(/\s+/g, " ");
+const match = text.match(/tasa de variaci[oó]n anual del IPC[\s\S]{0,180}?se situ[oó] en el\s*([\d.,]+)%/i);
+const code = url.match(/IPC(\d{2})(\d{2})\.htm/i);
+if (!match || !code) throw new Error("No se pudo identificar la última nota IPC");
+const months = ["", "enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre", "octubre", "noviembre", "diciembre"];
+const period = `${months[Number(code[1])]} de 20${code[2]}`;
+const value = Number(match[1].replace(/\./g, "").replace(",", "."));
+const data = JSON.parse(await fs.readFile("public/data/socioeconomic-indicators.json", "utf8"));
+const indicator = data.indicators.find((i) => i.id === "ipc-general");
+const publishedAt = new Date().toISOString().slice(0, 10);
+indicator.value = value; indicator.period = period; indicator.publishedAt = publishedAt; indicator.officialPublishedAt = publishedAt; indicator.sourceUrl = url;
+indicator.observations = [...indicator.observations.filter((o) => o.period !== period), { period, value, publishedAt, officialPublishedAt: publishedAt, provisional: false }];
+await fs.writeFile("public/data/socioeconomic-indicators.json", JSON.stringify(data, null, 2) + "\n");
+console.log(JSON.stringify({ url, period, value }));
