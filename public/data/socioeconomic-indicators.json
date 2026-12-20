@@ -7835,7 +7835,7 @@
       "name": "IPC general · Inflación",
       "unit": "% interanual",
       "frequency": "Mensual",
-      "value": 4,
+      "value": 4.9,
       "previousValue": null,
       "status": "verificado",
       "sourceName": "INE · IPC",
@@ -7852,8 +7852,8 @@
         "nextWindow": "Indicador adelantado a finales de diciembre; definitivo en enero de 2027",
         "scheduleNote": "Publicación mensual del IPC"
       },
-      "period": "Noviembre de 2026",
-      "publishedAt": "2026-12-15",
+      "period": "Octubre de 2026",
+      "publishedAt": "2026-11-13",
       "latestMonthly": {
         "period": "Noviembre de 2026",
         "value": -0.6,
@@ -7863,6 +7863,15 @@
         "sourceUrl": "https://www.ine.es/prensa/ipc_tabla.htm"
       },
       "observations": [
+        {
+          "period": "Noviembre de 2026",
+          "value": 4,
+          "publishedAt": "2026-12-20",
+          "provisional": true,
+          "ingestedAt": "2026-12-20T16:23:22.165Z",
+          "revised": false,
+          "statisticalChangeAt": "2026-12-20"
+        },
         {
           "period": "Octubre de 2026",
           "value": 4.9,
