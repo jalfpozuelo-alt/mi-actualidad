@@ -98,6 +98,7 @@ function changedInLatestUpdate(i: Indicator, snapshotDate: string) {
   return age >= 0 && age < 3;
 }
 const ANNUAL_GRAPH_IDS = new Set([
+  "ipc-general",
   "tasa-paro-epa",
   "pib-tasa-interanual",
   "pib-real",
