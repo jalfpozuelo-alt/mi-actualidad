@@ -78,6 +78,7 @@ const GRAPHABLE_IDS = new Set([
   "tasa-empleo",
   "tasa-temporalidad",
   "ipc-general",
+  "ipc-general",
   "coste-salarial-real",
   "vivienda",
   "deuda-publica",
