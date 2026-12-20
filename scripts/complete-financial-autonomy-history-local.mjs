@@ -22,7 +22,7 @@ function parse(file) {
   return JSON.parse(out.trim().replaceAll("'", '"').replaceAll("None", 'null'));
 }
 const read = (key) => parse(`${tmp}/${key}.xlsx`);
-function extract(rows, label) { const header = rows.find((r) => r.length > 3 && r.slice(1).some((x) => /(1995|2000|2003|2010|2011|2019|2025)/.test(String(x)))); if (!header) throw new Error("No se encontró cabecera anual"); const years = header.slice(1).map((x) => String(x).match(/(19|20)\d{2}/)?.[0]); const row = rows.find((r) => String(r[0] || "").trim().toLowerCase() === label); if (!row) throw new Error(`No se encontró ${label}`); return Object.fromEntries(years.map((y, i) => [y, Number(row[i + 1]) / 1000]).filter(([y, v]) => y && Number.isFinite(v))); }
+function extract(rows, label) { const header = rows.find((r) => r.length > 3 && r.slice(1).filter((x) => /LIQUIDACI/i.test(String(x))).length >= 2); if (!header) throw new Error("No se encontró cabecera de liquidación"); const row = rows.find((r) => String(r[0] || "").trim().toLowerCase() === label); if (!row) throw new Error(`No se encontró ${label}`); const out = {}; header.slice(1).forEach((cell, i) => { if (!/LIQUIDACI/i.test(String(cell))) return; const year = String(cell).match(/(19|20)\d{2}/)?.[0]; const value = Number(row[i + 1]) / 1000; if (year && Number.isFinite(value) && out[year] === undefined) out[year] = value; }); return out; }
 const incomeTables = ["c41", "c42", "c43", "c44"].map(read);
 const expenseTables = ["c101", "c102", "c103", "c104"].map(read);
 const merge = (tables, label) => Object.assign({}, ...tables.map((rows) => extract(rows, label)));
