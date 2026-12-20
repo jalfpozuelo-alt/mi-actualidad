@@ -138,6 +138,30 @@ async function fetchSeguridadSocial(indicator) {
   incoming.historicalSourceUrl = history.sourceUrl;
   return incoming;
 }
+async function fetchFinancialAutonomy(indicator) {
+  const response = await fetch(indicator.sourceUrl, { headers: { "user-agent": "Mozilla/5.0" } });
+  if (!response.ok) throw new Error(`Seguridad Social: ejecución HTTP ${response.status}`);
+  const text = (await response.text()).replace(/<[^>]+>/g, " ").replace(/&nbsp;/g, " ").replace(/\s+/g, " ");
+  const number = (pattern, label) => {
+    const match = text.match(pattern);
+    if (!match) throw new Error(`Seguridad Social: no se encontró ${label}`);
+    const value = Number(match[1].replace(/\./g, "").replace(",", "."));
+    if (!Number.isFinite(value)) throw new Error(`Seguridad Social: ${label} no numérico`);
+    return value;
+  };
+  const income = number(/ingresos no financieros[^\d]{0,80}([\d.]+(?:,\d+)?)/i, "ingresos");
+  const expenses = number(/gastos no financieros[^\d]{0,80}([\d.]+(?:,\d+)?)/i, "gastos");
+  const contributions = number(/cotizaciones[^\d]{0,100}([\d.]+(?:,\d+)?)/i, "cotizaciones");
+  const transfers = number(/transferencias del Estado[^\d]{0,100}([\d.]+(?:,\d+)?)/i, "transferencias");
+  const published = text.match(/(\d{2})\/(\d{2})\/(20\d{2})/);
+  const publishedAt = published ? `${published[3]}-${published[2]}-${published[1]}` : new Date().toISOString().slice(0, 10);
+  const period = text.match(/hasta\s+([A-Za-zÁÉÍÓÚáéíóú]+)\s+(20\d{2})/i);
+  const periodLabel = period ? `${period[1]} ${period[2]}` : indicator.period;
+  const ownIncome = income - transfers;
+  return [{ period: periodLabel, value: income - expenses, income, expenses, contributions, transfers,
+    autonomyPct: ownIncome / expenses * 100, dependencePct: transfers / income * 100,
+    contributionCoveragePct: contributions / expenses * 100, publishedAt, officialPublishedAt: publishedAt, provisional: true }];
+}
 const PAGE_RULES = {
   "pib-real": {
     label: "PIB real",
@@ -464,6 +488,7 @@ const adapters = {
   "ipc-general": fetchIpcAnnual,
   "paro-registrado": fetchSepe,
   afiliacion: fetchSeguridadSocial,
+  "equilibrio-financiero-seguridad-social": fetchFinancialAutonomy,
   ...Object.fromEntries(
     Object.keys(PAGE_RULES).map((id) => [id, fetchReleaseValue]),
   ),

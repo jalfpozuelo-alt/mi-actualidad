@@ -3491,6 +3491,90 @@
       "officialPublishedAt": "2026-11-30",
       "observations": [
         {
+          "period": "2019",
+          "value": -16713.818889999995,
+          "income": 141300.16563,
+          "expenses": 158013.98452,
+          "contributions": 124254.90796,
+          "transfers": 15687.3602,
+          "provisional": false,
+          "officialPublishedAt": "2020-01-01",
+          "autonomyPct": 79.49473953939884,
+          "dependencePct": 11.102152732841066,
+          "contributionCoveragePct": 78.63538682190051,
+          "source": "Seguridad Social · cuadros C4.4/C10.4"
+        },
+        {
+          "period": "2020",
+          "value": -15344.370200000005,
+          "income": 156859.45053,
+          "expenses": 172203.82073,
+          "contributions": 119952.25319,
+          "transfers": 35847.42374,
+          "provisional": false,
+          "officialPublishedAt": "2021-01-01",
+          "autonomyPct": 70.27255625166174,
+          "dependencePct": 22.85321261733225,
+          "contributionCoveragePct": 69.65713808294316,
+          "source": "Seguridad Social · cuadros C4.4/C10.4"
+        },
+        {
+          "period": "2021",
+          "value": -11247.031939999986,
+          "income": 169060.56653,
+          "expenses": 180307.59847,
+          "contributions": 131856.51103,
+          "transfers": 36158.9116,
+          "provisional": false,
+          "officialPublishedAt": "2022-01-01",
+          "autonomyPct": 73.70829408063605,
+          "dependencePct": 21.388140559427,
+          "contributionCoveragePct": 73.12864912453404,
+          "source": "Seguridad Social · cuadros C4.4/C10.4"
+        },
+        {
+          "period": "2022",
+          "value": -9733.49768999999,
+          "income": 178197.11489,
+          "expenses": 187930.61258,
+          "contributions": 140247.67987,
+          "transfers": 36581.81864,
+          "provisional": false,
+          "officialPublishedAt": "2023-01-01",
+          "autonomyPct": 75.35509745104244,
+          "dependencePct": 20.528850123405046,
+          "contributionCoveragePct": 74.62737333987995,
+          "source": "Seguridad Social · cuadros C4.4/C10.4"
+        },
+        {
+          "period": "2023",
+          "value": -8419.170209999982,
+          "income": 195298.33454,
+          "expenses": 203717.50475,
+          "contributions": 154399.60275,
+          "transfers": 39345.31901,
+          "provisional": false,
+          "officialPublishedAt": "2024-01-01",
+          "autonomyPct": 76.5535665289951,
+          "dependencePct": 20.146264484370956,
+          "contributionCoveragePct": 75.79103373540609,
+          "source": "Seguridad Social · cuadros C4.4/C10.4"
+        },
+        {
+          "period": "2024",
+          "value": -15802.302920000016,
+          "income": 210673.71998,
+          "expenses": 226476.0229,
+          "contributions": 165577.0653,
+          "transfers": 43134.69297,
+          "provisional": false,
+          "officialPublishedAt": "2025-01-01",
+          "autonomyPct": 73.97649643643578,
+          "dependencePct": 20.474643431603585,
+          "contributionCoveragePct": 73.11019647016239,
+          "source": "Seguridad Social · cuadros C4.4/C10.4"
+        },
+        {
           "period": "Enero–octubre 2026",
           "value": 7207,
           "publishedAt": "2026-11-30",
@@ -3521,7 +3605,13 @@
         "accounting": "derechos reconocidos netos y obligaciones reconocidas netas"
       },
       "description": "Porcentaje del gasto no financiero que puede cubrirse con ingresos propios, excluyendo las transferencias estatales.",
-      "interpretation": "La autonomía financiera se calcula excluyendo las transferencias del Estado. Una mayor dependencia no implica necesariamente menor eficiencia: también puede responder a cambios legales y a obligaciones que se financian mediante impuestos."
+      "interpretation": "La autonomía financiera se calcula excluyendo las transferencias del Estado. Una mayor dependencia no implica necesariamente menor eficiencia: también puede responder a cambios legales y a obligaciones que se financian mediante impuestos.",
+      "historicalCoverage": {
+        "first": "2019",
+        "last": "2024",
+        "observations": 6,
+        "source": "C4.4 y C10.4, liquidaciones consolidadas"
+      }
     },
     {
       "id": "paro-registrado",

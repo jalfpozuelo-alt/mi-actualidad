@@ -68,6 +68,7 @@ function publicationLabel(i: Indicator) {
     : "Fecha oficial de publicación no disponible";
 }
 const GRAPHABLE_IDS = new Set([
+  "equilibrio-financiero-seguridad-social",
   "afiliacion",
   "tasa-paro-epa",
   "pib-tasa-interanual",
@@ -215,6 +216,61 @@ function AffiliationDetail({ indicator }: { indicator: Indicator }) {
             <li key={o.period}>
               {o.period}: <strong>{formatNumber(o.value)}</strong>
               {o.provisional ? " · provisional" : ""}
+            </li>
+          ))}
+        </ul>
+      )}
+    </div>
+  );
+}
+function FinancialAutonomyDetail({ indicator }: { indicator: Indicator }) {
+  const [showData, setShowData] = useState(false);
+  const rows = (indicator.observations || []).filter((o) =>
+    /^\d{4}$/.test(o.period),
+  );
+  const series = (
+    key: "autonomyPct" | "dependencePct" | "contributionCoveragePct",
+  ) =>
+    rows.map((o) => ({
+      ...o,
+      value: (o as Observation & Record<string, number>)[key],
+    }));
+  return (
+    <div className="affiliationDetail">
+      <h5>Autonomía financiera</h5>
+      <LineChart observations={series("autonomyPct")} />
+      <h5>Dependencia estatal</h5>
+      <LineChart observations={series("dependencePct")} />
+      <h5>Cobertura mediante cotizaciones</h5>
+      <LineChart observations={series("contributionCoveragePct")} />
+      <button
+        type="button"
+        className="indicatorDataToggle"
+        onClick={() => setShowData((v) => !v)}
+      >
+        {showData ? "OCULTAR DATOS" : "VER DATOS"}
+      </button>
+      {showData && (
+        <ul className="indicatorHistory">
+          {rows.map((o) => (
+            <li key={o.period}>
+              {o.period}: autonomía{" "}
+              <strong>
+                {formatNumber(
+                  (o as Observation & Record<string, number>).autonomyPct,
+                )}{" "}
+                %
+              </strong>{" "}
+              · dependencia{" "}
+              {formatNumber(
+                (o as Observation & Record<string, number>).dependencePct,
+              )}{" "}
+              % · cobertura{" "}
+              {formatNumber(
+                (o as Observation & Record<string, number>)
+                  .contributionCoveragePct,
+              )}{" "}
+              %
             </li>
           ))}
         </ul>
@@ -719,6 +775,10 @@ export default function IndicadoresSocioeconomicos(props: {
                           </button>
                           {historyOpen[i.id] && i.id === "afiliacion" ? (
                             <AffiliationDetail indicator={i} />
+                          ) : historyOpen[i.id] &&
+                            i.id ===
+                              "equilibrio-financiero-seguridad-social" ? (
+                            <FinancialAutonomyDetail indicator={i} />
                           ) : historyOpen[i.id] ? (
                             <>
                               <LineChart observations={historyFor(i)} />
