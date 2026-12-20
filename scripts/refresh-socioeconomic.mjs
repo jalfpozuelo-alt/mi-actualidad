@@ -1,6 +1,7 @@
 import fs from "node:fs/promises";
 import { inflateRawSync } from "node:zlib";
 import { mergeIndicatorDataset } from "./indicator-history.mjs";
+import { mergeFinancialAnnualObservations } from "./financial-autonomy-adapter.mjs";
 const DATA = "public/data/socioeconomic-indicators.json";
 async function fetchEurostatDeficit(indicator) {
   return fetchEurostatSeries("gov_10dd_edpt1", {
@@ -158,9 +159,14 @@ async function fetchFinancialAutonomy(indicator) {
   const period = text.match(/hasta\s+([A-Za-zÁÉÍÓÚáéíóú]+)\s+(20\d{2})/i);
   const periodLabel = period ? `${period[1]} ${period[2]}` : indicator.period;
   const ownIncome = income - transfers;
-  return [{ period: periodLabel, value: income - expenses, income, expenses, contributions, transfers,
+  const current = { period: periodLabel, value: income - expenses, income, expenses, contributions, transfers,
     autonomyPct: ownIncome / expenses * 100, dependencePct: transfers / income * 100,
-    contributionCoveragePct: contributions / expenses * 100, publishedAt, officialPublishedAt: publishedAt, provisional: true }];
+    contributionCoveragePct: contributions / expenses * 100, publishedAt, officialPublishedAt: publishedAt, provisional: true };
+  // Annual rows already recovered from the official C4/C10 files are carried
+  // through the same adapter; a future annual source row with the same period
+  // replaces the provisional one instead of creating a duplicate.
+  const annual = mergeFinancialAnnualObservations(indicator.observations, []).filter((row) => /^\d{4}$/.test(String(row.period)));
+  return [...annual, current];
 }
 const PAGE_RULES = {
   "pib-real": {
