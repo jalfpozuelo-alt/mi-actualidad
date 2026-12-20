@@ -591,13 +591,15 @@ export default function IndicadoresSocioeconomicos(props: {
                         </span>
                       )}
                     </h4>
-                    <strong
-                      className={`indicatorValue indicatorValue--${trendFor(i).tone}`}
-                    >
-                      {i.value === null
-                        ? "Pendiente de fuente oficial"
-                        : formatNumber(accumulatedGdp(i).value)}
-                    </strong>
+                    {i.id !== "equilibrio-financiero-seguridad-social" && (
+                      <strong
+                        className={`indicatorValue indicatorValue--${trendFor(i).tone}`}
+                      >
+                        {i.value === null
+                          ? "Pendiente de fuente oficial"
+                          : formatNumber(accumulatedGdp(i).value)}
+                      </strong>
+                    )}
                     {(() => {
                       const trend = trendFor(i);
                       return (
@@ -630,7 +632,8 @@ export default function IndicadoresSocioeconomicos(props: {
                       i.observations?.[0] && (
                         <div className="indicatorFinancialSummary">
                           <p>
-                            <strong>Autonomía financiera:</strong>{" "}
+                            <strong>Autonomía financiera</strong>
+                            <br />
                             {formatNumber(
                               (
                                 i.observations[0] as Observation & {
@@ -638,10 +641,14 @@ export default function IndicadoresSocioeconomicos(props: {
                                 }
                               ).autonomyPct,
                             )}{" "}
-                            % del gasto cubierto sin transferencias estatales.
+                            %<br />
+                            <small>
+                              Gasto cubierto sin transferencias estatales.
+                            </small>
                           </p>
                           <p>
-                            <strong>Dependencia estatal:</strong>{" "}
+                            <strong>Dependencia estatal</strong>
+                            <br />
                             {formatNumber(
                               (
                                 i.observations[0] as Observation & {
@@ -649,18 +656,12 @@ export default function IndicadoresSocioeconomicos(props: {
                                 }
                               ).dependencePct,
                             )}{" "}
-                            % de los ingresos.
+                            %<br />
+                            <small>Ingresos procedentes del Estado.</small>
                           </p>
                           <p>
-                            <strong>Cotizaciones:</strong>{" "}
-                            {formatNumber(
-                              (
-                                i.observations[0] as Observation & {
-                                  contributions: number;
-                                }
-                              ).contributions,
-                            )}{" "}
-                            M€ · cobertura por cotizaciones:{" "}
+                            <strong>Cobertura mediante cotizaciones</strong>
+                            <br />
                             {formatNumber(
                               (
                                 i.observations[0] as Observation & {
@@ -668,7 +669,13 @@ export default function IndicadoresSocioeconomicos(props: {
                                 }
                               ).contributionCoveragePct,
                             )}{" "}
-                            %.
+                            %<br />
+                            <small>Gasto cubierto mediante cotizaciones.</small>
+                          </p>
+                          <p>
+                            Estas tasas no tienen que sumar 100: autonomía y
+                            cobertura se calculan sobre el gasto; dependencia,
+                            sobre los ingresos.
                           </p>
                         </div>
                       )}
