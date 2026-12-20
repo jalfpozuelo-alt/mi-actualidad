@@ -4,6 +4,8 @@ El catálogo está en `public/data/socioeconomic-indicators.json` y contiene 26 
 
 Las fuentes incluyen INE, Seguridad Social, SEPE, Eurostat e IGAE según el indicador. Las fórmulas específicas están declaradas en cada registro y sus adaptadores en `scripts/refresh-socioeconomic.mjs`.
 
+El catálogo actual conserva 21 indicadores: se retiraron Producción industrial, Comercio minorista, Productividad por hora, Inversión y Coste salarial. El IPC usa la tabla INE 76134 para recuperar la variación anual y mantiene el último dato mensual oficial.
+
 ## Seguridad Social
 
 La ficha «Autonomía financiera de la Seguridad Social» conserva tres series: autonomía, dependencia estatal y cobertura mediante cotizaciones. Los gráficos principales comienzan en 2003. 2025 está incorporado como ejecución provisional de diciembre y 2026 como acumulado corriente separado.
