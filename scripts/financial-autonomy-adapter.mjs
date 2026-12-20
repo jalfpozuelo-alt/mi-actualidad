@@ -17,3 +17,4 @@ export function buildFinancialAnnualRow({ period, income, expenses, contribution
     provisional: Boolean(provisional), source,
   };
 }
+
