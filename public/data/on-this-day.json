@@ -1,915 +1,562 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "source": "Wikimedia",
   "items": [
     {
-      "text": "Tras 6 años, 1 mes y 7 días desde su última actualización, la versión 2.2 de Geometry Dash es lanzada en las plataformas de Steam, Play Store y App Store; convirtiéndose, de esta manera, en la actualización con el mayor tiempo de espera y expectativas en la historia del juego, siendo una tendencia a nivel mundial.",
-      "pages": [
-        {
-          "type": "standard",
-          "title": "Geometry_Dash",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Geometry Dash</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q16190030",
-          "titles": {
-            "canonical": "Geometry_Dash",
-            "normalized": "Geometry Dash",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Geometry Dash</span></span>"
-          },
-          "pageid": 7192102,
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "176747701",
-          "tid": "ef54978e-f7e7-11f1-9978-03d4078aa70b",
-          "timestamp": "2026-12-14T17:58:15Z",
-          "description": "videojuego de 2013",
-          "description_source": "central",
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Geometry_Dash",
-              "revisions": "https://es.wikipedia.org/wiki/Geometry_Dash?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Geometry_Dash?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Geometry_Dash"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Geometry_Dash",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Geometry_Dash",
-              "edit": "https://es.wikipedia.org/wiki/Geometry_Dash?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Geometry_Dash"
-            }
-          },
-          "extract": "Geometry Dash es un videojuego de ritmo publicado en 2013, creado por el desarrollador de videojuegos sueco Robert Topala y por su empresa, RobTop Games. El jugador controla un ícono y debe avanzar a través de niveles mientras evita obstáculos. El juego incluye veintiséis de ellos creados por Topala: veintidós de desplazamiento automático y cuatro de estilo plataformas. También cuenta con un editor de niveles que permite a los usuarios diseñar sus propias creaciones, compartirlas en línea y jugar a las de otros usuarios.",
-          "extract_html": "<p><i><b>Geometry Dash</b></i> es un videojuego de ritmo publicado en 2013, creado por el desarrollador de videojuegos sueco Robert Topala y por su empresa, RobTop Games. El jugador controla un ícono y debe avanzar a través de niveles mientras evita obstáculos. El juego incluye veintiséis de ellos creados por Topala: veintidós de desplazamiento automático y cuatro de estilo plataformas. También cuenta con un editor de niveles que permite a los usuarios diseñar sus propias creaciones, compartirlas en línea y jugar a las de otros usuarios.</p>",
-          "normalizedtitle": "Geometry Dash"
-        },
-        {
-          "type": "standard",
-          "title": "Steam",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Steam</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q337535",
-          "titles": {
-            "canonical": "Steam",
-            "normalized": "Steam",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Steam</span></span>"
-          },
-          "pageid": 569592,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Celeste_Steam_page_top.png/330px-Celeste_Steam_page_top.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 165
-          },
-          "originalimage": {
-            "source": "https://upload.wikimedia.org/wikipedia/commons/4/47/Celeste_Steam_page_top.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-            "width": 1280,
-            "height": 640
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "176727042",
-          "tid": "6a8651b1-f6ef-11f1-96e2-07029cbcd3be",
-          "timestamp": "2026-12-13T12:19:17Z",
-          "description": "plataforma de distribución y gestión digital de juegos para ordenador",
-          "description_source": "central",
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Steam",
-              "revisions": "https://es.wikipedia.org/wiki/Steam?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Steam?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Steam"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Steam",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Steam",
-              "edit": "https://es.wikipedia.org/wiki/Steam?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Steam"
-            }
-          },
-          "extract": "Steam es una plataforma de distribución digital de videojuegos desarrollada por Valve Corporation. Fue lanzada el 12 de septiembre de 2003 como una forma para Valve de proveer actualizaciones automáticas a sus juegos, pero finalmente se amplió para incluir juegos de terceros. Steam ofrece protección contra piratería,servidores de emparejamiento, transmisiones de vídeo y servicios de redes sociales. También proporciona al usuario la instalación y la actualización automática de juegos y características de comunidad como grupos y listas de amigos, guardado en la nube, voz en el juego y funcionalidad de chat.",
-          "extract_html": "<p><b>Steam</b> es una plataforma de distribución digital de videojuegos desarrollada por Valve Corporation. Fue lanzada el 12 de septiembre de 2003 como una forma para Valve de proveer actualizaciones automáticas a sus juegos, pero finalmente se amplió para incluir juegos de terceros. Steam ofrece protección contra piratería,servidores de emparejamiento, transmisiones de vídeo y servicios de redes sociales. También proporciona al usuario la instalación y la actualización automática de juegos y características de comunidad como grupos y listas de amigos, guardado en la nube, voz en el juego y funcionalidad de chat.</p>",
-          "normalizedtitle": "Steam"
-        },
-        {
-          "type": "standard",
-          "title": "Google_Play",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Google Play</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q79576",
-          "titles": {
-            "canonical": "Google_Play",
-            "normalized": "Google Play",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Google Play</span></span>"
-          },
-          "pageid": 2407803,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Google_Play_App_Download.png/330px-Google_Play_App_Download.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 648
-          },
-          "originalimage": {
-            "source": "https://upload.wikimedia.org/wikipedia/commons/5/59/Google_Play_App_Download.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-            "width": 896,
-            "height": 1760
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "176592869",
-          "tid": "d4e3170d-efb4-11f1-8c2f-2ac0fb52e499",
-          "timestamp": "2026-12-04T07:32:17Z",
-          "description": "plataforma estadounidense de distribución digital de aplicaciones móviles para Android",
-          "description_source": "central",
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Google_Play",
-              "revisions": "https://es.wikipedia.org/wiki/Google_Play?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Google_Play?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Google_Play"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Google_Play",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Google_Play",
-              "edit": "https://es.wikipedia.org/wiki/Google_Play?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Google_Play"
-            }
-          },
-          "extract": "Google Play Store, también conocida como Google Play o Play Store es una plataforma de distribución digital de aplicaciones móviles para los dispositivos con sistema operativo Android, así como una tienda online desarrollada y operada por Google. Esta plataforma permite a los usuarios navegar y descargar apps, juegos, música, libros, revistas y películas. También se pueden adquirir dispositivos móvilescomo computadoras Chromebook, smartphones Nexus y Pixel, Google Chromecast, entre otros. También cuenta con versiones para Wear OS y Android TV.",
-          "extract_html": "<p><b>Google Play Store</b>, también conocida como <b>Google Play</b> o <b>Play Store</b> es una plataforma de distribución digital de aplicaciones móviles para los dispositivos con sistema operativo Android, así como una tienda online desarrollada y operada por Google. Esta plataforma permite a los usuarios navegar y descargar apps, juegos, música, libros, revistas y películas. También se pueden adquirir dispositivos móvilescomo computadoras Chromebook, smartphones Nexus y Pixel, Google Chromecast, entre otros. También cuenta con versiones para Wear OS y Android TV.</p>",
-          "normalizedtitle": "Google Play"
-        },
-        {
-          "type": "standard",
-          "title": "App_Store_(iOS)",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">App Store (iOS)</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q368215",
-          "titles": {
-            "canonical": "App_Store_(iOS)",
-            "normalized": "App Store (iOS)",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">App Store (iOS)</span></span>"
-          },
-          "pageid": 2582496,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/App_Store_%28iOS%29.svg/langes-330px-App_Store_%28iOS%29.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 330
-          },
-          "originalimage": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/App_Store_%28iOS%29.svg/langes-960px-App_Store_%28iOS%29.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 512,
-            "height": 512
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "175606328",
-          "tid": "75feeb1d-bd4c-11f1-b710-bb76fb288205",
-          "timestamp": "2026-10-01T03:59:12Z",
-          "description": "tienda de aplicaciones de Apple",
-          "description_source": "central",
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/App_Store_(iOS)",
-              "revisions": "https://es.wikipedia.org/wiki/App_Store_(iOS)?action=history",
-              "edit": "https://es.wikipedia.org/wiki/App_Store_(iOS)?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:App_Store_(iOS)"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/App_Store_(iOS)",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/App_Store_(iOS)",
-              "edit": "https://es.wikipedia.org/wiki/App_Store_(iOS)?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:App_Store_(iOS)"
-            }
-          },
-          "extract": "La App Store es un servicio de tienda de aplicaciones para el iPhone, iPod Touch y el iPad desarrollado por Apple. Anunciado el 6 de marzo de 2008 durante un evento de «hoja de ruta» de la compañía y se lanzó formalmente el 10 de julio del mismo año con 500 aplicaciones iniciales.",
-          "extract_html": "<p>La <b>App Store</b> es un servicio de tienda de aplicaciones para el iPhone, iPod Touch y el iPad desarrollado por Apple. Anunciado el 6 de marzo de 2008 durante un evento de «hoja de ruta» de la compañía y se lanzó formalmente el 10 de julio del mismo año con 500 aplicaciones iniciales.</p>",
-          "normalizedtitle": "App Store (iOS)"
-        }
-      ],
-      "year": 2023
+      "text": "la Fuerza Espacial de los Estados Unidos se convierte en la primera nueva rama de las Fuerzas Armadas de los Estados Unidos desde 1947.",
+      "pages": [],
+      "year": 2019
     },
     {
-      "text": "En Chile se aprueba el proyecto de ley que consiste en crear dos nuevas regiones: la XIV y la XV (siendo Valdivia y Arica las capitales respectivamente).",
+      "text": "en la provincia de Antabamba (Perú) por lo menos 12 policías fallecen tras la caída de bus.",
       "pages": [
         {
           "type": "standard",
-          "title": "Chile",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Chile</span></span>",
+          "title": "Provincia_de_Antabamba",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Provincia de Antabamba</span></span>",
           "namespace": {
             "id": 0,
             "text": ""
           },
-          "wikibase_item": "Q298",
+          "wikibase_item": "Q1814228",
           "titles": {
-            "canonical": "Chile",
-            "normalized": "Chile",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Chile</span></span>"
+            "canonical": "Provincia_de_Antabamba",
+            "normalized": "Provincia de Antabamba",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Provincia de Antabamba</span></span>"
           },
-          "pageid": 276780,
+          "pageid": 118383,
           "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Flag_of_Chile.svg/langes-330px-Flag_of_Chile.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 220
-          },
-          "originalimage": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Flag_of_Chile.svg/langes-960px-Flag_of_Chile.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 900,
-            "height": 600
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "176792330",
-          "tid": "34263c1d-fa3f-11f1-a8bf-de4007b6ff6d",
-          "timestamp": "2026-12-17T17:27:59Z",
-          "description": "país de América del Sur",
-          "description_source": "central",
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Chile",
-              "revisions": "https://es.wikipedia.org/wiki/Chile?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Chile?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Chile"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Chile",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Chile",
-              "edit": "https://es.wikipedia.org/wiki/Chile?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Chile"
-            }
-          },
-          "extract": "Chile, oficialmente República de Chile, es un país soberano ubicado en el extremo sudoeste de América del Sur. Adopta la forma de gobierno republicana, democrática, presidencialista y unitaria. Su capital y ciudad más poblada es Santiago.",
-          "extract_html": "<p><b>Chile</b>, oficialmente <b>República de Chile</b>, es un país soberano ubicado en el extremo sudoeste de América del Sur. Adopta la forma de gobierno republicana, democrática, presidencialista y unitaria. Su capital y ciudad más poblada es Santiago.</p>",
-          "normalizedtitle": "Chile"
-        },
-        {
-          "type": "standard",
-          "title": "Proyecto_de_ley",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Proyecto de ley</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q686822",
-          "titles": {
-            "canonical": "Proyecto_de_ley",
-            "normalized": "Proyecto de ley",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Proyecto de ley</span></span>"
-          },
-          "pageid": 692583,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Legislative_procedure_uk.svg/langes-330px-Legislative_procedure_uk.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 401
-          },
-          "originalimage": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Legislative_procedure_uk.svg/langes-1920px-Legislative_procedure_uk.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 1400,
-            "height": 1700
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "176788642",
-          "tid": "3bd1e8e2-fa17-11f1-82c6-95368e4520d8",
-          "timestamp": "2026-12-17T12:41:52Z",
-          "description": "propuesta de ley presentada ante el Gobierno y que aún no ha sido aprobada por este",
-          "description_source": "central",
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Proyecto_de_ley",
-              "revisions": "https://es.wikipedia.org/wiki/Proyecto_de_ley?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Proyecto_de_ley?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Proyecto_de_ley"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Proyecto_de_ley",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Proyecto_de_ley",
-              "edit": "https://es.wikipedia.org/wiki/Proyecto_de_ley?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Proyecto_de_ley"
-            }
-          },
-          "extract": "Un proyecto o proposición de ley, en términos generales, es la propuesta de ley presentada ante el órgano legislativo.",
-          "extract_html": "<p>Un <b>proyecto o proposición de ley</b>, en términos generales, es la propuesta de ley presentada ante el órgano legislativo.</p>",
-          "normalizedtitle": "Proyecto de ley"
-        },
-        {
-          "type": "standard",
-          "title": "Región_de_Los_Ríos",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Región de Los Ríos</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q2177",
-          "titles": {
-            "canonical": "Región_de_Los_Ríos",
-            "normalized": "Región de Los Ríos",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Región de Los Ríos</span></span>"
-          },
-          "pageid": 196112,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Muelle_Schuster%2C_Valdivia%2C_20190216_-_05.jpg/330px-Muelle_Schuster%2C_Valdivia%2C_20190216_-_05.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 219
-          },
-          "originalimage": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Muelle_Schuster%2C_Valdivia%2C_20190216_-_05.jpg/3840px-Muelle_Schuster%2C_Valdivia%2C_20190216_-_05.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 5964,
-            "height": 3964
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "176607897",
-          "tid": "ed2764d9-f08e-11f1-b09b-231f849bf9e8",
-          "timestamp": "2026-12-05T09:33:28Z",
-          "description": "región de Chile",
-          "description_source": "central",
-          "coordinates": {
-            "lat": -39.808333,
-            "lon": -73.241667
-          },
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Regi%C3%B3n_de_Los_R%C3%ADos",
-              "revisions": "https://es.wikipedia.org/wiki/Regi%C3%B3n_de_Los_R%C3%ADos?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Regi%C3%B3n_de_Los_R%C3%ADos?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Regi%C3%B3n_de_Los_R%C3%ADos"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Regi%C3%B3n_de_Los_R%C3%ADos",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Regi%C3%B3n_de_Los_R%C3%ADos",
-              "edit": "https://es.wikipedia.org/wiki/Regi%C3%B3n_de_Los_R%C3%ADos?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Regi%C3%B3n_de_Los_R%C3%ADos"
-            }
-          },
-          "extract": "La región de Los Ríos es una de las dieciséis regiones en que se divide la República de Chile. Su capital es Valdivia. Ubicada al sur del país, limita al norte con la región de La Araucanía, al este con la provincia de Neuquén en Argentina, al sur con la región de Los Lagos y al oeste con el océano Pacífico.",
-          "extract_html": "<p>La <b>región de Los Ríos</b> es una de las dieciséis regiones en que se divide la República de Chile. Su capital es Valdivia. Ubicada al sur del país, limita al norte con la región de La Araucanía, al este con la provincia de Neuquén en Argentina, al sur con la región de Los Lagos y al oeste con el océano Pacífico.</p>",
-          "normalizedtitle": "Región de Los Ríos"
-        },
-        {
-          "type": "standard",
-          "title": "Región_de_Arica_y_Parinacota",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Región de Arica y Parinacota</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q2109",
-          "titles": {
-            "canonical": "Región_de_Arica_y_Parinacota",
-            "normalized": "Región de Arica y Parinacota",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Región de Arica y Parinacota</span></span>"
-          },
-          "pageid": 194292,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Parinacota_volcano.jpg/330px-Parinacota_volcano.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 231
-          },
-          "originalimage": {
-            "source": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Parinacota_volcano.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-            "width": 1589,
-            "height": 1113
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "175190216",
-          "tid": "23193bca-a84d-11f1-9bad-a6e22bde7b45",
-          "timestamp": "2026-09-04T10:41:08Z",
-          "description": "región de Chile",
-          "description_source": "central",
-          "coordinates": {
-            "lat": -18.475,
-            "lon": -70.31416667
-          },
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Regi%C3%B3n_de_Arica_y_Parinacota",
-              "revisions": "https://es.wikipedia.org/wiki/Regi%C3%B3n_de_Arica_y_Parinacota?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Regi%C3%B3n_de_Arica_y_Parinacota?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Regi%C3%B3n_de_Arica_y_Parinacota"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Regi%C3%B3n_de_Arica_y_Parinacota",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Regi%C3%B3n_de_Arica_y_Parinacota",
-              "edit": "https://es.wikipedia.org/wiki/Regi%C3%B3n_de_Arica_y_Parinacota?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Regi%C3%B3n_de_Arica_y_Parinacota"
-            }
-          },
-          "extract": "La región de Arica y Parinacota es una de dieciséis regiones en que se divide la República de Chile. Se encuentra en el extremo norte del país, limitando al norte con el departamento de Tacna (Perú), al este con los departamentos de La Paz y Oruro (Bolivia), al sur con la región de Tarapacá y al oeste con el océano Pacífico.",
-          "extract_html": "<p>La <b>región de Arica y Parinacota</b> es una de dieciséis regiones en que se divide la República de Chile. Se encuentra en el extremo norte del país, limitando al norte con el departamento de Tacna (Perú), al este con los departamentos de La Paz y Oruro (Bolivia), al sur con la región de Tarapacá y al oeste con el océano Pacífico.</p>",
-          "normalizedtitle": "Región de Arica y Parinacota"
-        },
-        {
-          "type": "standard",
-          "title": "Valdivia",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Valdivia</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q160687",
-          "titles": {
-            "canonical": "Valdivia",
-            "normalized": "Valdivia",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Valdivia</span></span>"
-          },
-          "pageid": 80208,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Montaje_de_Valdivia.png/330px-Montaje_de_Valdivia.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 556
-          },
-          "originalimage": {
-            "source": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Montaje_de_Valdivia.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-            "width": 1936,
-            "height": 3264
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "176656596",
-          "tid": "9f239207-f314-11f1-aa4a-658c9b0cb0ce",
-          "timestamp": "2026-12-08T14:35:32Z",
-          "description": "capital de la región de Los Ríos, Chile",
-          "description_source": "central",
-          "coordinates": {
-            "lat": -39.8142,
-            "lon": -73.2459
-          },
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Valdivia",
-              "revisions": "https://es.wikipedia.org/wiki/Valdivia?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Valdivia?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Valdivia"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Valdivia",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Valdivia",
-              "edit": "https://es.wikipedia.org/wiki/Valdivia?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Valdivia"
-            }
-          },
-          "extract": "Valdivia es una ciudad y comuna de la zona sur de Chile, capital de la Región de Los Ríos, ubicada aproximadamente a 848 kilómetros al sur de la ciudad de Santiago, la capital de Chile. Está emplazada en la confluencia de los ríos Calle-Calle, Valdivia, Caucau y Cruces, y se encuentra a tan solo 15 kilómetros de la bahía de Corral. La ciudad es el centro laboral, industrial y educacional de una connurbación que agrupa las actividades de las comunas y localidades / \"ciudades —dormitorio\" de Lanco, Mariquina, Máfil, Los Lagos, Antilhue, Paillaco, el puerto de Corral, Niebla, Los Molinos, Playa Rosada, La Misión, Curiñanco, Pilolcura y Valdivia propiamente tal. Según datos actualizados por el Instituto Nacional de Estadísticas de Chile, la capital de la región de Los Ríos tiene una población aproximada de 182.086 — habitantes, mientras que la población del conurbano llega a los 278.093 habitantes, según proyección del INE.",
-          "extract_html": "<p><b>Valdivia</b> es una ciudad y comuna de la zona sur de Chile, capital de la Región de Los Ríos, ubicada aproximadamente a 848 kilómetros al sur de la ciudad de Santiago, la capital de Chile. Está emplazada en la confluencia de los ríos Calle-Calle, Valdivia, Caucau y Cruces, y se encuentra a tan solo 15 kilómetros de la bahía de Corral. La ciudad es el centro laboral, industrial y educacional de una connurbación que agrupa las actividades de las comunas y localidades / \"ciudades —dormitorio\" de Lanco, Mariquina, Máfil, Los Lagos, Antilhue, Paillaco, el puerto de Corral, Niebla, Los Molinos, Playa Rosada, La Misión, Curiñanco, Pilolcura y Valdivia propiamente tal. Según datos actualizados por el Instituto Nacional de Estadísticas de Chile, la capital de la región de Los Ríos tiene una población aproximada de 182.086 — habitantes, mientras que la población del conurbano llega a los 278.093 habitantes, según proyección del INE.</p>",
-          "normalizedtitle": "Valdivia"
-        },
-        {
-          "type": "standard",
-          "title": "Arica",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Arica</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q2203",
-          "titles": {
-            "canonical": "Arica",
-            "normalized": "Arica",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Arica</span></span>"
-          },
-          "pageid": 2086602,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Montaje_de_Arica.jpg/330px-Montaje_de_Arica.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 572
-          },
-          "originalimage": {
-            "source": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Montaje_de_Arica.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-            "width": 1153,
-            "height": 2000
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "176077758",
-          "tid": "ef166a6d-d4c7-11f1-b531-d72c6443b08a",
-          "timestamp": "2026-10-31T01:11:00Z",
-          "description": "ciudad de Chile, capital de la región de Arica y Parinacota",
-          "description_source": "central",
-          "coordinates": {
-            "lat": -18.47838889,
-            "lon": -70.32122222
-          },
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Arica",
-              "revisions": "https://es.wikipedia.org/wiki/Arica?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Arica?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Arica"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Arica",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Arica",
-              "edit": "https://es.wikipedia.org/wiki/Arica?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Arica"
-            }
-          },
-          "extract": "San Marcos de Arica, conocida simplemente como Arica, fundada el 25 de abril de 1541 es una ciudad, comuna y puerto del Norte Grande de Chile, capital de la provincia de Arica y de la Región de Arica y Parinacota.",
-          "extract_html": "<p><b>San Marcos de Arica</b>, conocida simplemente como <b>Arica</b>, fundada el 25 de abril de 1541 es una ciudad, comuna y puerto del Norte Grande de Chile, capital de la provincia de Arica y de la Región de Arica y Parinacota.</p>",
-          "normalizedtitle": "Arica"
-        }
-      ],
-      "year": 2006
-    },
-    {
-      "text": "tiene lugar la XIX edición del Festival de la Canción de Eurovisión Junior, resultando ganadora la candidatura Armenia.",
-      "pages": [
-        {
-          "type": "standard",
-          "title": "Festival_de_la_Canción_de_Eurovisión_Junior_2021",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Festival de la Canción de Eurovisión Junior 2021</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q97628133",
-          "titles": {
-            "canonical": "Festival_de_la_Canción_de_Eurovisión_Junior_2021",
-            "normalized": "Festival de la Canción de Eurovisión Junior 2021",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Festival de la Canción de Eurovisión Junior 2021</span></span>"
-          },
-          "pageid": 9840480,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Eurovision_2026_white_heart_-_France.svg/langes-330px-Eurovision_2026_white_heart_-_France.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 340
-          },
-          "originalimage": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Eurovision_2026_white_heart_-_France.svg/langes-250px-Eurovision_2026_white_heart_-_France.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 227,
-            "height": 234
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "176368571",
-          "tid": "498c5393-e408-11f1-8634-15273e823b7c",
-          "timestamp": "2026-11-19T10:59:27Z",
-          "description": "decimonovena edición de Eurovisión Junior",
-          "description_source": "central",
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Festival_de_la_Canci%C3%B3n_de_Eurovisi%C3%B3n_Junior_2021",
-              "revisions": "https://es.wikipedia.org/wiki/Festival_de_la_Canci%C3%B3n_de_Eurovisi%C3%B3n_Junior_2021?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Festival_de_la_Canci%C3%B3n_de_Eurovisi%C3%B3n_Junior_2021?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Festival_de_la_Canci%C3%B3n_de_Eurovisi%C3%B3n_Junior_2021"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Festival_de_la_Canci%C3%B3n_de_Eurovisi%C3%B3n_Junior_2021",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Festival_de_la_Canci%C3%B3n_de_Eurovisi%C3%B3n_Junior_2021",
-              "edit": "https://es.wikipedia.org/wiki/Festival_de_la_Canci%C3%B3n_de_Eurovisi%C3%B3n_Junior_2021?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Festival_de_la_Canci%C3%B3n_de_Eurovisi%C3%B3n_Junior_2021"
-            }
-          },
-          "extract": "El XIX Festival de la Canción de Eurovisión Junior fue la decimonovena edición del Festival de la Canción de Eurovisión Junior. Se llevó a cabo en el auditorio La Seine musicale en Francia, ya que Valentina consiguió la victoria con su canción \"J'imagine\" en la edición de 2020, con un total de 200 puntos.",
-          "extract_html": "<p>El <b>XIX Festival de la Canción de Eurovisión Junior</b> fue la decimonovena edición del Festival de la Canción de Eurovisión Junior. Se llevó a cabo en el auditorio La Seine musicale en Francia, ya que Valentina consiguió la victoria con su canción \"J'imagine\" en la edición de 2020, con un total de 200 puntos.</p>",
-          "normalizedtitle": "Festival de la Canción de Eurovisión Junior 2021"
-        }
-      ],
-      "year": 2021
-    },
-    {
-      "text": "En Ankara, durante una exposición de arte,  el embajador ruso en Turquía  Andréi Kárlov es asesinado a  tiros por un hombre que se hacía pasar por un miembro de la policía turca. El asesino sería abatido después por las fuerzas de seguridad turcas.",
-      "pages": [
-        {
-          "type": "standard",
-          "title": "Ankara",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Ankara</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q3640",
-          "titles": {
-            "canonical": "Ankara",
-            "normalized": "Ankara",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Ankara</span></span>"
-          },
-          "pageid": 36799,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Ankara_Montage_2020.jpg/330px-Ankara_Montage_2020.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 402
-          },
-          "originalimage": {
-            "source": "https://upload.wikimedia.org/wikipedia/commons/0/04/Ankara_Montage_2020.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-            "width": 442,
-            "height": 539
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "176155097",
-          "tid": "cde6bd00-d8bf-11f1-8dcc-e5405ce90aeb",
-          "timestamp": "2026-11-05T02:22:53Z",
-          "description": "capital de Turquía",
-          "description_source": "central",
-          "coordinates": {
-            "lat": 39.93576,
-            "lon": 32.83869
-          },
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Ankara",
-              "revisions": "https://es.wikipedia.org/wiki/Ankara?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Ankara?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Ankara"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Ankara",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Ankara",
-              "edit": "https://es.wikipedia.org/wiki/Ankara?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Ankara"
-            }
-          },
-          "extract": "Ankara, tradicionalmente conocida en español como Angora, es la capital de Turquía y de la provincia homónima en la región de Anatolia Central.",
-          "extract_html": "<p><b>Ankara</b>, tradicionalmente conocida en español como <b>Angora</b>, es la capital de Turquía y de la provincia homónima en la región de Anatolia Central.</p>",
-          "normalizedtitle": "Ankara"
-        },
-        {
-          "type": "standard",
-          "title": "Andréi_Kárlov",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Andréi Kárlov</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q15068349",
-          "titles": {
-            "canonical": "Andréi_Kárlov",
-            "normalized": "Andréi Kárlov",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Andréi Kárlov</span></span>"
-          },
-          "pageid": 7708397,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Andrei_Gennadjewitsch_Karlow_3x4_cropped.jpg/330px-Andrei_Gennadjewitsch_Karlow_3x4_cropped.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 438
-          },
-          "originalimage": {
-            "source": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Andrei_Gennadjewitsch_Karlow_3x4_cropped.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-            "width": 684,
-            "height": 907
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "175099370",
-          "tid": "b20efbbc-a3f0-11f1-89cb-adfb38618476",
-          "timestamp": "2026-08-29T21:29:20Z",
-          "description": "diplomático soviético y ruso",
-          "description_source": "central",
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Andr%C3%A9i_K%C3%A1rlov",
-              "revisions": "https://es.wikipedia.org/wiki/Andr%C3%A9i_K%C3%A1rlov?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Andr%C3%A9i_K%C3%A1rlov?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Andr%C3%A9i_K%C3%A1rlov"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Andr%C3%A9i_K%C3%A1rlov",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Andr%C3%A9i_K%C3%A1rlov",
-              "edit": "https://es.wikipedia.org/wiki/Andr%C3%A9i_K%C3%A1rlov?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Andr%C3%A9i_K%C3%A1rlov"
-            }
-          },
-          "extract": "Andréi Guennádievich Kárlov fue un diplomático ruso que desempeñaba el cargo de embajador de Rusia en Turquía hasta su asesinato durante una exposición fotográfica.",
-          "extract_html": "<p><b>Andréi Guennádievich Kárlov</b> fue un diplomático ruso que desempeñaba el cargo de embajador de Rusia en Turquía hasta su asesinato durante una exposición fotográfica.</p>",
-          "normalizedtitle": "Andréi Kárlov"
-        }
-      ],
-      "year": 2016
-    },
-    {
-      "text": "En Berlín, un camión atropella una multitud de gente en un mercadillo navideño dejando 12 muertos y 48 heridos.",
-      "pages": [
-        {
-          "type": "standard",
-          "title": "Berlín",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Berlín</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q64",
-          "titles": {
-            "canonical": "Berlín",
-            "normalized": "Berlín",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Berlín</span></span>"
-          },
-          "pageid": 14540,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Museumsinsel_Berlin_Juli_2021_1_%28cropped%29_b.jpg/330px-Museumsinsel_Berlin_Juli_2021_1_%28cropped%29_b.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 192
-          },
-          "originalimage": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Museumsinsel_Berlin_Juli_2021_1_%28cropped%29_b.jpg/3840px-Museumsinsel_Berlin_Juli_2021_1_%28cropped%29_b.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 5464,
-            "height": 3186
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "176766574",
-          "tid": "716bb9d9-f8cf-11f1-b9ea-889dca7596d0",
-          "timestamp": "2026-12-15T21:35:27Z",
-          "description": "estado federado, capital y ciudad más grande de Alemania",
-          "description_source": "central",
-          "coordinates": {
-            "lat": 52.51666667,
-            "lon": 13.38333333
-          },
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Berl%C3%ADn",
-              "revisions": "https://es.wikipedia.org/wiki/Berl%C3%ADn?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Berl%C3%ADn?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Berl%C3%ADn"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Berl%C3%ADn",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Berl%C3%ADn",
-              "edit": "https://es.wikipedia.org/wiki/Berl%C3%ADn?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Berl%C3%ADn"
-            }
-          },
-          "extract": "Berlín es la capital de Alemania y uno de los dieciséis estados federados alemanes. Se localiza al noreste de Alemania. Por la ciudad fluyen los ríos Spree, Havel, Panke, Dahme y Wuhle.",
-          "extract_html": "<p><b>Berlín</b> es la capital de Alemania y uno de los dieciséis estados federados alemanes. Se localiza al noreste de Alemania. Por la ciudad fluyen los ríos Spree, Havel, Panke, Dahme y Wuhle.</p>",
-          "normalizedtitle": "Berlín"
-        },
-        {
-          "type": "standard",
-          "title": "Camión",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Camión</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q43193",
-          "titles": {
-            "canonical": "Camión",
-            "normalized": "Camión",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Camión</span></span>"
-          },
-          "pageid": 154666,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Actros_tipper.jpg/330px-Actros_tipper.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/C%C2%B0_Livine_-_panoramio.jpg/330px-C%C2%B0_Livine_-_panoramio.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
             "width": 330,
             "height": 248
           },
           "originalimage": {
-            "source": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Actros_tipper.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-            "width": 640,
-            "height": 480
+            "source": "https://upload.wikimedia.org/wikipedia/commons/0/09/C%C2%B0_Livine_-_panoramio.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "width": 1690,
+            "height": 1268
           },
           "lang": "es",
           "dir": "ltr",
-          "revision": "175269617",
-          "tid": "39146b9d-ac56-11f1-b6f0-479b13fd918e",
-          "timestamp": "2026-09-09T13:56:15Z",
-          "description": "vehículo para transportar mercancías y materiales",
+          "revision": "167784353",
+          "tid": "557c4cec-416b-11f0-8084-fd2da68b22f1",
+          "timestamp": "2025-06-04T17:42:50Z",
+          "description": "provincia del departamento del Apurímac, Perú",
           "description_source": "central",
+          "coordinates": {
+            "lat": -14.41666667,
+            "lon": -72.75
+          },
           "content_urls": {
             "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Cami%C3%B3n",
-              "revisions": "https://es.wikipedia.org/wiki/Cami%C3%B3n?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Cami%C3%B3n?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Cami%C3%B3n"
+              "page": "https://es.wikipedia.org/wiki/Provincia_de_Antabamba",
+              "revisions": "https://es.wikipedia.org/wiki/Provincia_de_Antabamba?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Provincia_de_Antabamba?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Provincia_de_Antabamba"
             },
             "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Cami%C3%B3n",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Cami%C3%B3n",
-              "edit": "https://es.wikipedia.org/wiki/Cami%C3%B3n?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Cami%C3%B3n"
+              "page": "https://es.wikipedia.org/wiki/Provincia_de_Antabamba",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Provincia_de_Antabamba",
+              "edit": "https://es.wikipedia.org/wiki/Provincia_de_Antabamba?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Provincia_de_Antabamba"
             }
           },
-          "extract": "Un camión es un vehículo motorizado diseñado para el transporte de productos y mercancías. A diferencia de los automóviles, que suelen tener una construcción muy grande monocasco, muchos camiones se construyen sobre una estructura resistente denominada chasis (bastidor). La mayor parte de la estructura está integrada por un chasis portante, generalmente un marco estructural, una cabina y una estructura para transportar la carga.",
-          "extract_html": "<p>Un <b>camión</b> es un vehículo motorizado diseñado para el transporte de productos y mercancías. A diferencia de los automóviles, que suelen tener una construcción muy grande monocasco, muchos camiones se construyen sobre una estructura resistente denominada chasis (bastidor). La mayor parte de la estructura está integrada por un chasis portante, generalmente un marco estructural, una cabina y una estructura para transportar la carga.</p>",
-          "normalizedtitle": "Camión"
+          "extract": "La provincia de Antabamba es una de las siete que conforman el departamento de Apurímac, en los Andes del sur del Perú.",
+          "extract_html": "<p>La <b>provincia de Antabamba</b> es una de las siete que conforman el departamento de Apurímac, en los Andes del sur del Perú.</p>",
+          "normalizedtitle": "Provincia de Antabamba"
         }
       ],
       "year": 2016
     },
     {
-      "text": "En San Martín Texmelucan explotan ductos de Pemex, calcinando a 28 personas.",
+      "text": "en el estadio Vicente Calderón, regresa a los terrenos de juego Alessio Cerci, jugador italiano del Atlético de Madrid.",
       "pages": [
         {
           "type": "standard",
-          "title": "San_Martín_Texmelucan",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">San Martín Texmelucan</span></span>",
+          "title": "Estadio_Vicente_Calderón",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Estadio Vicente Calderón</span></span>",
           "namespace": {
             "id": 0,
             "text": ""
           },
-          "wikibase_item": "Q1962265",
+          "wikibase_item": "Q207626",
           "titles": {
-            "canonical": "San_Martín_Texmelucan",
-            "normalized": "San Martín Texmelucan",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">San Martín Texmelucan</span></span>"
+            "canonical": "Estadio_Vicente_Calderón",
+            "normalized": "Estadio Vicente Calderón",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Estadio Vicente Calderón</span></span>"
           },
-          "pageid": 231262,
+          "pageid": 182798,
           "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Parroquia_de_San_Mart%C3%ADn_Texmelucan.jpg/330px-Parroquia_de_San_Mart%C3%ADn_Texmelucan.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Aprobado_el_nuevo_%C3%A1mbito_Mahou-Calder%C3%B3n_%2801%29.jpg/330px-Aprobado_el_nuevo_%C3%A1mbito_Mahou-Calder%C3%B3n_%2801%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
             "width": 330,
-            "height": 442
+            "height": 219
           },
           "originalimage": {
-            "source": "https://upload.wikimedia.org/wikipedia/commons/3/34/Parroquia_de_San_Mart%C3%ADn_Texmelucan.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-            "width": 1936,
-            "height": 2592
+            "source": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Aprobado_el_nuevo_%C3%A1mbito_Mahou-Calder%C3%B3n_%2801%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "width": 3008,
+            "height": 2000
           },
           "lang": "es",
           "dir": "ltr",
-          "revision": "175682573",
-          "tid": "8d5c2119-c11e-11f1-96e2-2fc177cdff2b",
-          "timestamp": "2026-10-06T00:40:39Z",
-          "description": "cabecera del municipio de Texmelucan, Puebla, México",
+          "revision": "169489740",
+          "tid": "644fa146-914b-11f0-ad5f-3ee620090b57",
+          "timestamp": "2025-09-14T09:15:44Z",
+          "description": "estadio del Atlético de Madrid entre 1966 y 2017",
           "description_source": "central",
           "coordinates": {
-            "lat": 19.28444444,
-            "lon": -98.43888889
+            "lat": 40.401667,
+            "lon": -3.720556
           },
           "content_urls": {
             "desktop": {
-              "page": "https://es.wikipedia.org/wiki/San_Mart%C3%ADn_Texmelucan",
-              "revisions": "https://es.wikipedia.org/wiki/San_Mart%C3%ADn_Texmelucan?action=history",
-              "edit": "https://es.wikipedia.org/wiki/San_Mart%C3%ADn_Texmelucan?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:San_Mart%C3%ADn_Texmelucan"
+              "page": "https://es.wikipedia.org/wiki/Estadio_Vicente_Calder%C3%B3n",
+              "revisions": "https://es.wikipedia.org/wiki/Estadio_Vicente_Calder%C3%B3n?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Estadio_Vicente_Calder%C3%B3n?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Estadio_Vicente_Calder%C3%B3n"
             },
             "mobile": {
-              "page": "https://es.wikipedia.org/wiki/San_Mart%C3%ADn_Texmelucan",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/San_Mart%C3%ADn_Texmelucan",
-              "edit": "https://es.wikipedia.org/wiki/San_Mart%C3%ADn_Texmelucan?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:San_Mart%C3%ADn_Texmelucan"
+              "page": "https://es.wikipedia.org/wiki/Estadio_Vicente_Calder%C3%B3n",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Estadio_Vicente_Calder%C3%B3n",
+              "edit": "https://es.wikipedia.org/wiki/Estadio_Vicente_Calder%C3%B3n?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Estadio_Vicente_Calder%C3%B3n"
             }
           },
-          "extract": "San Martín Texmelucan de Labastida es una ciudad ubicada en la zona centro oeste del estado mexicano de Puebla, es la cabecera municipal de San Martín Texmelucan, dista 32 kilómetros de la ciudad de Puebla, 95 km de la Ciudad de México y 23 km de la ciudad de Tlaxcala de Xicohténcatl.",
-          "extract_html": "<p><b>San Martín Texmelucan de Labastida</b> es una ciudad ubicada en la zona centro oeste del estado mexicano de Puebla, es la cabecera municipal de San Martín Texmelucan, dista 32 kilómetros de la ciudad de Puebla, 95 km de la Ciudad de México y 23 km de la ciudad de Tlaxcala de Xicohténcatl.</p>",
-          "normalizedtitle": "San Martín Texmelucan"
+          "extract": "El Estadio Vicente Calderón fue un recinto deportivo español, feudo del Club Atlético de Madrid desde 1966 hasta 2017, situado en el barrio de Imperial, en Madrid.",
+          "extract_html": "<p>El <b>Estadio Vicente Calderón</b> fue un recinto deportivo español, feudo del Club Atlético de Madrid desde 1966 hasta 2017, situado en el barrio de Imperial, en Madrid.</p>",
+          "normalizedtitle": "Estadio Vicente Calderón"
         },
         {
           "type": "standard",
-          "title": "Petróleos_Mexicanos",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Petróleos Mexicanos</span></span>",
+          "title": "Alessio_Cerci",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Alessio Cerci</span></span>",
           "namespace": {
             "id": 0,
             "text": ""
           },
-          "wikibase_item": "Q871308",
+          "wikibase_item": "Q456365",
           "titles": {
-            "canonical": "Petróleos_Mexicanos",
-            "normalized": "Petróleos Mexicanos",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Petróleos Mexicanos</span></span>"
+            "canonical": "Alessio_Cerci",
+            "normalized": "Alessio Cerci",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Alessio Cerci</span></span>"
           },
-          "pageid": 5145514,
+          "pageid": 4728446,
           "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Torre_de_Pemex_2020_CDMX.png/330px-Torre_de_Pemex_2020_CDMX.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/AlessioCerci_FInotti.jpg/330px-AlessioCerci_FInotti.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
             "width": 330,
-            "height": 568
+            "height": 438
           },
           "originalimage": {
-            "source": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Torre_de_Pemex_2020_CDMX.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-            "width": 1233,
-            "height": 2121
+            "source": "https://upload.wikimedia.org/wikipedia/commons/1/13/AlessioCerci_FInotti.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "width": 1094,
+            "height": 1453
           },
           "lang": "es",
           "dir": "ltr",
-          "revision": "176769616",
-          "tid": "10a2a8ad-f8f4-11f1-a3c8-3534e7ef4ebf",
-          "timestamp": "2026-12-16T01:57:36Z",
-          "description": "empresa petrolera paraestatal mexicana",
+          "revision": "172276426",
+          "tid": "7bcbddbb-1490-11f1-82f8-6b914b5a072f",
+          "timestamp": "2026-02-28T10:30:21Z",
+          "description": "futbolista italiano",
+          "description_source": "central",
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Alessio_Cerci",
+              "revisions": "https://es.wikipedia.org/wiki/Alessio_Cerci?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Alessio_Cerci?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Alessio_Cerci"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Alessio_Cerci",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Alessio_Cerci",
+              "edit": "https://es.wikipedia.org/wiki/Alessio_Cerci?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Alessio_Cerci"
+            }
+          },
+          "extract": "Alessio Cerci es un exfutbolista italiano que se desempeñaba como delantero.",
+          "extract_html": "<p><b>Alessio Cerci</b> es un exfutbolista italiano que se desempeñaba como delantero.</p>",
+          "normalizedtitle": "Alessio Cerci"
+        },
+        {
+          "type": "standard",
+          "title": "Club_Atlético_de_Madrid",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Club Atlético de Madrid</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q8701",
+          "titles": {
+            "canonical": "Club_Atlético_de_Madrid",
+            "normalized": "Club Atlético de Madrid",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Club Atlético de Madrid</span></span>"
+          },
+          "pageid": 97193,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Bianco_e_Rosso_a_strisce_con_Triangolo_Blu_e_Bianco_con_stelle_Bianche.png/330px-Bianco_e_Rosso_a_strisce_con_Triangolo_Blu_e_Bianco_con_stelle_Bianche.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 220
+          },
+          "originalimage": {
+            "source": "https://upload.wikimedia.org/wikipedia/commons/8/84/Bianco_e_Rosso_a_strisce_con_Triangolo_Blu_e_Bianco_con_stelle_Bianche.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "width": 600,
+            "height": 400
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "176816286",
+          "tid": "79fc12a5-fba3-11f1-9ec2-b51f11dd81f7",
+          "timestamp": "2026-12-19T11:58:17Z",
+          "description": "club de fútbol español",
+          "description_source": "central",
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_de_Madrid",
+              "revisions": "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_de_Madrid?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_de_Madrid?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Club_Atl%C3%A9tico_de_Madrid"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_de_Madrid",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Club_Atl%C3%A9tico_de_Madrid",
+              "edit": "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_de_Madrid?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Club_Atl%C3%A9tico_de_Madrid"
+            }
+          },
+          "extract": "El Club Atlético de Madrid, S. A. D. es un club de fútbol español fundado el 26 de abril de 1903 en la ciudad de Madrid, España. Es el quinto equipo que más temporadas ha estado en Primera División, ha disputado 89 de las 94 ediciones, siendo uno de los diez clubes fundadores de la competición y participantes en la edición inaugural de 1929. En 1991 alcanzó el 3.er puesto en la clasificación histórica del fútbol español, perdiendo dicha posición en el año 2001, recuperándola en 2016 y manteniéndola desde entonces. Disputa sus encuentros como local en el estadio Metropolitano, con capacidad para 70 692 espectadores. Es considerado uno de los tres clubes considerados grandes, así como los más importantes en la historia del fútbol español, junto con el Real Madrid y el FC Barcelona.",
+          "extract_html": "<p>El <b>Club Atlético de Madrid, S. A. D.</b> es un club de fútbol español fundado el 26 de abril de 1903 en la ciudad de Madrid, España. Es el quinto equipo que más temporadas ha estado en Primera División, ha disputado 89 de las 94 ediciones, siendo uno de los diez clubes fundadores de la competición y participantes en la edición inaugural de 1929. En 1991 alcanzó el 3.<sup>er</sup> puesto en la clasificación histórica del fútbol español, perdiendo dicha posición en el año 2001, recuperándola en 2016 y manteniéndola desde entonces. Disputa sus encuentros como local en el estadio Metropolitano, con capacidad para 70 692 espectadores. Es considerado uno de los tres clubes considerados <i>grandes</i>, así como los más importantes en la historia del fútbol español, junto con el Real Madrid y el FC Barcelona.</p>",
+          "normalizedtitle": "Club Atlético de Madrid"
+        }
+      ],
+      "year": 2016
+    },
+    {
+      "text": "en Tultepec (Estado de México) se registran explosiones en el mercado de pirotecnia de San Pablito, dejando un saldo de al menos 42 personas muertas. Es el tercer incidente en dicho lugar.",
+      "pages": [
+        {
+          "type": "standard",
+          "title": "Tultepec",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Tultepec</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q1818778",
+          "titles": {
+            "canonical": "Tultepec",
+            "normalized": "Tultepec",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Tultepec</span></span>"
+          },
+          "pageid": 7714984,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/NuestraSe%C3%B1oraLoretoTultepec02.JPG/330px-NuestraSe%C3%B1oraLoretoTultepec02.JPG?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 219
+          },
+          "originalimage": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/NuestraSe%C3%B1oraLoretoTultepec02.JPG/3840px-NuestraSe%C3%B1oraLoretoTultepec02.JPG?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 6016,
+            "height": 4000
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "170039654",
+          "tid": "080df134-abd5-11f0-a2b4-e7cc27733c1f",
+          "timestamp": "2025-10-18T03:46:30Z",
+          "description": "cabecera del municipio de Tultepec, estado de México, México",
           "description_source": "central",
           "coordinates": {
-            "lat": 19.53470278,
-            "lon": -99.10053056
+            "lat": 19.685,
+            "lon": -99.12806
           },
           "content_urls": {
             "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Petr%C3%B3leos_Mexicanos",
-              "revisions": "https://es.wikipedia.org/wiki/Petr%C3%B3leos_Mexicanos?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Petr%C3%B3leos_Mexicanos?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Petr%C3%B3leos_Mexicanos"
+              "page": "https://es.wikipedia.org/wiki/Tultepec",
+              "revisions": "https://es.wikipedia.org/wiki/Tultepec?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Tultepec?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Tultepec"
             },
             "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Petr%C3%B3leos_Mexicanos",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Petr%C3%B3leos_Mexicanos",
-              "edit": "https://es.wikipedia.org/wiki/Petr%C3%B3leos_Mexicanos?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Petr%C3%B3leos_Mexicanos"
+              "page": "https://es.wikipedia.org/wiki/Tultepec",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Tultepec",
+              "edit": "https://es.wikipedia.org/wiki/Tultepec?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Tultepec"
             }
           },
-          "extract": "Petróleos Mexicanos (PEMEX) es una empresa estatal mexicana dedicada a la extracción, refinación, transporte y comercialización de hidrocarburos, principalmente de petróleo y gas natural. Su sede central es la Torre Ejecutiva Pemex, que se encuentra en la alcaldía Miguel Hidalgo de la Ciudad de México. Posee el carácter de empresa pública del Estado y desde 2025 volivó a estar sectorizada a la Secretaría de Energía. Desde el 14 de mayo de 2026 su director general es Juan Carlos Carpio Fragoso.",
-          "extract_html": "<p><b>Petróleos Mexicanos</b> (<b>PEMEX</b>) es una empresa estatal mexicana dedicada a la extracción, refinación, transporte y comercialización de hidrocarburos, principalmente de petróleo y gas natural. Su sede central es la Torre Ejecutiva Pemex, que se encuentra en la alcaldía Miguel Hidalgo de la Ciudad de México. Posee el carácter de empresa pública del Estado y desde 2025 volivó a estar sectorizada a la Secretaría de Energía. Desde el 14 de mayo de 2026 su director general es Juan Carlos Carpio Fragoso.</p>",
-          "normalizedtitle": "Petróleos Mexicanos"
+          "extract": "Tultepec es una localidad mexicana situada en el Estado de México, es la cabecera del municipio homónimo y forma parte de la zona metropolitana del Valle de México. La ciudad se caracteriza por las actividades pirotécnicas de las cuales concentra alrededor de 99% de los permisos nacionales para su elaboración, comercialización y transporte; por lo cual desde el año de 1997 es conocida como La Capital Nacional de la Pirotecnia. El significado náhuatl del vocablo “Tultepec” se deriva de Tollin: Tule, Tepetl: Cerro, por lo que significa \"en el cerro del tule\".",
+          "extract_html": "<p><b>Tultepec</b> es una localidad mexicana situada en el Estado de México, es la cabecera del municipio homónimo y forma parte de la zona metropolitana del Valle de México. La ciudad se caracteriza por las actividades pirotécnicas de las cuales concentra alrededor de 99% de los permisos nacionales para su elaboración, comercialización y transporte; por lo cual desde el año de 1997 es conocida como <i>La Capital Nacional de la Pirotecnia</i>. El significado náhuatl del vocablo <i>“Tultepec”</i> se deriva de <i>Tollin:</i> Tule, <i>Tepetl:</i> Cerro, por lo que significa <i>\"en el cerro del tule\"</i>.</p>",
+          "normalizedtitle": "Tultepec"
         }
       ],
-      "year": 2010
+      "year": 2016
+    },
+    {
+      "text": "en Puerto Carreño (Colombia) una aeronave de carga Boeing 727 perteneciente a la compañía Aerosucre se estrella a segundos de despegar dejando un saldo de 5 personas muertas y 1 herida.",
+      "pages": [
+        {
+          "type": "standard",
+          "title": "Puerto_Carreño",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Puerto Carreño</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q130304",
+          "titles": {
+            "canonical": "Puerto_Carreño",
+            "normalized": "Puerto Carreño",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Puerto Carreño</span></span>"
+          },
+          "pageid": 111073,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Calle_principal_de_Puerto_Carre%C3%B1o_-_panoramio.jpg/330px-Calle_principal_de_Puerto_Carre%C3%B1o_-_panoramio.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 186
+          },
+          "originalimage": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Calle_principal_de_Puerto_Carre%C3%B1o_-_panoramio.jpg/3840px-Calle_principal_de_Puerto_Carre%C3%B1o_-_panoramio.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 5312,
+            "height": 2988
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "176057733",
+          "tid": "5269a966-d3c1-11f1-8d71-54c8fe014684",
+          "timestamp": "2026-10-29T17:51:09Z",
+          "description": "capital del departamento colombiano de Vichada",
+          "description_source": "central",
+          "coordinates": {
+            "lat": 6.1903121,
+            "lon": -67.48374172
+          },
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Puerto_Carre%C3%B1o",
+              "revisions": "https://es.wikipedia.org/wiki/Puerto_Carre%C3%B1o?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Puerto_Carre%C3%B1o?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Puerto_Carre%C3%B1o"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Puerto_Carre%C3%B1o",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Puerto_Carre%C3%B1o",
+              "edit": "https://es.wikipedia.org/wiki/Puerto_Carre%C3%B1o?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Puerto_Carre%C3%B1o"
+            }
+          },
+          "extract": "Puerto Carreño es un municipio colombiano, ciudad fronteriza y capital del departamento del Vichada. Es reconocido como un destino para el turismo sostenible, un punto de encuentro ecológico para organizaciones no gubernamentales, un centro cultural indígena y el principal puerto fluvial del país sobre el río Orinoco. La ciudad es igualmente conocida por su cultura llanera, similar a la del nororiente de Colombia y el interior de Venezuela.",
+          "extract_html": "<p><b>Puerto Carreño</b> es un municipio colombiano, ciudad fronteriza y capital del departamento del Vichada. Es reconocido como un destino para el turismo sostenible, un punto de encuentro ecológico para organizaciones no gubernamentales, un centro cultural indígena y el principal puerto fluvial del país sobre el río Orinoco. La ciudad es igualmente conocida por su cultura llanera, similar a la del nororiente de Colombia y el interior de Venezuela.</p>",
+          "normalizedtitle": "Puerto Carreño"
+        },
+        {
+          "type": "standard",
+          "title": "Boeing_727",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Boeing 727</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q6409",
+          "titles": {
+            "canonical": "Boeing_727",
+            "normalized": "Boeing 727",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Boeing 727</span></span>"
+          },
+          "pageid": 129984,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/250ek_-_DHL_Aero_Expreso_Boeing_727-264F%2C_HP-1610DAE%40MEX%2C24.07.2003_-_Flickr_-_Aero_Icarus.jpg/330px-250ek_-_DHL_Aero_Expreso_Boeing_727-264F%2C_HP-1610DAE%40MEX%2C24.07.2003_-_Flickr_-_Aero_Icarus.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 217
+          },
+          "originalimage": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/250ek_-_DHL_Aero_Expreso_Boeing_727-264F%2C_HP-1610DAE%40MEX%2C24.07.2003_-_Flickr_-_Aero_Icarus.jpg/3840px-250ek_-_DHL_Aero_Expreso_Boeing_727-264F%2C_HP-1610DAE%40MEX%2C24.07.2003_-_Flickr_-_Aero_Icarus.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 5045,
+            "height": 3322
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "176234620",
+          "tid": "21a43ca1-dcec-11f1-bcc8-4298a944acbe",
+          "timestamp": "2026-11-10T09:50:16Z",
+          "description": "avión comercial",
+          "description_source": "central",
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Boeing_727",
+              "revisions": "https://es.wikipedia.org/wiki/Boeing_727?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Boeing_727?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Boeing_727"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Boeing_727",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Boeing_727",
+              "edit": "https://es.wikipedia.org/wiki/Boeing_727?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Boeing_727"
+            }
+          },
+          "extract": "El Boeing 727 es un avión comercial trimotor a reacción de fuselaje estrecho de tamaño medio, construido y desarrollado por la compañía estadounidense Boeing Commercial Airplanes desde 1963 hasta 1984. El primer Boeing 727 salió de la fábrica el 27 de noviembre de 1962. Tiene el mismo ancho del fuselaje del Boeing 707/720, lo cual redujo los costes de utillaje de Boeing y los costes de mantenimiento de las aerolíneas. Es el modelo más vendido hasta principios de la década de 1980, con un total de 1831 aviones entregados, época en que fue sustituido por el Boeing 737. A finales de abril de 2017,[cita requerida] permanecían en servicio activo cuatro Boeing 727-100 y 83 Boeing 727-200.",
+          "extract_html": "<p>El <b>Boeing 727</b> es un avión comercial trimotor a reacción de fuselaje estrecho de tamaño medio, construido y desarrollado por la compañía estadounidense Boeing Commercial Airplanes desde 1963 hasta 1984. El primer Boeing <i>727</i> salió de la fábrica el 27 de noviembre de 1962. Tiene el mismo ancho del fuselaje del Boeing 707/<span><i>720</i></span>, lo cual redujo los costes de utillaje de Boeing y los costes de mantenimiento de las aerolíneas. Es el modelo más vendido hasta principios de la década de 1980, con un total de 1831 aviones entregados, época en que fue sustituido por el Boeing 737. A finales de abril de 2017,<sup>[<i>cita requerida</i>]</sup> permanecían en servicio activo cuatro Boeing <i>727-100</i> y 83 Boeing <i>727-200</i>.</p>",
+          "normalizedtitle": "Boeing 727"
+        },
+        {
+          "type": "standard",
+          "title": "Vuelo_157_de_Aerosucre",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Vuelo 157 de Aerosucre</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q28043715",
+          "titles": {
+            "canonical": "Vuelo_157_de_Aerosucre",
+            "normalized": "Vuelo 157 de Aerosucre",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Vuelo 157 de Aerosucre</span></span>"
+          },
+          "pageid": 7710071,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Aerosucre_Boeing_727-2J0F_HK-4544.jpg/330px-Aerosucre_Boeing_727-2J0F_HK-4544.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 191
+          },
+          "originalimage": {
+            "source": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Aerosucre_Boeing_727-2J0F_HK-4544.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "width": 1024,
+            "height": 592
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "175144174",
+          "tid": "7015cc2c-a61b-11f1-ad69-d990278722d5",
+          "timestamp": "2026-09-01T15:40:20Z",
+          "description": "accidente aéreo en Colombia, con ruta Puerto Carreño-Bogotá, en 2016",
+          "description_source": "central",
+          "coordinates": {
+            "lat": 6.187333,
+            "lon": -67.566778
+          },
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Vuelo_157_de_Aerosucre",
+              "revisions": "https://es.wikipedia.org/wiki/Vuelo_157_de_Aerosucre?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Vuelo_157_de_Aerosucre?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Vuelo_157_de_Aerosucre"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Vuelo_157_de_Aerosucre",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Vuelo_157_de_Aerosucre",
+              "edit": "https://es.wikipedia.org/wiki/Vuelo_157_de_Aerosucre?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Vuelo_157_de_Aerosucre"
+            }
+          },
+          "extract": "El vuelo 157 de Aerosucre era un vuelo de carga que operaba un Boeing 727 de esa aerolínea entre los aeropuertos colombianos Germán Olano de Puerto Carreño y El Dorado de Bogotá, que se estrelló el 20 de diciembre de 2016 a 8 km del aeropuerto de salida. En el accidente fallecieron 5 de los 6 tripulantes, quedando el restante en estado crítico.",
+          "extract_html": "<p>El <b>vuelo 157 de Aerosucre</b> era un vuelo de carga que operaba un Boeing 727 de esa aerolínea entre los aeropuertos colombianos Germán Olano de Puerto Carreño y El Dorado de Bogotá, que se estrelló el 20 de diciembre de 2016 a 8 km del aeropuerto de salida. En el accidente fallecieron 5 de los 6 tripulantes, quedando el restante en estado crítico.</p>",
+          "normalizedtitle": "Vuelo 157 de Aerosucre"
+        }
+      ],
+      "year": 2016
+    },
+    {
+      "text": "en España se celebran elecciones a Cortes Generales.",
+      "pages": [
+        {
+          "type": "standard",
+          "title": "España",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">España</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q29",
+          "titles": {
+            "canonical": "España",
+            "normalized": "España",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">España</span></span>"
+          },
+          "pageid": 972,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Flag_of_the_Kingdom_of_Spain.svg/langes-330px-Flag_of_the_Kingdom_of_Spain.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 220
+          },
+          "originalimage": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Flag_of_the_Kingdom_of_Spain.svg/langes-960px-Flag_of_the_Kingdom_of_Spain.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 750,
+            "height": 500
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "176807713",
+          "tid": "cbf55975-fb13-11f1-944e-d40fa8b14025",
+          "timestamp": "2026-12-18T18:49:47Z",
+          "description": "país del suroeste de Europa",
+          "description_source": "central",
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Espa%C3%B1a",
+              "revisions": "https://es.wikipedia.org/wiki/Espa%C3%B1a?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Espa%C3%B1a?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Espa%C3%B1a"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Espa%C3%B1a",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Espa%C3%B1a",
+              "edit": "https://es.wikipedia.org/wiki/Espa%C3%B1a?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Espa%C3%B1a"
+            }
+          },
+          "extract": "España, formalmente Reino de España, es un país soberano transcontinental situado principalmente en el suroeste de Europa, con territorios en el norte de África. Constituido en un Estado social y Estado de Derecho, su forma de gobierno es la monarquía parlamentaria. Es uno de los veintisiete Estados de la Unión Europea y su capital y ciudad más poblada es Madrid.",
+          "extract_html": "<p><b>España</b>, formalmente <b>Reino de España</b>, es un país soberano transcontinental situado principalmente en el suroeste de Europa, con territorios en el norte de África. Constituido en un Estado social y Estado de Derecho, su forma de gobierno es la monarquía parlamentaria. Es uno de los veintisiete Estados de la Unión Europea y su capital y ciudad más poblada es Madrid.</p>",
+          "normalizedtitle": "España"
+        },
+        {
+          "type": "standard",
+          "title": "Elecciones_generales_de_España_de_2015",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Elecciones generales de España de 2015</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q7573397",
+          "titles": {
+            "canonical": "Elecciones_generales_de_España_de_2015",
+            "normalized": "Elecciones generales de España de 2015",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Elecciones generales de España de 2015</span></span>"
+          },
+          "pageid": 6496991,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/2015_Spanish_general_election_map.svg/langes-330px-2015_Spanish_general_election_map.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 239
+          },
+          "originalimage": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/2015_Spanish_general_election_map.svg/langes-960px-2015_Spanish_general_election_map.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 536,
+            "height": 389
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "176659251",
+          "tid": "57f8cd51-f333-11f1-96f2-75a9b4e6d721",
+          "timestamp": "2026-12-08T18:15:27Z",
+          "description": "elecciones generales de España",
+          "description_source": "central",
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Elecciones_generales_de_Espa%C3%B1a_de_2015",
+              "revisions": "https://es.wikipedia.org/wiki/Elecciones_generales_de_Espa%C3%B1a_de_2015?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Elecciones_generales_de_Espa%C3%B1a_de_2015?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Elecciones_generales_de_Espa%C3%B1a_de_2015"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Elecciones_generales_de_Espa%C3%B1a_de_2015",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Elecciones_generales_de_Espa%C3%B1a_de_2015",
+              "edit": "https://es.wikipedia.org/wiki/Elecciones_generales_de_Espa%C3%B1a_de_2015?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Elecciones_generales_de_Espa%C3%B1a_de_2015"
+            }
+          },
+          "extract": "El domingo 20 de diciembre de 2015 se celebraron elecciones generales en España. Fueron las decimosegundas desde la transición a la democracia y las primeras con Felipe VI como rey.",
+          "extract_html": "<p>El domingo 20 de diciembre de 2015 se celebraron <b>elecciones generales en España</b>. Fueron las decimosegundas desde la transición a la democracia y las primeras con Felipe VI como rey.</p>",
+          "normalizedtitle": "Elecciones generales de España de 2015"
+        }
+      ],
+      "year": 2015
     }
   ]
 }
