@@ -1,5 +1,7 @@
 # Mi Actualidad — guía técnica de continuidad
 
+Índice de documentación ampliada: [docs/README.md](docs/README.md).
+
 Guía única para que otra persona o agente pueda mantener el proyecto sin depender del historial de conversación.
 
 ## Proyecto y arquitectura

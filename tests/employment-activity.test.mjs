@@ -5,7 +5,7 @@ import path from 'node:path';
 const data=JSON.parse(fs.readFileSync('public/data/socioeconomic-indicators.json','utf8'));
 const byId=id=>data.indicators.find(i=>i.id===id);
 const annual=i=>(i.observations||[]).filter(o=>/^\d{4}$/.test(o.period));
-test('empleo contiene las cinco series acordadas',()=>assert.deepEqual(data.indicators.filter(i=>i.group==='Empleo').map(i=>i.id),['afiliacion','paro-registrado','tasa-paro-epa','tasa-empleo','tasa-temporalidad']));
+test('empleo contiene las seis series acordadas',()=>assert.deepEqual(data.indicators.filter(i=>i.group==='Empleo').map(i=>i.id),['afiliacion','equilibrio-financiero-seguridad-social','paro-registrado','tasa-paro-epa','tasa-empleo','tasa-temporalidad']));
 test('actividad económica contiene las series acordadas',()=>assert.deepEqual(data.indicators.filter(i=>i.group==='Actividad económica').map(i=>i.id),['pib-tasa-interanual','pib-real','produccion-industrial','comercio-minorista','productividad-hora','pib-real-per-capita','inversion']));
 test('las series nuevas tienen históricos anuales separados',()=>{for(const id of ['tasa-empleo','tasa-temporalidad','pib-real','pib-real-per-capita','inversion'])assert.ok(annual(byId(id)).length>0,id)});
 test('las definiciones e interpretaciones son específicas',()=>{for(const i of data.indicators){assert.ok(i.description&&i.description.length>40,i.id);assert.ok(i.interpretation&&i.interpretation.length>40,i.id)}});

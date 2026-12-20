@@ -1,5 +1,7 @@
 import fs from "node:fs/promises";
+import { inflateRawSync } from "node:zlib";
 import { mergeIndicatorDataset } from "./indicator-history.mjs";
+import { mergeFinancialAnnualObservations } from "./financial-autonomy-adapter.mjs";
 const DATA = "public/data/socioeconomic-indicators.json";
 async function fetchEurostatDeficit(indicator) {
   return fetchEurostatSeries("gov_10dd_edpt1", {
@@ -64,12 +66,107 @@ async function fetchSepe(indicator) {
     "SEPE",
   );
 }
+function zipEntry(buffer, filename) {
+  const bytes = new Uint8Array(buffer);
+  for (let offset = 0; offset < bytes.length - 30; offset += 1) {
+    if (bytes[offset] !== 0x50 || bytes[offset + 1] !== 0x4b || bytes[offset + 2] !== 3 || bytes[offset + 3] !== 4) continue;
+    const view = new DataView(buffer, offset);
+    const method = view.getUint16(8, true);
+    const compressedSize = view.getUint32(18, true);
+    const nameSize = view.getUint16(26, true);
+    const extraSize = view.getUint16(28, true);
+    const name = new TextDecoder().decode(bytes.slice(offset + 30, offset + 30 + nameSize));
+    if (name !== filename) continue;
+    const start = offset + 30 + nameSize + extraSize;
+    const payload = bytes.slice(start, start + compressedSize);
+    return method === 8 ? inflateRawSync(payload) : payload;
+  }
+  throw new Error(`Seguridad Social: no se encontró ${filename} en el XLSX`);
+}
+function parseAffiliationXlsx(buffer) {
+  const sharedXml = new TextDecoder().decode(zipEntry(buffer, "xl/sharedStrings.xml"));
+  const strings = [...sharedXml.matchAll(/<si>([\s\S]*?)<\/si>/g)].map((m) => [...m[1].matchAll(/<t[^>]*>([\s\S]*?)<\/t>/g)].map((x) => x[1]).join(""));
+  const sheet = new TextDecoder().decode(zipEntry(buffer, "xl/worksheets/sheet1.xml"));
+  const rows = [];
+  for (const row of sheet.matchAll(/<row[^>]*>([\s\S]*?)<\/row>/g)) {
+    const cells = {};
+    for (const cell of row[1].matchAll(/<c[^>]*r="([A-Z]+)\d+"[^>]*?(?:t="([^"]+)")?[^>]*>(?:<v>([\s\S]*?)<\/v>)?<\/c>/g)) {
+      let value = cell[3] ?? "";
+      if (cell[2] === "s" && value !== "") value = strings[Number(value)] ?? value;
+      cells[cell[1]] = value;
+    }
+    if (cells.A && cells.N && Number.isFinite(Number(cells.N))) rows.push({ period: cells.A.replace(/\s+/g, " ").trim(), value: Number(cells.N) });
+  }
+  if (rows.length < 12) throw new Error(`Seguridad Social: XLSX inválido (${rows.length} observaciones)`);
+  return rows;
+}
+async function fetchAffiliationHistory() {
+  const indexUrl = "https://www.seg-social.es/wps/portal/wss/internet/EstadisticasPresupuestosEstudios/Estadisticas/EST8/EST10/EST290/EST291";
+  const index = await fetch(indexUrl, { headers: { "user-agent": "Mozilla/5.0" } });
+  if (!index.ok) throw new Error(`Seguridad Social: índice XLSX HTTP ${index.status}`);
+  const html = await index.text();
+  const links = [...html.matchAll(/href=["']([^"']+\.xlsx[^"']*)["']/gi)].map((m) => decodeURIComponent(m[1].replace(/&amp;/g, "&")));
+  const preferred = links.find((url) => /serie.{0,80}afiliaci[oó]n|afiliaci[oó]n.{0,80}serie/i.test(url)) || "https://www.seg-social.es/wps/wcm/connect/wss/5ccf558a-868f-48b3-b832-04fe9f524960/19_Serie+afiliaci%C3%B3n+media+por+reg%C3%ADmenes+%28Total+Sistema%29.xlsx?MOD=AJPERES";
+  const response = await fetch(preferred, { headers: { "user-agent": "Mozilla/5.0" } });
+  if (!response.ok) throw new Error(`Seguridad Social: XLSX HTTP ${response.status}`);
+  return { rows: parseAffiliationXlsx(await response.arrayBuffer()), sourceUrl: preferred };
+}
 async function fetchSeguridadSocial(indicator) {
-  return fetchOfficialPageValue(
-    indicator,
-    /(?:alcanza|registra)\s+los\s+([\d.]+)\s+(?:ocupados|afiliados)/i,
-    "Seguridad Social",
+  const index = await fetch(
+    "https://revista.seg-social.es/estadisticas",
+    { headers: { "user-agent": "Mozilla/5.0" } },
   );
+  if (!index.ok) throw new Error("Seguridad Social: índice no disponible");
+  const indexText = await index.text();
+  const links = [...indexText.matchAll(/href=["']([^"']*afiliaci[^"']*20\d{2})["']/gi)]
+    .map((match) => decodeURIComponent(match[1].replace(/&amp;/g, "&")));
+  const articleUrl = links.find((url) => /afiliaci[oó]n-(?:enero|febrero|marzo|abril|mayo|junio|julio|agosto|septiembre|octubre|noviembre|diciembre)-20\d{2}/i.test(url));
+  if (!articleUrl) throw new Error("Seguridad Social: no se encontró la última publicación de afiliación");
+  const response = await fetch(articleUrl, { headers: { "user-agent": "Mozilla/5.0" } });
+  if (!response.ok) throw new Error("Seguridad Social: publicación no disponible");
+  const html = await response.text();
+  const text = html.replace(/<[^>]+>/g, " ").replace(/&nbsp;/g, " ").replace(/\s+/g, " ");
+  const match = text.match(/descuenta la estacionalidad[\s\S]{0,260}?([\d.]+)\s+afiliados/i) || text.match(/(?:media de afiliados|afiliaci[oó]n media)[\s\S]{0,120}?([\d.]+)\s+(?:ocupados|afiliados)/i);
+  if (!match) throw new Error("Seguridad Social: no se encontró la magnitud desestacionalizada");
+  const value = Number(match[1].replace(/\./g, ""));
+  if (!Number.isFinite(value)) throw new Error("Seguridad Social: valor no numérico");
+  const published = text.match(/(\d{2})\/(\d{2})\/(20\d{2})/);
+  const publishedAt = published ? `${published[3]}-${published[2]}-${published[1]}` : new Date().toISOString().slice(0, 10);
+  const period = articleUrl.match(/afiliaci[oó]n-([^?]+)-20(\d{2})/i);
+  const history = await fetchAffiliationHistory();
+  const incoming = [{ period: period ? `${period[1]} de 20${period[2]}` : indicator.period, value, publishedAt, officialPublishedAt: publishedAt, provisional: false }];
+  incoming.originalObservations = history.rows;
+  incoming.historicalSourceUrl = history.sourceUrl;
+  return incoming;
+}
+async function fetchFinancialAutonomy(indicator) {
+  const response = await fetch(indicator.sourceUrl, { headers: { "user-agent": "Mozilla/5.0" } });
+  if (!response.ok) throw new Error(`Seguridad Social: ejecución HTTP ${response.status}`);
+  const text = (await response.text()).replace(/<[^>]+>/g, " ").replace(/&nbsp;/g, " ").replace(/\s+/g, " ");
+  const number = (pattern, label) => {
+    const match = text.match(pattern);
+    if (!match) throw new Error(`Seguridad Social: no se encontró ${label}`);
+    const value = Number(match[1].replace(/\./g, "").replace(",", "."));
+    if (!Number.isFinite(value)) throw new Error(`Seguridad Social: ${label} no numérico`);
+    return value;
+  };
+  const income = number(/ingresos no financieros[^\d]{0,80}([\d.]+(?:,\d+)?)/i, "ingresos");
+  const expenses = number(/gastos no financieros[^\d]{0,80}([\d.]+(?:,\d+)?)/i, "gastos");
+  const contributions = number(/cotizaciones[^\d]{0,100}([\d.]+(?:,\d+)?)/i, "cotizaciones");
+  const transfers = number(/transferencias del Estado[^\d]{0,100}([\d.]+(?:,\d+)?)/i, "transferencias");
+  const published = text.match(/(\d{2})\/(\d{2})\/(20\d{2})/);
+  const publishedAt = published ? `${published[3]}-${published[2]}-${published[1]}` : new Date().toISOString().slice(0, 10);
+  const period = text.match(/hasta\s+([A-Za-zÁÉÍÓÚáéíóú]+)\s+(20\d{2})/i);
+  const periodLabel = period ? `${period[1]} ${period[2]}` : indicator.period;
+  const ownIncome = income - transfers;
+  const current = { period: periodLabel, value: income - expenses, income, expenses, contributions, transfers,
+    autonomyPct: ownIncome / expenses * 100, dependencePct: transfers / income * 100,
+    contributionCoveragePct: contributions / expenses * 100, publishedAt, officialPublishedAt: publishedAt, provisional: true };
+  // Annual rows already recovered from the official C4/C10 files are carried
+  // through the same adapter; a future annual source row with the same period
+  // replaces the provisional one instead of creating a duplicate.
+  const annual = mergeFinancialAnnualObservations(indicator.observations, []).filter((row) => /^\d{4}$/.test(String(row.period)));
+  return [...annual, current];
 }
 const PAGE_RULES = {
   "pib-real": {
@@ -397,6 +494,7 @@ const adapters = {
   "ipc-general": fetchIpcAnnual,
   "paro-registrado": fetchSepe,
   afiliacion: fetchSeguridadSocial,
+  "equilibrio-financiero-seguridad-social": fetchFinancialAutonomy,
   ...Object.fromEntries(
     Object.keys(PAGE_RULES).map((id) => [id, fetchReleaseValue]),
   ),
@@ -449,6 +547,13 @@ for (const indicator of dataset.indicators) {
         statinfo: "GINI_HND",
       };
     let observations = await adapter(indicator);
+    if (indicator.id === "afiliacion" && observations.originalObservations) {
+      indicator.originalObservations = observations.originalObservations;
+      indicator.historicalSourceUrl = observations.historicalSourceUrl;
+      observations = [...observations];
+      delete observations.originalObservations;
+      delete observations.historicalSourceUrl;
+    }
     if (indicator.id === 'pib-real') {
       const q = await fetch('https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/namq_10_gdp?geo=ES&na_item=B1GQ&unit=CLV_I15&freq=Q&sinceTimePeriod=2000').then((r) => r.json());
       const ti = q.dimension?.time?.category?.index || {};

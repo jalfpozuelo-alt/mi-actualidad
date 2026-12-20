@@ -1,1 +1,837 @@
-import {useEffect,useMemo,useRef,useState} from 'react';import * as echarts from 'echarts';type Observation={period:string;value:number;publishedAt?:string;officialPublishedAt?:string;ingestedAt?:string;provisional?:boolean};type Schedule={nextReference:string;nextWindow:string;scheduleNote:string};type Indicator={id:string;group:string;name:string;unit:string;frequency:string;value:number|null;previousValue:number|null;status:string;period?:string;publishedAt?:string;officialPublishedAt?:string;ingestedAt?:string;observations?:Observation[];initialValue?:number|null;initialPeriod?:string;initialPublishedAt?:string;schedule?:Schedule;description?:string;interpretation?:string;sourceName:string;sourceUrl:string};type Dataset={snapshotDate:string;referenceLabel:string;indicators:Indicator[]};const esNumber=new Intl.NumberFormat('es-ES',{maximumFractionDigits:2});function formatNumber(value:number){return esNumber.format(value);}function formatDate(value:string){const parts=value.split('-');if(parts.length===3)return `${parts[2]}/${parts[1]}/${parts[0]}`;return value;}function publicationLabel(i:Indicator){return i.officialPublishedAt?`Publicado: ${formatDate(i.officialPublishedAt)}`:'Fecha oficial de publicación no disponible';}const GRAPHABLE_IDS=new Set(['tasa-paro-epa','pib-tasa-interanual','pib-real','pib-real-per-capita','inversion','tasa-empleo','tasa-temporalidad','ipc-general','coste-salarial-real','vivienda','deuda-publica','arope','deficit-publico','salario-medio','gini']);function trendFor(_i:Indicator){return {tone:'neutral',label:''};}function changedInLatestUpdate(i:Indicator,snapshotDate:string){const changedAt=(i as Indicator & {statisticalChangeAt?:string}).statisticalChangeAt;if(!changedAt)return false;const age=(Date.parse(snapshotDate)-Date.parse(changedAt))/86400000;return age>=0&&age<3;}const ANNUAL_GRAPH_IDS=new Set(['tasa-paro-epa','pib-tasa-interanual','pib-real','pib-real-per-capita','inversion','tasa-empleo','tasa-temporalidad']);function accumulatedGdp(i:Indicator){if(i.id!=='pib-tasa-interanual'&&i.id!=='pib-real')return {value:i.value,period:i.period};const official=(i.observations||[]).find(o=>/acumulado$/i.test(String(o.period))&&!o.provisional);if(official)return {value:official.value,period:official.period};const rows=(i.observations||[]).map(o=>{const m=String(o.period).match(/^(\d{4})\s*(?:T|-Q)([1-4])$/);return m?{year:Number(m[1]),quarter:Number(m[2]),value:o.value,provisional:Boolean(o.provisional)}:null}).filter(Boolean) as {year:number;quarter:number;value:number;provisional:boolean}[];if(!rows.length)return {value:i.value,period:i.period};const latest=rows.reduce((a,b)=>a.year>b.year||a.year===b.year&&a.quarter>b.quarter?a:b);const current=rows.filter(o=>o.year===latest.year&&o.quarter<=latest.quarter).map(o=>o===latest&&o.provisional&&typeof i.previousValue==='number'?{...o,value:i.previousValue,provisional:false}:o);if(!current.length)return {value:i.value,period:i.period};const value=current.reduce((sum,o)=>sum+o.value,0)/current.length;return {value,period:String(latest.year)+' T1–T'+latest.quarter};}function historyFor(i:Indicator):Observation[]{  const observations=i.observations||[];  if(!ANNUAL_GRAPH_IDS.has(i.id))return observations;  const annual=new Map<string,Observation>();  for(const observation of observations){    if(/^\d{4}$/.test(String(observation.period)))annual.set(String(observation.period),observation);  }  return [...annual.values()].sort((a,b)=>Number(a.period)-Number(b.period));}function iconFor(id:string){const icons:Record<string,string>={'produccion-industrial':'🏭',afiliacion:'👥','paro-registrado':'🧑‍💼','tasa-paro-epa':'📉','pib-tasa-interanual':'📊','ipc-general':'🛒','coste-salarial-real':'💶',vivienda:'🏠','deuda-publica':'🏛️','comercio-minorista':'🛍️','pension-jubilacion-media':'👵','pension-media':'💳',smi:'💰',arope:'🤝','productividad-hora':'⚙️','deficit-publico':'📚','salario-medio':'💼',gini:'⚖️','pensionistas-total':'👨‍👩‍👧‍👦','coste-pensiones-mensual':'🧾'};return icons[id]||'📈';}function observationDate(period:string){const y=period.match(/(\d{4})/);if(!y)return 0;const m=period.match(/(enero|febrero|marzo|abril|mayo|junio|julio|agosto|septiembre|octubre|noviembre|diciembre)/i);const months=['enero','febrero','marzo','abril','mayo','junio','julio','agosto','septiembre','octubre','noviembre','diciembre'];return Number(y[1])*12+(m?months.indexOf(m[1].toLowerCase()):0);}function governmentFor(period:string){const d=observationDate(period);if(d<2004*12+3)return 'PP';if(d<2011*12+11)return 'PSOE';if(d<2018*12+5)return 'PP';return 'PSOE';}function shortPeriod(period:string){const match=period.match(/(enero|febrero|marzo|abril|mayo|junio|julio|agosto|septiembre|octubre|noviembre|diciembre)\s+de\s+(\d{4})/i);if(!match)return period;const months=['enero','febrero','marzo','abril','mayo','junio','julio','agosto','septiembre','octubre','noviembre','diciembre'];return `${String(months.indexOf(match[1].toLowerCase())+1).padStart(2,'0')}/${match[2].slice(-2)}`;}function LineChart({observations}:{observations:Observation[]}){const host=useRef<HTMLDivElement|null>(null);const [selected,setSelected]=useState<number|null>(null);useEffect(()=>{if(!host.current)return;const chart=echarts.init(host.current);const labels=observations.map(o=>shortPeriod(o.period));const values=observations.map(o=>o.value);const governments=observations.map(o=>governmentFor(o.period));const ppValues=observations.map((o,i)=>governments[i]==='PP'||governments[i-1]==='PP'?values[i]:null);const psoeValues=observations.map((o,i)=>governments[i]==='PSOE'||governments[i-1]==='PSOE'?values[i]:null);chart.setOption({animation:true,grid:{left:48,right:18,top:18,bottom:42},tooltip:{trigger:'axis',confine:true,backgroundColor:'#173c31',borderWidth:0,textStyle:{color:'#fff'},formatter:(params:any)=>{const p=Array.isArray(params)?params[0]:params;const o=observations[p.dataIndex];return '<strong>'+shortPeriod(o.period)+'</strong><br/>'+formatNumber(o.value);}},xAxis:{type:'category',data:labels,boundaryGap:false,axisLabel:{color:'#526b60',fontSize:12},axisLine:{lineStyle:{color:'#b8cec3'}},splitLine:{show:true,lineStyle:{color:'#dbe8e0',type:'dashed'}}},yAxis:{type:'value',scale:true,axisLabel:{color:'#526b60',fontSize:12,formatter:(v:number)=>formatNumber(v)},splitLine:{lineStyle:{color:'#dbe8e0',type:'dashed'}}},dataZoom:[{type:'inside',start:0,end:100,zoomLock:false,moveOnMouseMove:true,moveOnMouseWheel:false,zoomOnMouseWheel:false}],series:[{name:'PP',type:'line',data:ppValues,connectNulls:false,smooth:false,symbol:'none',lineStyle:{width:3,color:'#1c5aa6'},itemStyle:{color:'#1c5aa6'}},{name:'PSOE',type:'line',data:psoeValues,connectNulls:false,smooth:false,symbol:'none',lineStyle:{width:3,color:'#c43d4b'},itemStyle:{color:'#c43d4b'}}]});chart.on('click',(event:any)=>{if(typeof event.dataIndex==='number')setSelected(event.dataIndex)});const resize=()=>chart.resize();window.addEventListener('resize',resize);return()=>{window.removeEventListener('resize',resize);chart.dispose();};},[observations]);return <div className="indicatorChartEcharts"><div ref={host} style={{width:'100%',height:260}}/>{selected!==null&&<div className="chartPointDetails" role="status"><strong>{shortPeriod(observations[selected].period)}</strong><span>{formatNumber(observations[selected].value)}</span></div>}</div>}export default function IndicadoresSocioeconomicos(props:{authorized?:boolean}){ const authorized=Boolean(props.authorized); const [data,setData]=useState<Dataset|null>(null); const [error,setError]=useState(''); const [notice,setNotice]=useState(''); const [refreshing,setRefreshing]=useState(false); const [refreshKey,setRefreshKey]=useState(''); const [showRefreshKey,setShowRefreshKey]=useState(false); const [historyOpen,setHistoryOpen]=useState<Record<string,boolean>>({}); const [dataOpen,setDataOpen]=useState<Record<string,boolean>>({}); const [refreshStartedAt,setRefreshStartedAt]=useState(''); const refreshIndicators=async()=>{setRefreshing(true);setNotice('Solicitando actualización de indicadores…');try{const response=await fetch('./api/refresh-indicators',{method:'POST',credentials:'include',headers:{'content-type':'application/json'}});const body=await response.json().catch(()=>({}));if(!response.ok)throw new Error(body.error||'No se pudo iniciar la actualización');const startedAt=new Date().toISOString();localStorage.setItem('indicators-refresh-started-at',startedAt);setRefreshStartedAt(startedAt);const progress=['Actualizando datos de empleo…','Actualizando datos del paro registrado…','Actualizando PIB y actividad económica…','Actualizando IPC…','Validando indicadores…'];for(const label of progress){setNotice(label);await new Promise(resolve=>setTimeout(resolve,1400));}setNotice('Actualización enviada. Recarga cuando GitHub termine.');}catch(error){setNotice(error instanceof Error?error.message:'No se pudo iniciar la actualización');}finally{setRefreshing(false);}}; useEffect(()=>{const startedAt=localStorage.getItem('indicators-refresh-started-at');if(!startedAt)return;setRefreshStartedAt(startedAt);setNotice('Actualización de indicadores en curso…');let cancelled=false;const check=async()=>{try{const response=await fetch('./api/status?kind=indicators&after='+encodeURIComponent(startedAt),{cache:'no-store'});const body=await response.json();if(cancelled)return;setNotice(body.label||'Actualización de indicadores en curso…');if(body.stage==='completed'||body.stage==='error'){localStorage.removeItem('indicators-refresh-started-at');setRefreshStartedAt('');} }catch{if(!cancelled)setNotice('Actualización de indicadores en curso…');} };check();const timer=window.setInterval(check,5000);return()=>{cancelled=true;window.clearInterval(timer)}},[]); useEffect(()=>{fetch('./data/socioeconomic-indicators.json?'+Date.now(),{cache:'no-store'}).then(r=>{if(!r.ok)throw Error();return r.json()}).then(setData).catch(()=>setError('No se pudo cargar la fotografía inicial de indicadores.'))},[]); const groups=useMemo(()=>data?[...new Set(data.indicators.map(i=>i.group))]:[],[data]); const changedIndicators=useMemo(()=>data?data.indicators.filter(i=>changedInLatestUpdate(i,data.snapshotDate)):[],[data]); if(error)return <section className="indicatorsPanel"><p className="trackingNotice">{error}</p></section>; if(!data)return <section className="indicatorsPanel"><p>Cargando indicadores…</p></section>; return <section className="indicatorsPanel" aria-label="Evolución socioeconómica de España">  <div className="sectionHead indicatorsSectionHead"><h2>Evolución socioeconómica de España</h2><p className="indicatorLastUpdate">Datos actualizados por última vez: <strong>{formatDate(data.snapshotDate)}</strong></p></div>  {authorized&&<div className="indicatorToolbar"><button className="indicatorRefreshButton" type="button" onClick={refreshIndicators} disabled={refreshing}>{refreshing?'ACTUALIZANDO…':'ACTUALIZAR INDICADORES'}</button></div>}  {authorized&&notice&&<p className="indicatorNotice" role="status">{notice}</p>}  {authorized&&changedIndicators.length>0&&<div className="indicatorChanges" role="status"><strong>Han cambiado en la última actualización:</strong><span>{changedIndicators.map(i=>i.name).join(' · ')}</span></div>}  <div className="indicatorGroups">{groups.map(group=><section className="indicatorGroup" key={group}><h3>{group}</h3><div className="indicatorGrid">{data.indicators.filter(i=>i.group===group).map(i=><article className={`indicatorCard${changedInLatestUpdate(i,data.snapshotDate)?' indicatorCard--changed':''}`} key={i.id}><div className="indicatorCardTop"><span>{i.frequency}</span></div><h4><span className="indicatorIcon" aria-hidden="true">{iconFor(i.id)}</span> {i.name}{changedInLatestUpdate(i,data.snapshotDate)&&<span className="indicatorChangedBadge">Actualizado</span>}</h4><strong className={`indicatorValue indicatorValue--${trendFor(i).tone}`}>{i.value===null?'Pendiente de fuente oficial':formatNumber(accumulatedGdp(i).value)}</strong>{(()=>{const trend=trendFor(i);return trend.label&&<p className={`indicatorTrend indicatorTrend--${trend.tone}`}><span aria-hidden="true">●</span> {trend.label}</p>})()}<p>Unidad: {i.unit}{i.period&&<> · Periodo: {accumulatedGdp(i).period}</>}</p><p><strong>Frecuencia:</strong> {i.frequency}</p>{i.schedule&&<p><strong>Próxima ventana:</strong> {i.schedule.nextWindow}<br/><span>{i.schedule.scheduleNote}</span></p>}<p>{publicationLabel(i)}</p><details className="indicatorDescription"><summary>Cómo interpretarlo</summary><div><h5>Definición del indicador</h5><p>{i.description||'Este indicador ayuda a seguir la evolución socioeconómica.'}</p><h5>Interpretación del dato</h5><p>{i.interpretation||'Interpretación pendiente hasta disponer de un dato oficial validado.'}</p></div></details>{i.observations&&i.observations.length>1&&GRAPHABLE_IDS.has(i.id)&&<><button className="indicatorChartToggle" type="button" onClick={()=>setHistoryOpen(v=>({...v,[i.id]:!v[i.id]}))}><span aria-hidden="true">▥</span> {historyOpen[i.id]?'Ocultar gráfico':'Ver gráfico'} <span aria-hidden="true">{historyOpen[i.id]?'⌃':'⌄'}</span></button>{historyOpen[i.id]&&<><LineChart observations={historyFor(i)}/><button type="button" className="indicatorDataToggle" onClick={()=>setDataOpen(v=>({...v,[i.id]:!v[i.id]}))}>{dataOpen[i.id]?'OCULTAR DATOS':'VER DATOS'}</button>{dataOpen[i.id]&&<ul className="indicatorHistory">{historyFor(i).map((o,index)=><li key={o.period+o.publishedAt+index}>{o.period}: <strong>{formatNumber(o.value)}</strong>{o.provisional?' · provisional':''}</li>)}</ul>}</>}</>}<a className="indicatorSource" href={i.sourceUrl} target="_blank" rel="noreferrer">Fuente: {i.sourceName}</a></article>)}</div></section>)}</div> </section>;}
+import { useEffect, useMemo, useRef, useState } from "react";
+import * as echarts from "echarts";
+type Observation = {
+  period: string;
+  value: number;
+  publishedAt?: string;
+  officialPublishedAt?: string;
+  ingestedAt?: string;
+  provisional?: boolean;
+  monthlyChange?: number | null;
+  monthlyChangePct?: number | null;
+  yearlyChange?: number | null;
+  yearlyChangePct?: number | null;
+  series?: string;
+};
+type Schedule = {
+  nextReference: string;
+  nextWindow: string;
+  scheduleNote: string;
+};
+type Indicator = {
+  id: string;
+  group: string;
+  name: string;
+  unit: string;
+  frequency: string;
+  value: number | null;
+  previousValue: number | null;
+  status: string;
+  period?: string;
+  publishedAt?: string;
+  officialPublishedAt?: string;
+  ingestedAt?: string;
+  observations?: Observation[];
+  initialValue?: number | null;
+  initialPeriod?: string;
+  initialPublishedAt?: string;
+  schedule?: Schedule;
+  description?: string;
+  interpretation?: string;
+  originalObservations?: Observation[];
+  historicalCoverage?: {
+    first: string;
+    last: string;
+    observations: number;
+    series: string;
+  };
+  sourceName: string;
+  sourceUrl: string;
+};
+type Dataset = {
+  snapshotDate: string;
+  referenceLabel: string;
+  indicators: Indicator[];
+};
+const esNumber = new Intl.NumberFormat("es-ES", { maximumFractionDigits: 2 });
+function formatNumber(value: number) {
+  return esNumber.format(value);
+}
+function formatDate(value: string) {
+  const parts = value.split("-");
+  if (parts.length === 3) return `${parts[2]}/${parts[1]}/${parts[0]}`;
+  return value;
+}
+function publicationLabel(i: Indicator) {
+  return i.officialPublishedAt
+    ? `Publicado: ${formatDate(i.officialPublishedAt)}`
+    : "Fecha oficial de publicación no disponible";
+}
+const GRAPHABLE_IDS = new Set([
+  "equilibrio-financiero-seguridad-social",
+  "afiliacion",
+  "tasa-paro-epa",
+  "pib-tasa-interanual",
+  "pib-real",
+  "pib-real-per-capita",
+  "inversion",
+  "tasa-empleo",
+  "tasa-temporalidad",
+  "ipc-general",
+  "coste-salarial-real",
+  "vivienda",
+  "deuda-publica",
+  "arope",
+  "deficit-publico",
+  "salario-medio",
+  "gini",
+]);
+function trendFor(_i: Indicator) {
+  return { tone: "neutral", label: "" };
+}
+function changedInLatestUpdate(i: Indicator, snapshotDate: string) {
+  const changedAt = (i as Indicator & { statisticalChangeAt?: string })
+    .statisticalChangeAt;
+  if (!changedAt) return false;
+  const age = (Date.parse(snapshotDate) - Date.parse(changedAt)) / 86400000;
+  return age >= 0 && age < 3;
+}
+const ANNUAL_GRAPH_IDS = new Set([
+  "tasa-paro-epa",
+  "pib-tasa-interanual",
+  "pib-real",
+  "pib-real-per-capita",
+  "inversion",
+  "tasa-empleo",
+  "tasa-temporalidad",
+]);
+function accumulatedGdp(i: Indicator) {
+  if (i.id !== "pib-tasa-interanual" && i.id !== "pib-real")
+    return { value: i.value, period: i.period };
+  const official = (i.observations || []).find(
+    (o) => /acumulado$/i.test(String(o.period)) && !o.provisional,
+  );
+  if (official) return { value: official.value, period: official.period };
+  const rows = (i.observations || [])
+    .map((o) => {
+      const m = String(o.period).match(/^(\d{4})\s*(?:T|-Q)([1-4])$/);
+      return m
+        ? {
+            year: Number(m[1]),
+            quarter: Number(m[2]),
+            value: o.value,
+            provisional: Boolean(o.provisional),
+          }
+        : null;
+    })
+    .filter(Boolean) as {
+    year: number;
+    quarter: number;
+    value: number;
+    provisional: boolean;
+  }[];
+  if (!rows.length) return { value: i.value, period: i.period };
+  const latest = rows.reduce((a, b) =>
+    a.year > b.year || (a.year === b.year && a.quarter > b.quarter) ? a : b,
+  );
+  const current = rows
+    .filter((o) => o.year === latest.year && o.quarter <= latest.quarter)
+    .map((o) =>
+      o === latest && o.provisional && typeof i.previousValue === "number"
+        ? { ...o, value: i.previousValue, provisional: false }
+        : o,
+    );
+  if (!current.length) return { value: i.value, period: i.period };
+  const value = current.reduce((sum, o) => sum + o.value, 0) / current.length;
+  return { value, period: String(latest.year) + " T1–T" + latest.quarter };
+}
+function historyFor(i: Indicator): Observation[] {
+  if (i.id === "afiliacion" && i.originalObservations?.length)
+    return i.originalObservations;
+  const observations = i.observations || [];
+  if (!ANNUAL_GRAPH_IDS.has(i.id)) return observations;
+  const annual = new Map<string, Observation>();
+  for (const observation of observations) {
+    if (/^\d{4}$/.test(String(observation.period)))
+      annual.set(String(observation.period), observation);
+  }
+  return [...annual.values()].sort(
+    (a, b) => Number(a.period) - Number(b.period),
+  );
+}
+function annualAffiliation(observations: Observation[]): Observation[] {
+  const grouped = new Map<string, Observation[]>();
+  for (const o of observations) {
+    const year = o.period.match(/(\d{4})$/)?.[1];
+    if (year) grouped.set(year, [...(grouped.get(year) || []), o]);
+  }
+  return [...grouped.entries()].map(([period, rows]) => ({
+    period,
+    value: rows.reduce((sum, row) => sum + row.value, 0) / rows.length,
+    provisional: rows.length < 12,
+  }));
+}
+function AffiliationDetail({ indicator }: { indicator: Indicator }) {
+  const rows = indicator.originalObservations || [];
+  const annual = annualAffiliation(rows);
+  const latest = rows.at(-1);
+  const [showData, setShowData] = useState(false);
+  return (
+    <div
+      className="affiliationDetail"
+      aria-label="Ficha detallada de afiliación"
+    >
+      <p>
+        <strong>Serie histórica:</strong> {indicator.historicalCoverage?.first}–
+        {indicator.historicalCoverage?.last} · {rows.length} observaciones. Se
+        muestran aquí las medias mensuales originales; el dato principal
+        superior conserva la magnitud desestacionalizada.
+      </p>
+      {latest && (
+        <p>
+          <strong>Último mes:</strong> {latest.period} ·{" "}
+          {formatNumber(latest.value)} afiliados · variación mensual{" "}
+          {latest.monthlyChangePct == null
+            ? "no disponible"
+            : `${formatNumber(latest.monthlyChangePct)} %`}{" "}
+          · interanual{" "}
+          {latest.yearlyChangePct == null
+            ? "no disponible"
+            : `${formatNumber(latest.yearlyChangePct)} %`}
+          .
+        </p>
+      )}
+      <h5>Media anual de afiliación</h5>
+      <LineChart observations={annual} />
+      <button
+        type="button"
+        className="indicatorDataToggle"
+        onClick={() => setShowData((value) => !value)}
+      >
+        {showData ? "OCULTAR DATOS" : "VER DATOS"}
+      </button>
+      {showData && (
+        <ul className="indicatorHistory">
+          {annual.map((o) => (
+            <li key={o.period}>
+              {o.period}: <strong>{formatNumber(o.value)}</strong>
+              {o.provisional ? " · provisional" : ""}
+            </li>
+          ))}
+        </ul>
+      )}
+    </div>
+  );
+}
+function FinancialAutonomyDetail({ indicator }: { indicator: Indicator }) {
+  const [showData, setShowData] = useState(false);
+  const rows = (indicator.observations || []).filter(
+    (o) => /^\d{4}$/.test(o.period) && Number(o.period) >= 2003,
+  );
+  const series = (
+    key: "autonomyPct" | "dependencePct" | "contributionCoveragePct",
+  ) =>
+    rows.map((o) => ({
+      ...o,
+      value: (o as Observation & Record<string, number>)[key],
+    }));
+  return (
+    <div className="affiliationDetail">
+      <h5>Autonomía financiera</h5>
+      <LineChart observations={series("autonomyPct")} />
+      <h5>Dependencia estatal</h5>
+      <LineChart observations={series("dependencePct")} />
+      <h5>Cobertura mediante cotizaciones</h5>
+      <LineChart observations={series("contributionCoveragePct")} />
+      <button
+        type="button"
+        className="indicatorDataToggle"
+        onClick={() => setShowData((v) => !v)}
+      >
+        {showData ? "OCULTAR DATOS" : "VER DATOS"}
+      </button>
+      {showData && (
+        <ul className="indicatorHistory">
+          {rows.map((o) => (
+            <li key={o.period}>
+              {o.period}: autonomía{" "}
+              <strong>
+                {formatNumber(
+                  (o as Observation & Record<string, number>).autonomyPct,
+                )}{" "}
+                %
+              </strong>{" "}
+              · dependencia{" "}
+              {formatNumber(
+                (o as Observation & Record<string, number>).dependencePct,
+              )}{" "}
+              % · cobertura{" "}
+              {formatNumber(
+                (o as Observation & Record<string, number>)
+                  .contributionCoveragePct,
+              )}{" "}
+              %
+            </li>
+          ))}
+        </ul>
+      )}
+    </div>
+  );
+}
+function iconFor(id: string) {
+  const icons: Record<string, string> = {
+    "produccion-industrial": "🏭",
+    afiliacion: "👥",
+    "paro-registrado": "🧑‍💼",
+    "tasa-paro-epa": "📉",
+    "pib-tasa-interanual": "📊",
+    "ipc-general": "🛒",
+    "coste-salarial-real": "💶",
+    vivienda: "🏠",
+    "deuda-publica": "🏛️",
+    "comercio-minorista": "🛍️",
+    "pension-jubilacion-media": "👵",
+    "pension-media": "💳",
+    smi: "💰",
+    arope: "🤝",
+    "productividad-hora": "⚙️",
+    "deficit-publico": "📚",
+    "salario-medio": "💼",
+    gini: "⚖️",
+    "pensionistas-total": "👨‍👩‍👧‍👦",
+    "coste-pensiones-mensual": "🧾",
+  };
+  return icons[id] || "📈";
+}
+function observationDate(period: string) {
+  const y = period.match(/(\d{4})/);
+  if (!y) return 0;
+  const m = period.match(
+    /(enero|febrero|marzo|abril|mayo|junio|julio|agosto|septiembre|octubre|noviembre|diciembre)/i,
+  );
+  const months = [
+    "enero",
+    "febrero",
+    "marzo",
+    "abril",
+    "mayo",
+    "junio",
+    "julio",
+    "agosto",
+    "septiembre",
+    "octubre",
+    "noviembre",
+    "diciembre",
+  ];
+  return Number(y[1]) * 12 + (m ? months.indexOf(m[1].toLowerCase()) : 0);
+}
+function governmentFor(period: string) {
+  const d = observationDate(period);
+  if (d < 2004 * 12 + 3) return "PP";
+  if (d < 2011 * 12 + 11) return "PSOE";
+  if (d < 2018 * 12 + 5) return "PP";
+  return "PSOE";
+}
+function shortPeriod(period: string) {
+  const match = period.match(
+    /(enero|febrero|marzo|abril|mayo|junio|julio|agosto|septiembre|octubre|noviembre|diciembre)\s+de\s+(\d{4})/i,
+  );
+  if (!match) return period;
+  const months = [
+    "enero",
+    "febrero",
+    "marzo",
+    "abril",
+    "mayo",
+    "junio",
+    "julio",
+    "agosto",
+    "septiembre",
+    "octubre",
+    "noviembre",
+    "diciembre",
+  ];
+  return `${String(months.indexOf(match[1].toLowerCase()) + 1).padStart(2, "0")}/${match[2].slice(-2)}`;
+}
+function LineChart({ observations }: { observations: Observation[] }) {
+  const host = useRef<HTMLDivElement | null>(null);
+  const [selected, setSelected] = useState<number | null>(null);
+  useEffect(() => {
+    if (!host.current) return;
+    const chart = echarts.init(host.current);
+    const labels = observations.map((o) => shortPeriod(o.period));
+    const values = observations.map((o) => o.value);
+    const governments = observations.map((o) => governmentFor(o.period));
+    const ppValues = observations.map((o, i) =>
+      governments[i] === "PP" || governments[i - 1] === "PP" ? values[i] : null,
+    );
+    const psoeValues = observations.map((o, i) =>
+      governments[i] === "PSOE" || governments[i - 1] === "PSOE"
+        ? values[i]
+        : null,
+    );
+    chart.setOption({
+      animation: true,
+      grid: { left: 48, right: 18, top: 18, bottom: 42 },
+      tooltip: {
+        trigger: "axis",
+        confine: true,
+        backgroundColor: "#173c31",
+        borderWidth: 0,
+        textStyle: { color: "#fff" },
+        formatter: (params: any) => {
+          const p = Array.isArray(params) ? params[0] : params;
+          const o = observations[p.dataIndex];
+          return (
+            "<strong>" +
+            shortPeriod(o.period) +
+            "</strong><br/>" +
+            formatNumber(o.value)
+          );
+        },
+      },
+      xAxis: {
+        type: "category",
+        data: labels,
+        boundaryGap: false,
+        axisLabel: { color: "#526b60", fontSize: 12 },
+        axisLine: { lineStyle: { color: "#b8cec3" } },
+        splitLine: {
+          show: true,
+          lineStyle: { color: "#dbe8e0", type: "dashed" },
+        },
+      },
+      yAxis: {
+        type: "value",
+        scale: true,
+        axisLabel: {
+          color: "#526b60",
+          fontSize: 12,
+          formatter: (v: number) => formatNumber(v),
+        },
+        splitLine: { lineStyle: { color: "#dbe8e0", type: "dashed" } },
+      },
+      dataZoom: [
+        {
+          type: "inside",
+          start: 0,
+          end: 100,
+          zoomLock: false,
+          moveOnMouseMove: true,
+          moveOnMouseWheel: false,
+          zoomOnMouseWheel: false,
+        },
+      ],
+      series: [
+        {
+          name: "PP",
+          type: "line",
+          data: ppValues,
+          connectNulls: false,
+          smooth: false,
+          symbol: "none",
+          lineStyle: { width: 3, color: "#1c5aa6" },
+          itemStyle: { color: "#1c5aa6" },
+        },
+        {
+          name: "PSOE",
+          type: "line",
+          data: psoeValues,
+          connectNulls: false,
+          smooth: false,
+          symbol: "none",
+          lineStyle: { width: 3, color: "#c43d4b" },
+          itemStyle: { color: "#c43d4b" },
+        },
+      ],
+    });
+    chart.on("click", (event: any) => {
+      if (typeof event.dataIndex === "number") setSelected(event.dataIndex);
+    });
+    const resize = () => chart.resize();
+    window.addEventListener("resize", resize);
+    return () => {
+      window.removeEventListener("resize", resize);
+      chart.dispose();
+    };
+  }, [observations]);
+  return (
+    <div className="indicatorChartEcharts">
+      <div ref={host} style={{ width: "100%", height: 260 }} />
+      {selected !== null && (
+        <div className="chartPointDetails" role="status">
+          <strong>{shortPeriod(observations[selected].period)}</strong>
+          <span>{formatNumber(observations[selected].value)}</span>
+        </div>
+      )}
+    </div>
+  );
+}
+export default function IndicadoresSocioeconomicos(props: {
+  authorized?: boolean;
+}) {
+  const authorized = Boolean(props.authorized);
+  const [data, setData] = useState<Dataset | null>(null);
+  const [error, setError] = useState("");
+  const [notice, setNotice] = useState("");
+  const [refreshing, setRefreshing] = useState(false);
+  const [refreshKey, setRefreshKey] = useState("");
+  const [showRefreshKey, setShowRefreshKey] = useState(false);
+  const [historyOpen, setHistoryOpen] = useState<Record<string, boolean>>({});
+  const [dataOpen, setDataOpen] = useState<Record<string, boolean>>({});
+  const [refreshStartedAt, setRefreshStartedAt] = useState("");
+  const refreshIndicators = async () => {
+    setRefreshing(true);
+    setNotice("Solicitando actualización de indicadores…");
+    try {
+      const response = await fetch("./api/refresh-indicators", {
+        method: "POST",
+        credentials: "include",
+        headers: { "content-type": "application/json" },
+      });
+      const body = await response.json().catch(() => ({}));
+      if (!response.ok)
+        throw new Error(body.error || "No se pudo iniciar la actualización");
+      const startedAt = new Date().toISOString();
+      localStorage.setItem("indicators-refresh-started-at", startedAt);
+      setRefreshStartedAt(startedAt);
+      const progress = [
+        "Actualizando datos de empleo…",
+        "Actualizando datos del paro registrado…",
+        "Actualizando PIB y actividad económica…",
+        "Actualizando IPC…",
+        "Validando indicadores…",
+      ];
+      for (const label of progress) {
+        setNotice(label);
+        await new Promise((resolve) => setTimeout(resolve, 1400));
+      }
+      setNotice("Actualización enviada. Recarga cuando GitHub termine.");
+    } catch (error) {
+      setNotice(
+        error instanceof Error
+          ? error.message
+          : "No se pudo iniciar la actualización",
+      );
+    } finally {
+      setRefreshing(false);
+    }
+  };
+  useEffect(() => {
+    const startedAt = localStorage.getItem("indicators-refresh-started-at");
+    if (!startedAt) return;
+    setRefreshStartedAt(startedAt);
+    setNotice("Actualización de indicadores en curso…");
+    let cancelled = false;
+    const check = async () => {
+      try {
+        const response = await fetch(
+          "./api/status?kind=indicators&after=" + encodeURIComponent(startedAt),
+          { cache: "no-store" },
+        );
+        const body = await response.json();
+        if (cancelled) return;
+        setNotice(body.label || "Actualización de indicadores en curso…");
+        if (body.stage === "completed" || body.stage === "error") {
+          localStorage.removeItem("indicators-refresh-started-at");
+          setRefreshStartedAt("");
+        }
+      } catch {
+        if (!cancelled) setNotice("Actualización de indicadores en curso…");
+      }
+    };
+    check();
+    const timer = window.setInterval(check, 5000);
+    return () => {
+      cancelled = true;
+      window.clearInterval(timer);
+    };
+  }, []);
+  useEffect(() => {
+    fetch("./data/socioeconomic-indicators.json?" + Date.now(), {
+      cache: "no-store",
+    })
+      .then((r) => {
+        if (!r.ok) throw Error();
+        return r.json();
+      })
+      .then(setData)
+      .catch(() =>
+        setError("No se pudo cargar la fotografía inicial de indicadores."),
+      );
+  }, []);
+  const groups = useMemo(
+    () => (data ? [...new Set(data.indicators.map((i) => i.group))] : []),
+    [data],
+  );
+  const changedIndicators = useMemo(
+    () =>
+      data
+        ? data.indicators.filter((i) =>
+            changedInLatestUpdate(i, data.snapshotDate),
+          )
+        : [],
+    [data],
+  );
+  if (error)
+    return (
+      <section className="indicatorsPanel">
+        <p className="trackingNotice">{error}</p>
+      </section>
+    );
+  if (!data)
+    return (
+      <section className="indicatorsPanel">
+        <p>Cargando indicadores…</p>
+      </section>
+    );
+  return (
+    <section
+      className="indicatorsPanel"
+      aria-label="Evolución socioeconómica de España"
+    >
+      {" "}
+      <div className="sectionHead indicatorsSectionHead">
+        <h2>Evolución socioeconómica de España</h2>
+        <p className="indicatorLastUpdate">
+          Datos actualizados por última vez:{" "}
+          <strong>{formatDate(data.snapshotDate)}</strong>
+        </p>
+      </div>{" "}
+      {authorized && (
+        <div className="indicatorToolbar">
+          <button
+            className="indicatorRefreshButton"
+            type="button"
+            onClick={refreshIndicators}
+            disabled={refreshing}
+          >
+            {refreshing ? "ACTUALIZANDO…" : "ACTUALIZAR INDICADORES"}
+          </button>
+        </div>
+      )}{" "}
+      {authorized && notice && (
+        <p className="indicatorNotice" role="status">
+          {notice}
+        </p>
+      )}{" "}
+      {authorized && changedIndicators.length > 0 && (
+        <div className="indicatorChanges" role="status">
+          <strong>Han cambiado en la última actualización:</strong>
+          <span>{changedIndicators.map((i) => i.name).join(" · ")}</span>
+        </div>
+      )}{" "}
+      <div className="indicatorGroups">
+        {groups.map((group) => (
+          <section className="indicatorGroup" key={group}>
+            <h3>{group}</h3>
+            <div className="indicatorGrid">
+              {data.indicators
+                .filter((i) => i.group === group)
+                .map((i) => (
+                  <article
+                    className={`indicatorCard${changedInLatestUpdate(i, data.snapshotDate) ? " indicatorCard--changed" : ""}`}
+                    key={i.id}
+                  >
+                    <div className="indicatorCardTop">
+                      <span>{i.frequency}</span>
+                    </div>
+                    <h4>
+                      <span className="indicatorIcon" aria-hidden="true">
+                        {iconFor(i.id)}
+                      </span>{" "}
+                      {i.name}
+                      {changedInLatestUpdate(i, data.snapshotDate) && (
+                        <span className="indicatorChangedBadge">
+                          Actualizado
+                        </span>
+                      )}
+                    </h4>
+                    {i.id !== "equilibrio-financiero-seguridad-social" && (
+                      <strong
+                        className={`indicatorValue indicatorValue--${trendFor(i).tone}`}
+                      >
+                        {i.value === null
+                          ? "Pendiente de fuente oficial"
+                          : formatNumber(accumulatedGdp(i).value)}
+                      </strong>
+                    )}
+                    {(() => {
+                      const trend = trendFor(i);
+                      return (
+                        trend.label && (
+                          <p
+                            className={`indicatorTrend indicatorTrend--${trend.tone}`}
+                          >
+                            <span aria-hidden="true">●</span> {trend.label}
+                          </p>
+                        )
+                      );
+                    })()}
+                    <p>
+                      Unidad: {i.unit}
+                      {i.period && <> · Periodo: {accumulatedGdp(i).period}</>}
+                    </p>
+                    <p>
+                      <strong>Frecuencia:</strong> {i.frequency}
+                    </p>
+                    {i.schedule && (
+                      <p>
+                        <strong>Próxima ventana:</strong>{" "}
+                        {i.schedule.nextWindow}
+                        <br />
+                        <span>{i.schedule.scheduleNote}</span>
+                      </p>
+                    )}
+                    <p>{publicationLabel(i)}</p>
+                    {i.id === "equilibrio-financiero-seguridad-social" &&
+                      (i.observations?.find((o) =>
+                        /2026/.test(String(o.period)),
+                      ) ||
+                        i.observations?.at(-1)) && (
+                        <div className="indicatorFinancialSummary">
+                          <p>
+                            <strong>Autonomía financiera</strong>
+                            <br />
+                            {formatNumber(
+                              (
+                                (i.observations.find((o) =>
+                                  /2026/.test(String(o.period)),
+                                ) || i.observations.at(-1)) as Observation & {
+                                  autonomyPct: number;
+                                }
+                              ).autonomyPct,
+                            )}{" "}
+                            %<br />
+                            <small>
+                              Gasto cubierto sin transferencias estatales.
+                            </small>
+                          </p>
+                          <p>
+                            <strong>Dependencia estatal</strong>
+                            <br />
+                            {formatNumber(
+                              (
+                                (i.observations.find((o) =>
+                                  /2026/.test(String(o.period)),
+                                ) || i.observations.at(-1)) as Observation & {
+                                  dependencePct: number;
+                                }
+                              ).dependencePct,
+                            )}{" "}
+                            %<br />
+                            <small>Ingresos procedentes del Estado.</small>
+                          </p>
+                          <p>
+                            <strong>Cobertura mediante cotizaciones</strong>
+                            <br />
+                            {formatNumber(
+                              (
+                                (i.observations.find((o) =>
+                                  /2026/.test(String(o.period)),
+                                ) || i.observations.at(-1)) as Observation & {
+                                  contributionCoveragePct: number;
+                                }
+                              ).contributionCoveragePct,
+                            )}{" "}
+                            %<br />
+                            <small>Gasto cubierto mediante cotizaciones.</small>
+                          </p>
+                          <p>
+                            Estas tasas no tienen que sumar 100: autonomía y
+                            cobertura se calculan sobre el gasto; dependencia,
+                            sobre los ingresos.
+                          </p>
+                        </div>
+                      )}
+                    <details className="indicatorDescription">
+                      <summary>Cómo interpretarlo</summary>
+                      <div>
+                        <h5>Definición del indicador</h5>
+                        <p>
+                          {i.description ||
+                            "Este indicador ayuda a seguir la evolución socioeconómica."}
+                        </p>
+                        <h5>Interpretación del dato</h5>
+                        <p>
+                          {i.interpretation ||
+                            "Interpretación pendiente hasta disponer de un dato oficial validado."}
+                        </p>
+                      </div>
+                    </details>
+                    {((i.id === "afiliacion" &&
+                      (i.originalObservations?.length || 0) > 1) ||
+                      (i.observations && i.observations.length > 1)) &&
+                      GRAPHABLE_IDS.has(i.id) && (
+                        <>
+                          <button
+                            className="indicatorChartToggle"
+                            type="button"
+                            onClick={() =>
+                              setHistoryOpen((v) => ({
+                                ...v,
+                                [i.id]: !v[i.id],
+                              }))
+                            }
+                          >
+                            <span aria-hidden="true">▥</span>{" "}
+                            {historyOpen[i.id]
+                              ? "Ocultar gráfico"
+                              : "Ver gráfico"}{" "}
+                            <span aria-hidden="true">
+                              {historyOpen[i.id] ? "⌃" : "⌄"}
+                            </span>
+                          </button>
+                          {historyOpen[i.id] && i.id === "afiliacion" ? (
+                            <AffiliationDetail indicator={i} />
+                          ) : historyOpen[i.id] &&
+                            i.id ===
+                              "equilibrio-financiero-seguridad-social" ? (
+                            <FinancialAutonomyDetail indicator={i} />
+                          ) : historyOpen[i.id] ? (
+                            <>
+                              <LineChart observations={historyFor(i)} />
+                              <button
+                                type="button"
+                                className="indicatorDataToggle"
+                                onClick={() =>
+                                  setDataOpen((v) => ({
+                                    ...v,
+                                    [i.id]: !v[i.id],
+                                  }))
+                                }
+                              >
+                                {dataOpen[i.id] ? "OCULTAR DATOS" : "VER DATOS"}
+                              </button>
+                              {dataOpen[i.id] && (
+                                <ul className="indicatorHistory">
+                                  {historyFor(i).map((o, index) => (
+                                    <li key={o.period + o.publishedAt + index}>
+                                      {o.period}:{" "}
+                                      <strong>{formatNumber(o.value)}</strong>
+                                      {o.provisional ? " · provisional" : ""}
+                                    </li>
+                                  ))}
+                                </ul>
+                              )}
+                            </>
+                          ) : null}
+                        </>
+                      )}
+                    <a
+                      className="indicatorSource"
+                      href={i.sourceUrl}
+                      target="_blank"
+                      rel="noreferrer"
+                    >
+                      Fuente: {i.sourceName}
+                    </a>
+                  </article>
+                ))}
+            </div>
+          </section>
+        ))}
+      </div>{" "}
+    </section>
+  );
+}
