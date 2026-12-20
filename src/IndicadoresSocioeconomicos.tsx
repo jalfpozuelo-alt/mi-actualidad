@@ -178,14 +178,22 @@ function annualAffiliation(observations: Observation[]): Observation[] {
 function PensionIpcComparison({ indicator }: { indicator: Indicator }) {
   const rows = [...(indicator.comparison || [])].sort((a, b) => Number(a.period) - Number(b.period));
   const host = useRef<HTMLDivElement>(null);
+  const [showData, setShowData] = useState(false);
   useEffect(() => {
     if (!host.current || !rows.length) return;
     const chart = echarts.init(host.current);
-    chart.setOption({ animation: false, tooltip: { trigger: "axis" }, legend: { data: ["IPC", "Revalorización de pensiones"] }, xAxis: { type: "category", data: rows.map(r => r.period) }, yAxis: { type: "value", axisLabel: { formatter: "{value}%" } }, series: [{ name: "IPC", type: "line", data: rows.map(r => r.ipc), lineStyle: { color: "#1e5fae", width: 3 }, itemStyle: { color: "#1e5fae" } }, { name: "Revalorización de pensiones", type: "line", data: rows.map(r => r.pensionRevaluation), lineStyle: { color: "#c73d4b", width: 3 }, itemStyle: { color: "#c73d4b" } }] });
+    const gov = rows.map(r => governmentFor(r.period));
+    const split = (key: "ipc" | "pensionRevaluation", party: string) => rows.map((r, i) => gov[i] === party || gov[i - 1] === party ? r[key] : null);
+    chart.setOption({ animation: false, tooltip: { trigger: "axis" }, legend: { data: ["IPC", "Pensiones"] }, xAxis: { type: "category", data: rows.map(r => r.period) }, yAxis: { type: "value", axisLabel: { formatter: "{value}%" } }, series: [
+      { name: "IPC", type: "line", data: split("ipc", "PP"), symbol: "circle", lineStyle: { color: "#1e5fae", width: 3 }, itemStyle: { color: "#1e5fae" } },
+      { name: "IPC", type: "line", data: split("ipc", "PSOE"), symbol: "circle", lineStyle: { color: "#c73d4b", width: 3 }, itemStyle: { color: "#c73d4b" } },
+      { name: "Pensiones", type: "line", data: split("pensionRevaluation", "PP"), symbol: "rect", lineStyle: { color: "#1e5fae", width: 3 }, itemStyle: { color: "#1e5fae" } },
+      { name: "Pensiones", type: "line", data: split("pensionRevaluation", "PSOE"), symbol: "rect", lineStyle: { color: "#c73d4b", width: 3 }, itemStyle: { color: "#c73d4b" } },
+    ] });
     const resize = () => chart.resize(); window.addEventListener("resize", resize);
     return () => { window.removeEventListener("resize", resize); chart.dispose(); };
   }, [rows]);
-  return <><div ref={host} style={{ width: "100%", height: 300 }} /><ul className="indicatorHistory">{rows.map(r => <li key={r.period}>{r.period}: IPC <strong>{formatNumber(r.ipc)}%</strong> · pensiones <strong>{formatNumber(r.pensionRevaluation)}%</strong>{r.provisional ? " · provisional" : ""}</li>)}</ul></>;
+  return <><div ref={host} style={{ width: "100%", height: 300 }} /><button type="button" className="indicatorDataToggle" onClick={() => setShowData(v => !v)}>{showData ? "OCULTAR DATOS" : "VER DATOS"}</button>{showData && <ul className="indicatorHistory">{rows.map(r => <li key={r.period}>{r.period}: IPC <strong>{formatNumber(r.ipc)}%</strong> · pensiones <strong>{formatNumber(r.pensionRevaluation)}%</strong>{r.provisional ? " · provisional" : ""}</li>)}</ul>}</>;
 }
 
 function AffiliationDetail({ indicator }: { indicator: Indicator }) {
