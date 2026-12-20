@@ -4,6 +4,7 @@ const data = JSON.parse(fs.readFileSync(path, "utf8"));
 const item = data.indicators.find((i) => i.id === "equilibrio-financiero-seguridad-social");
 if (!item) throw new Error("No existe la ficha financiera");
 item.name = "Autonomía financiera de la Seguridad Social";
+item.unit = "porcentaje (%)";
 item.description = "Porcentaje del gasto no financiero que puede cubrirse con ingresos propios, excluyendo las transferencias estatales.";
 item.interpretation = "La autonomía financiera se calcula excluyendo las transferencias del Estado. Una mayor dependencia no implica necesariamente menor eficiencia: también puede responder a cambios legales y a obligaciones que se financian mediante impuestos.";
 for (const o of item.observations || []) {
