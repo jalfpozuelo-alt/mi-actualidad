@@ -3478,6 +3478,45 @@
       }
     },
     {
+      "id": "equilibrio-financiero-seguridad-social",
+      "group": "Empleo",
+      "name": "Equilibrio financiero de la Seguridad Social",
+      "unit": "millones de euros",
+      "frequency": "Mensual acumulada",
+      "value": 7207,
+      "previousValue": null,
+      "status": "verificado",
+      "period": "Enero–octubre 2026",
+      "publishedAt": "2026-11-30",
+      "officialPublishedAt": "2026-11-30",
+      "observations": [
+        {
+          "period": "Enero–octubre 2026",
+          "value": 7207,
+          "publishedAt": "2026-11-30",
+          "officialPublishedAt": "2026-11-30",
+          "provisional": true,
+          "income": 210010,
+          "expenses": 202803,
+          "contributions": 158023,
+          "transfers": 45616,
+          "deviationPct": 3.5536949650646195,
+          "coveragePct": 77.91945878512645,
+          "transferSharePct": 21.7208704347412,
+          "balanceWithoutTransfers": -38409
+        }
+      ],
+      "sourceName": "Seguridad Social · Ejecución presupuestaria",
+      "sourceUrl": "https://revista.seg-social.es/-/ejecucion-presupuestaria-octubre-2026?redirect=/",
+      "query": {
+        "provider": "Seguridad Social",
+        "method": "official-execution",
+        "accounting": "derechos reconocidos netos y obligaciones reconocidas netas"
+      },
+      "description": "Diferencia entre los ingresos y los gastos no financieros reconocidos del sistema en el periodo acumulado.",
+      "interpretation": "El saldo positivo indica que los ingresos no financieros reconocidos superan los gastos del periodo. La dependencia de transferencias y la cobertura mediante cotizaciones son magnitudes analíticas y no equivalen por sí solas a eficiencia o causalidad política."
+    },
+    {
       "id": "paro-registrado",
       "group": "Empleo",
       "name": "Paro registrado",
