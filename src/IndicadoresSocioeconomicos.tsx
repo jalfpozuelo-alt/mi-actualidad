@@ -470,6 +470,7 @@ function LineChart({ observations }: { observations: Observation[] }) {
         },
       ],
     });
+    chart.setOption({ tooltip: { position: (_p: any, _q: any, _d: any, _r: any, size: any) => [0, Math.max(0, -size.contentSize[1] - 12)] } });
     chart.on("click", (event: any) => {
       if (typeof event.dataIndex === "number") setSelected(event.dataIndex);
     });
