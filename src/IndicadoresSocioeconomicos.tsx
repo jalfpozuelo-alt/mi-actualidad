@@ -189,7 +189,7 @@ function PensionIpcComparison({ indicator }: { indicator: Indicator }) {
       { name: "Pensiones", type: "line", data: split("pensionRevaluation", "PP"), symbol: "rect", lineStyle: { color: "#1e5fae", width: 3 }, itemStyle: { color: "#1e5fae" } },
       { name: "Pensiones", type: "line", data: split("pensionRevaluation", "PSOE"), symbol: "rect", lineStyle: { color: "#c73d4b", width: 3 }, itemStyle: { color: "#c73d4b" } },
     ] });
-    chart.setOption({ tooltip: { position: (_p: any, _q: any, _d: any, _r: any, size: any) => [0, Math.max(0, -size.contentSize[1] - 12)], backgroundColor: "#173c31", borderWidth: 0, textStyle: { color: "#fff", fontWeight: "bold" } } });
+    chart.setOption({ tooltip: { position: (_p: any, _q: any, _d: any, _r: any, size: any) => [0, Math.max(0, -size.contentSize[1] - 12)], backgroundColor: "#fff8e8", borderColor: "#e4d3ad", borderWidth: 1, textStyle: { color: "#24362f", fontWeight: "bold" } } });
     const resize = () => chart.resize(); window.addEventListener("resize", resize);
     return () => { window.removeEventListener("resize", resize); chart.dispose(); };
   }, [rows]);
@@ -401,9 +401,10 @@ function LineChart({ observations }: { observations: Observation[] }) {
       tooltip: {
         trigger: "axis",
         confine: true,
-        backgroundColor: "#173c31",
-        borderWidth: 0,
-        textStyle: { color: "#fff" },
+        backgroundColor: "#fff8e8",
+        borderColor: "#e4d3ad",
+        borderWidth: 1,
+        textStyle: { color: "#24362f", fontWeight: "bold" },
         formatter: (params: any) => {
           const p = Array.isArray(params) ? params[0] : params;
           const o = observations[p.dataIndex];
