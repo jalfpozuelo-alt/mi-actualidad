@@ -193,7 +193,7 @@ function PensionIpcComparison({ indicator }: { indicator: Indicator }) {
     const resize = () => chart.resize(); window.addEventListener("resize", resize);
     return () => { window.removeEventListener("resize", resize); chart.dispose(); };
   }, [rows]);
-  return <><div ref={host} style={{ width: "100%", height: 260, marginBottom: 0 }} /><button type="button" className="indicatorDataToggle" onClick={() => setShowData(v => !v)}>{showData ? "OCULTAR DATOS" : "VER DATOS"}</button>{showData && <ul className="indicatorHistory">{rows.map(r => <li key={r.period}>{r.period}: IPC <strong>{formatNumber(r.ipc)}%</strong> · pensiones <strong>{formatNumber(r.pensionRevaluation)}%</strong>{r.provisional ? " · provisional" : ""}</li>)}</ul>}</>;
+  return <><div ref={host} style={{ width: "100%", height: 300 }} /><button style={{ marginTop: -28 }} type="button" className="indicatorDataToggle" onClick={() => setShowData(v => !v)}>{showData ? "OCULTAR DATOS" : "VER DATOS"}</button>{showData && <ul className="indicatorHistory">{rows.map(r => <li key={r.period}>{r.period}: IPC <strong>{formatNumber(r.ipc)}%</strong> · pensiones <strong>{formatNumber(r.pensionRevaluation)}%</strong>{r.provisional ? " · provisional" : ""}</li>)}</ul>}</>;
 }
 
 function AffiliationDetail({ indicator }: { indicator: Indicator }) {
