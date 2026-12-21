@@ -184,7 +184,7 @@ function PensionIpcComparison({ indicator }: { indicator: Indicator }) {
     const chart = echarts.init(host.current);
     const gov = rows.map(r => governmentFor(r.period));
     const split = (key: "ipc" | "pensionRevaluation", party: string) => rows.map((r, i) => gov[i] === party || gov[i - 1] === party ? r[key] : null);
-    chart.setOption({ animation: false, tooltip: { trigger: "axis" }, legend: { data: ["IPC", "Pensiones"] }, xAxis: { type: "category", data: rows.map(r => r.period) }, yAxis: { type: "value", axisLabel: { formatter: "{value}%" } }, series: [
+    chart.setOption({ animation: false, tooltip: { trigger: "axis", formatter: (params: any) => { const items = Array.isArray(params) ? params : [params]; const idx = items[0]?.dataIndex ?? 0; const row = rows[idx]; return `${row.period}<br/>IPC (${Number(row.period) - 1}): ${formatNumber(row.ipc)}%<br/>Pensiones: ${formatNumber(row.pensionRevaluation)}%`; } }, xAxis: { type: "category", data: rows.map(r => r.period) }, yAxis: { type: "value", axisLabel: { formatter: "{value}%" } }, series: [
       { name: "IPC", type: "line", data: split("ipc", "PP"), symbol: "circle", lineStyle: { color: "#1e5fae", width: 3 }, itemStyle: { color: "#1e5fae" } },
       { name: "IPC", type: "line", data: split("ipc", "PSOE"), symbol: "circle", lineStyle: { color: "#c73d4b", width: 3 }, itemStyle: { color: "#c73d4b" } },
       { name: "Pensiones", type: "line", data: split("pensionRevaluation", "PP"), symbol: "rect", lineStyle: { color: "#1e5fae", width: 3 }, itemStyle: { color: "#1e5fae" } },
