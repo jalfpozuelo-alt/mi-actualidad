@@ -189,6 +189,7 @@ function PensionIpcComparison({ indicator }: { indicator: Indicator }) {
       { name: "Pensiones", type: "line", data: split("pensionRevaluation", "PP"), symbol: "rect", lineStyle: { color: "#1e5fae", width: 3 }, itemStyle: { color: "#1e5fae" } },
       { name: "Pensiones", type: "line", data: split("pensionRevaluation", "PSOE"), symbol: "rect", lineStyle: { color: "#c73d4b", width: 3 }, itemStyle: { color: "#c73d4b" } },
     ] });
+    chart.setOption({ tooltip: { position: (_p: any, _q: any, _d: any, _r: any, size: any) => [0, Math.max(0, -size.contentSize[1] - 12)] } });
     const resize = () => chart.resize(); window.addEventListener("resize", resize);
     return () => { window.removeEventListener("resize", resize); chart.dispose(); };
   }, [rows]);
