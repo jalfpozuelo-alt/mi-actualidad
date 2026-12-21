@@ -1,5 +1,5 @@
 {
-  "snapshotDate": "2026-12-20",
+  "snapshotDate": "2026-12-21",
   "referenceLabel": "Fotografía inicial · 30 de noviembre de 2026",
   "indicators": [
     {
@@ -7864,194 +7864,10 @@
       },
       "observations": [
         {
-          "period": "2025",
-          "value": 2.9,
-          "publishedAt": "2025-11-30",
-          "officialPublishedAt": "2025-11-30",
-          "provisional": false,
-          "source": "INE · tabla 76134"
-        },
-        {
-          "period": "2024",
-          "value": 2.8,
-          "publishedAt": "2024-11-30",
-          "officialPublishedAt": "2024-11-30",
-          "provisional": false,
-          "source": "INE · tabla 76134"
-        },
-        {
-          "period": "2023",
-          "value": 3.1,
-          "publishedAt": "2023-11-30",
-          "officialPublishedAt": "2023-11-30",
-          "provisional": false,
-          "source": "INE · tabla 76134"
-        },
-        {
-          "period": "2022",
-          "value": 5.7,
-          "publishedAt": "2022-11-30",
-          "officialPublishedAt": "2022-11-30",
-          "provisional": false,
-          "source": "INE · tabla 76134"
-        },
-        {
-          "period": "2021",
-          "value": 6.5,
-          "publishedAt": "2021-11-30",
-          "officialPublishedAt": "2021-11-30",
-          "provisional": false,
-          "source": "INE · tabla 76134"
-        },
-        {
-          "period": "2020",
-          "value": -0.5,
-          "publishedAt": "2020-11-30",
-          "officialPublishedAt": "2020-11-30",
-          "provisional": false,
-          "source": "INE · tabla 76134"
-        },
-        {
-          "period": "2019",
-          "value": 0.8,
-          "publishedAt": "2019-11-30",
-          "officialPublishedAt": "2019-11-30",
-          "provisional": false,
-          "source": "INE · tabla 76134"
-        },
-        {
-          "period": "2018",
-          "value": 1.2,
-          "publishedAt": "2018-11-30",
-          "officialPublishedAt": "2018-11-30",
-          "provisional": false,
-          "source": "INE · tabla 76134"
-        },
-        {
-          "period": "2017",
-          "value": 1.1,
-          "publishedAt": "2017-11-30",
-          "officialPublishedAt": "2017-11-30",
-          "provisional": false,
-          "source": "INE · tabla 76134"
-        },
-        {
-          "period": "2016",
-          "value": 1.6,
-          "publishedAt": "2016-11-30",
-          "officialPublishedAt": "2016-11-30",
-          "provisional": false,
-          "source": "INE · tabla 76134"
-        },
-        {
-          "period": "2015",
-          "value": 0,
-          "publishedAt": "2015-11-30",
-          "officialPublishedAt": "2015-11-30",
-          "provisional": false,
-          "source": "INE · tabla 76134"
-        },
-        {
-          "period": "2014",
-          "value": -1,
-          "publishedAt": "2014-11-30",
-          "officialPublishedAt": "2014-11-30",
-          "provisional": false,
-          "source": "INE · tabla 76134"
-        },
-        {
-          "period": "2013",
-          "value": 0.3,
-          "publishedAt": "2013-11-30",
-          "officialPublishedAt": "2013-11-30",
-          "provisional": false,
-          "source": "INE · tabla 76134"
-        },
-        {
-          "period": "2012",
-          "value": 2.9,
-          "publishedAt": "2012-11-30",
-          "officialPublishedAt": "2012-11-30",
-          "provisional": false,
-          "source": "INE · tabla 76134"
-        },
-        {
-          "period": "2011",
-          "value": 2.4,
-          "publishedAt": "2011-11-30",
-          "officialPublishedAt": "2011-11-30",
-          "provisional": false,
-          "source": "INE · tabla 76134"
-        },
-        {
-          "period": "2010",
-          "value": 3,
-          "publishedAt": "2010-11-30",
-          "officialPublishedAt": "2010-11-30",
-          "provisional": false,
-          "source": "INE · tabla 76134"
-        },
-        {
-          "period": "2009",
-          "value": 0.8,
-          "publishedAt": "2009-11-30",
-          "officialPublishedAt": "2009-11-30",
-          "provisional": false,
-          "source": "INE · tabla 76134"
-        },
-        {
-          "period": "2008",
-          "value": 1.4,
-          "publishedAt": "2008-11-30",
-          "officialPublishedAt": "2008-11-30",
-          "provisional": false,
-          "source": "INE · tabla 76134"
-        },
-        {
-          "period": "2007",
-          "value": 4.2,
-          "publishedAt": "2007-11-30",
-          "officialPublishedAt": "2007-11-30",
-          "provisional": false,
-          "source": "INE · tabla 76134"
-        },
-        {
-          "period": "2006",
-          "value": 2.7,
-          "publishedAt": "2006-11-30",
-          "officialPublishedAt": "2006-11-30",
-          "provisional": false,
-          "source": "INE · tabla 76134"
-        },
-        {
-          "period": "2005",
-          "value": 3.7,
-          "publishedAt": "2005-11-30",
-          "officialPublishedAt": "2005-11-30",
-          "provisional": false,
-          "source": "INE · tabla 76134"
-        },
-        {
-          "period": "2004",
-          "value": 3.2,
-          "publishedAt": "2004-11-30",
-          "officialPublishedAt": "2004-11-30",
-          "provisional": false,
-          "source": "INE · tabla 76134"
-        },
-        {
-          "period": "2003",
-          "value": 2.6,
-          "publishedAt": "2003-11-30",
-          "officialPublishedAt": "2003-11-30",
-          "provisional": false,
-          "source": "INE · tabla 76134"
-        },
-        {
-          "period": "2002",
+          "period": "2000",
           "value": 4,
-          "publishedAt": "2002-11-30",
-          "officialPublishedAt": "2002-11-30",
+          "publishedAt": "2000-11-30",
+          "officialPublishedAt": "2000-11-30",
           "provisional": false,
           "source": "INE · tabla 76134"
         },
@@ -8064,10 +7880,194 @@
           "source": "INE · tabla 76134"
         },
         {
-          "period": "2000",
+          "period": "2002",
           "value": 4,
-          "publishedAt": "2000-11-30",
-          "officialPublishedAt": "2000-11-30",
+          "publishedAt": "2002-11-30",
+          "officialPublishedAt": "2002-11-30",
+          "provisional": false,
+          "source": "INE · tabla 76134"
+        },
+        {
+          "period": "2003",
+          "value": 2.6,
+          "publishedAt": "2003-11-30",
+          "officialPublishedAt": "2003-11-30",
+          "provisional": false,
+          "source": "INE · tabla 76134"
+        },
+        {
+          "period": "2004",
+          "value": 3.2,
+          "publishedAt": "2004-11-30",
+          "officialPublishedAt": "2004-11-30",
+          "provisional": false,
+          "source": "INE · tabla 76134"
+        },
+        {
+          "period": "2005",
+          "value": 3.7,
+          "publishedAt": "2005-11-30",
+          "officialPublishedAt": "2005-11-30",
+          "provisional": false,
+          "source": "INE · tabla 76134"
+        },
+        {
+          "period": "2006",
+          "value": 2.7,
+          "publishedAt": "2006-11-30",
+          "officialPublishedAt": "2006-11-30",
+          "provisional": false,
+          "source": "INE · tabla 76134"
+        },
+        {
+          "period": "2007",
+          "value": 4.2,
+          "publishedAt": "2007-11-30",
+          "officialPublishedAt": "2007-11-30",
+          "provisional": false,
+          "source": "INE · tabla 76134"
+        },
+        {
+          "period": "2008",
+          "value": 1.4,
+          "publishedAt": "2008-11-30",
+          "officialPublishedAt": "2008-11-30",
+          "provisional": false,
+          "source": "INE · tabla 76134"
+        },
+        {
+          "period": "2009",
+          "value": 0.8,
+          "publishedAt": "2009-11-30",
+          "officialPublishedAt": "2009-11-30",
+          "provisional": false,
+          "source": "INE · tabla 76134"
+        },
+        {
+          "period": "2010",
+          "value": 3,
+          "publishedAt": "2010-11-30",
+          "officialPublishedAt": "2010-11-30",
+          "provisional": false,
+          "source": "INE · tabla 76134"
+        },
+        {
+          "period": "2011",
+          "value": 2.4,
+          "publishedAt": "2011-11-30",
+          "officialPublishedAt": "2011-11-30",
+          "provisional": false,
+          "source": "INE · tabla 76134"
+        },
+        {
+          "period": "2012",
+          "value": 2.9,
+          "publishedAt": "2012-11-30",
+          "officialPublishedAt": "2012-11-30",
+          "provisional": false,
+          "source": "INE · tabla 76134"
+        },
+        {
+          "period": "2013",
+          "value": 0.3,
+          "publishedAt": "2013-11-30",
+          "officialPublishedAt": "2013-11-30",
+          "provisional": false,
+          "source": "INE · tabla 76134"
+        },
+        {
+          "period": "2014",
+          "value": -1,
+          "publishedAt": "2014-11-30",
+          "officialPublishedAt": "2014-11-30",
+          "provisional": false,
+          "source": "INE · tabla 76134"
+        },
+        {
+          "period": "2015",
+          "value": 0,
+          "publishedAt": "2015-11-30",
+          "officialPublishedAt": "2015-11-30",
+          "provisional": false,
+          "source": "INE · tabla 76134"
+        },
+        {
+          "period": "2016",
+          "value": 1.6,
+          "publishedAt": "2016-11-30",
+          "officialPublishedAt": "2016-11-30",
+          "provisional": false,
+          "source": "INE · tabla 76134"
+        },
+        {
+          "period": "2017",
+          "value": 1.1,
+          "publishedAt": "2017-11-30",
+          "officialPublishedAt": "2017-11-30",
+          "provisional": false,
+          "source": "INE · tabla 76134"
+        },
+        {
+          "period": "2018",
+          "value": 1.2,
+          "publishedAt": "2018-11-30",
+          "officialPublishedAt": "2018-11-30",
+          "provisional": false,
+          "source": "INE · tabla 76134"
+        },
+        {
+          "period": "2019",
+          "value": 0.8,
+          "publishedAt": "2019-11-30",
+          "officialPublishedAt": "2019-11-30",
+          "provisional": false,
+          "source": "INE · tabla 76134"
+        },
+        {
+          "period": "2020",
+          "value": -0.5,
+          "publishedAt": "2020-11-30",
+          "officialPublishedAt": "2020-11-30",
+          "provisional": false,
+          "source": "INE · tabla 76134"
+        },
+        {
+          "period": "2021",
+          "value": 6.5,
+          "publishedAt": "2021-11-30",
+          "officialPublishedAt": "2021-11-30",
+          "provisional": false,
+          "source": "INE · tabla 76134"
+        },
+        {
+          "period": "2022",
+          "value": 5.7,
+          "publishedAt": "2022-11-30",
+          "officialPublishedAt": "2022-11-30",
+          "provisional": false,
+          "source": "INE · tabla 76134"
+        },
+        {
+          "period": "2023",
+          "value": 3.1,
+          "publishedAt": "2023-11-30",
+          "officialPublishedAt": "2023-11-30",
+          "provisional": false,
+          "source": "INE · tabla 76134"
+        },
+        {
+          "period": "2024",
+          "value": 2.8,
+          "publishedAt": "2024-11-30",
+          "officialPublishedAt": "2024-11-30",
+          "provisional": false,
+          "source": "INE · tabla 76134"
+        },
+        {
+          "period": "2025",
+          "value": 2.9,
+          "publishedAt": "2025-11-30",
+          "officialPublishedAt": "2025-11-30",
           "provisional": false,
           "source": "INE · tabla 76134"
         },
