@@ -10483,142 +10483,132 @@
       "interpretation": "Permite observar si la revalorización anual quedó por encima, por debajo o igual que la variación anual del IPC. No atribuye causalidad a un gobierno.",
       "comparison": [
         {
-          "period": "2000",
-          "ipc": 4,
-          "pensionRevaluation": 2
-        },
-        {
           "period": "2001",
-          "ipc": 2.7,
+          "ipc": 4,
           "pensionRevaluation": 2
         },
         {
           "period": "2002",
-          "ipc": 4,
-          "pensionRevaluation": 2
-        },
-        {
-          "period": "2003",
-          "ipc": 2.6,
-          "pensionRevaluation": 2
-        },
-        {
-          "period": "2004",
-          "ipc": 3.2,
-          "pensionRevaluation": 2
-        },
-        {
-          "period": "2005",
-          "ipc": 3.7,
-          "pensionRevaluation": 2
-        },
-        {
-          "period": "2006",
           "ipc": 2.7,
           "pensionRevaluation": 2
         },
         {
+          "period": "2003",
+          "ipc": 4,
+          "pensionRevaluation": 2
+        },
+        {
+          "period": "2004",
+          "ipc": 2.6,
+          "pensionRevaluation": 2
+        },
+        {
+          "period": "2005",
+          "ipc": 3.2,
+          "pensionRevaluation": 2
+        },
+        {
+          "period": "2006",
+          "ipc": 3.7,
+          "pensionRevaluation": 2
+        },
+        {
           "period": "2007",
-          "ipc": 4.2,
+          "ipc": 2.7,
           "pensionRevaluation": 2.6
         },
         {
           "period": "2008",
-          "ipc": 1.4,
+          "ipc": 4.2,
           "pensionRevaluation": 2.4
         },
         {
           "period": "2009",
-          "ipc": 0.8,
+          "ipc": 1.4,
           "pensionRevaluation": 2.4
         },
         {
           "period": "2010",
-          "ipc": 3,
+          "ipc": 0.8,
           "pensionRevaluation": 1
         },
         {
           "period": "2011",
-          "ipc": 2.4,
+          "ipc": 3,
           "pensionRevaluation": 0
         },
         {
           "period": "2012",
-          "ipc": 2.9,
+          "ipc": 2.4,
           "pensionRevaluation": 1
         },
         {
           "period": "2013",
-          "ipc": 0.3,
+          "ipc": 2.9,
           "pensionRevaluation": 1
         },
         {
           "period": "2014",
-          "ipc": -1,
+          "ipc": 0.3,
           "pensionRevaluation": 0.25
         },
         {
           "period": "2015",
-          "ipc": 0,
+          "ipc": -1,
           "pensionRevaluation": 0.25
         },
         {
           "period": "2016",
-          "ipc": 1.6,
+          "ipc": 0,
           "pensionRevaluation": 0.25
         },
         {
           "period": "2017",
-          "ipc": 1.1,
+          "ipc": 1.6,
           "pensionRevaluation": 0.25
         },
         {
           "period": "2018",
-          "ipc": 1.2,
+          "ipc": 1.1,
           "pensionRevaluation": 1.7
         },
         {
           "period": "2019",
-          "ipc": 0.8,
+          "ipc": 1.2,
           "pensionRevaluation": 1.6
         },
         {
           "period": "2020",
-          "ipc": -0.5,
+          "ipc": 0.8,
           "pensionRevaluation": 0.9
         },
         {
           "period": "2021",
-          "ipc": 6.5,
+          "ipc": -0.5,
           "pensionRevaluation": 0.9
         },
         {
           "period": "2022",
-          "ipc": 5.7,
+          "ipc": 6.5,
           "pensionRevaluation": 2.5
         },
         {
           "period": "2023",
-          "ipc": 3.1,
+          "ipc": 5.7,
           "pensionRevaluation": 8.5
         },
         {
           "period": "2024",
-          "ipc": 2.8,
+          "ipc": 3.1,
           "pensionRevaluation": 3.8
         },
         {
           "period": "2025",
-          "ipc": 2.9,
+          "ipc": 2.8,
           "pensionRevaluation": 2.8
         }
       ],
       "observations": [
-        {
-          "period": "2000",
-          "value": 2,
-          "officialPublishedAt": "2000-01-01"
-        },
         {
           "period": "2001",
           "value": 2,
