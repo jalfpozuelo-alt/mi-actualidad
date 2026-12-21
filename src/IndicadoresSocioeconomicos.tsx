@@ -816,7 +816,7 @@ export default function IndicadoresSocioeconomicos(props: {
                           ) : historyOpen[i.id] ? (
                             <>
                               {i.id === "ipc-pensiones-comparativa" ? <PensionIpcComparison indicator={i} /> : <LineChart observations={historyFor(i)} />}
-                              <button
+                              {i.id !== "ipc-pensiones-comparativa" && <button
                                 type="button"
                                 className="indicatorDataToggle"
                                 onClick={() =>
@@ -827,7 +827,7 @@ export default function IndicadoresSocioeconomicos(props: {
                                 }
                               >
                                 {dataOpen[i.id] ? "OCULTAR DATOS" : "VER DATOS"}
-                              </button>
+                              </button>}
                               {dataOpen[i.id] && (
                                 <ul className="indicatorHistory">
                                   {historyFor(i).map((o, index) => (
