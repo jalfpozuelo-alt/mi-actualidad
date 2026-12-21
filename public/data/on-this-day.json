@@ -1,562 +1,691 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "source": "Wikimedia",
   "items": [
     {
-      "text": "la Fuerza Espacial de los Estados Unidos se convierte en la primera nueva rama de las Fuerzas Armadas de los Estados Unidos desde 1947.",
-      "pages": [],
-      "year": 2019
-    },
-    {
-      "text": "en la provincia de Antabamba (Perú) por lo menos 12 policías fallecen tras la caída de bus.",
+      "text": "Conjunción de Júpiter y Saturno.",
       "pages": [
         {
           "type": "standard",
-          "title": "Provincia_de_Antabamba",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Provincia de Antabamba</span></span>",
+          "title": "Conjunción_(astronomía)",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Conjunción (astronomía)</span></span>",
           "namespace": {
             "id": 0,
             "text": ""
           },
-          "wikibase_item": "Q1814228",
+          "wikibase_item": "Q191536",
           "titles": {
-            "canonical": "Provincia_de_Antabamba",
-            "normalized": "Provincia de Antabamba",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Provincia de Antabamba</span></span>"
+            "canonical": "Conjunción_(astronomía)",
+            "normalized": "Conjunción (astronomía)",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Conjunción (astronomía)</span></span>"
           },
-          "pageid": 118383,
+          "pageid": 62788,
           "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/C%C2%B0_Livine_-_panoramio.jpg/330px-C%C2%B0_Livine_-_panoramio.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Conjunci%C3%B3n_entre_la_Luna_y_Venus.jpg/330px-Conjunci%C3%B3n_entre_la_Luna_y_Venus.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
             "width": 330,
-            "height": 248
+            "height": 346
           },
           "originalimage": {
-            "source": "https://upload.wikimedia.org/wikipedia/commons/0/09/C%C2%B0_Livine_-_panoramio.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-            "width": 1690,
-            "height": 1268
+            "source": "https://upload.wikimedia.org/wikipedia/commons/1/10/Conjunci%C3%B3n_entre_la_Luna_y_Venus.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "width": 704,
+            "height": 738
           },
           "lang": "es",
           "dir": "ltr",
-          "revision": "167784353",
-          "tid": "557c4cec-416b-11f0-8084-fd2da68b22f1",
-          "timestamp": "2025-06-04T17:42:50Z",
-          "description": "provincia del departamento del Apurímac, Perú",
+          "revision": "171092149",
+          "tid": "740113f8-de21-11f0-944d-84f38ae7017b",
+          "timestamp": "2025-12-21T03:59:31Z",
+          "description": "fenómeno astronómico de dos objetos con la misma ascensión recta o longitud eclíptica observada desde la Tierra",
           "description_source": "central",
-          "coordinates": {
-            "lat": -14.41666667,
-            "lon": -72.75
-          },
           "content_urls": {
             "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Provincia_de_Antabamba",
-              "revisions": "https://es.wikipedia.org/wiki/Provincia_de_Antabamba?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Provincia_de_Antabamba?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Provincia_de_Antabamba"
+              "page": "https://es.wikipedia.org/wiki/Conjunci%C3%B3n_(astronom%C3%ADa)",
+              "revisions": "https://es.wikipedia.org/wiki/Conjunci%C3%B3n_(astronom%C3%ADa)?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Conjunci%C3%B3n_(astronom%C3%ADa)?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Conjunci%C3%B3n_(astronom%C3%ADa)"
             },
             "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Provincia_de_Antabamba",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Provincia_de_Antabamba",
-              "edit": "https://es.wikipedia.org/wiki/Provincia_de_Antabamba?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Provincia_de_Antabamba"
+              "page": "https://es.wikipedia.org/wiki/Conjunci%C3%B3n_(astronom%C3%ADa)",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Conjunci%C3%B3n_(astronom%C3%ADa)",
+              "edit": "https://es.wikipedia.org/wiki/Conjunci%C3%B3n_(astronom%C3%ADa)?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Conjunci%C3%B3n_(astronom%C3%ADa)"
             }
           },
-          "extract": "La provincia de Antabamba es una de las siete que conforman el departamento de Apurímac, en los Andes del sur del Perú.",
-          "extract_html": "<p>La <b>provincia de Antabamba</b> es una de las siete que conforman el departamento de Apurímac, en los Andes del sur del Perú.</p>",
-          "normalizedtitle": "Provincia de Antabamba"
+          "extract": "Dos astros están en conjunción cuando, observados desde un tercero, se hallan en la misma longitud celeste. Como la latitud celeste puede ser diferente los astros se aproximan mucho en el cielo, aunque no coinciden, pasando uno por encima del otro. La conjunción es uno de los principales aspectos de los planetas. También es aplicable a cualquier objeto celeste que esté ubicado próximo visualmente a otro.La Luna se halla en conjunción con el Sol cuando pasa entre este y la Tierra, es decir en la Luna nueva. Si las latitudes no son muy diferentes, es decir si la Luna está cerca de los nodos de su órbita, ocurrirá un eclipse de Sol.\nLos planetas interiores se hallan en conjunción inferior cuando pasan entre el Sol y la Tierra; entonces el planeta se encuentra a la mínima distancia de la Tierra y nos presenta su mayor diámetro y su cara no iluminada. Si los planetas tienen una latitud pequeña entonces puede ocurrir un tránsito de estos planetas por el disco solar. Los planetas interiores están en conjunción superior cuando es el Sol el que se halla situado entre ellos y nuestro planeta. Están entonces a la máxima distancia de la Tierra y presentan su diámetro más pequeño y su cara totalmente iluminada. Son difíciles de observar porque al hallarse cerca del Sol salen y se ponen con él.\nLos planetas exteriores a la órbita de la Tierra sólo pueden hallarse en conjunción superior, que se denomina simplemente conjunción, pues el planeta no puede pasar entre el Sol y la Tierra. No debe confundirse con oposición, que es cuando la Tierra pasa entre el Sol y el planeta exterior.",
+          "extract_html": "<p>Dos astros están en <b>conjunción</b> cuando, observados desde un tercero, se hallan en la misma longitud celeste. Como la latitud celeste puede ser diferente los astros se aproximan mucho en el cielo, aunque no coinciden, pasando uno por encima del otro. La conjunción es uno de los principales aspectos de los planetas. También es aplicable a cualquier objeto celeste que esté ubicado próximo visualmente a otro.</p><ol><li>La Luna se halla en conjunción con el Sol cuando pasa entre este y la Tierra, es decir en la Luna nueva. Si las latitudes no son muy diferentes, es decir si la Luna está cerca de los nodos de su órbita, ocurrirá un eclipse de Sol.</li>\n<li>Los planetas interiores se hallan en conjunción inferior cuando pasan entre el Sol y la Tierra; entonces el planeta se encuentra a la mínima distancia de la Tierra y nos presenta su mayor diámetro y su cara no iluminada. Si los planetas tienen una latitud pequeña entonces puede ocurrir un tránsito de estos planetas por el disco solar. Los planetas interiores están en <i>conjunción superior</i> cuando es el Sol el que se halla situado entre ellos y nuestro planeta. Están entonces a la máxima distancia de la Tierra y presentan su diámetro más pequeño y su cara totalmente iluminada. Son difíciles de observar porque al hallarse cerca del Sol salen y se ponen con él.</li>\n<li>Los planetas exteriores a la órbita de la Tierra sólo pueden hallarse en <i>conjunción superior</i>, que se denomina simplemente <b>conjunción</b>, pues el planeta no puede pasar entre el Sol y la Tierra. No debe confundirse con oposición, que es cuando la Tierra pasa entre el Sol y el planeta exterior.</li></ol>",
+          "normalizedtitle": "Conjunción (astronomía)"
+        },
+        {
+          "type": "standard",
+          "title": "Júpiter_(planeta)",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Júpiter (planeta)</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q319",
+          "titles": {
+            "canonical": "Júpiter_(planeta)",
+            "normalized": "Júpiter (planeta)",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Júpiter (planeta)</span></span>"
+          },
+          "pageid": 1540,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Jupiter_OPAL_2024.png/330px-Jupiter_OPAL_2024.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 299
+          },
+          "originalimage": {
+            "source": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Jupiter_OPAL_2024.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "width": 1810,
+            "height": 1639
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "176643923",
+          "tid": "d5f09f8f-f269-11f1-b0de-c20906065bc6",
+          "timestamp": "2026-12-07T18:13:00Z",
+          "description": "quinto planeta del sistema solar y el más grande de todos; gigante gaseoso compuesto principalmente de hidrógeno y helio",
+          "description_source": "central",
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/J%C3%BApiter_(planeta)",
+              "revisions": "https://es.wikipedia.org/wiki/J%C3%BApiter_(planeta)?action=history",
+              "edit": "https://es.wikipedia.org/wiki/J%C3%BApiter_(planeta)?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:J%C3%BApiter_(planeta)"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/J%C3%BApiter_(planeta)",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/J%C3%BApiter_(planeta)",
+              "edit": "https://es.wikipedia.org/wiki/J%C3%BApiter_(planeta)?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:J%C3%BApiter_(planeta)"
+            }
+          },
+          "extract": "Júpiter es el planeta más grande del sistema solar y el quinto en orden de lejanía al Sol. Es un gigante gaseoso que forma parte de los denominados planetas exteriores. Recibe su nombre del dios romano Júpiter y los antiguos griegos le daban el nombre Fenonte. Es uno de los objetos naturales más brillantes en un cielo nocturno despejado, superado solo por la Luna, Venus y algunas veces Marte.",
+          "extract_html": "<p><b>Júpiter</b> es el planeta más grande del sistema solar y el quinto en orden de lejanía al Sol. Es un gigante gaseoso que forma parte de los denominados planetas exteriores. Recibe su nombre del dios romano Júpiter y los antiguos griegos le daban el nombre Fenonte. Es uno de los objetos naturales más brillantes en un cielo nocturno despejado, superado solo por la Luna, Venus y algunas veces Marte.</p>",
+          "normalizedtitle": "Júpiter (planeta)"
+        },
+        {
+          "type": "standard",
+          "title": "Saturno_(planeta)",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Saturno (planeta)</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q193",
+          "titles": {
+            "canonical": "Saturno_(planeta)",
+            "normalized": "Saturno (planeta)",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Saturno (planeta)</span></span>"
+          },
+          "pageid": 2567,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Saturn%2C_Earth_size_comparison_2.jpg/330px-Saturn%2C_Earth_size_comparison_2.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 277
+          },
+          "originalimage": {
+            "source": "https://upload.wikimedia.org/wikipedia/commons/a/af/Saturn%2C_Earth_size_comparison_2.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "width": 1193,
+            "height": 1000
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "176703847",
+          "tid": "9c8d9c13-f5a9-11f1-84bf-de1b6b77bb73",
+          "timestamp": "2026-12-11T21:27:05Z",
+          "description": "sexto planeta del sistema solar, con un sistema de anillos principalmente compuesto por partículas de hielo",
+          "description_source": "central",
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Saturno_(planeta)",
+              "revisions": "https://es.wikipedia.org/wiki/Saturno_(planeta)?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Saturno_(planeta)?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Saturno_(planeta)"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Saturno_(planeta)",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Saturno_(planeta)",
+              "edit": "https://es.wikipedia.org/wiki/Saturno_(planeta)?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Saturno_(planeta)"
+            }
+          },
+          "extract": "Saturno es el sexto planeta del sistema solar contando desde el Sol, el segundo en tamaño y masa después de Júpiter y uno de los pocos con un sistema de anillos pero el único visible desde la Tierra. Su nombre proviene del dios romano Saturno. Forma parte de los denominados planetas exteriores o gaseosos. El aspecto más característico de Saturno son sus brillantes y grandes anillos. Antes de la invención del telescopio, Saturno era el más lejano de los planetas conocidos y, a simple vista, no parecía luminoso ni interesante.",
+          "extract_html": "<p><b>Saturno</b> es el sexto planeta del sistema solar contando desde el Sol, el segundo en tamaño y masa después de Júpiter y uno de los pocos con un sistema de anillos pero el único visible desde la Tierra. Su nombre proviene del dios romano Saturno. Forma parte de los denominados planetas exteriores o gaseosos. El aspecto más característico de Saturno son sus brillantes y grandes anillos. Antes de la invención del telescopio, Saturno era el más lejano de los planetas conocidos y, a simple vista, no parecía luminoso ni interesante.</p>",
+          "normalizedtitle": "Saturno (planeta)"
         }
       ],
-      "year": 2016
+      "year": 2020
     },
     {
-      "text": "en el estadio Vicente Calderón, regresa a los terrenos de juego Alessio Cerci, jugador italiano del Atlético de Madrid.",
+      "text": "elecciones autonómicas al Parlamento de Cataluña.",
       "pages": [
         {
           "type": "standard",
-          "title": "Estadio_Vicente_Calderón",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Estadio Vicente Calderón</span></span>",
+          "title": "Elecciones_al_Parlamento_de_Cataluña_de_2017",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Elecciones al Parlamento de Cataluña de 2017</span></span>",
           "namespace": {
             "id": 0,
             "text": ""
           },
-          "wikibase_item": "Q207626",
+          "wikibase_item": "Q25226840",
           "titles": {
-            "canonical": "Estadio_Vicente_Calderón",
-            "normalized": "Estadio Vicente Calderón",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Estadio Vicente Calderón</span></span>"
+            "canonical": "Elecciones_al_Parlamento_de_Cataluña_de_2017",
+            "normalized": "Elecciones al Parlamento de Cataluña de 2017",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Elecciones al Parlamento de Cataluña de 2017</span></span>"
           },
-          "pageid": 182798,
+          "pageid": 8159497,
           "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Aprobado_el_nuevo_%C3%A1mbito_Mahou-Calder%C3%B3n_%2801%29.jpg/330px-Aprobado_el_nuevo_%C3%A1mbito_Mahou-Calder%C3%B3n_%2801%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/CataloniaDistrictMapParliament2017.svg/langes-330px-CataloniaDistrictMapParliament2017.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
             "width": 330,
-            "height": 219
+            "height": 271
           },
           "originalimage": {
-            "source": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Aprobado_el_nuevo_%C3%A1mbito_Mahou-Calder%C3%B3n_%2801%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-            "width": 3008,
-            "height": 2000
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "169489740",
-          "tid": "644fa146-914b-11f0-ad5f-3ee620090b57",
-          "timestamp": "2025-09-14T09:15:44Z",
-          "description": "estadio del Atlético de Madrid entre 1966 y 2017",
-          "description_source": "central",
-          "coordinates": {
-            "lat": 40.401667,
-            "lon": -3.720556
-          },
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Estadio_Vicente_Calder%C3%B3n",
-              "revisions": "https://es.wikipedia.org/wiki/Estadio_Vicente_Calder%C3%B3n?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Estadio_Vicente_Calder%C3%B3n?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Estadio_Vicente_Calder%C3%B3n"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Estadio_Vicente_Calder%C3%B3n",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Estadio_Vicente_Calder%C3%B3n",
-              "edit": "https://es.wikipedia.org/wiki/Estadio_Vicente_Calder%C3%B3n?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Estadio_Vicente_Calder%C3%B3n"
-            }
-          },
-          "extract": "El Estadio Vicente Calderón fue un recinto deportivo español, feudo del Club Atlético de Madrid desde 1966 hasta 2017, situado en el barrio de Imperial, en Madrid.",
-          "extract_html": "<p>El <b>Estadio Vicente Calderón</b> fue un recinto deportivo español, feudo del Club Atlético de Madrid desde 1966 hasta 2017, situado en el barrio de Imperial, en Madrid.</p>",
-          "normalizedtitle": "Estadio Vicente Calderón"
-        },
-        {
-          "type": "standard",
-          "title": "Alessio_Cerci",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Alessio Cerci</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q456365",
-          "titles": {
-            "canonical": "Alessio_Cerci",
-            "normalized": "Alessio Cerci",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Alessio Cerci</span></span>"
-          },
-          "pageid": 4728446,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/AlessioCerci_FInotti.jpg/330px-AlessioCerci_FInotti.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 438
-          },
-          "originalimage": {
-            "source": "https://upload.wikimedia.org/wikipedia/commons/1/13/AlessioCerci_FInotti.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-            "width": 1094,
-            "height": 1453
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "172276426",
-          "tid": "7bcbddbb-1490-11f1-82f8-6b914b5a072f",
-          "timestamp": "2026-02-28T10:30:21Z",
-          "description": "futbolista italiano",
-          "description_source": "central",
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Alessio_Cerci",
-              "revisions": "https://es.wikipedia.org/wiki/Alessio_Cerci?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Alessio_Cerci?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Alessio_Cerci"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Alessio_Cerci",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Alessio_Cerci",
-              "edit": "https://es.wikipedia.org/wiki/Alessio_Cerci?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Alessio_Cerci"
-            }
-          },
-          "extract": "Alessio Cerci es un exfutbolista italiano que se desempeñaba como delantero.",
-          "extract_html": "<p><b>Alessio Cerci</b> es un exfutbolista italiano que se desempeñaba como delantero.</p>",
-          "normalizedtitle": "Alessio Cerci"
-        },
-        {
-          "type": "standard",
-          "title": "Club_Atlético_de_Madrid",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Club Atlético de Madrid</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q8701",
-          "titles": {
-            "canonical": "Club_Atlético_de_Madrid",
-            "normalized": "Club Atlético de Madrid",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Club Atlético de Madrid</span></span>"
-          },
-          "pageid": 97193,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Bianco_e_Rosso_a_strisce_con_Triangolo_Blu_e_Bianco_con_stelle_Bianche.png/330px-Bianco_e_Rosso_a_strisce_con_Triangolo_Blu_e_Bianco_con_stelle_Bianche.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 220
-          },
-          "originalimage": {
-            "source": "https://upload.wikimedia.org/wikipedia/commons/8/84/Bianco_e_Rosso_a_strisce_con_Triangolo_Blu_e_Bianco_con_stelle_Bianche.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-            "width": 600,
-            "height": 400
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "176816286",
-          "tid": "79fc12a5-fba3-11f1-9ec2-b51f11dd81f7",
-          "timestamp": "2026-12-19T11:58:17Z",
-          "description": "club de fútbol español",
-          "description_source": "central",
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_de_Madrid",
-              "revisions": "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_de_Madrid?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_de_Madrid?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Club_Atl%C3%A9tico_de_Madrid"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_de_Madrid",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Club_Atl%C3%A9tico_de_Madrid",
-              "edit": "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_de_Madrid?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Club_Atl%C3%A9tico_de_Madrid"
-            }
-          },
-          "extract": "El Club Atlético de Madrid, S. A. D. es un club de fútbol español fundado el 26 de abril de 1903 en la ciudad de Madrid, España. Es el quinto equipo que más temporadas ha estado en Primera División, ha disputado 89 de las 94 ediciones, siendo uno de los diez clubes fundadores de la competición y participantes en la edición inaugural de 1929. En 1991 alcanzó el 3.er puesto en la clasificación histórica del fútbol español, perdiendo dicha posición en el año 2001, recuperándola en 2016 y manteniéndola desde entonces. Disputa sus encuentros como local en el estadio Metropolitano, con capacidad para 70 692 espectadores. Es considerado uno de los tres clubes considerados grandes, así como los más importantes en la historia del fútbol español, junto con el Real Madrid y el FC Barcelona.",
-          "extract_html": "<p>El <b>Club Atlético de Madrid, S. A. D.</b> es un club de fútbol español fundado el 26 de abril de 1903 en la ciudad de Madrid, España. Es el quinto equipo que más temporadas ha estado en Primera División, ha disputado 89 de las 94 ediciones, siendo uno de los diez clubes fundadores de la competición y participantes en la edición inaugural de 1929. En 1991 alcanzó el 3.<sup>er</sup> puesto en la clasificación histórica del fútbol español, perdiendo dicha posición en el año 2001, recuperándola en 2016 y manteniéndola desde entonces. Disputa sus encuentros como local en el estadio Metropolitano, con capacidad para 70 692 espectadores. Es considerado uno de los tres clubes considerados <i>grandes</i>, así como los más importantes en la historia del fútbol español, junto con el Real Madrid y el FC Barcelona.</p>",
-          "normalizedtitle": "Club Atlético de Madrid"
-        }
-      ],
-      "year": 2016
-    },
-    {
-      "text": "en Tultepec (Estado de México) se registran explosiones en el mercado de pirotecnia de San Pablito, dejando un saldo de al menos 42 personas muertas. Es el tercer incidente en dicho lugar.",
-      "pages": [
-        {
-          "type": "standard",
-          "title": "Tultepec",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Tultepec</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q1818778",
-          "titles": {
-            "canonical": "Tultepec",
-            "normalized": "Tultepec",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Tultepec</span></span>"
-          },
-          "pageid": 7714984,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/NuestraSe%C3%B1oraLoretoTultepec02.JPG/330px-NuestraSe%C3%B1oraLoretoTultepec02.JPG?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 219
-          },
-          "originalimage": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/NuestraSe%C3%B1oraLoretoTultepec02.JPG/3840px-NuestraSe%C3%B1oraLoretoTultepec02.JPG?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 6016,
-            "height": 4000
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "170039654",
-          "tid": "080df134-abd5-11f0-a2b4-e7cc27733c1f",
-          "timestamp": "2025-10-18T03:46:30Z",
-          "description": "cabecera del municipio de Tultepec, estado de México, México",
-          "description_source": "central",
-          "coordinates": {
-            "lat": 19.685,
-            "lon": -99.12806
-          },
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Tultepec",
-              "revisions": "https://es.wikipedia.org/wiki/Tultepec?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Tultepec?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Tultepec"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Tultepec",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Tultepec",
-              "edit": "https://es.wikipedia.org/wiki/Tultepec?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Tultepec"
-            }
-          },
-          "extract": "Tultepec es una localidad mexicana situada en el Estado de México, es la cabecera del municipio homónimo y forma parte de la zona metropolitana del Valle de México. La ciudad se caracteriza por las actividades pirotécnicas de las cuales concentra alrededor de 99% de los permisos nacionales para su elaboración, comercialización y transporte; por lo cual desde el año de 1997 es conocida como La Capital Nacional de la Pirotecnia. El significado náhuatl del vocablo “Tultepec” se deriva de Tollin: Tule, Tepetl: Cerro, por lo que significa \"en el cerro del tule\".",
-          "extract_html": "<p><b>Tultepec</b> es una localidad mexicana situada en el Estado de México, es la cabecera del municipio homónimo y forma parte de la zona metropolitana del Valle de México. La ciudad se caracteriza por las actividades pirotécnicas de las cuales concentra alrededor de 99% de los permisos nacionales para su elaboración, comercialización y transporte; por lo cual desde el año de 1997 es conocida como <i>La Capital Nacional de la Pirotecnia</i>. El significado náhuatl del vocablo <i>“Tultepec”</i> se deriva de <i>Tollin:</i> Tule, <i>Tepetl:</i> Cerro, por lo que significa <i>\"en el cerro del tule\"</i>.</p>",
-          "normalizedtitle": "Tultepec"
-        }
-      ],
-      "year": 2016
-    },
-    {
-      "text": "en Puerto Carreño (Colombia) una aeronave de carga Boeing 727 perteneciente a la compañía Aerosucre se estrella a segundos de despegar dejando un saldo de 5 personas muertas y 1 herida.",
-      "pages": [
-        {
-          "type": "standard",
-          "title": "Puerto_Carreño",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Puerto Carreño</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q130304",
-          "titles": {
-            "canonical": "Puerto_Carreño",
-            "normalized": "Puerto Carreño",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Puerto Carreño</span></span>"
-          },
-          "pageid": 111073,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Calle_principal_de_Puerto_Carre%C3%B1o_-_panoramio.jpg/330px-Calle_principal_de_Puerto_Carre%C3%B1o_-_panoramio.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 186
-          },
-          "originalimage": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Calle_principal_de_Puerto_Carre%C3%B1o_-_panoramio.jpg/3840px-Calle_principal_de_Puerto_Carre%C3%B1o_-_panoramio.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 5312,
-            "height": 2988
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "176057733",
-          "tid": "5269a966-d3c1-11f1-8d71-54c8fe014684",
-          "timestamp": "2026-10-29T17:51:09Z",
-          "description": "capital del departamento colombiano de Vichada",
-          "description_source": "central",
-          "coordinates": {
-            "lat": 6.1903121,
-            "lon": -67.48374172
-          },
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Puerto_Carre%C3%B1o",
-              "revisions": "https://es.wikipedia.org/wiki/Puerto_Carre%C3%B1o?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Puerto_Carre%C3%B1o?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Puerto_Carre%C3%B1o"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Puerto_Carre%C3%B1o",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Puerto_Carre%C3%B1o",
-              "edit": "https://es.wikipedia.org/wiki/Puerto_Carre%C3%B1o?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Puerto_Carre%C3%B1o"
-            }
-          },
-          "extract": "Puerto Carreño es un municipio colombiano, ciudad fronteriza y capital del departamento del Vichada. Es reconocido como un destino para el turismo sostenible, un punto de encuentro ecológico para organizaciones no gubernamentales, un centro cultural indígena y el principal puerto fluvial del país sobre el río Orinoco. La ciudad es igualmente conocida por su cultura llanera, similar a la del nororiente de Colombia y el interior de Venezuela.",
-          "extract_html": "<p><b>Puerto Carreño</b> es un municipio colombiano, ciudad fronteriza y capital del departamento del Vichada. Es reconocido como un destino para el turismo sostenible, un punto de encuentro ecológico para organizaciones no gubernamentales, un centro cultural indígena y el principal puerto fluvial del país sobre el río Orinoco. La ciudad es igualmente conocida por su cultura llanera, similar a la del nororiente de Colombia y el interior de Venezuela.</p>",
-          "normalizedtitle": "Puerto Carreño"
-        },
-        {
-          "type": "standard",
-          "title": "Boeing_727",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Boeing 727</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q6409",
-          "titles": {
-            "canonical": "Boeing_727",
-            "normalized": "Boeing 727",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Boeing 727</span></span>"
-          },
-          "pageid": 129984,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/250ek_-_DHL_Aero_Expreso_Boeing_727-264F%2C_HP-1610DAE%40MEX%2C24.07.2003_-_Flickr_-_Aero_Icarus.jpg/330px-250ek_-_DHL_Aero_Expreso_Boeing_727-264F%2C_HP-1610DAE%40MEX%2C24.07.2003_-_Flickr_-_Aero_Icarus.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 217
-          },
-          "originalimage": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/250ek_-_DHL_Aero_Expreso_Boeing_727-264F%2C_HP-1610DAE%40MEX%2C24.07.2003_-_Flickr_-_Aero_Icarus.jpg/3840px-250ek_-_DHL_Aero_Expreso_Boeing_727-264F%2C_HP-1610DAE%40MEX%2C24.07.2003_-_Flickr_-_Aero_Icarus.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 5045,
-            "height": 3322
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "176234620",
-          "tid": "21a43ca1-dcec-11f1-bcc8-4298a944acbe",
-          "timestamp": "2026-11-10T09:50:16Z",
-          "description": "avión comercial",
-          "description_source": "central",
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Boeing_727",
-              "revisions": "https://es.wikipedia.org/wiki/Boeing_727?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Boeing_727?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Boeing_727"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Boeing_727",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Boeing_727",
-              "edit": "https://es.wikipedia.org/wiki/Boeing_727?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Boeing_727"
-            }
-          },
-          "extract": "El Boeing 727 es un avión comercial trimotor a reacción de fuselaje estrecho de tamaño medio, construido y desarrollado por la compañía estadounidense Boeing Commercial Airplanes desde 1963 hasta 1984. El primer Boeing 727 salió de la fábrica el 27 de noviembre de 1962. Tiene el mismo ancho del fuselaje del Boeing 707/720, lo cual redujo los costes de utillaje de Boeing y los costes de mantenimiento de las aerolíneas. Es el modelo más vendido hasta principios de la década de 1980, con un total de 1831 aviones entregados, época en que fue sustituido por el Boeing 737. A finales de abril de 2017,[cita requerida] permanecían en servicio activo cuatro Boeing 727-100 y 83 Boeing 727-200.",
-          "extract_html": "<p>El <b>Boeing 727</b> es un avión comercial trimotor a reacción de fuselaje estrecho de tamaño medio, construido y desarrollado por la compañía estadounidense Boeing Commercial Airplanes desde 1963 hasta 1984. El primer Boeing <i>727</i> salió de la fábrica el 27 de noviembre de 1962. Tiene el mismo ancho del fuselaje del Boeing 707/<span><i>720</i></span>, lo cual redujo los costes de utillaje de Boeing y los costes de mantenimiento de las aerolíneas. Es el modelo más vendido hasta principios de la década de 1980, con un total de 1831 aviones entregados, época en que fue sustituido por el Boeing 737. A finales de abril de 2017,<sup>[<i>cita requerida</i>]</sup> permanecían en servicio activo cuatro Boeing <i>727-100</i> y 83 Boeing <i>727-200</i>.</p>",
-          "normalizedtitle": "Boeing 727"
-        },
-        {
-          "type": "standard",
-          "title": "Vuelo_157_de_Aerosucre",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Vuelo 157 de Aerosucre</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q28043715",
-          "titles": {
-            "canonical": "Vuelo_157_de_Aerosucre",
-            "normalized": "Vuelo 157 de Aerosucre",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Vuelo 157 de Aerosucre</span></span>"
-          },
-          "pageid": 7710071,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Aerosucre_Boeing_727-2J0F_HK-4544.jpg/330px-Aerosucre_Boeing_727-2J0F_HK-4544.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 191
-          },
-          "originalimage": {
-            "source": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Aerosucre_Boeing_727-2J0F_HK-4544.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/CataloniaDistrictMapParliament2017.svg/langes-1280px-CataloniaDistrictMapParliament2017.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
             "width": 1024,
-            "height": 592
+            "height": 841
           },
           "lang": "es",
           "dir": "ltr",
-          "revision": "175144174",
-          "tid": "7015cc2c-a61b-11f1-ad69-d990278722d5",
-          "timestamp": "2026-09-01T15:40:20Z",
-          "description": "accidente aéreo en Colombia, con ruta Puerto Carreño-Bogotá, en 2016",
+          "revision": "176117781",
+          "tid": "e7dba180-d703-11f1-92bf-d90a9b75488c",
+          "timestamp": "2026-11-02T21:25:20Z",
+          "description": "elecciones autonómicas del 21 de diciembre de 2017 en Cataluña",
+          "description_source": "central",
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Elecciones_al_Parlamento_de_Catalu%C3%B1a_de_2017",
+              "revisions": "https://es.wikipedia.org/wiki/Elecciones_al_Parlamento_de_Catalu%C3%B1a_de_2017?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Elecciones_al_Parlamento_de_Catalu%C3%B1a_de_2017?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Elecciones_al_Parlamento_de_Catalu%C3%B1a_de_2017"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Elecciones_al_Parlamento_de_Catalu%C3%B1a_de_2017",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Elecciones_al_Parlamento_de_Catalu%C3%B1a_de_2017",
+              "edit": "https://es.wikipedia.org/wiki/Elecciones_al_Parlamento_de_Catalu%C3%B1a_de_2017?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Elecciones_al_Parlamento_de_Catalu%C3%B1a_de_2017"
+            }
+          },
+          "extract": "Las elecciones al Parlamento de Cataluña correspondientes a la formación de su xii legislatura se celebraron el jueves 21 de diciembre de 2017. Previstas originariamente para el domingo 27 de octubre de 2019, fueron unas elecciones extraordinarias anticipadas convocadas excepcionalmente por el presidente del Gobierno, Mariano Rajoy, en cumplimiento de la Orden PRA/1034/2017, de 27 de octubre, y de la Resolución de 27 de octubre de 2017, de la Presidencia del Senado.",
+          "extract_html": "<p>Las <b>elecciones al Parlamento de Cataluña</b> correspondientes a la formación de su <span><span>xii</span> legislatura</span> se celebraron el jueves 21 de diciembre de 2017. Previstas originariamente para el domingo 27 de octubre de 2019, fueron unas elecciones extraordinarias anticipadas convocadas excepcionalmente por el presidente del Gobierno, Mariano Rajoy, en cumplimiento de la Orden PRA/1034/2017, de 27 de octubre, y de la Resolución de 27 de octubre de 2017, de la Presidencia del Senado.</p>",
+          "normalizedtitle": "Elecciones al Parlamento de Cataluña de 2017"
+        },
+        {
+          "type": "standard",
+          "title": "Parlamento_de_Cataluña",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Parlamento de Cataluña</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q135630",
+          "titles": {
+            "canonical": "Parlamento_de_Cataluña",
+            "normalized": "Parlamento de Cataluña",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Parlamento de Cataluña</span></span>"
+          },
+          "pageid": 122607,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Hemicycle_of_the_Parliament_of_Catalonia_02.jpg/330px-Hemicycle_of_the_Parliament_of_Catalonia_02.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 247
+          },
+          "originalimage": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Hemicycle_of_the_Parliament_of_Catalonia_02.jpg/3840px-Hemicycle_of_the_Parliament_of_Catalonia_02.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 6783,
+            "height": 5087
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "175757881",
+          "tid": "f347fd41-c4b2-11f1-9f47-449ffe6478f8",
+          "timestamp": "2026-10-10T14:00:29Z",
+          "description": "órgano que ejerce el poder legislativo de la Generalidad de Cataluña",
           "description_source": "central",
           "coordinates": {
-            "lat": 6.187333,
-            "lon": -67.566778
+            "lat": 41.38807046,
+            "lon": 2.18882745
           },
           "content_urls": {
             "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Vuelo_157_de_Aerosucre",
-              "revisions": "https://es.wikipedia.org/wiki/Vuelo_157_de_Aerosucre?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Vuelo_157_de_Aerosucre?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Vuelo_157_de_Aerosucre"
+              "page": "https://es.wikipedia.org/wiki/Parlamento_de_Catalu%C3%B1a",
+              "revisions": "https://es.wikipedia.org/wiki/Parlamento_de_Catalu%C3%B1a?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Parlamento_de_Catalu%C3%B1a?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Parlamento_de_Catalu%C3%B1a"
             },
             "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Vuelo_157_de_Aerosucre",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Vuelo_157_de_Aerosucre",
-              "edit": "https://es.wikipedia.org/wiki/Vuelo_157_de_Aerosucre?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Vuelo_157_de_Aerosucre"
+              "page": "https://es.wikipedia.org/wiki/Parlamento_de_Catalu%C3%B1a",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Parlamento_de_Catalu%C3%B1a",
+              "edit": "https://es.wikipedia.org/wiki/Parlamento_de_Catalu%C3%B1a?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Parlamento_de_Catalu%C3%B1a"
             }
           },
-          "extract": "El vuelo 157 de Aerosucre era un vuelo de carga que operaba un Boeing 727 de esa aerolínea entre los aeropuertos colombianos Germán Olano de Puerto Carreño y El Dorado de Bogotá, que se estrelló el 20 de diciembre de 2016 a 8 km del aeropuerto de salida. En el accidente fallecieron 5 de los 6 tripulantes, quedando el restante en estado crítico.",
-          "extract_html": "<p>El <b>vuelo 157 de Aerosucre</b> era un vuelo de carga que operaba un Boeing 727 de esa aerolínea entre los aeropuertos colombianos Germán Olano de Puerto Carreño y El Dorado de Bogotá, que se estrelló el 20 de diciembre de 2016 a 8 km del aeropuerto de salida. En el accidente fallecieron 5 de los 6 tripulantes, quedando el restante en estado crítico.</p>",
-          "normalizedtitle": "Vuelo 157 de Aerosucre"
+          "extract": "El Parlamento de Cataluña es, junto con la Presidencia de la Generalidad y el Consejo de Gobierno de Cataluña, uno de los tres órganos que componen la Generalidad de Cataluña, institución en la que está depositado el poder de autogobierno de la comunidad autónoma de Cataluña, en España. Representa al pueblo de Cataluña y ejerce la potestad legislativa, aprueba los presupuestos de la Generalidad y controla e impulsa la acción política y de gobierno. Actualmente se compone de 135 diputados, elegidos por un plazo de cuatro años mediante sufragio universal, libre, igual, directo y secreto.",
+          "extract_html": "<p>El <b>Parlamento de Cataluña</b> es, junto con la Presidencia de la Generalidad y el Consejo de Gobierno de Cataluña, uno de los tres órganos que componen la Generalidad de Cataluña, institución en la que está depositado el poder de autogobierno de la comunidad autónoma de Cataluña, en España. Representa al pueblo de Cataluña y ejerce la potestad legislativa, aprueba los presupuestos de la Generalidad y controla e impulsa la acción política y de gobierno. Actualmente se compone de 135 diputados, elegidos por un plazo de cuatro años mediante sufragio universal, libre, igual, directo y secreto.</p>",
+          "normalizedtitle": "Parlamento de Cataluña"
+        }
+      ],
+      "year": 2017
+    },
+    {
+      "text": "el Departamento de Justicia de Estados Unidos, destapa el Caso Odebrecht.",
+      "pages": [
+        {
+          "type": "standard",
+          "title": "Departamento_de_Justicia_de_los_Estados_Unidos",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Departamento de Justicia de los Estados Unidos</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q1553390",
+          "titles": {
+            "canonical": "Departamento_de_Justicia_de_los_Estados_Unidos",
+            "normalized": "Departamento de Justicia de los Estados Unidos",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Departamento de Justicia de los Estados Unidos</span></span>"
+          },
+          "pageid": 515084,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Seal_of_the_United_States_Department_of_Justice.svg/langes-330px-Seal_of_the_United_States_Department_of_Justice.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 330
+          },
+          "originalimage": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Seal_of_the_United_States_Department_of_Justice.svg/langes-960px-Seal_of_the_United_States_Department_of_Justice.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 720,
+            "height": 720
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "175523326",
+          "tid": "9fa0b905-b8ef-11f1-8fcc-598094cb0514",
+          "timestamp": "2026-09-25T14:44:34Z",
+          "description": "departamento ejecutivo federal de Estados Unidos a cargo de la aplicación de la ley",
+          "description_source": "central",
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Departamento_de_Justicia_de_los_Estados_Unidos",
+              "revisions": "https://es.wikipedia.org/wiki/Departamento_de_Justicia_de_los_Estados_Unidos?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Departamento_de_Justicia_de_los_Estados_Unidos?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Departamento_de_Justicia_de_los_Estados_Unidos"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Departamento_de_Justicia_de_los_Estados_Unidos",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Departamento_de_Justicia_de_los_Estados_Unidos",
+              "edit": "https://es.wikipedia.org/wiki/Departamento_de_Justicia_de_los_Estados_Unidos?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Departamento_de_Justicia_de_los_Estados_Unidos"
+            }
+          },
+          "extract": "El Departamento de Justicia de los Estados Unidos es un departamento ejecutivo del gobierno federal de los Estados Unidos que supervisa la aplicación de las leyes federales y la administración de justicia a nivel nacional. Es el equivalente a los ministerios del interior o de justicia de otros países. La titularidad del departamento recae en el Fiscal General de los Estados Unidos, que ejerce sus funciones bajo la dependencia directa del Presidente y ostenta la condición de miembro de su Gabinete. Pam Bondi desempeña el cargo de fiscal general desde febrero de 2025.",
+          "extract_html": "<p>El <b>Departamento de Justicia de los Estados Unidos</b> es un departamento ejecutivo del gobierno federal de los Estados Unidos que supervisa la aplicación de las leyes federales y la administración de justicia a nivel nacional. Es el equivalente a los ministerios del interior o de justicia de otros países. La titularidad del departamento recae en el Fiscal General de los Estados Unidos, que ejerce sus funciones bajo la dependencia directa del Presidente y ostenta la condición de miembro de su Gabinete. Pam Bondi desempeña el cargo de fiscal general desde febrero de 2025.</p>",
+          "normalizedtitle": "Departamento de Justicia de los Estados Unidos"
+        },
+        {
+          "type": "standard",
+          "title": "Caso_Odebrecht",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Caso Odebrecht</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q28662882",
+          "titles": {
+            "canonical": "Caso_Odebrecht",
+            "normalized": "Caso Odebrecht",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Caso Odebrecht</span></span>"
+          },
+          "pageid": 7751473,
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "176442817",
+          "tid": "fc8fedaf-e804-11f1-b905-48e9bfe143c6",
+          "timestamp": "2026-11-24T12:45:54Z",
+          "description": "caso de corrupción más grande de América Latina",
+          "description_source": "central",
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Caso_Odebrecht",
+              "revisions": "https://es.wikipedia.org/wiki/Caso_Odebrecht?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Caso_Odebrecht?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Caso_Odebrecht"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Caso_Odebrecht",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Caso_Odebrecht",
+              "edit": "https://es.wikipedia.org/wiki/Caso_Odebrecht?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Caso_Odebrecht"
+            }
+          },
+          "extract": "El caso Odebrecht es uno de los casos más representativos de corrupción en América Latina, con la distribución millonaria para políticos, empresarios y exfuncionarios de 11 países. Se basa en una investigación del Departamento de Justicia de los Estados Unidos, junto con 10 países más de América Latina, a la constructora brasileña Odebrecht. En esta investigación se detalla cómo Odebrecht habría realizado coimas de dinero y sobornos, a presidentes, expresidentes y funcionarios del gobierno de unos 14 países: Angola, Argentina, Brasil, Colombia, Ecuador, Estados Unidos, Guatemala, México, Mozambique, Panamá, Perú, República Dominicana y Venezuela, durante los últimos 20 años, para obtener beneficios en contrataciones públicas.",
+          "extract_html": "<p>El <b>caso Odebrecht</b> es uno de los casos más representativos de corrupción en América Latina, con la distribución millonaria para políticos, empresarios y exfuncionarios de 11 países. Se basa en una investigación del Departamento de Justicia de los Estados Unidos, junto con 10 países más de América Latina, a la constructora brasileña Odebrecht. En esta investigación se detalla cómo Odebrecht habría realizado coimas de dinero y sobornos, a presidentes, expresidentes y funcionarios del gobierno de unos 14 países: Angola, Argentina, Brasil, Colombia, Ecuador, Estados Unidos, Guatemala, México, Mozambique, Panamá, Perú, República Dominicana y Venezuela, durante los últimos 20 años, para obtener beneficios en contrataciones públicas.</p>",
+          "normalizedtitle": "Caso Odebrecht"
         }
       ],
       "year": 2016
     },
     {
-      "text": "en España se celebran elecciones a Cortes Generales.",
+      "text": "último día del decimotercer baktún (ciclo de 144 000 días) en la cuenta larga del calendario maya.",
       "pages": [
         {
           "type": "standard",
-          "title": "España",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">España</span></span>",
+          "title": "Baktun",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Baktun</span></span>",
           "namespace": {
             "id": 0,
             "text": ""
           },
-          "wikibase_item": "Q29",
+          "wikibase_item": "Q804537",
           "titles": {
-            "canonical": "España",
-            "normalized": "España",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">España</span></span>"
+            "canonical": "Baktun",
+            "normalized": "Baktun",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Baktun</span></span>"
           },
-          "pageid": 972,
+          "pageid": 893074,
           "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Flag_of_the_Kingdom_of_Spain.svg/langes-330px-Flag_of_the_Kingdom_of_Spain.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Baktun.svg/langes-330px-Baktun.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
             "width": 330,
-            "height": 220
+            "height": 393
           },
           "originalimage": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Flag_of_the_Kingdom_of_Spain.svg/langes-960px-Flag_of_the_Kingdom_of_Spain.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 750,
-            "height": 500
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Baktun.svg/langes-120px-Baktun.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 100,
+            "height": 119
           },
           "lang": "es",
           "dir": "ltr",
-          "revision": "176807713",
-          "tid": "cbf55975-fb13-11f1-944e-d40fa8b14025",
-          "timestamp": "2026-12-18T18:49:47Z",
-          "description": "país del suroeste de Europa",
+          "revision": "160445955",
+          "tid": "b326e735-1ec0-11ef-a05b-f0183fced766",
+          "timestamp": "2024-05-30T20:10:46Z",
+          "description": "unidad del calendario maya.",
           "description_source": "central",
           "content_urls": {
             "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Espa%C3%B1a",
-              "revisions": "https://es.wikipedia.org/wiki/Espa%C3%B1a?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Espa%C3%B1a?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Espa%C3%B1a"
+              "page": "https://es.wikipedia.org/wiki/Baktun",
+              "revisions": "https://es.wikipedia.org/wiki/Baktun?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Baktun?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Baktun"
             },
             "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Espa%C3%B1a",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Espa%C3%B1a",
-              "edit": "https://es.wikipedia.org/wiki/Espa%C3%B1a?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Espa%C3%B1a"
+              "page": "https://es.wikipedia.org/wiki/Baktun",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Baktun",
+              "edit": "https://es.wikipedia.org/wiki/Baktun?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Baktun"
             }
           },
-          "extract": "España, formalmente Reino de España, es un país soberano transcontinental situado principalmente en el suroeste de Europa, con territorios en el norte de África. Constituido en un Estado social y Estado de Derecho, su forma de gobierno es la monarquía parlamentaria. Es uno de los veintisiete Estados de la Unión Europea y su capital y ciudad más poblada es Madrid.",
-          "extract_html": "<p><b>España</b>, formalmente <b>Reino de España</b>, es un país soberano transcontinental situado principalmente en el suroeste de Europa, con territorios en el norte de África. Constituido en un Estado social y Estado de Derecho, su forma de gobierno es la monarquía parlamentaria. Es uno de los veintisiete Estados de la Unión Europea y su capital y ciudad más poblada es Madrid.</p>",
-          "normalizedtitle": "España"
+          "extract": "El baktún es la unidad más larga del sistema calendárico maya conocido como cuenta larga. Equivale a 144 000 días, unos 394 años.",
+          "extract_html": "<p>El <b>baktún</b> es la unidad más larga del sistema calendárico maya conocido como cuenta larga. Equivale a 144 000 días, unos 394 años.</p>",
+          "normalizedtitle": "Baktun"
         },
         {
           "type": "standard",
-          "title": "Elecciones_generales_de_España_de_2015",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Elecciones generales de España de 2015</span></span>",
+          "title": "Cuenta_larga",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Cuenta larga</span></span>",
           "namespace": {
             "id": 0,
             "text": ""
           },
-          "wikibase_item": "Q7573397",
+          "wikibase_item": "Q767358",
           "titles": {
-            "canonical": "Elecciones_generales_de_España_de_2015",
-            "normalized": "Elecciones generales de España de 2015",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Elecciones generales de España de 2015</span></span>"
+            "canonical": "Cuenta_larga",
+            "normalized": "Cuenta larga",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Cuenta larga</span></span>"
           },
-          "pageid": 6496991,
+          "pageid": 1408511,
           "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/2015_Spanish_general_election_map.svg/langes-330px-2015_Spanish_general_election_map.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/La_Mojarra_Estela_1_%28Escritura_superior%29.jpg/330px-La_Mojarra_Estela_1_%28Escritura_superior%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
             "width": 330,
-            "height": 239
+            "height": 440
           },
           "originalimage": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/2015_Spanish_general_election_map.svg/langes-960px-2015_Spanish_general_election_map.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 536,
-            "height": 389
+            "source": "https://upload.wikimedia.org/wikipedia/commons/f/f8/La_Mojarra_Estela_1_%28Escritura_superior%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "width": 2592,
+            "height": 3456
           },
           "lang": "es",
           "dir": "ltr",
-          "revision": "176659251",
-          "tid": "57f8cd51-f333-11f1-96f2-75a9b4e6d721",
-          "timestamp": "2026-12-08T18:15:27Z",
-          "description": "elecciones generales de España",
+          "revision": "176529185",
+          "tid": "866c0b35-ec8c-11f1-8dcf-1db9791fc371",
+          "timestamp": "2026-11-30T07:06:12Z",
+          "description": "denominación de un calendario usado por varias culturas mesoamericanas que sirve para contar la cantidad de días transcurridos a partir de cierta fecha",
           "description_source": "central",
           "content_urls": {
             "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Elecciones_generales_de_Espa%C3%B1a_de_2015",
-              "revisions": "https://es.wikipedia.org/wiki/Elecciones_generales_de_Espa%C3%B1a_de_2015?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Elecciones_generales_de_Espa%C3%B1a_de_2015?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Elecciones_generales_de_Espa%C3%B1a_de_2015"
+              "page": "https://es.wikipedia.org/wiki/Cuenta_larga",
+              "revisions": "https://es.wikipedia.org/wiki/Cuenta_larga?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Cuenta_larga?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Cuenta_larga"
             },
             "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Elecciones_generales_de_Espa%C3%B1a_de_2015",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Elecciones_generales_de_Espa%C3%B1a_de_2015",
-              "edit": "https://es.wikipedia.org/wiki/Elecciones_generales_de_Espa%C3%B1a_de_2015?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Elecciones_generales_de_Espa%C3%B1a_de_2015"
+              "page": "https://es.wikipedia.org/wiki/Cuenta_larga",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Cuenta_larga",
+              "edit": "https://es.wikipedia.org/wiki/Cuenta_larga?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Cuenta_larga"
             }
           },
-          "extract": "El domingo 20 de diciembre de 2015 se celebraron elecciones generales en España. Fueron las decimosegundas desde la transición a la democracia y las primeras con Felipe VI como rey.",
-          "extract_html": "<p>El domingo 20 de diciembre de 2015 se celebraron <b>elecciones generales en España</b>. Fueron las decimosegundas desde la transición a la democracia y las primeras con Felipe VI como rey.</p>",
-          "normalizedtitle": "Elecciones generales de España de 2015"
+          "extract": "Cuenta larga es la denominación de un calendario vigesimal mesoamericano no repetitivo, empleado por varias culturas de Mesoamérica a partir del período Preclásico Tardío. Es vigesimal porque se basa en los 20 días del ciclo más corto, el Vinal o Uinal, 18 de los cuales forman el ciclo Tun. La base vigesimal también se refiere a los 20 tunes que forman el ciclo Katun, y a los 20 katunes forman el ciclo Baktun, y el Baktun es la 13.ª parte de la Cuenta larga.",
+          "extract_html": "<p><i><b>Cuenta larga</b></i> es la denominación de un calendario vigesimal mesoamericano no repetitivo, empleado por varias culturas de Mesoamérica a partir del período Preclásico Tardío. Es vigesimal porque se basa en los 20 días del ciclo más corto, el Vinal o Uinal, 18 de los cuales forman el ciclo Tun. La base vigesimal también se refiere a los 20 tunes que forman el ciclo Katun, y a los 20 katunes forman el ciclo Baktun, y el Baktun es la 13.ª parte de la Cuenta larga.</p>",
+          "normalizedtitle": "Cuenta larga"
+        },
+        {
+          "type": "standard",
+          "title": "Calendario_maya",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Calendario maya</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q2012",
+          "titles": {
+            "canonical": "Calendario_maya",
+            "normalized": "Calendario maya",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Calendario maya</span></span>"
+          },
+          "pageid": 23271,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/El_Baktun_en_la_Cuenta_Larga.jpg/330px-El_Baktun_en_la_Cuenta_Larga.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 294
+          },
+          "originalimage": {
+            "source": "https://upload.wikimedia.org/wikipedia/commons/6/60/El_Baktun_en_la_Cuenta_Larga.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "width": 761,
+            "height": 677
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "176489157",
+          "tid": "8c3bd3e1-ea75-11f1-8660-3a3bd4157241",
+          "timestamp": "2026-11-27T15:16:41Z",
+          "description": "calendario de la civilización maya",
+          "description_source": "central",
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Calendario_maya",
+              "revisions": "https://es.wikipedia.org/wiki/Calendario_maya?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Calendario_maya?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Calendario_maya"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Calendario_maya",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Calendario_maya",
+              "edit": "https://es.wikipedia.org/wiki/Calendario_maya?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Calendario_maya"
+            }
+          },
+          "extract": "En el calendario maya coexisten varias cuentas de tiempo:el calendario sagrado \nel ciclo solar \nla rueda calendárica de 52 años\nla cuenta larga de 5200 Tunes \nla cuenta lunar de 18 meses lunares\nla cuenta venusiana de 584 días o kines\nla cuenta de los señores de la noche o Bolon Tiku de 9 días y otros",
+          "extract_html": "<p>En el <b>calendario maya</b> coexisten varias cuentas de tiempo:</p><ul><li>el calendario sagrado </li>\n<li>el ciclo solar </li>\n<li>la rueda calendárica de 52 años</li>\n<li>la cuenta larga de 5200 Tunes </li>\n<li>la cuenta lunar de 18 meses lunares</li>\n<li>la cuenta venusiana de 584 días o kines</li>\n<li>la cuenta de los señores de la noche o Bolon Tiku de 9 días y otros</li></ul>",
+          "normalizedtitle": "Calendario maya"
         }
       ],
-      "year": 2015
+      "year": 2012
+    },
+    {
+      "text": "Según una profecía maya en este día supuestamente sucedería el fin del mundo.",
+      "pages": [
+        {
+          "type": "standard",
+          "title": "Fenómeno_de_2012",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Fenómeno de 2012</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q139274",
+          "titles": {
+            "canonical": "Fenómeno_de_2012",
+            "normalized": "Fenómeno de 2012",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Fenómeno de 2012</span></span>"
+          },
+          "pageid": 4555469,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/East_side_of_stela_C%2C_Quirigua.svg/langes-330px-East_side_of_stela_C%2C_Quirigua.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 770
+          },
+          "originalimage": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/East_side_of_stela_C%2C_Quirigua.svg/langes-960px-East_side_of_stela_C%2C_Quirigua.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 670,
+            "height": 1563
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "176344338",
+          "tid": "eee7df63-e2bf-11f1-8c5c-b2ca00c2d1aa",
+          "timestamp": "2026-11-17T19:49:00Z",
+          "description": "profecía maya",
+          "description_source": "central",
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Fen%C3%B3meno_de_2012",
+              "revisions": "https://es.wikipedia.org/wiki/Fen%C3%B3meno_de_2012?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Fen%C3%B3meno_de_2012?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Fen%C3%B3meno_de_2012"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Fen%C3%B3meno_de_2012",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Fen%C3%B3meno_de_2012",
+              "edit": "https://es.wikipedia.org/wiki/Fen%C3%B3meno_de_2012?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Fen%C3%B3meno_de_2012"
+            }
+          },
+          "extract": "El fenómeno de 2012 fue una creencia escatológica que sostenía que el día del solsticio de diciembre del año 2012 ocurriría el fin del mundo. El solsticio sucedió el 21 de diciembre de 2012 a las 12:12 UTC sin que ocurriese nada especial. La creencia se basaba en que ese día concluye el baktún 13 del antiguo calendario mesoamericano de la cuenta larga.",
+          "extract_html": "<p>El <b>fenómeno de 2012</b> fue una creencia escatológica que sostenía que el día del solsticio de diciembre del año 2012 ocurriría el fin del mundo. El solsticio sucedió el 21 de diciembre de 2012 a las 12:12 UTC sin que ocurriese nada especial. La creencia se basaba en que ese día concluye el baktún 13 del antiguo calendario mesoamericano de la cuenta larga.</p>",
+          "normalizedtitle": "Fenómeno de 2012"
+        }
+      ],
+      "year": 2012
+    },
+    {
+      "text": "en México, el volcán Popocatépetl registra una explosión que esparció cenizas y gas a más de 25 km de distancia.",
+      "pages": [
+        {
+          "type": "standard",
+          "title": "México",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">México</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q96",
+          "titles": {
+            "canonical": "México",
+            "normalized": "México",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">México</span></span>"
+          },
+          "pageid": 1830,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Flag_of_Mexico.svg/langes-330px-Flag_of_Mexico.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 189
+          },
+          "originalimage": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Flag_of_Mexico.svg/langes-1280px-Flag_of_Mexico.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 980,
+            "height": 560
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "176812623",
+          "tid": "945bcf66-fb56-11f1-b65b-fab615f1acae",
+          "timestamp": "2026-12-19T02:47:50Z",
+          "description": "país de América del Norte",
+          "description_source": "central",
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/M%C3%A9xico",
+              "revisions": "https://es.wikipedia.org/wiki/M%C3%A9xico?action=history",
+              "edit": "https://es.wikipedia.org/wiki/M%C3%A9xico?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:M%C3%A9xico"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/M%C3%A9xico",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/M%C3%A9xico",
+              "edit": "https://es.wikipedia.org/wiki/M%C3%A9xico?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:M%C3%A9xico"
+            }
+          },
+          "extract": "México, oficialmente Estados Unidos Mexicanos, es un país soberano ubicado en la parte meridional de América del Norte; su capital y ciudad más poblada es la Ciudad de México. De acuerdo con la constitución vigente, su forma de gobierno consiste en una república representativa, democrática, laica y federal, compuesta por 32 entidades federativas.",
+          "extract_html": "<p><b>México</b>, oficialmente <b>Estados Unidos Mexicanos</b>, es un país soberano ubicado en la parte meridional de América del Norte; su capital y ciudad más poblada es la Ciudad de México. De acuerdo con la constitución vigente, su forma de gobierno consiste en una república representativa, democrática, laica y federal, compuesta por 32 entidades federativas.</p>",
+          "normalizedtitle": "México"
+        },
+        {
+          "type": "standard",
+          "title": "Popocatépetl",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Popocatépetl</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q181157",
+          "titles": {
+            "canonical": "Popocatépetl",
+            "normalized": "Popocatépetl",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Popocatépetl</span></span>"
+          },
+          "pageid": 16839,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Mexico-Popocatepetl.jpg/330px-Mexico-Popocatepetl.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 219
+          },
+          "originalimage": {
+            "source": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Mexico-Popocatepetl.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "width": 3072,
+            "height": 2040
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "176824496",
+          "tid": "3807b84f-fc0d-11f1-990b-764ca610b53a",
+          "timestamp": "2026-12-20T00:35:13Z",
+          "description": "volcán de México",
+          "description_source": "central",
+          "coordinates": {
+            "lat": 19.023386,
+            "lon": -98.623434
+          },
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Popocat%C3%A9petl",
+              "revisions": "https://es.wikipedia.org/wiki/Popocat%C3%A9petl?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Popocat%C3%A9petl?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Popocat%C3%A9petl"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Popocat%C3%A9petl",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Popocat%C3%A9petl",
+              "edit": "https://es.wikipedia.org/wiki/Popocat%C3%A9petl?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Popocat%C3%A9petl"
+            }
+          },
+          "extract": "El Popocatépetl, también conocido como don Goyo, es un volcán activo localizado en México. Tiene una altitud de 5413 metros sobre el nivel del mar. Se encuentra en los límites territoriales del Estado de México, Morelos y Puebla. Se localiza unos 72 km al sureste de Ciudad de México, a 43 km de Puebla, a 63 km de Cuernavaca, y a 53 km de Tlaxcala.",
+          "extract_html": "<p>El <b>Popocatépetl</b>, también conocido como <b>don Goyo</b>, es un volcán activo localizado en México. Tiene una altitud de 5413 metros sobre el nivel del mar. Se encuentra en los límites territoriales del Estado de México, Morelos y Puebla. Se localiza unos 72 km al sureste de Ciudad de México, a 43 km de Puebla, a 63 km de Cuernavaca, y a 53 km de Tlaxcala.</p>",
+          "normalizedtitle": "Popocatépetl"
+        }
+      ],
+      "year": 1994
     }
   ]
 }
