@@ -8,6 +8,15 @@ const newsStatus = fs.readFileSync('api/status.ts', 'utf8');
 const app = fs.readFileSync('src/main.tsx', 'utf8');
 const bulletinWorkflow = fs.readFileSync('.github/workflows/generate.yml', 'utf8');
 const deploymentWorkflow = fs.readFileSync('.github/workflows/deploy.yml', 'utf8');
+const ipcRefresh = fs.readFileSync('scripts/refresh-ipc.mjs', 'utf8');
+
+test('la descarga del INE usa timeout, reintentos y valida la respuesta JSON', () => {
+  assert.match(ipcRefresh, /REQUEST_TIMEOUT_MS=45_000/);
+  assert.match(ipcRefresh, /MAX_RETRIES=3/);
+  assert.match(ipcRefresh, /AbortController/);
+  assert.match(ipcRefresh, /JSON\.parse\(text\)/);
+  assert.match(ipcRefresh, /catálogo IPC página/);
+});
 
 test('las fuentes no españolas se traducen antes de validar el idioma', () => {
   assert.match(feedCollector, /const sourceLanguage = this\.language \|\| 'en';/);

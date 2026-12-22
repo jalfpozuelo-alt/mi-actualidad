@@ -3,8 +3,29 @@ const OUT='public/data/ipc.json';
 const API='https://servicios.ine.es/wstempus/js/ES';
 const sourceUrl='https://www.ine.es/dyngs/INEbase/es/operacion.htm?c=Estadistica_C&cid=1254736176802&menu=ultiDatos&idp=1254735976607';
 const normalize=s=>String(s||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/\s+/g,' ').trim();
+const REQUEST_TIMEOUT_MS=45_000;
+const MAX_RETRIES=3;
+const sleep=ms=>new Promise(resolve=>setTimeout(resolve,ms));
+async function fetchJson(url,label='INE'){
+  let lastError;
+  for(let attempt=0;attempt<MAX_RETRIES;attempt++){
+    const controller=new AbortController();
+    const timer=setTimeout(()=>controller.abort(),REQUEST_TIMEOUT_MS);
+    try{
+      const response=await fetch(url,{signal:controller.signal,headers:{accept:'application/json'}});
+      if(!response.ok) throw new Error(`${label}: HTTP ${response.status}`);
+      const text=await response.text();
+      if(!text.trim()) throw new Error(`${label}: respuesta vacía`);
+      return JSON.parse(text);
+    }catch(error){
+      lastError=error;
+      if(attempt<MAX_RETRIES-1) await sleep(500*(2**attempt));
+    }finally{clearTimeout(timer)}
+  }
+  throw new Error(`${label}: no disponible tras ${MAX_RETRIES} intentos (${lastError?.message||'error desconocido'})`);
+}
 const catalog=[];
-for(let page=1;page<=10;page++){const r=await fetch(`${API}/SERIES_OPERACION/IPC?page=${page}`);if(!r.ok)break;const rows=await r.json();if(!Array.isArray(rows)||!rows.length)break;catalog.push(...rows)}
+for(let page=1;page<=10;page++){const rows=await fetchJson(`${API}/SERIES_OPERACION/IPC?page=${page}`,`catálogo IPC página ${page}`);if(!Array.isArray(rows)||!rows.length)break;catalog.push(...rows)}
 const national=catalog.filter(x=>normalize(x.Nombre).startsWith('nacional.'));
 const pick=regex=>national.filter(x=>regex.test(normalize(x.Nombre))).sort((a,b)=>a.Id-b.Id)[0]||null;
 const groups=[['Alimentación y bebidas no alcohólicas','alimentos y bebidas no alcoholicas'],['Bebidas alcohólicas y tabaco','bebidas alcoholicas y tabaco'],['Vestido y calzado','vestido y calzado'],['Vivienda, agua, electricidad y gas','vivienda'],['Muebles y artículos del hogar','menaje'],['Sanidad','medicina'],['Transporte','transporte'],['Información y comunicaciones','comunicaciones'],['Ocio, deporte y cultura','ocio y cultura'],['Educación','ensenanza'],['Restaurantes y alojamiento','hoteles, cafes y restaurantes'],['Seguros y servicios financieros','otros bienes y servicios'],['Cuidado personal y otros servicios','otros bienes y servicios']];
@@ -13,7 +34,7 @@ const SUBWEIGHTS='https://servicios.ine.es/wstempus/js/es/DATOS_TABLA/76157?tip=
 const SUBVAR='https://servicios.ine.es/wstempus/js/es/DATOS_TABLA/76126?tip=AM';
 const latestData=x=>Array.isArray(x?.Data)?x.Data.filter(d=>d?.Fecha).sort((a,b)=>new Date(b.Fecha)-new Date(a.Fecha))[0]:null;
 const subgroupRows=async()=>{const [w,v]=await Promise.all([fetch(SUBWEIGHTS).then(r=>r.json()),fetch(SUBVAR).then(r=>r.json())]);const clean=n=>normalize(String(n||'').replace(/^(total nacional|nacional)\.\s*/i,'').replace(/variación anual\.?/i,'').replace(/índice\.?/i,'').replace(/ponderación\.?/i,'').replace(/\.$/,'').trim());const varsByCode=new Map(v.filter(x=>/Variación anual/i.test(x.Nombre||'')).map(x=>[x.MetaData?.find(m=>/ECOICOP/.test(m.T3_Variable))?.Codigo||'',x]));return w.filter(x=>x.Nombre!=='Total Nacional. Índice general. Ponderación.').map(x=>{const code=x.MetaData?.find(m=>/ECOICOP/.test(m.T3_Variable))?.Codigo||'';const hit=varsByCode.get(code)||v.find(y=>/Variación anual/i.test(y.Nombre||'')&&clean(y.Nombre)===clean(x.Nombre));const wd=latestData(x);const d=latestData(hit);return {code,name:x.Nombre.replace(/^Total Nacional\.\s*/,'').replace(/\s*Ponderación\.?\s*$/i,'').trim(),weight:wd?.Valor==null?null:Number(wd.Valor)/10,yearly:d?.Valor==null?null:Number(d.Valor),period:d?.Fecha?.slice(0,7)||null}})};
-async function series(id){if(!id)return[];const r=await fetch(`${API}/DATOS_SERIE/${id}?date=20000101:`);if(!r.ok)throw new Error(`INE ${id}: ${r.status}`);const json=await r.json();const data=(Array.isArray(json)?json[0]:json)?.Data||[];return data.map(x=>{const year=x.Anyo??x.anyo;const month=x.FK_Periodo??x.Periodo??x.periodo;return {period:year?`${year}-${String(month||'').padStart(2,'0')}`:String(x.Fecha??x.fecha??''),year:Number(year||0),value:Number(String(x.Valor??x.value??'').replace(',','.'))}}).filter(x=>x.period&&Number.isFinite(x.value));}
+async function series(id){if(!id)return[];const json=await fetchJson(`${API}/DATOS_SERIE/${id}?date=20000101:`,`serie INE ${id}`);const data=(Array.isArray(json)?json[0]:json)?.Data||[];return data.map(x=>{const year=x.Anyo??x.anyo;const month=x.FK_Periodo??x.Periodo??x.periodo;return {period:year?`${year}-${String(month||'').padStart(2,'0')}`:String(x.Fecha??x.fecha??''),year:Number(year||0),value:Number(String(x.Valor??x.value??'').replace(',','.'))}}).filter(x=>x.period&&Number.isFinite(x.value));}
 const latest=async item=>{const values=await series(item?.COD);return values.at(-1)||null};
 const general={yearly:pick(/general\. variacion anual\.?$/),monthly:pick(/general\. variacion mensual\.?$/),ytd:pick(/general\. variacion en lo que va de ano\.?$/)};
 const core=pick(/general sin alimentos no elaborados ni productos energeticos.*variacion anual/);
