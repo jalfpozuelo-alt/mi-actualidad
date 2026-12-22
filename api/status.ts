@@ -15,5 +15,5 @@ export async function GET(req){
  const failed=run.status==="completed"&&run.conclusion!=="success";
  const stages=kind==='indicators'?{queued:["Actualización de indicadores en cola",10],in_progress:["Actualizando indicadores socioeconómicos",55],completed:["Indicadores actualizados",100]}:{queued:["En cola",10],in_progress:["Recopilando y traduciendo titulares",45],completed:["Publicación terminada",100]};
  const [label,progress]=stages[run.status]||["Comprobando estado",15];
- return json(req,{ok:!failed,stage:failed?"error":run.status,conclusion:run.conclusion,label:failed?"La actualización terminó con error":label,progress:failed?0:progress,updatedAt:run.updated_at,createdAt:run.created_at});
+ return json(req,{ok:!failed,stage:failed?"error":run.status,conclusion:run.conclusion,label:failed?"La actualización terminó con error":label,progress:failed?0:progress,updatedAt:run.updated_at,createdAt:run.created_at,headSha:run.head_sha});
 }

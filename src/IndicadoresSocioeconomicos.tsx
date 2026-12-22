@@ -534,11 +534,29 @@ export default function IndicadoresSocioeconomicos(props: {
         setNotice(status.label || "Actualizando indicadores…");
         if (status.stage === "error") throw new Error(status.label || "La actualización terminó con error");
         if (status.stage === "completed") {
-          completed = true;
           const datasetResponse = await fetch("./data/socioeconomic-indicators.json?refresh=" + Date.now(), { cache: "no-store" });
           const latest = await datasetResponse.json();
-          setData(latest);
-          setNotice(latest.snapshotDate !== previousSnapshot ? "Indicadores actualizados. Recargando…" : "Todos los indicadores ya estaban al día. Recargando…");
+          if (latest.snapshotDate !== previousSnapshot) {
+            let published = false;
+            for (let deploymentAttempt = 0; deploymentAttempt < 60; deploymentAttempt += 1) {
+              setNotice("Esperando publicación en Vercel…");
+              const deploymentResponse = await fetch("./api/deployment-status?sha=" + encodeURIComponent(status.headSha || "") + "&after=" + encodeURIComponent(startedAt), { cache: "no-store" });
+              const deployment = await deploymentResponse.json();
+              if (deployment.stage === "error" || deployment.stage === "unavailable") throw new Error(deployment.label || "No se pudo verificar Vercel");
+              if (deployment.stage === "ready") { published = true; break; }
+              await new Promise((resolve) => setTimeout(resolve, 5000));
+            }
+            if (!published) throw new Error("No se pudo confirmar la publicación en Vercel dentro del tiempo máximo");
+            const verifiedResponse = await fetch("./data/socioeconomic-indicators.json?verified=" + Date.now(), { cache: "no-store" });
+            const verified = await verifiedResponse.json();
+            if (verified.snapshotDate === previousSnapshot) throw new Error("Vercel está listo, pero aún sirve datos anteriores");
+            setData(verified);
+            setNotice("Indicadores actualizados. Recargando…");
+          } else {
+            setData(latest);
+            setNotice("Todos los indicadores ya estaban al día. Recargando…");
+          }
+          completed = true;
           localStorage.removeItem("indicators-refresh-started-at");
           setRefreshStartedAt("");
           window.setTimeout(() => window.location.reload(), 500);

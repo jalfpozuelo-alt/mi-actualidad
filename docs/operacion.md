@@ -26,3 +26,5 @@ No guardar tokens ni contraseñas en el repositorio. Las variables necesarias se
 El botón `Actualizar indicadores` llama a `api/refresh-indicators`, que valida la sesión y envía el evento `refresh-indicators` al workflow `.github/workflows/indicators-manual.yml`. El workflow ejecuta `npm run refresh-indicators`, actualiza el IPC, pasa `npm run check` y solo hace commit si cambian los datos; un push nuevo activa el despliegue normal.
 
 La interfaz consulta `api/status?kind=indicators` cada cinco segundos y refleja los estados reales de GitHub: en cola, en ejecución, terminado o error. Al terminar correctamente vuelve a descargar `public/data/socioeconomic-indicators.json`, indica si cambió el `snapshotDate` y recarga la página. Si no hay cambios, conserva los datos y lo comunica; ante error conserva la última fotografía válida.
+
+Cuando hay un `snapshotDate` nuevo, consulta `api/deployment-status` y espera el despliegue de producción de Vercel asociado al commit o creado después de la ejecución. Solo tras recibir `READY` vuelve a descargar el JSON y valida que el `snapshotDate` ya no sea el anterior. El límite es de cinco minutos; si se supera, no declara éxito.
