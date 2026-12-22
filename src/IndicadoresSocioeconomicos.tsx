@@ -540,7 +540,7 @@ export default function IndicadoresSocioeconomicos(props: {
             let published = false;
             for (let deploymentAttempt = 0; deploymentAttempt < 60; deploymentAttempt += 1) {
               setNotice("Esperando publicación en Vercel…");
-              const deploymentResponse = await fetch("./api/deployment-status?sha=" + encodeURIComponent(status.headSha || "") + "&after=" + encodeURIComponent(startedAt), { cache: "no-store" });
+              const deploymentResponse = await fetch("./api/status?kind=deployment&sha=" + encodeURIComponent(status.headSha || "") + "&after=" + encodeURIComponent(startedAt), { cache: "no-store" });
               const deployment = await deploymentResponse.json();
               if (deployment.stage === "error" || deployment.stage === "unavailable") throw new Error(deployment.label || "No se pudo verificar Vercel");
               if (deployment.stage === "ready") { published = true; break; }

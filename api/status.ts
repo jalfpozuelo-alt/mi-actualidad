@@ -6,6 +6,16 @@ export function OPTIONS(req){return new Response(null,{headers:headers(req)})}
 export async function GET(req){
  const after=new URL(req.url).searchParams.get('after');
  const kind=new URL(req.url).searchParams.get('kind');
+ if(kind==='deployment'){
+  const sha=new URL(req.url).searchParams.get('sha')||'';
+  const token=process.env.VERCEL_TOKEN, projectId=process.env.VERCEL_PROJECT_ID;
+  if(!token||!projectId)return json(req,{ok:false,stage:'unavailable',label:'No se puede consultar el despliegue de Vercel'},503);
+  const response=await fetch(\`https://api.vercel.com/v6/deployments?projectId=\${encodeURIComponent(projectId)}&target=production&limit=20\`,{headers:{Authorization:\`Bearer \${token}\`}});
+  if(!response.ok)return json(req,{ok:false,stage:'error',label:'No se pudo consultar Vercel'},502);
+  const body=await response.json(); const deployment=(body.deployments||[]).find((item:any)=>item.meta?.githubCommitSha===sha||item.gitSource?.sha===sha||(after&&new Date(item.createdAt||0).getTime()>=new Date(after).getTime())); const state=deployment?.readyState||deployment?.state;
+  if(!deployment)return json(req,{ok:true,stage:'waiting',label:'Esperando publicación en Vercel'});
+  return json(req,{ok:state==='READY',stage:state==='READY'?'ready':state==='ERROR'||state==='CANCELED'?'error':'building',label:state==='READY'?'Vercel ha publicado la nueva versión':state==='ERROR'||state==='CANCELED'?'Vercel no pudo publicar la nueva versión':'Esperando publicación en Vercel'});
+ }
  const workflow=kind==='indicators'?'indicators-manual.yml':'generate.yml';
  const r=await fetch(`https://api.github.com/repos/${REPO}/actions/workflows/${workflow}/runs?per_page=20`,{headers:{"Accept":"application/vnd.github+json","Authorization":`Bearer ${process.env.GITHUB_TOKEN}`,"X-GitHub-Api-Version":"2022-11-28"}});
  if(!r.ok)return json(req,{ok:false,stage:"error"},502);
