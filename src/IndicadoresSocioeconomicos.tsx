@@ -494,6 +494,21 @@ function LineChart({ observations }: { observations: Observation[] }) {
     </div>
   );
 }
+async function fetchRefreshJson(url: string, init?: RequestInit, attempts = 3) {
+  let lastError: Error | null = null;
+  for (let attempt = 0; attempt < attempts; attempt += 1) {
+    try {
+      const response = await fetch(url, { ...init, cache: "no-store" });
+      const text = await response.text();
+      if (!response.ok) throw new Error(`HTTP ${response.status}`);
+      try { return JSON.parse(text); } catch { throw new Error("Respuesta no JSON"); }
+    } catch (error) {
+      lastError = error instanceof Error ? error : new Error("Error de comunicación");
+      if (attempt < attempts - 1) await new Promise((resolve) => setTimeout(resolve, 500 * 2 ** attempt));
+    }
+  }
+  throw lastError || new Error("No se pudo consultar el estado");
+}
 export default function IndicadoresSocioeconomicos(props: {
   authorized?: boolean;
 }) {
@@ -526,29 +541,22 @@ export default function IndicadoresSocioeconomicos(props: {
       let completed = false;
       for (let attempt = 0; attempt < 120; attempt += 1) {
         await new Promise((resolve) => setTimeout(resolve, 5000));
-        const statusResponse = await fetch(
-          "./api/status?kind=indicators&after=" + encodeURIComponent(startedAt),
-          { cache: "no-store" },
-        );
-        const status = await statusResponse.json();
+        const status = await fetchRefreshJson("./api/status?kind=indicators&after=" + encodeURIComponent(startedAt));
         setNotice(status.label || "Actualizando indicadores…");
         if (status.stage === "error") throw new Error(status.label || "La actualización terminó con error");
         if (status.stage === "completed") {
-          const datasetResponse = await fetch("./data/socioeconomic-indicators.json?refresh=" + Date.now(), { cache: "no-store" });
-          const latest = await datasetResponse.json();
+          const latest = await fetchRefreshJson("./data/socioeconomic-indicators.json?refresh=" + Date.now());
           if (latest.snapshotDate !== previousSnapshot && status.headSha) {
             let published = false;
             for (let deploymentAttempt = 0; deploymentAttempt < 60; deploymentAttempt += 1) {
               setNotice("Esperando publicación en Vercel…");
-              const deploymentResponse = await fetch("./api/status?kind=deployment&sha=" + encodeURIComponent(status.headSha || "") + "&after=" + encodeURIComponent(startedAt), { cache: "no-store" });
-              const deployment = await deploymentResponse.json();
+              const deployment = await fetchRefreshJson("./api/status?kind=deployment&sha=" + encodeURIComponent(status.headSha || "") + "&after=" + encodeURIComponent(startedAt));
               if (deployment.stage === "error" || deployment.stage === "unavailable") throw new Error(deployment.label || "No se pudo verificar Vercel");
               if (deployment.stage === "ready") { published = true; break; }
               await new Promise((resolve) => setTimeout(resolve, 5000));
             }
             if (!published) throw new Error("No se pudo confirmar la publicación en Vercel dentro del tiempo máximo");
-            const verifiedResponse = await fetch("./data/socioeconomic-indicators.json?verified=" + Date.now(), { cache: "no-store" });
-            const verified = await verifiedResponse.json();
+            const verified = await fetchRefreshJson("./data/socioeconomic-indicators.json?verified=" + Date.now());
             if (verified.snapshotDate === previousSnapshot) throw new Error("Vercel está listo, pero aún sirve datos anteriores");
             setData(verified);
             setNotice("Indicadores actualizados. Recargando…");
@@ -584,11 +592,7 @@ export default function IndicadoresSocioeconomicos(props: {
     let cancelled = false;
     const check = async () => {
       try {
-        const response = await fetch(
-          "./api/status?kind=indicators&after=" + encodeURIComponent(startedAt),
-          { cache: "no-store" },
-        );
-        const body = await response.json();
+        const body = await fetchRefreshJson("./api/status?kind=indicators&after=" + encodeURIComponent(startedAt));
         if (cancelled) return;
         setNotice(body.label || "Actualización de indicadores en curso…");
         if (body.stage === "completed") {

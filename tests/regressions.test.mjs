@@ -10,6 +10,15 @@ const bulletinWorkflow = fs.readFileSync('.github/workflows/generate.yml', 'utf8
 const deploymentWorkflow = fs.readFileSync('.github/workflows/deploy.yml', 'utf8');
 const ipcRefresh = fs.readFileSync('scripts/refresh-ipc.mjs', 'utf8');
 const indicatorsComponent = fs.readFileSync('src/IndicadoresSocioeconomicos.tsx', 'utf8');
+const statusApi = fs.readFileSync('api/status.ts', 'utf8');
+
+test('el seguimiento valida respuestas HTTP y JSON y reintenta', () => {
+  assert.match(indicatorsComponent, /fetchRefreshJson/);
+  assert.match(indicatorsComponent, /Respuesta no JSON/);
+  assert.match(indicatorsComponent, /HTTP \$\{response\.status\}/);
+  assert.match(statusApi, /api\.vercel\.com\/v6\/deployments\?projectId=\$\{/);
+  assert.doesNotMatch(statusApi, /fetch\(\\`https:\/\/api\.vercel\.com/);
+});
 
 test('el seguimiento registra el instante antes de lanzar GitHub', () => {
   const mark = indicatorsComponent.indexOf('const startedAt = new Date(Date.now() - 10_000)');
