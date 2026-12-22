@@ -522,18 +522,30 @@ export default function IndicadoresSocioeconomicos(props: {
       const startedAt = new Date().toISOString();
       localStorage.setItem("indicators-refresh-started-at", startedAt);
       setRefreshStartedAt(startedAt);
-      const progress = [
-        "Actualizando datos de empleo…",
-        "Actualizando datos del paro registrado…",
-        "Actualizando PIB y actividad económica…",
-        "Actualizando IPC…",
-        "Validando indicadores…",
-      ];
-      for (const label of progress) {
-        setNotice(label);
-        await new Promise((resolve) => setTimeout(resolve, 1400));
+      const previousSnapshot = data?.snapshotDate || "";
+      let completed = false;
+      for (let attempt = 0; attempt < 120; attempt += 1) {
+        await new Promise((resolve) => setTimeout(resolve, 5000));
+        const statusResponse = await fetch(
+          "./api/status?kind=indicators&after=" + encodeURIComponent(startedAt),
+          { cache: "no-store" },
+        );
+        const status = await statusResponse.json();
+        setNotice(status.label || "Actualizando indicadores…");
+        if (status.stage === "error") throw new Error(status.label || "La actualización terminó con error");
+        if (status.stage === "completed") {
+          completed = true;
+          const datasetResponse = await fetch("./data/socioeconomic-indicators.json?refresh=" + Date.now(), { cache: "no-store" });
+          const latest = await datasetResponse.json();
+          setData(latest);
+          setNotice(latest.snapshotDate !== previousSnapshot ? "Indicadores actualizados. Recargando…" : "Todos los indicadores ya estaban al día. Recargando…");
+          localStorage.removeItem("indicators-refresh-started-at");
+          setRefreshStartedAt("");
+          window.setTimeout(() => window.location.reload(), 500);
+          break;
+        }
       }
-      setNotice("Actualización enviada. Recarga cuando GitHub termine.");
+      if (!completed) throw new Error("La actualización está tardando más de lo esperado");
     } catch (error) {
       setNotice(
         error instanceof Error
@@ -559,7 +571,12 @@ export default function IndicadoresSocioeconomicos(props: {
         const body = await response.json();
         if (cancelled) return;
         setNotice(body.label || "Actualización de indicadores en curso…");
-        if (body.stage === "completed" || body.stage === "error") {
+        if (body.stage === "completed") {
+          localStorage.removeItem("indicators-refresh-started-at");
+          setRefreshStartedAt("");
+          setNotice("Indicadores actualizados. Recargando…");
+          window.setTimeout(() => window.location.reload(), 500);
+        } else if (body.stage === "error") {
           localStorage.removeItem("indicators-refresh-started-at");
           setRefreshStartedAt("");
         }
