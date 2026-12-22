@@ -9,6 +9,13 @@ const app = fs.readFileSync('src/main.tsx', 'utf8');
 const bulletinWorkflow = fs.readFileSync('.github/workflows/generate.yml', 'utf8');
 const deploymentWorkflow = fs.readFileSync('.github/workflows/deploy.yml', 'utf8');
 const ipcRefresh = fs.readFileSync('scripts/refresh-ipc.mjs', 'utf8');
+const indicatorsComponent = fs.readFileSync('src/IndicadoresSocioeconomicos.tsx', 'utf8');
+
+test('el seguimiento registra el instante antes de lanzar GitHub', () => {
+  const mark = indicatorsComponent.indexOf('const startedAt = new Date(Date.now() - 10_000)');
+  const dispatch = indicatorsComponent.indexOf('fetch("./api/refresh-indicators"');
+  assert.ok(mark >= 0 && mark < dispatch);
+});
 
 test('la descarga del INE usa timeout, reintentos y valida la respuesta JSON', () => {
   assert.match(ipcRefresh, /REQUEST_TIMEOUT_MS=45_000/);
