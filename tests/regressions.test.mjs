@@ -58,3 +58,9 @@ test('cada noticia transporta el perfil editorial de su fuente', () => {
   assert.match(app, /editorialProfiles:Record/);
 });
 
+test('la verificación de Vercel exige el commit exacto', () => {
+  const status = fs.readFileSync('api/status.ts', 'utf8');
+  assert.match(status, /meta\?\.githubCommitSha===sha/);
+  assert.doesNotMatch(status, /createdAt\|\|0\).*after/);
+});
+

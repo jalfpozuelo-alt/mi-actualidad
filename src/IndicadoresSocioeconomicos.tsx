@@ -536,7 +536,7 @@ export default function IndicadoresSocioeconomicos(props: {
         if (status.stage === "completed") {
           const datasetResponse = await fetch("./data/socioeconomic-indicators.json?refresh=" + Date.now(), { cache: "no-store" });
           const latest = await datasetResponse.json();
-          if (latest.snapshotDate !== previousSnapshot) {
+          if (latest.snapshotDate !== previousSnapshot && status.headSha) {
             let published = false;
             for (let deploymentAttempt = 0; deploymentAttempt < 60; deploymentAttempt += 1) {
               setNotice("Esperando publicación en Vercel…");
@@ -552,9 +552,11 @@ export default function IndicadoresSocioeconomicos(props: {
             if (verified.snapshotDate === previousSnapshot) throw new Error("Vercel está listo, pero aún sirve datos anteriores");
             setData(verified);
             setNotice("Indicadores actualizados. Recargando…");
-          } else {
+          } else if (latest.snapshotDate === previousSnapshot) {
             setData(latest);
             setNotice("Todos los indicadores ya estaban al día. Recargando…");
+          } else {
+            throw new Error("GitHub terminó, pero no se identificó el commit de datos generado");
           }
           completed = true;
           localStorage.removeItem("indicators-refresh-started-at");
