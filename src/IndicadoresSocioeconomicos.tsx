@@ -510,6 +510,9 @@ export default function IndicadoresSocioeconomicos(props: {
   const refreshIndicators = async () => {
     setRefreshing(true);
     setNotice("Solicitando actualización de indicadores…");
+    const startedAt = new Date(Date.now() - 10_000).toISOString();
+    localStorage.setItem("indicators-refresh-started-at", startedAt);
+    setRefreshStartedAt(startedAt);
     try {
       const response = await fetch("./api/refresh-indicators", {
         method: "POST",
@@ -519,9 +522,6 @@ export default function IndicadoresSocioeconomicos(props: {
       const body = await response.json().catch(() => ({}));
       if (!response.ok)
         throw new Error(body.error || "No se pudo iniciar la actualización");
-      const startedAt = new Date().toISOString();
-      localStorage.setItem("indicators-refresh-started-at", startedAt);
-      setRefreshStartedAt(startedAt);
       const previousSnapshot = data?.snapshotDate || "";
       let completed = false;
       for (let attempt = 0; attempt < 120; attempt += 1) {
