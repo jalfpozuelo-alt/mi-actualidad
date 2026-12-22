@@ -498,6 +498,8 @@ async function fetchIpcAnnual(indicator) {
     query: { ...indicator.query, seriesId },
   });
 }
+// Generic release rules are fallbacks only. Specific statistical adapters below
+// must always win, so keep this spread before the explicit mappings.
 const adapters = {
   "deficit-publico": fetchEurostatDeficit,
   arope: (indicator) =>
@@ -518,15 +520,15 @@ const adapters = {
       sinceTimePeriod: "2000",
     }),
   "tasa-paro-epa": fetchIneSeries,
+  ...Object.fromEntries(
+    Object.keys(PAGE_RULES).map((id) => [id, fetchReleaseValue]),
+  ),
   "pib-tasa-interanual": fetchIneSeries,
   "pib-real": fetchRealGdpAnnual,
   "ipc-general": fetchIpcAnnual,
   "paro-registrado": fetchSepe,
   afiliacion: fetchSeguridadSocial,
   "equilibrio-financiero-seguridad-social": fetchFinancialAutonomy,
-  ...Object.fromEntries(
-    Object.keys(PAGE_RULES).map((id) => [id, fetchReleaseValue]),
-  ),
 };
 const dataset = JSON.parse(await fs.readFile(DATA, "utf8"));
 const incoming = {};

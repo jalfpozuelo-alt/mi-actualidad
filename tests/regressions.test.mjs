@@ -11,6 +11,7 @@ const deploymentWorkflow = fs.readFileSync('.github/workflows/deploy.yml', 'utf8
 const ipcRefresh = fs.readFileSync('scripts/refresh-ipc.mjs', 'utf8');
 const indicatorsComponent = fs.readFileSync('src/IndicadoresSocioeconomicos.tsx', 'utf8');
 const statusApi = fs.readFileSync('api/status.ts', 'utf8');
+const socioeconomicRefresh = fs.readFileSync('scripts/refresh-socioeconomic.mjs', 'utf8');
 
 test('el seguimiento valida respuestas HTTP y JSON y reintenta', () => {
   assert.match(indicatorsComponent, /fetchRefreshJson/);
@@ -18,6 +19,13 @@ test('el seguimiento valida respuestas HTTP y JSON y reintenta', () => {
   assert.match(indicatorsComponent, /HTTP \$\{response\.status\}/);
   assert.match(statusApi, /api\.vercel\.com\/v6\/deployments\?projectId=\$\{/);
   assert.doesNotMatch(statusApi, /fetch\(\\`https:\/\/api\.vercel\.com/);
+});
+
+test('los conectores estadísticos específicos prevalecen sobre el fallback de notas', () => {
+  const fallback = socioeconomicRefresh.indexOf('...Object.fromEntries(');
+  const realGdp = socioeconomicRefresh.indexOf('"pib-real": fetchRealGdpAnnual');
+  const ipc = socioeconomicRefresh.indexOf('"ipc-general": fetchIpcAnnual');
+  assert.ok(fallback >= 0 && realGdp > fallback && ipc > fallback);
 });
 
 test('el seguimiento registra el instante antes de lanzar GitHub', () => {
