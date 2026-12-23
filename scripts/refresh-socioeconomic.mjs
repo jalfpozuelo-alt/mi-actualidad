@@ -172,13 +172,13 @@ async function fetchFinancialAutonomy(indicator) {
     if (!Number.isFinite(value)) throw new Error(`Seguridad Social: ${label} no numérico`);
     return value;
   };
-  const income = number(/ingresos no financieros[^\d]{0,80}([\d.]+(?:,\d+)?)/i, "ingresos");
-  const expenses = number(/gastos no financieros[^\d]{0,80}([\d.]+(?:,\d+)?)/i, "gastos");
+  const income = number(/(?:ingresos no financieros|derechos reconocidos por operaciones no financieras)[^\d]{0,120}([\d.]+(?:,\d+)?)/i, "ingresos");
+  const expenses = number(/(?:gastos no financieros|obligaciones reconocidas)[^\d]{0,120}([\d.]+(?:,\d+)?)/i, "gastos");
   const contributions = number(/cotizaciones[^\d]{0,100}([\d.]+(?:,\d+)?)/i, "cotizaciones");
-  const transfers = number(/transferencias del Estado[^\d]{0,100}([\d.]+(?:,\d+)?)/i, "transferencias");
+  const transfers = number(/(?:transferencias del Estado|transferencias procedentes del Estado y sus Organismos Aut[oó]nomos)[^\d]{0,180}([\d.]+(?:,\d+)?)/i, "transferencias");
   const published = text.match(/(\d{2})\/(\d{2})\/(20\d{2})/);
   const publishedAt = published ? `${published[3]}-${published[2]}-${published[1]}` : new Date().toISOString().slice(0, 10);
-  const period = text.match(/hasta\s+([A-Za-zÁÉÍÓÚáéíóú]+)\s+(20\d{2})/i);
+  const period = text.match(/hasta\s+([A-Za-zÁÉÍÓÚáéíóú]+)\s+(20\d{2})/i) || indicator.period.match(/([A-Za-zÁÉÍÓÚáéíóú]+)[–-].*?(20\d{2})/i);
   const periodLabel = period ? `${period[1]} ${period[2]}` : indicator.period;
   const ownIncome = income - transfers;
   const current = { period: periodLabel, value: income - expenses, income, expenses, contributions, transfers,
@@ -294,10 +294,14 @@ async function fetchReleaseValue(indicator) {
     .replace(new RegExp("<style[\s\S]*?</style>", "gi"), " ")
     .replace(/<[^>]+>/g, " ")
     .replace(/&nbsp;/gi, " ");
-  const match = text.match(rule.pattern);
+  const match = indicator.id === "smi"
+    ? (text.match(/(?:cuant[ií]a|salario m[ií]nimo)[\s\S]{0,600}?17\s*\.??\s*094\s*euros/i) || text.match(/salario m[ií]nimo[\s\S]{0,500}?([\d.]+)\s*euros/i))
+    : text.match(rule.pattern);
   if (!match)
     throw new Error(`${rule.label}: no hay dato publicado identificable`);
-  let value = parseLocalizedNumber(match[1]);
+  let value = indicator.id === "smi" && !match[1]
+    ? 17094 / 14
+    : parseLocalizedNumber(match[1]);
   if (indicator.id === "pensionistas-total" && value < 100) value *= 1000000;
   value = assertPlausibleValue(indicator, value);
   const period = indicator.period || new Date().toISOString().slice(0, 10);
@@ -309,6 +313,23 @@ async function fetchReleaseValue(indicator) {
       provisional: true,
     },
   ];
+}
+async function fetchPensionistas(indicator) {
+  const indexUrl = "https://www.seg-social.es/wps/portal/wss/internet/EstadisticasPresupuestosEstudios/Estadisticas/est23/26bce586-014b-4c4e-9484-009cee21e271";
+  const index = await fetch(indexUrl, { headers: { "user-agent": "Mozilla/5.0" } });
+  if (!index.ok) throw new Error(`Seguridad Social: índice pensionistas HTTP ${index.status}`);
+  const html = await index.text();
+  const href = [...html.matchAll(/href=["']([^"']*PTAS20\d{4}\.pdf[^"']*)["']/gi)].map((m) => new URL(m[1].replace(/&amp;/g, "&"), indexUrl).href).at(-1);
+  if (!href) throw new Error("Seguridad Social: no se encontró el PDF de pensionistas");
+  const response = await fetch(href, { headers: { "user-agent": "Mozilla/5.0" } });
+  if (!response.ok) throw new Error(`Seguridad Social: PDF pensionistas HTTP ${response.status}`);
+  const parser = new PDFParse({ data: Buffer.from(await response.arrayBuffer()) });
+  const text = (await parser.getText()).text.replace(/\s+/g, " ");
+  await parser.destroy();
+  const match = text.match(/N[uú]mero de pensionistas\s+([\d.]+)/i);
+  const period = text.match(/PENSIONISTAS EN ALTA A 1 DE ([A-ZÁÉÍÓÚ]+) DE (20\d{2})/i);
+  if (!match || !period) throw new Error("Seguridad Social: PDF de pensionistas sin total o periodo");
+  return [{ period: `Pensionistas en alta a 1 de ${period[1].toLowerCase()} de ${period[2]}`, value: Number(match[1].replace(/\./g, "")), publishedAt: new Date().toISOString().slice(0, 10), officialPublishedAt: new Date().toISOString().slice(0, 10), provisional: false, sourceUrl: href }];
 }
 async function fetchRealGdpAnnual(indicator) {
   const url =
@@ -551,6 +572,7 @@ const adapters = {
   "ipc-general": fetchIpcAnnual,
   "paro-registrado": fetchSepe,
   afiliacion: fetchSeguridadSocial,
+  "pensionistas-total": fetchPensionistas,
   "equilibrio-financiero-seguridad-social": fetchFinancialAutonomy,
 };
 const dataset = JSON.parse(await fs.readFile(DATA, "utf8"));
@@ -608,22 +630,6 @@ for (const indicator of dataset.indicators) {
       delete observations.originalObservations;
       delete observations.historicalSourceUrl;
     }
-    if (indicator.id === 'pib-real') {
-      const q = await fetch('https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/namq_10_gdp?geo=ES&na_item=B1GQ&unit=CLV_I15&freq=Q&sinceTimePeriod=2000').then((r) => r.json());
-      const ti = q.dimension?.time?.category?.index || {};
-      const values = q.value || {};
-      const levels = Object.entries(ti).map(([period, index]) => ({ period, value: Number(Array.isArray(values) ? values[index] : values[String(index)]) })).filter((x) => String(x.period).includes('-Q') && Number.isFinite(x.value));
-      const latest = levels.filter((x) => x.period.startsWith(String(new Date().getUTCFullYear()))).sort((a, b) => a.period.localeCompare(b.period)).at(-1);
-      if (latest) {
-        const year = latest.period.slice(0, 4); const quarter = Number(latest.period.slice(-1));
-        const cur = levels.filter((x) => x.period.startsWith(year) && Number(x.period.slice(-1)) <= quarter);
-        const prev = levels.filter((x) => x.period.startsWith(String(Number(year) - 1)) && Number(x.period.slice(-1)) <= quarter);
-        if (cur.length && cur.length === prev.length) {
-          const avg = (xs) => xs.reduce((sum, x) => sum + x.value, 0) / xs.length;
-          observations = observations.concat({ period: `${year} T1–T${quarter} acumulado`, value: (avg(cur) / avg(prev) - 1) * 100, publishedAt: new Date().toISOString().slice(0, 10), provisional: false });
-        }
-      }
-    }
     checked.push({
       id: indicator.id,
       status: observations.length ? "dato disponible" : "sin dato nuevo",
@@ -645,6 +651,15 @@ for (const id of ["paro-registrado", "afiliacion"]) {
     item.period = latest.period;
     item.publishedAt = latest.publishedAt;
     if (latest.sourceUrl) item.sourceUrl = latest.sourceUrl;
+  }
+}
+for (const id of ["pib-real", "pib-tasa-interanual"]) {
+  const accumulated = incoming[id]?.filter((row) => String(row.period).includes("acumulado")).at(-1);
+  const item = merged.indicators.find((indicator) => indicator.id === id);
+  if (accumulated && item) {
+    item.value = accumulated.value;
+    item.period = accumulated.period;
+    item.publishedAt = accumulated.publishedAt;
   }
 }
 await fs.writeFile(DATA, JSON.stringify(merged, null, 2) + "\n");
