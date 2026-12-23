@@ -1,394 +1,264 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "source": "Wikimedia",
   "items": [
     {
-      "text": "en Viña del Mar (Chile) ocurre un incendio que deja 2 fallecidos, 67 heridos y alrededor de 371 viviendas fueron afectadas.",
+      "text": "el presidente chileno Sebastián Piñera promulga la reforma constitucional que da inicio al Proceso constituyente en Chile.",
       "pages": [
         {
           "type": "standard",
-          "title": "Viña_del_Mar",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Viña del Mar</span></span>",
+          "title": "Sebastián_Piñera",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Sebastián Piñera</span></span>",
           "namespace": {
             "id": 0,
             "text": ""
           },
-          "wikibase_item": "Q184345",
+          "wikibase_item": "Q306",
           "titles": {
-            "canonical": "Viña_del_Mar",
-            "normalized": "Viña del Mar",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Viña del Mar</span></span>"
+            "canonical": "Sebastián_Piñera",
+            "normalized": "Sebastián Piñera",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Sebastián Piñera</span></span>"
           },
-          "pageid": 247121,
+          "pageid": 133453,
           "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Palacio_Vergara%2C_Vi%C3%B1a_del_Mar_20210725_16.jpg/330px-Palacio_Vergara%2C_Vi%C3%B1a_del_Mar_20210725_16.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Retrato_Oficial_Presidente_Pi%C3%B1era_2018.jpg/330px-Retrato_Oficial_Presidente_Pi%C3%B1era_2018.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 427
+          },
+          "originalimage": {
+            "source": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Retrato_Oficial_Presidente_Pi%C3%B1era_2018.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "width": 2008,
+            "height": 2598
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "176574759",
+          "tid": "611610ff-eec5-11f1-beef-b1e4a1da6d1f",
+          "timestamp": "2026-12-03T02:58:13Z",
+          "description": "empresario y político chileno, presidente de Chile",
+          "description_source": "central",
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Sebasti%C3%A1n_Pi%C3%B1era",
+              "revisions": "https://es.wikipedia.org/wiki/Sebasti%C3%A1n_Pi%C3%B1era?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Sebasti%C3%A1n_Pi%C3%B1era?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Sebasti%C3%A1n_Pi%C3%B1era"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Sebasti%C3%A1n_Pi%C3%B1era",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Sebasti%C3%A1n_Pi%C3%B1era",
+              "edit": "https://es.wikipedia.org/wiki/Sebasti%C3%A1n_Pi%C3%B1era?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Sebasti%C3%A1n_Pi%C3%B1era"
+            }
+          },
+          "extract": "Miguel Juan Sebastián Piñera Echenique fue un político, ingeniero comercial y empresario chileno. Ejerció como presidente de la República de Chile en dos períodos no consecutivos entre 2010-2014 y 2018-2022; además fue el primer Presidente pro tempore de la CELAC (2011-2013), primer Presidente pro tempore de la Alianza del Pacifico y el primer Presidente pro tempore del PROSUR (2019-2020).",
+          "extract_html": "<p><b>Miguel Juan Sebastián Piñera Echenique</b> fue un político, ingeniero comercial y empresario chileno. Ejerció como presidente de la República de Chile en dos períodos no consecutivos entre 2010-2014 y 2018-2022; además fue el primer <span>Presidente <i>pro tempore</i> de la CELAC</span> (2011-2013), primer Presidente pro tempore de la Alianza del Pacifico y el primer Presidente pro tempore del PROSUR (2019-2020).</p>",
+          "normalizedtitle": "Sebastián Piñera"
+        },
+        {
+          "type": "standard",
+          "title": "Proceso_constituyente",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Proceso constituyente</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q17626054",
+          "titles": {
+            "canonical": "Proceso_constituyente",
+            "normalized": "Proceso constituyente",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Proceso constituyente</span></span>"
+          },
+          "pageid": 6321577,
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "173862850",
+          "tid": "30f32a1f-63e8-11f1-9704-fb2c96809a2e",
+          "timestamp": "2026-06-09T09:47:13Z",
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Proceso_constituyente",
+              "revisions": "https://es.wikipedia.org/wiki/Proceso_constituyente?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Proceso_constituyente?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Proceso_constituyente"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Proceso_constituyente",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Proceso_constituyente",
+              "edit": "https://es.wikipedia.org/wiki/Proceso_constituyente?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Proceso_constituyente"
+            }
+          },
+          "extract": "Un proceso constituyente es el proceso fundacional de un Estado democrático que crea una nueva Constitución según la voluntad y las necesidades de los ciudadanos.",
+          "extract_html": "<p>Un <b>proceso constituyente</b> es el proceso fundacional de un Estado democrático que crea una nueva Constitución según la voluntad y las necesidades de los ciudadanos.</p>",
+          "normalizedtitle": "Proceso constituyente"
+        }
+      ],
+      "year": 2019
+    },
+    {
+      "text": "el ciclista español Óscar Freire se retira del ciclismo.",
+      "pages": [
+        {
+          "type": "standard",
+          "title": "Óscar_Freire",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Óscar Freire</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q138393",
+          "titles": {
+            "canonical": "Óscar_Freire",
+            "normalized": "Óscar Freire",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Óscar Freire</span></span>"
+          },
+          "pageid": 58153,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Oscar_Freire_2012.jpg/330px-Oscar_Freire_2012.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 496
+          },
+          "originalimage": {
+            "source": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Oscar_Freire_2012.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "width": 628,
+            "height": 943
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "176849625",
+          "tid": "8beada9d-fd88-11f1-bf64-0652a1f0f360",
+          "timestamp": "2026-12-21T21:50:33Z",
+          "description": "ciclista español",
+          "description_source": "central",
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/%C3%93scar_Freire",
+              "revisions": "https://es.wikipedia.org/wiki/%C3%93scar_Freire?action=history",
+              "edit": "https://es.wikipedia.org/wiki/%C3%93scar_Freire?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:%C3%93scar_Freire"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/%C3%93scar_Freire",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/%C3%93scar_Freire",
+              "edit": "https://es.wikipedia.org/wiki/%C3%93scar_Freire?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:%C3%93scar_Freire"
+            }
+          },
+          "extract": "Óscar Freire Gómez es un exciclista español que posee el récord de victorias en el Campeonato Mundial de Ciclismo en Ruta (3) junto con Alfredo Binda, Eddy Merckx, Rik Van Steenbergen y Peter Sagan. También poseyó el récord Ruban Jaune (2010). Actualmente es comentarista de ciclismo en la Cadena COPE con Óscar Pereiro, Samuel Sánchez y «Matxin».",
+          "extract_html": "<p><b>Óscar Freire Gómez</b> es un exciclista español que posee el récord de victorias en el Campeonato Mundial de Ciclismo en Ruta (3) junto con Alfredo Binda, Eddy Merckx, Rik Van Steenbergen y Peter Sagan. También poseyó el récord Ruban Jaune (2010). Actualmente es comentarista de ciclismo en la Cadena COPE con Óscar Pereiro, Samuel Sánchez y «Matxin».</p>",
+          "normalizedtitle": "Óscar Freire"
+        },
+        {
+          "type": "standard",
+          "title": "Ciclismo",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Ciclismo</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q53121",
+          "titles": {
+            "canonical": "Ciclismo",
+            "normalized": "Ciclismo",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Ciclismo</span></span>"
+          },
+          "pageid": 5329,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Military_cyclists_in_pace_line.jpg/330px-Military_cyclists_in_pace_line.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 224
+          },
+          "originalimage": {
+            "source": "https://upload.wikimedia.org/wikipedia/commons/0/05/Military_cyclists_in_pace_line.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "width": 2836,
+            "height": 1928
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "175337194",
+          "tid": "f4166d16-af9e-11f1-84f4-65a8354d6a16",
+          "timestamp": "2026-09-13T18:14:26Z",
+          "description": "actividad física en que se usa una bicicleta",
+          "description_source": "central",
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Ciclismo",
+              "revisions": "https://es.wikipedia.org/wiki/Ciclismo?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Ciclismo?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Ciclismo"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Ciclismo",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Ciclismo",
+              "edit": "https://es.wikipedia.org/wiki/Ciclismo?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Ciclismo"
+            }
+          },
+          "extract": "El ciclismo es un deporte en el que se utiliza una bicicleta para recorrer circuitos al aire libre o en pista cubierta y que engloba diferentes especialidades.",
+          "extract_html": "<p>El <b>ciclismo</b> es un deporte en el que se utiliza una bicicleta para recorrer circuitos al aire libre o en pista cubierta y que engloba diferentes especialidades.</p>",
+          "normalizedtitle": "Ciclismo"
+        }
+      ],
+      "year": 2012
+    },
+    {
+      "text": "en el municipio de Dosquebradas (Colombia) explota un poliducto, dejando un saldo de 13  muertos y al menos 80  heridos.",
+      "pages": [
+        {
+          "type": "standard",
+          "title": "Dosquebradas",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Dosquebradas</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q1093584",
+          "titles": {
+            "canonical": "Dosquebradas",
+            "normalized": "Dosquebradas",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Dosquebradas</span></span>"
+          },
+          "pageid": 213565,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Vista_de_Dosquebradas_y_Pereira_desde_el_alto_del_Boquer%C3%B3n_-_Flickr_-_Alejandro_Bayer.jpg/330px-Vista_de_Dosquebradas_y_Pereira_desde_el_alto_del_Boquer%C3%B3n_-_Flickr_-_Alejandro_Bayer.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
             "width": 330,
             "height": 220
           },
           "originalimage": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Palacio_Vergara%2C_Vi%C3%B1a_del_Mar_20210725_16.jpg/3840px-Palacio_Vergara%2C_Vi%C3%B1a_del_Mar_20210725_16.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 5769,
-            "height": 3846
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Vista_de_Dosquebradas_y_Pereira_desde_el_alto_del_Boquer%C3%B3n_-_Flickr_-_Alejandro_Bayer.jpg/3840px-Vista_de_Dosquebradas_y_Pereira_desde_el_alto_del_Boquer%C3%B3n_-_Flickr_-_Alejandro_Bayer.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 4608,
+            "height": 3072
           },
           "lang": "es",
           "dir": "ltr",
-          "revision": "176753807",
-          "tid": "19c64404-f828-11f1-a036-7f1b21bdc26c",
-          "timestamp": "2026-12-15T01:37:34Z",
-          "description": "ciudad de la región de Valparaíso, Chile",
+          "revision": "176411355",
+          "tid": "990a9628-e643-11f1-a423-984c198ffc0f",
+          "timestamp": "2026-11-22T07:09:03Z",
+          "description": "Municipio colombiano del departamento de Risaralda",
           "description_source": "central",
           "coordinates": {
-            "lat": -33.0245,
-            "lon": -71.5518
+            "lat": 4.83611111,
+            "lon": -75.67611111
           },
           "content_urls": {
             "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Vi%C3%B1a_del_Mar",
-              "revisions": "https://es.wikipedia.org/wiki/Vi%C3%B1a_del_Mar?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Vi%C3%B1a_del_Mar?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Vi%C3%B1a_del_Mar"
+              "page": "https://es.wikipedia.org/wiki/Dosquebradas",
+              "revisions": "https://es.wikipedia.org/wiki/Dosquebradas?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Dosquebradas?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Dosquebradas"
             },
             "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Vi%C3%B1a_del_Mar",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Vi%C3%B1a_del_Mar",
-              "edit": "https://es.wikipedia.org/wiki/Vi%C3%B1a_del_Mar?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Vi%C3%B1a_del_Mar"
+              "page": "https://es.wikipedia.org/wiki/Dosquebradas",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Dosquebradas",
+              "edit": "https://es.wikipedia.org/wiki/Dosquebradas?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Dosquebradas"
             }
           },
-          "extract": "Viña del Mar es una ciudad y comuna chilena perteneciente a la provincia y región de Valparaíso, ubicada en el litoral central, sobre las cuencas de los esteros Reñaca y Marga Marga y a orillas de la bahía de Valparaíso.",
-          "extract_html": "<p><b>Viña del Mar</b> es una ciudad y comuna chilena perteneciente a la provincia y región de Valparaíso, ubicada en el litoral central, sobre las cuencas de los esteros Reñaca y Marga Marga y a orillas de la bahía de Valparaíso.</p>",
-          "normalizedtitle": "Viña del Mar"
-        },
-        {
-          "type": "standard",
-          "title": "Incendio_de_Viña_del_Mar_de_2022",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Incendio de Viña del Mar de 2022</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q115914609",
-          "titles": {
-            "canonical": "Incendio_de_Viña_del_Mar_de_2022",
-            "normalized": "Incendio de Viña del Mar de 2022",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Incendio de Viña del Mar de 2022</span></span>"
-          },
-          "pageid": 10423659,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Incendio_Vi%C3%B1a_2022_-1.jpg/330px-Incendio_Vi%C3%B1a_2022_-1.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 218
-          },
-          "originalimage": {
-            "source": "https://upload.wikimedia.org/wikipedia/commons/1/19/Incendio_Vi%C3%B1a_2022_-1.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-            "width": 653,
-            "height": 431
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "176488513",
-          "tid": "87275506-ea6e-11f1-97c4-f9bfefc5ec47",
-          "timestamp": "2026-11-27T14:26:26Z",
-          "description": "incendio urbano-forestal en Chile",
-          "description_source": "central",
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Incendio_de_Vi%C3%B1a_del_Mar_de_2022",
-              "revisions": "https://es.wikipedia.org/wiki/Incendio_de_Vi%C3%B1a_del_Mar_de_2022?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Incendio_de_Vi%C3%B1a_del_Mar_de_2022?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Incendio_de_Vi%C3%B1a_del_Mar_de_2022"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Incendio_de_Vi%C3%B1a_del_Mar_de_2022",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Incendio_de_Vi%C3%B1a_del_Mar_de_2022",
-              "edit": "https://es.wikipedia.org/wiki/Incendio_de_Vi%C3%B1a_del_Mar_de_2022?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Incendio_de_Vi%C3%B1a_del_Mar_de_2022"
-            }
-          },
-          "extract": "El gran incendio de Viña del Mar de 2022 fue un siniestro que se originó alrededor de las 18:37 (UTC-3) del jueves 22 de diciembre de 2022 en las cercanías de la Villa Nueva Esperanza, entre el aeródromo Rodelillo y Las Palmas, en el sector alto de la comuna de Viña del Mar, en el Gran Valparaíso (Chile). Comenzó como un incendio forestal y avanzó por las quebradas favorecido por fuertes ráfagas de viento, hasta llegar a sectores habitados. La magnitud del fuego llevó a que el presidente Gabriel Boric declarara estado de excepción por catástrofe.",
-          "extract_html": "<p>El <b>gran incendio de Viña del Mar de 2022</b> fue un siniestro que se originó alrededor de las 18:37 (UTC-3) del jueves 22 de diciembre de 2022 en las cercanías de la Villa Nueva Esperanza, entre el aeródromo Rodelillo y Las Palmas, en el sector alto de la comuna de Viña del Mar, en el Gran Valparaíso (Chile). Comenzó como un incendio forestal y avanzó por las quebradas favorecido por fuertes ráfagas de viento, hasta llegar a sectores habitados. La magnitud del fuego llevó a que el presidente Gabriel Boric declarara estado de excepción por catástrofe.</p>",
-          "normalizedtitle": "Incendio de Viña del Mar de 2022"
-        }
-      ],
-      "year": 2022
-    },
-    {
-      "text": "en Indonesia, el volcán Anak Krakatoa entra en erupción, provocando un tsunami que dejó más de 200 fallecidos.",
-      "pages": [
-        {
-          "type": "standard",
-          "title": "Anak_Krakatau",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Anak Krakatau</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q2205302",
-          "titles": {
-            "canonical": "Anak_Krakatau",
-            "normalized": "Anak Krakatau",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Anak Krakatau</span></span>"
-          },
-          "pageid": 4628540,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Indonesia%2C_Sunda_Straits.jpg/330px-Indonesia%2C_Sunda_Straits.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 227
-          },
-          "originalimage": {
-            "source": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Indonesia%2C_Sunda_Straits.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-            "width": 874,
-            "height": 600
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "175761562",
-          "tid": "382e5c8f-c4d0-11f1-bc13-01d2a04e7c89",
-          "timestamp": "2026-10-10T17:30:00Z",
-          "description": "isla volcanica de Indonesia",
-          "description_source": "central",
-          "coordinates": {
-            "lat": -6.097919,
-            "lon": 105.426364
-          },
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Anak_Krakatau",
-              "revisions": "https://es.wikipedia.org/wiki/Anak_Krakatau?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Anak_Krakatau?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Anak_Krakatau"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Anak_Krakatau",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Anak_Krakatau",
-              "edit": "https://es.wikipedia.org/wiki/Anak_Krakatau?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Anak_Krakatau"
-            }
-          },
-          "extract": "Anak Krakatau —también llamado Krakatoa— es un volcán joven y una de las islas de archipiélago de Krakatoa. La isla se encuentra en el centro de las otras tres, todas ellas localizadas en una de las zonas volcánicas más activas de Indonesia y en el mismo lugar que el antiguo volcán Krakatoa.",
-          "extract_html": "<p><b>Anak Krakatau</b> —también llamado <b>Krakatoa</b>— es un volcán joven y una de las islas de archipiélago de Krakatoa. La isla se encuentra en el centro de las otras tres, todas ellas localizadas en una de las zonas volcánicas más activas de Indonesia y en el mismo lugar que el antiguo volcán Krakatoa.</p>",
-          "normalizedtitle": "Anak Krakatau"
-        }
-      ],
-      "year": 2018
-    },
-    {
-      "text": "en Nicaragua, el Gobierno del presidente Daniel Ortega y la empresa HKND inauguran obras de inicio del Gran Canal de Nicaragua.",
-      "pages": [
-        {
-          "type": "standard",
-          "title": "Nicaragua",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Nicaragua</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q811",
-          "titles": {
-            "canonical": "Nicaragua",
-            "normalized": "Nicaragua",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Nicaragua</span></span>"
-          },
-          "pageid": 1982,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Flag_of_Nicaragua.svg/langes-330px-Flag_of_Nicaragua.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 198
-          },
-          "originalimage": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Flag_of_Nicaragua.svg/langes-1280px-Flag_of_Nicaragua.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 1000,
-            "height": 600
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "176818486",
-          "tid": "4bdcfc4f-fbc8-11f1-b273-4aa127a49f34",
-          "timestamp": "2026-12-19T16:21:51Z",
-          "description": "país en América Central",
-          "description_source": "central",
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Nicaragua",
-              "revisions": "https://es.wikipedia.org/wiki/Nicaragua?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Nicaragua?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Nicaragua"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Nicaragua",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Nicaragua",
-              "edit": "https://es.wikipedia.org/wiki/Nicaragua?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Nicaragua"
-            }
-          },
-          "extract": "Nicaragua, oficialmente República de Nicaragua, es un país ubicado en América Central. Su capital y ciudad más poblada es Managua. Está compuesta por quince departamentos y dos regiones autónomas: Costa Caribe Norte y Costa Caribe Sur. Se ubica en el hemisferio norte, entre la línea ecuatorial y el trópico de Cáncer, aproximadamente entre los 11° y los 15° de latitud norte y respecto al meridiano de Greenwich, entre los 83° y los 88° de longitud oeste.",
-          "extract_html": "<p><b>Nicaragua</b>, oficialmente <b>República de Nicaragua</b>, es un país ubicado en América Central. Su capital y ciudad más poblada es Managua. Está compuesta por quince departamentos y dos regiones autónomas: Costa Caribe Norte y Costa Caribe Sur. Se ubica en el hemisferio norte, entre la línea ecuatorial y el trópico de Cáncer, aproximadamente entre los 11° y los 15° de latitud norte y respecto al meridiano de Greenwich, entre los 83° y los 88° de longitud oeste.</p>",
-          "normalizedtitle": "Nicaragua"
-        },
-        {
-          "type": "standard",
-          "title": "Daniel_Ortega",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Daniel Ortega</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q57402",
-          "titles": {
-            "canonical": "Daniel_Ortega",
-            "normalized": "Daniel Ortega",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Daniel Ortega</span></span>"
-          },
-          "pageid": 88399,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Daniel_Ortega_on_July_20%2C_2024_%282%29.jpg/330px-Daniel_Ortega_on_July_20%2C_2024_%282%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 440
-          },
-          "originalimage": {
-            "source": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Daniel_Ortega_on_July_20%2C_2024_%282%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-            "width": 620,
-            "height": 826
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "176818423",
-          "tid": "4fbc4f1f-fbc7-11f1-be31-70b8556f0407",
-          "timestamp": "2026-12-19T16:14:48Z",
-          "description": "revolucionario sandinista y presidente de Nicaragua de 1985 a 1990 y de nuevo desde 2007, copresidente junto con Rosario Murillo desde 2025",
-          "description_source": "central",
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Daniel_Ortega",
-              "revisions": "https://es.wikipedia.org/wiki/Daniel_Ortega?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Daniel_Ortega?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Daniel_Ortega"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Daniel_Ortega",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Daniel_Ortega",
-              "edit": "https://es.wikipedia.org/wiki/Daniel_Ortega?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Daniel_Ortega"
-            }
-          },
-          "extract": "José Daniel Ortega Saavedra es un exguerrillero y político nicaragüense que ejerce como presidente de la República de Nicaragua desde enero de 2007, cargo que comparte con su esposa Rosario Murillo desde febrero de 2025 bajo el seudónimo de «copresidente». Previamente ya había ejercido la presidencia entre 1985 a 1990, y como coordinador de la Junta de Gobierno de Reconstrucción Nacional desde 1979 hasta 1985, sumando en total 30 años de gobierno. Es el secretario general del Frente Sandinista de Liberación Nacional (FSLN) desde 1991.",
-          "extract_html": "<p><b>José Daniel Ortega Saavedra</b> es un exguerrillero y político nicaragüense que ejerce como presidente de la República de Nicaragua desde enero de 2007, cargo que comparte con su esposa Rosario Murillo desde febrero de 2025 bajo el seudónimo de «copresidente». Previamente ya había ejercido la presidencia entre 1985 a 1990, y como coordinador de la Junta de Gobierno de Reconstrucción Nacional desde 1979 hasta 1985, sumando en total 30 años de gobierno. Es el secretario general del Frente Sandinista de Liberación Nacional (FSLN) desde 1991.</p>",
-          "normalizedtitle": "Daniel Ortega"
-        },
-        {
-          "type": "standard",
-          "title": "Canal_de_Nicaragua",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Canal de Nicaragua</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q1252068",
-          "titles": {
-            "canonical": "Canal_de_Nicaragua",
-            "normalized": "Canal de Nicaragua",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Canal de Nicaragua</span></span>"
-          },
-          "pageid": 1601556,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/NicaraguaCanal.5.jpg/330px-NicaraguaCanal.5.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 255
-          },
-          "originalimage": {
-            "source": "https://upload.wikimedia.org/wikipedia/commons/8/80/NicaraguaCanal.5.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-            "width": 831,
-            "height": 642
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "176238989",
-          "tid": "64363d43-dd25-11f1-93a8-e0b589ac637d",
-          "timestamp": "2026-11-10T16:40:09Z",
-          "description": "Ruta de envío propuesta a través de Nicaragua",
-          "description_source": "central",
-          "coordinates": {
-            "lat": 11.5,
-            "lon": -85
-          },
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Canal_de_Nicaragua",
-              "revisions": "https://es.wikipedia.org/wiki/Canal_de_Nicaragua?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Canal_de_Nicaragua?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Canal_de_Nicaragua"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Canal_de_Nicaragua",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Canal_de_Nicaragua",
-              "edit": "https://es.wikipedia.org/wiki/Canal_de_Nicaragua?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Canal_de_Nicaragua"
-            }
-          },
-          "extract": "El Canal de Nicaragua fue un proyecto de canal interoceánico de una vía fluvial que conectaría el Mar Caribe, en el Océano Atlántico, con el Océano Pacífico a través de Nicaragua en América Central. Dicho canal iría por río desde el Atlántico hasta el Lago Cocibolca, y cruzaría el istmo de Rivas para alcanzar el Pacífico. El Canal cubriría un área de 270 kilómetros cuadrados.",
-          "extract_html": "<p>El <b>Canal de Nicaragua</b> fue un proyecto de canal interoceánico de una vía fluvial que conectaría el Mar Caribe, en el Océano Atlántico, con el Océano Pacífico a través de Nicaragua en América Central. Dicho canal iría por río desde el Atlántico hasta el Lago Cocibolca, y cruzaría el istmo de Rivas para alcanzar el Pacífico. El Canal cubriría un área de 270 kilómetros cuadrados.</p>",
-          "normalizedtitle": "Canal de Nicaragua"
-        }
-      ],
-      "year": 2014
-    },
-    {
-      "text": "en Bucaramanga (Colombia) se inaugura el Sistema Integrado de Transporte Masivo (Metrolínea).",
-      "pages": [
-        {
-          "type": "standard",
-          "title": "Bucaramanga",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Bucaramanga</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q243766",
-          "titles": {
-            "canonical": "Bucaramanga",
-            "normalized": "Bucaramanga",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Bucaramanga</span></span>"
-          },
-          "pageid": 53857,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Bucaramanga_desde_Torre_del_Vento.jpg/330px-Bucaramanga_desde_Torre_del_Vento.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 186
-          },
-          "originalimage": {
-            "source": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Bucaramanga_desde_Torre_del_Vento.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-            "width": 2364,
-            "height": 1330
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "176682744",
-          "tid": "1f173fc2-f47a-11f1-b884-d790407643c9",
-          "timestamp": "2026-12-10T09:14:37Z",
-          "description": "Capital del departamento colombiano de Santander",
-          "description_source": "central",
-          "coordinates": {
-            "lat": 7.11861111,
-            "lon": -73.11611111
-          },
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Bucaramanga",
-              "revisions": "https://es.wikipedia.org/wiki/Bucaramanga?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Bucaramanga?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Bucaramanga"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Bucaramanga",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Bucaramanga",
-              "edit": "https://es.wikipedia.org/wiki/Bucaramanga?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Bucaramanga"
-            }
-          },
-          "extract": "Bucaramanga es un municipio colombiano, capital del departamento de Santander. Está ubicada al nororiente del país sobre la Cordillera Oriental, una rama de la cordillera de los Andes, a orillas del río de Oro. Bucaramanga cuenta con 625 114 habitantes y, junto con Floridablanca, Girón y Piedecuesta, conforma el área metropolitana de Bucaramanga con un total de 1 304 288 habitantes, siendo la quinta aglomeración urbana más poblada del país. Se encuentra a 384 km de Bogotá, la capital del país.",
-          "extract_html": "<p><b>Bucaramanga</b> es un municipio colombiano, capital del departamento de Santander. Está ubicada al nororiente del país sobre la Cordillera Oriental, una rama de la cordillera de los Andes, a orillas del río de Oro. Bucaramanga cuenta con 625 114 habitantes y, junto con Floridablanca, Girón y Piedecuesta, conforma el área metropolitana de Bucaramanga con un total de 1 304 288 habitantes, siendo la quinta aglomeración urbana más poblada del país. Se encuentra a 384 km de Bogotá, la capital del país.</p>",
-          "normalizedtitle": "Bucaramanga"
+          "extract": "Dosquebradas es un municipio colombiano perteneciente al departamento de Risaralda, contiguo a la ciudad capital del departamento, Pereira. Dosquebradas es la segunda ciudad del departamento a nivel poblacional, forma parte del área metropolitana de Centro Occidente (AMCO) y es uno de los principales centros industriales del Eje Cafetero.",
+          "extract_html": "<p><b>Dosquebradas</b> es un municipio colombiano perteneciente al departamento de Risaralda, contiguo a la ciudad capital del departamento, Pereira. Dosquebradas es la segunda ciudad del departamento a nivel poblacional, forma parte del área metropolitana de Centro Occidente (AMCO) y es uno de los principales centros industriales del Eje Cafetero.</p>",
+          "normalizedtitle": "Dosquebradas"
         },
         {
           "type": "standard",
@@ -439,517 +309,287 @@
           "extract": "Colombia, oficialmente la República de Colombia, es un país soberano situado en la región noroccidental de América del Sur, con territorios en América Central como la Isla de San Andrés y el Urabá. Se constituye en un Estado unitario, democrático y social de derecho, organizado en 32 departamentos y el distrito Capital de Bogotá. Es el único país de América del Sur con costas en dos océanos: en el océano Pacífico donde posee la Isla de Malpelo y la Isla Gorgona y en el océano Atlántico a través del Mar Caribe donde posee el Archipiélago de San Bernardo, el Archipiélago de San Andrés, Providencia y Santa Catalina, las Islas Corales del Rosario, y la Isla Tierra Bomba. Su ubicación geográfica, entre el mar Caribe, el océano Pacífico, América Central y la cuenca amazónica, le confiere una posición estratégica en el continente americano.",
           "extract_html": "<p><b>Colombia</b>, oficialmente la <b>República de Colombia</b>, es un país soberano situado en la región noroccidental de América del Sur, con territorios en América Central como la Isla de San Andrés y el Urabá. Se constituye en un Estado unitario, democrático y social de derecho, organizado en 32 departamentos y el distrito Capital de Bogotá. Es el único país de América del Sur con costas en dos océanos: en el océano Pacífico donde posee la Isla de Malpelo y la Isla Gorgona y en el océano Atlántico a través del Mar Caribe donde posee el Archipiélago de San Bernardo, el Archipiélago de San Andrés, Providencia y Santa Catalina, las Islas Corales del Rosario, y la Isla Tierra Bomba. Su ubicación geográfica, entre el mar Caribe, el océano Pacífico, América Central y la cuenca amazónica, le confiere una posición estratégica en el continente americano.</p>",
           "normalizedtitle": "Colombia"
-        },
+        }
+      ],
+      "year": 2011
+    },
+    {
+      "text": "en España, el líder de CIU, Artur Mas es investido como presidente de la Generalidad de Cataluña.",
+      "pages": [
         {
           "type": "standard",
-          "title": "Autobús_de_tránsito_rápido",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Autobús de tránsito rápido</span></span>",
+          "title": "Convergència_i_Unió",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Convergència i Unió</span></span>",
           "namespace": {
             "id": 0,
             "text": ""
           },
-          "wikibase_item": "Q2878855",
+          "wikibase_item": "Q150398",
           "titles": {
-            "canonical": "Autobús_de_tránsito_rápido",
-            "normalized": "Autobús de tránsito rápido",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Autobús de tránsito rápido</span></span>"
+            "canonical": "Convergència_i_Unió",
+            "normalized": "Convergència i Unió",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Convergència i Unió</span></span>"
           },
-          "pageid": 185696,
+          "pageid": 37884,
           "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Transmetro_l%C3%ADnea_13_de_Guatemala.jpg/330px-Transmetro_l%C3%ADnea_13_de_Guatemala.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Logo_CiU.png/330px-Logo_CiU.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
             "width": 330,
-            "height": 165
+            "height": 274
           },
           "originalimage": {
-            "source": "https://upload.wikimedia.org/wikipedia/commons/0/09/Transmetro_l%C3%ADnea_13_de_Guatemala.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-            "width": 1024,
-            "height": 512
+            "source": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Logo_CiU.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "width": 1122,
+            "height": 932
           },
           "lang": "es",
           "dir": "ltr",
-          "revision": "175479868",
-          "tid": "856e9c45-b69b-11f1-b054-bbefca532e5d",
-          "timestamp": "2026-09-22T15:37:30Z",
-          "description": "sistema de transporte público operado con buses",
+          "revision": "176793929",
+          "tid": "2200ca81-fa50-11f1-b460-979e576a9ac6",
+          "timestamp": "2026-12-17T19:29:10Z",
+          "description": "coalición electoral y luego federación en España de partidos nacionalistas catalanes",
           "description_source": "central",
           "content_urls": {
             "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Autob%C3%BAs_de_tr%C3%A1nsito_r%C3%A1pido",
-              "revisions": "https://es.wikipedia.org/wiki/Autob%C3%BAs_de_tr%C3%A1nsito_r%C3%A1pido?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Autob%C3%BAs_de_tr%C3%A1nsito_r%C3%A1pido?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Autob%C3%BAs_de_tr%C3%A1nsito_r%C3%A1pido"
+              "page": "https://es.wikipedia.org/wiki/Converg%C3%A8ncia_i_Uni%C3%B3",
+              "revisions": "https://es.wikipedia.org/wiki/Converg%C3%A8ncia_i_Uni%C3%B3?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Converg%C3%A8ncia_i_Uni%C3%B3?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Converg%C3%A8ncia_i_Uni%C3%B3"
             },
             "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Autob%C3%BAs_de_tr%C3%A1nsito_r%C3%A1pido",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Autob%C3%BAs_de_tr%C3%A1nsito_r%C3%A1pido",
-              "edit": "https://es.wikipedia.org/wiki/Autob%C3%BAs_de_tr%C3%A1nsito_r%C3%A1pido?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Autob%C3%BAs_de_tr%C3%A1nsito_r%C3%A1pido"
+              "page": "https://es.wikipedia.org/wiki/Converg%C3%A8ncia_i_Uni%C3%B3",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Converg%C3%A8ncia_i_Uni%C3%B3",
+              "edit": "https://es.wikipedia.org/wiki/Converg%C3%A8ncia_i_Uni%C3%B3?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Converg%C3%A8ncia_i_Uni%C3%B3"
             }
           },
-          "extract": "El sistema de autobús de tránsito rápido, también conocido como sistema de autobús expreso o transporte rápido en autobuses, es un sistema de transporte público masivo combinando características de alta capacidad y rapidez similares a las de los sistemas ferroviarios, pero implementado mediante autobuses con un costo significativamente menor.",
-          "extract_html": "<p>El sistema de <b>autobús de tránsito rápido</b>, también conocido como sistema de <b>autobús expreso</b> o <b>transporte rápido en autobuses</b>, es un sistema de transporte público masivo combinando características de alta capacidad y rapidez similares a las de los sistemas ferroviarios, pero implementado mediante autobuses con un costo significativamente menor.</p>",
-          "normalizedtitle": "Autobús de tránsito rápido"
+          "extract": "Convergència i Unió fue una coalición fundada en 1978, que se refundó como federación de partidos de cara a las elecciones al Parlamento de Cataluña de 2003, y que finalmente se disolvió en 2015. Esta coalición reconvertida en federación tuvo una ideología nacionalista catalana y estuvo integrada por los partidos Convergencia Democrática de Cataluña y Unión Democrática de Cataluña.",
+          "extract_html": "<p><b>Convergència i Unió</b> fue una coalición fundada en 1978, que se refundó como federación de partidos de cara a las elecciones al Parlamento de Cataluña de 2003, y que finalmente se disolvió en 2015. Esta coalición reconvertida en federación tuvo una ideología nacionalista catalana y estuvo integrada por los partidos Convergencia Democrática de Cataluña y Unión Democrática de Cataluña.</p>",
+          "normalizedtitle": "Convergència i Unió"
         },
         {
           "type": "standard",
-          "title": "Metrolínea",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Metrolínea</span></span>",
+          "title": "Artur_Mas",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Artur Mas</span></span>",
           "namespace": {
             "id": 0,
             "text": ""
           },
-          "wikibase_item": "Q6824845",
+          "wikibase_item": "Q8015",
           "titles": {
-            "canonical": "Metrolínea",
-            "normalized": "Metrolínea",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Metrolínea</span></span>"
+            "canonical": "Artur_Mas",
+            "normalized": "Artur Mas",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Artur Mas</span></span>"
           },
-          "pageid": 1868518,
+          "pageid": 121955,
           "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/SITME_TP.jpg/330px-SITME_TP.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Artur_Mas_-_Fotografia_oficial.jpg/330px-Artur_Mas_-_Fotografia_oficial.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
             "width": 330,
-            "height": 247
+            "height": 498
           },
           "originalimage": {
-            "source": "https://upload.wikimedia.org/wikipedia/commons/c/c9/SITME_TP.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-            "width": 1215,
-            "height": 911
+            "source": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Artur_Mas_-_Fotografia_oficial.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "width": 612,
+            "height": 923
           },
           "lang": "es",
           "dir": "ltr",
-          "revision": "175496302",
-          "tid": "d5ba2a21-b775-11f1-aec5-5444ca4fd383",
-          "timestamp": "2026-09-23T17:40:15Z",
-          "description": "Empresa de transporte masivo de Bucaramanga, Colombia.",
+          "revision": "176757742",
+          "tid": "b5c670c4-f86d-11f1-9c3b-7874b4647a13",
+          "timestamp": "2026-12-15T09:55:51Z",
+          "description": "político español, expresidente de la Generalidad de Cataluña",
           "description_source": "central",
           "content_urls": {
             "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Metrol%C3%ADnea",
-              "revisions": "https://es.wikipedia.org/wiki/Metrol%C3%ADnea?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Metrol%C3%ADnea?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Metrol%C3%ADnea"
+              "page": "https://es.wikipedia.org/wiki/Artur_Mas",
+              "revisions": "https://es.wikipedia.org/wiki/Artur_Mas?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Artur_Mas?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Artur_Mas"
             },
             "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Metrol%C3%ADnea",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Metrol%C3%ADnea",
-              "edit": "https://es.wikipedia.org/wiki/Metrol%C3%ADnea?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Metrol%C3%ADnea"
+              "page": "https://es.wikipedia.org/wiki/Artur_Mas",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Artur_Mas",
+              "edit": "https://es.wikipedia.org/wiki/Artur_Mas?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Artur_Mas"
             }
           },
-          "extract": "Metrolínea (actualmente conocido como SITME - Sistema Integrado de Transporte Metropolitano) es el Sistema Integrado de Transporte Masivo del Área Metropolitana de Bucaramanga. Su construcción comenzó en 2004 durante la alcaldía de Honorio Galvis. La primera fase se inauguró el 22 de diciembre de 2009, con servicio por la Carerra 15, Carrera 27, Autopista Floridablanca - Bucaramanga, entre otros sectores principales del área metropolitana.",
-          "extract_html": "<p><b>Metrolínea</b> <b>(actualmente conocido como SITME - Sistema Integrado de Transporte Metropolitano)</b> es el Sistema Integrado de Transporte Masivo del Área Metropolitana de Bucaramanga. Su construcción comenzó en 2004 durante la alcaldía de Honorio Galvis. La primera fase se inauguró el 22 de diciembre de 2009, con servicio por la Carerra 15, Carrera 27, Autopista Floridablanca - Bucaramanga, entre otros sectores principales del área metropolitana.</p>",
-          "normalizedtitle": "Metrolínea"
+          "extract": "Artur Mas i Gavarró es un economista y político español asociado al Partido Demócrata Europeo Catalán de 2016 a 2023, y presidente de la Generalidad de Cataluña entre 2010 y 2016.",
+          "extract_html": "<p><b>Artur Mas i Gavarró</b> es un economista y político español asociado al Partido Demócrata Europeo Catalán de 2016 a 2023, y presidente de la Generalidad de Cataluña entre 2010 y 2016.</p>",
+          "normalizedtitle": "Artur Mas"
+        },
+        {
+          "type": "standard",
+          "title": "Generalidad_de_Cataluña",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Generalidad de Cataluña</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q8022",
+          "titles": {
+            "canonical": "Generalidad_de_Cataluña",
+            "normalized": "Generalidad de Cataluña",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Generalidad de Cataluña</span></span>"
+          },
+          "pageid": 7382,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Palau_de_la_Generalitat_de_Catalunya_1.jpg/330px-Palau_de_la_Generalitat_de_Catalunya_1.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 241
+          },
+          "originalimage": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Palau_de_la_Generalitat_de_Catalunya_1.jpg/3840px-Palau_de_la_Generalitat_de_Catalunya_1.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 4125,
+            "height": 3011
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "176207498",
+          "tid": "c284e396-db9e-11f1-9f5f-148ce303bd54",
+          "timestamp": "2026-11-08T18:03:54Z",
+          "description": "institución de gobierno de Cataluña",
+          "description_source": "central",
+          "coordinates": {
+            "lat": 41.38289319,
+            "lon": 2.17677153
+          },
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Generalidad_de_Catalu%C3%B1a",
+              "revisions": "https://es.wikipedia.org/wiki/Generalidad_de_Catalu%C3%B1a?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Generalidad_de_Catalu%C3%B1a?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Generalidad_de_Catalu%C3%B1a"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Generalidad_de_Catalu%C3%B1a",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Generalidad_de_Catalu%C3%B1a",
+              "edit": "https://es.wikipedia.org/wiki/Generalidad_de_Catalu%C3%B1a?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Generalidad_de_Catalu%C3%B1a"
+            }
+          },
+          "extract": "La Generalidad de Cataluña es el sistema institucional y de autogobierno en que se organiza políticamente la comunidad autónoma española de Cataluña. Está formada por el Parlamento, el Consejo Ejecutivo o Gobierno, la Presidencia de la Generalidad, y por las otras instituciones que el Estatuto de Autonomía de Cataluña de 2006 y las leyes establecen.",
+          "extract_html": "<p>La <b>Generalidad de Cataluña</b> es el sistema institucional y de autogobierno en que se organiza políticamente la comunidad autónoma española de Cataluña. Está formada por el Parlamento, el Consejo Ejecutivo o Gobierno, la Presidencia de la Generalidad, y por las otras instituciones que el Estatuto de Autonomía de Cataluña de 2006 y las leyes establecen.</p>",
+          "normalizedtitle": "Generalidad de Cataluña"
+        }
+      ],
+      "year": 2010
+    },
+    {
+      "text": "en el BEC (Bilbao Exhibition Centre), en Galicia, los revolucionarios de Euskadi Ta Askatasuna|ETA realizan un  aviso de bomba.",
+      "pages": [
+        {
+          "type": "standard",
+          "title": "Bilbao_Exhibition_Centre",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Bilbao Exhibition Centre</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q4907607",
+          "titles": {
+            "canonical": "Bilbao_Exhibition_Centre",
+            "normalized": "Bilbao Exhibition Centre",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Bilbao Exhibition Centre</span></span>"
+          },
+          "pageid": 2104640,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Baracaldo_-_Bilbao_Exhibition_Center_%28BEC%29_49.jpg/330px-Baracaldo_-_Bilbao_Exhibition_Center_%28BEC%29_49.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 440
+          },
+          "originalimage": {
+            "source": "https://upload.wikimedia.org/wikipedia/commons/5/50/Baracaldo_-_Bilbao_Exhibition_Center_%28BEC%29_49.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "width": 1536,
+            "height": 2048
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "176559377",
+          "tid": "0371bded-ee0c-11f1-8f20-04985cc6fab8",
+          "timestamp": "2026-12-02T04:51:19Z",
+          "coordinates": {
+            "lat": 43.28944444,
+            "lon": -2.98972222
+          },
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Bilbao_Exhibition_Centre",
+              "revisions": "https://es.wikipedia.org/wiki/Bilbao_Exhibition_Centre?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Bilbao_Exhibition_Centre?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Bilbao_Exhibition_Centre"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Bilbao_Exhibition_Centre",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Bilbao_Exhibition_Centre",
+              "edit": "https://es.wikipedia.org/wiki/Bilbao_Exhibition_Centre?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Bilbao_Exhibition_Centre"
+            }
+          },
+          "extract": "Bilbao Exhibition Centre (BEC) es un recinto ferial ubicado en los terrenos antes ocupados por la empresa Altos Hornos de Vizcaya, en el barrio de Ansio del municipio vizcaíno de Baracaldo, en el País Vasco, España. Es la sede, entre otros certámenes, de la Feria de Muestras de Bilbao.",
+          "extract_html": "<p><b>Bilbao Exhibition Centre</b> (<b>BEC</b>) es un recinto ferial ubicado en los terrenos antes ocupados por la empresa Altos Hornos de Vizcaya, en el barrio de Ansio del municipio vizcaíno de Baracaldo, en el País Vasco, España. Es la sede, entre otros certámenes, de la Feria de Muestras de Bilbao.</p>",
+          "normalizedtitle": "Bilbao Exhibition Centre"
         }
       ],
       "year": 2009
     },
     {
-      "text": "en la ciudad de Bogotá, Colombia, se inaugura el Museo del Oro, que es la colección de orfebrería prehispánica más grande del mundo.",
+      "text": "Bagdad (Irak) sucede una explosión en el metro.",
       "pages": [
         {
           "type": "standard",
-          "title": "Bogotá",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Bogotá</span></span>",
+          "title": "Bagdad",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Bagdad</span></span>",
           "namespace": {
             "id": 0,
             "text": ""
           },
-          "wikibase_item": "Q2841",
+          "wikibase_item": "Q1530",
           "titles": {
-            "canonical": "Bogotá",
-            "normalized": "Bogotá",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Bogotá</span></span>"
+            "canonical": "Bagdad",
+            "normalized": "Bagdad",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Bagdad</span></span>"
           },
-          "pageid": 5131,
+          "pageid": 5635,
           "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Museo-del-Oro-Fachada_%2827842494739%29.jpg/330px-Museo-del-Oro-Fachada_%2827842494739%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 221
-          },
-          "originalimage": {
-            "source": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Museo-del-Oro-Fachada_%2827842494739%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-            "width": 3360,
-            "height": 2248
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "176856888",
-          "tid": "dc544e26-fe05-11f1-9a6e-e5dacdcf8834",
-          "timestamp": "2026-12-22T12:47:35Z",
-          "description": "capital de Colombia",
-          "description_source": "central",
-          "coordinates": {
-            "lat": 4.60971,
-            "lon": -74.08175
-          },
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Bogot%C3%A1",
-              "revisions": "https://es.wikipedia.org/wiki/Bogot%C3%A1?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Bogot%C3%A1?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Bogot%C3%A1"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Bogot%C3%A1",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Bogot%C3%A1",
-              "edit": "https://es.wikipedia.org/wiki/Bogot%C3%A1?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Bogot%C3%A1"
-            }
-          },
-          "extract": "Bogotá, oficialmente Bogotá, Distrito Capital, es la capital de la República de Colombia y del departamento de Cundinamarca. Está administrada como distrito capital, y goza de autonomía para la gestión de sus intereses dentro de los límites de la Constitución y la ley. A diferencia de los demás distritos de Colombia, Bogotá es una entidad territorial de primer orden, con las atribuciones administrativas que la ley confiere a los departamentos. Está constituida por 20 localidades, cada una con su propio alcalde local y una Junta Administradora Local (JAL). Es el epicentro político, económico, administrativo, industrial, artístico, cultural, deportivo y turístico del país.",
-          "extract_html": "<p><b>Bogotá</b>, oficialmente <b>Bogotá, Distrito Capital</b>, es la capital de la República de Colombia y del departamento de Cundinamarca. Está administrada como distrito capital, y goza de autonomía para la gestión de sus intereses dentro de los límites de la Constitución y la ley. A diferencia de los demás distritos de Colombia, Bogotá es una entidad territorial de primer orden, con las atribuciones administrativas que la ley confiere a los departamentos. Está constituida por 20 localidades, cada una con su propio alcalde local y una Junta Administradora Local (JAL). Es el epicentro político, económico, administrativo, industrial, artístico, cultural, deportivo y turístico del país.</p>",
-          "normalizedtitle": "Bogotá"
-        },
-        {
-          "type": "standard",
-          "title": "Colombia",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Colombia</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q739",
-          "titles": {
-            "canonical": "Colombia",
-            "normalized": "Colombia",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Colombia</span></span>"
-          },
-          "pageid": 456,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Flag_of_Colombia.svg/langes-330px-Flag_of_Colombia.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Flag_of_Baghdad.svg/langes-330px-Flag_of_Baghdad.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
             "width": 330,
             "height": 220
           },
           "originalimage": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Flag_of_Colombia.svg/langes-960px-Flag_of_Colombia.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 900,
-            "height": 600
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Flag_of_Baghdad.svg/langes-960px-Flag_of_Baghdad.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 512,
+            "height": 341
           },
           "lang": "es",
           "dir": "ltr",
-          "revision": "176836500",
-          "tid": "7ad6974f-fcc0-11f1-a8cc-10e9f7d9450a",
-          "timestamp": "2026-12-20T21:58:25Z",
-          "description": "país de América del Sur",
-          "description_source": "central",
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Colombia",
-              "revisions": "https://es.wikipedia.org/wiki/Colombia?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Colombia?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Colombia"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Colombia",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Colombia",
-              "edit": "https://es.wikipedia.org/wiki/Colombia?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Colombia"
-            }
-          },
-          "extract": "Colombia, oficialmente la República de Colombia, es un país soberano situado en la región noroccidental de América del Sur, con territorios en América Central como la Isla de San Andrés y el Urabá. Se constituye en un Estado unitario, democrático y social de derecho, organizado en 32 departamentos y el distrito Capital de Bogotá. Es el único país de América del Sur con costas en dos océanos: en el océano Pacífico donde posee la Isla de Malpelo y la Isla Gorgona y en el océano Atlántico a través del Mar Caribe donde posee el Archipiélago de San Bernardo, el Archipiélago de San Andrés, Providencia y Santa Catalina, las Islas Corales del Rosario, y la Isla Tierra Bomba. Su ubicación geográfica, entre el mar Caribe, el océano Pacífico, América Central y la cuenca amazónica, le confiere una posición estratégica en el continente americano.",
-          "extract_html": "<p><b>Colombia</b>, oficialmente la <b>República de Colombia</b>, es un país soberano situado en la región noroccidental de América del Sur, con territorios en América Central como la Isla de San Andrés y el Urabá. Se constituye en un Estado unitario, democrático y social de derecho, organizado en 32 departamentos y el distrito Capital de Bogotá. Es el único país de América del Sur con costas en dos océanos: en el océano Pacífico donde posee la Isla de Malpelo y la Isla Gorgona y en el océano Atlántico a través del Mar Caribe donde posee el Archipiélago de San Bernardo, el Archipiélago de San Andrés, Providencia y Santa Catalina, las Islas Corales del Rosario, y la Isla Tierra Bomba. Su ubicación geográfica, entre el mar Caribe, el océano Pacífico, América Central y la cuenca amazónica, le confiere una posición estratégica en el continente americano.</p>",
-          "normalizedtitle": "Colombia"
-        },
-        {
-          "type": "standard",
-          "title": "Museo_del_Oro",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Museo del Oro</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q1109031",
-          "titles": {
-            "canonical": "Museo_del_Oro",
-            "normalized": "Museo del Oro",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Museo del Oro</span></span>"
-          },
-          "pageid": 138850,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/BOG_Museo_del_Oro.JPG/330px-BOG_Museo_del_Oro.JPG?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 248
-          },
-          "originalimage": {
-            "source": "https://upload.wikimedia.org/wikipedia/commons/d/dc/BOG_Museo_del_Oro.JPG?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-            "width": 3664,
-            "height": 2748
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "173005945",
-          "tid": "5889be4a-3968-11f1-83aa-78b3ef4d1d24",
-          "timestamp": "2026-04-16T07:46:15Z",
-          "description": "museo de  arqueología precolombina en Bogotá, Colombia",
+          "revision": "176101126",
+          "tid": "a54698d7-d62b-11f1-9a1f-0b436f30d777",
+          "timestamp": "2026-11-01T19:37:17Z",
+          "description": "capital y ciudad más poblada de Irak",
           "description_source": "central",
           "coordinates": {
-            "lat": 4.60191944,
-            "lon": -74.072
+            "lat": 33.31527778,
+            "lon": 44.36611111
           },
           "content_urls": {
             "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Museo_del_Oro",
-              "revisions": "https://es.wikipedia.org/wiki/Museo_del_Oro?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Museo_del_Oro?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Museo_del_Oro"
+              "page": "https://es.wikipedia.org/wiki/Bagdad",
+              "revisions": "https://es.wikipedia.org/wiki/Bagdad?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Bagdad?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Bagdad"
             },
             "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Museo_del_Oro",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Museo_del_Oro",
-              "edit": "https://es.wikipedia.org/wiki/Museo_del_Oro?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Museo_del_Oro"
+              "page": "https://es.wikipedia.org/wiki/Bagdad",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Bagdad",
+              "edit": "https://es.wikipedia.org/wiki/Bagdad?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Bagdad"
             }
           },
-          "extract": "El Museo del Oro del Banco de la República de Colombia es una institución pública la cual tiene como principal objetivo la adquisición, conservación y exposición de piezas de orfebrería y alfarería de culturas indígenas del periodo precolombino de la actual Colombia, cuenta con más de 34.000 piezas hechas en oro, 20 000 de objetos líticos, cerámicos, piedras y textiles pertenecientes a las culturas Quimbaya, Calima, Tayrona, Zenú, Muisca, Tolima, Tumaco entre otros.",
-          "extract_html": "<p>El <b>Museo del Oro</b> del Banco de la República de Colombia es una institución pública la cual tiene como principal objetivo la adquisición, conservación y exposición de piezas de orfebrería y alfarería de culturas indígenas del periodo precolombino de la actual Colombia, cuenta con más de 34.000 piezas hechas en oro, 20 000 de objetos líticos, cerámicos, piedras y textiles pertenecientes a las culturas Quimbaya, Calima, Tayrona, Zenú, Muisca, Tolima, Tumaco entre otros.</p>",
-          "normalizedtitle": "Museo del Oro"
-        },
-        {
-          "type": "standard",
-          "title": "Coleccionismo",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Coleccionismo</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q208165",
-          "titles": {
-            "canonical": "Coleccionismo",
-            "normalized": "Coleccionismo",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Coleccionismo</span></span>"
-          },
-          "pageid": 72321,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Kapsle_z_polskich_piw.jpg/330px-Kapsle_z_polskich_piw.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 270
-          },
-          "originalimage": {
-            "source": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Kapsle_z_polskich_piw.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-            "width": 1435,
-            "height": 1176
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "174689633",
-          "tid": "469d5abe-8feb-11f1-9995-8bbd6ab8b728",
-          "timestamp": "2026-08-04T10:00:09Z",
-          "description": "ocupación que consiste en la agrupación y organización de objetos de una determinada categoría",
-          "description_source": "central",
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Coleccionismo",
-              "revisions": "https://es.wikipedia.org/wiki/Coleccionismo?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Coleccionismo?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Coleccionismo"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Coleccionismo",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Coleccionismo",
-              "edit": "https://es.wikipedia.org/wiki/Coleccionismo?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Coleccionismo"
-            }
-          },
-          "extract": "El coleccionismo es una forma de ocio o afición consistente en reunir, conservar y mostrar todo tipo de objetos, pero también perseguía un fin propagandístico, como el caso de la colección de libros realizada por los reyes Ptolomeos para su Museion, con el que deseaban sacudirse parte del complejo de inferioridad heleno ante la cultura egipcia, según Escolar (2001). También, de conocimiento: desde el tiempo de los asirios se conoce este tipo de coleccionismo, lo que actualmente se llamaría motivos científicos; por ejemplo, el intento de reunir en Nínive todas las tablillas o copias de las mismas existentes en el Imperio Asirio.",
-          "extract_html": "<p>El <b>coleccionismo</b> es una forma de ocio o afición consistente en reunir, conservar y mostrar todo tipo de objetos, pero también perseguía un fin propagandístico, como el caso de la colección de libros realizada por los reyes Ptolomeos para su Museion, con el que deseaban sacudirse parte del complejo de inferioridad <span class=\"mw-disambig\">heleno</span> ante la cultura egipcia, según <span class=\"mw-selflink-fragment\">Escolar (2001)</span>. También, de conocimiento: desde el tiempo de los asirios se conoce este tipo de coleccionismo, lo que actualmente se llamaría motivos científicos; por ejemplo, el intento de reunir en Nínive todas las tablillas o copias de las mismas existentes en el Imperio Asirio.</p>",
-          "normalizedtitle": "Coleccionismo"
-        },
-        {
-          "type": "standard",
-          "title": "Orfebrería",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Orfebrería</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q11202319",
-          "titles": {
-            "canonical": "Orfebrería",
-            "normalized": "Orfebrería",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Orfebrería</span></span>"
-          },
-          "pageid": 128633,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Taller_orfebrer%C3%ADa_Museo_artes_y_costumbres_populares_Sevilla.jpg/330px-Taller_orfebrer%C3%ADa_Museo_artes_y_costumbres_populares_Sevilla.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 221
-          },
-          "originalimage": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Taller_orfebrer%C3%ADa_Museo_artes_y_costumbres_populares_Sevilla.jpg/3840px-Taller_orfebrer%C3%ADa_Museo_artes_y_costumbres_populares_Sevilla.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 3872,
-            "height": 2592
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "173468696",
-          "tid": "76237453-504b-11f1-a2fd-ef693e95be9c",
-          "timestamp": "2026-05-15T10:47:26Z",
-          "description": "arte de labrado del oro y otros metales preciosos",
-          "description_source": "central",
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Orfebrer%C3%ADa",
-              "revisions": "https://es.wikipedia.org/wiki/Orfebrer%C3%ADa?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Orfebrer%C3%ADa?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Orfebrer%C3%ADa"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Orfebrer%C3%ADa",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Orfebrer%C3%ADa",
-              "edit": "https://es.wikipedia.org/wiki/Orfebrer%C3%ADa?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Orfebrer%C3%ADa"
-            }
-          },
-          "extract": "La orfebrería es el trabajo artístico realizado por orfebres u orives con metales preciosos, o aleaciones de ellos. El término orfebre procede del francés orfèvre [aurifaber ‘artífice’], y este a su vez tiene raíz latina en auri ‘oro’ y faber ‘arquitecto’, o bien del verbo latino facĕre ‘hacer, realizar’. Los metales labrados por el artesano son la plata y el oro o metales preciosos, o síntesis como el electro.",
-          "extract_html": "<p>La <b>orfebrería</b> es el trabajo artístico realizado por <b>orfebres</b> u <b>orives</b> con metales preciosos, o aleaciones de ellos. El término orfebre procede del francés <i>orfèvre</i> [<i>aurifaber</i> ‘artífice’], y este a su vez tiene raíz latina en <i>auri</i> ‘oro’ y <i>faber</i> ‘arquitecto’, o bien del verbo latino <i>facĕre</i> ‘hacer, realizar’. Los metales labrados por el artesano son la plata y el oro o metales preciosos, o síntesis como el electro.</p>",
-          "normalizedtitle": "Orfebrería"
+          "extract": "Bagdad es la capital federal y la ciudad más poblada de Irak. Su número de habitantes es de 8 765 000, lo que la convierte en la mayor ciudad del país y la segunda del mundo árabe, solo por detrás de El Cairo.",
+          "extract_html": "<p><b>Bagdad</b> es la capital federal y la ciudad más poblada de Irak. Su número de habitantes es de 8 765 000, lo que la convierte en la mayor ciudad del país y la segunda del mundo árabe, solo por detrás de El Cairo.</p>",
+          "normalizedtitle": "Bagdad"
         }
       ],
-      "year": 1939
-    },
-    {
-      "text": "después de 45 años Independiente Medellín se consagró por tercera vez campeón del fútbol colombiano al empatar con Pasto 1-1",
-      "pages": [
-        {
-          "type": "standard",
-          "title": "Deportivo_Independiente_Medellín",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Deportivo Independiente Medellín</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q332527",
-          "titles": {
-            "canonical": "Deportivo_Independiente_Medellín",
-            "normalized": "Deportivo Independiente Medellín",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Deportivo Independiente Medellín</span></span>"
-          },
-          "pageid": 182165,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Deportivo_Independiente_Medell%C3%ADn_logo_%282026%2C_official%29.svg/langes-330px-Deportivo_Independiente_Medell%C3%ADn_logo_%282026%2C_official%29.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 306
-          },
-          "originalimage": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Deportivo_Independiente_Medell%C3%ADn_logo_%282026%2C_official%29.svg/langes-250px-Deportivo_Independiente_Medell%C3%ADn_logo_%282026%2C_official%29.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 194,
-            "height": 180
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "176827061",
-          "tid": "4e256f77-fc2d-11f1-8b1a-d4ec8eeea6c7",
-          "timestamp": "2026-12-20T04:24:54Z",
-          "description": "club de fútbol colombiano",
-          "description_source": "central",
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Deportivo_Independiente_Medell%C3%ADn",
-              "revisions": "https://es.wikipedia.org/wiki/Deportivo_Independiente_Medell%C3%ADn?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Deportivo_Independiente_Medell%C3%ADn?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Deportivo_Independiente_Medell%C3%ADn"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Deportivo_Independiente_Medell%C3%ADn",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Deportivo_Independiente_Medell%C3%ADn",
-              "edit": "https://es.wikipedia.org/wiki/Deportivo_Independiente_Medell%C3%ADn?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Deportivo_Independiente_Medell%C3%ADn"
-            }
-          },
-          "extract": "Deportivo Independiente Medellín, popularmente conocido por sus siglas como el DIM, es un club de fútbol de Colombia fundado bajo el nombre de «Medellín Football Club» el 14 de noviembre de 1913 por Alberto Uribe Piedrahíta. Pertenece a la ciudad de Medellín, capital del departamento de Antioquia. Actualmente juega en la Categoría Primera A del Fútbol Profesional Colombiano. Disputa los partidos como local en el Estadio Atanasio Girardot y su rival de patio es el Atlético Nacional con el cual disputa el denominado Clásico Paisa. Su propietario es el Equipo del Pueblo S. A. en cabeza de Raúl Giraldo como máximo accionista del club.",
-          "extract_html": "<p><b>Deportivo Independiente Medellín</b>, popularmente conocido por sus siglas como el <b>DIM</b>, es un club de fútbol de Colombia fundado bajo el nombre de «Medellín Football Club» el 14 de noviembre de 1913 por Alberto Uribe Piedrahíta. Pertenece a la ciudad de Medellín, capital del departamento de Antioquia. Actualmente juega en la Categoría Primera A del Fútbol Profesional Colombiano. Disputa los partidos como local en el Estadio Atanasio Girardot y su rival de patio es el Atlético Nacional con el cual disputa el denominado Clásico Paisa. Su propietario es el Equipo del Pueblo S. A. en cabeza de Raúl Giraldo como máximo accionista del club.</p>",
-          "normalizedtitle": "Deportivo Independiente Medellín"
-        },
-        {
-          "type": "standard",
-          "title": "Torneo_Finalización_2002_(Colombia)",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Torneo Finalización 2002 (Colombia)</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q6149496",
-          "titles": {
-            "canonical": "Torneo_Finalización_2002_(Colombia)",
-            "normalized": "Torneo Finalización 2002 (Colombia)",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Torneo Finalización 2002 (Colombia)</span></span>"
-          },
-          "pageid": 2507536,
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "176737318",
-          "tid": "4d3c9d05-f75e-11f1-a3f2-b4426d8bf78f",
-          "timestamp": "2026-12-14T01:33:02Z",
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Torneo_Finalizaci%C3%B3n_2002_(Colombia)",
-              "revisions": "https://es.wikipedia.org/wiki/Torneo_Finalizaci%C3%B3n_2002_(Colombia)?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Torneo_Finalizaci%C3%B3n_2002_(Colombia)?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Torneo_Finalizaci%C3%B3n_2002_(Colombia)"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Torneo_Finalizaci%C3%B3n_2002_(Colombia)",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Torneo_Finalizaci%C3%B3n_2002_(Colombia)",
-              "edit": "https://es.wikipedia.org/wiki/Torneo_Finalizaci%C3%B3n_2002_(Colombia)?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Torneo_Finalizaci%C3%B3n_2002_(Colombia)"
-            }
-          },
-          "extract": "El Torneo Finalización 2002 fue la quincuagésima sexta edición de la Categoría Primera A de fútbol profesional colombiano, siendo el segundo torneo de la temporada 2002. Comenzó el domingo 7 de julio y finalizó el domingo 22 de diciembre.",
-          "extract_html": "<p>El <b>Torneo Finalización 2002</b> fue la quincuagésima sexta edición de la Categoría Primera A de fútbol profesional colombiano, siendo el segundo torneo de la temporada 2002. Comenzó el domingo 7 de julio y finalizó el domingo 22 de diciembre.</p>",
-          "normalizedtitle": "Torneo Finalización 2002 (Colombia)"
-        },
-        {
-          "type": "standard",
-          "title": "Deportivo_Pasto",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Deportivo Pasto</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q332858",
-          "titles": {
-            "canonical": "Deportivo_Pasto",
-            "normalized": "Deportivo Pasto",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Deportivo Pasto</span></span>"
-          },
-          "pageid": 265679,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Escudo_Deportivo_Pasto_2026.png/330px-Escudo_Deportivo_Pasto_2026.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 322
-          },
-          "originalimage": {
-            "source": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Escudo_Deportivo_Pasto_2026.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-            "width": 1049,
-            "height": 1024
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "176799621",
-          "tid": "374a1865-fa91-11f1-ba5d-dc9a2969f4dd",
-          "timestamp": "2026-12-18T03:15:03Z",
-          "description": "club de fútbol colombiano",
-          "description_source": "central",
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Deportivo_Pasto",
-              "revisions": "https://es.wikipedia.org/wiki/Deportivo_Pasto?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Deportivo_Pasto?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Deportivo_Pasto"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Deportivo_Pasto",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Deportivo_Pasto",
-              "edit": "https://es.wikipedia.org/wiki/Deportivo_Pasto?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Deportivo_Pasto"
-            }
-          },
-          "extract": "Deportivo Pasto es un club de fútbol de la ciudad de San Juan de Pasto en el departamento de Nariño, fundado el 12 de octubre de 1949. Juega en la Categoría Primera A del fútbol profesional colombiano y disputa los encuentros como local en el Estadio Departamental Libertad, con capacidad para 20.000 espectadores.",
-          "extract_html": "<p><b>Deportivo Pasto</b> es un club de fútbol de la ciudad de San Juan de Pasto en el departamento de Nariño, fundado el 12 de octubre de 1949. Juega en la Categoría Primera A del fútbol profesional colombiano y disputa los encuentros como local en el Estadio Departamental Libertad, con capacidad para 20.000 espectadores.</p>",
-          "normalizedtitle": "Deportivo Pasto"
-        }
-      ],
-      "year": 2002
+      "year": 2007
     }
   ]
 }
