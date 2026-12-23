@@ -111,8 +111,11 @@ function qualityState(i: Indicator): { key: "verified" | "pending" | "stale" | "
   }
   if (i.value === null) return { key: "unavailable", label: "Dato no disponible", icon: "–" };
   if (i.status === "error" || i.status === "stale") return { key: "stale", label: "Dato desactualizado o con error", icon: "!" };
-  if (!i.officialPublishedAt) return { key: "pending", label: "Pendiente de verificación", icon: "⚠" };
-  return { key: "verified", label: "Actualizado y verificado", icon: "✓" };
+  // A publication date alone is not evidence that the stored observation is
+  // the latest official one. Until the independent verifier records a real
+  // qualityStatus/lastVerifiedAt result, keep the card amber rather than
+  // creating a false green certification.
+  return { key: "pending", label: "Pendiente de verificación", icon: "⚠" };
 }
 const ANNUAL_GRAPH_IDS = new Set([
   "ipc-general",
