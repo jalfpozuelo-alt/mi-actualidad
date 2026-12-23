@@ -6775,27 +6775,30 @@
         },
         {
           "period": "2026 1767222000000",
-          "value": 6.257,
-          "publishedAt": "2026-12-16",
+          "value": 6.2289,
+          "publishedAt": "2026-12-23",
           "provisional": false,
-          "revised": false,
-          "ingestedAt": "2026-12-16"
+          "revised": true,
+          "ingestedAt": "2026-12-23T12:18:25.674Z",
+          "statisticalChangeAt": "2026-12-23"
         },
         {
           "period": "2026 1774994400000",
-          "value": 5.5377,
-          "publishedAt": "2026-12-16",
+          "value": 5.5887,
+          "publishedAt": "2026-12-23",
           "provisional": false,
-          "revised": false,
-          "ingestedAt": "2026-12-16"
+          "revised": true,
+          "ingestedAt": "2026-12-23T12:18:25.674Z",
+          "statisticalChangeAt": "2026-12-23"
         },
         {
           "period": "2026 1782856800000",
-          "value": 5.7393,
-          "publishedAt": "2026-12-16",
+          "value": 5.9409,
+          "publishedAt": "2026-12-23",
           "provisional": false,
-          "revised": false,
-          "ingestedAt": "2026-12-16"
+          "revised": true,
+          "ingestedAt": "2026-12-23T12:18:25.674Z",
+          "statisticalChangeAt": "2026-12-23"
         },
         {
           "period": "2026 T1",
@@ -7774,12 +7777,12 @@
         },
         {
           "period": "2026 T1–T3 acumulado",
-          "value": 2.6626045022322575,
-          "publishedAt": "2026-12-18",
+          "value": 2.6764780146448786,
+          "publishedAt": "2026-12-23",
           "provisional": false,
-          "ingestedAt": "2026-12-18T20:35:30.171Z",
+          "ingestedAt": "2026-12-23T12:18:25.674Z",
           "revised": true,
-          "statisticalChangeAt": "2026-12-18"
+          "statisticalChangeAt": "2026-12-23"
         },
         {
           "period": "2026 T3",
