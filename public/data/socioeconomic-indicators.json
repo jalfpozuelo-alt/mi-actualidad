@@ -3476,6 +3476,22 @@
         "last": "Noviembre 2026",
         "observations": 311,
         "series": "Afiliación media original · TOTAL SISTEMA · Hoja1 columna N"
+      },
+      "qualityStatus": "pending",
+      "lastAttemptAt": "2026-12-23T20:40:15.214Z",
+      "lastVerifiedAt": null,
+      "qualityMessage": "La fuente responde, pero este verificador aún no puede demostrar automáticamente que el periodo sea el último publicado.",
+      "verificationEvidence": {
+        "source": "Seguridad Social",
+        "url": "https://revista.seg-social.es/-/la-afiliacion-a-la-seguridad-social-gana-788.965-ocupados-en-el-%C3%BAltimo-ano",
+        "period": "noviembre de 2026",
+        "value": 22619211,
+        "unit": "personas",
+        "officialPublishedAt": "2026-11-30",
+        "checkedAt": "2026-12-23T20:40:15.214Z",
+        "state": "pending",
+        "reason": "La fuente responde, pero este verificador aún no puede demostrar automáticamente que el periodo sea el último publicado.",
+        "sourceResponded": true
       }
     },
     {
@@ -3909,6 +3925,22 @@
         "last": "2024",
         "observations": 25,
         "source": "Seguridad Social · C4.1-C4.4/C10.1-C10.4"
+      },
+      "qualityStatus": "pending",
+      "lastAttemptAt": "2026-12-23T20:40:15.214Z",
+      "lastVerifiedAt": null,
+      "qualityMessage": "La fuente responde, pero este verificador aún no puede demostrar automáticamente que el periodo sea el último publicado.",
+      "verificationEvidence": {
+        "source": "Seguridad Social · Ejecución presupuestaria",
+        "url": "https://revista.seg-social.es/-/ejecucion-presupuestaria-octubre-2026?redirect=/",
+        "period": "Enero–octubre 2026",
+        "value": 7207,
+        "unit": "porcentaje (%)",
+        "officialPublishedAt": "2026-11-30",
+        "checkedAt": "2026-12-23T20:40:15.214Z",
+        "state": "pending",
+        "reason": "La fuente responde, pero este verificador aún no puede demostrar automáticamente que el periodo sea el último publicado.",
+        "sourceResponded": true
       }
     },
     {
@@ -3965,7 +3997,23 @@
       "initialPublishedAt": "2026-11-30",
       "officialPublishedAt": "2026-11-30",
       "ingestedAt": "2026-12-18",
-      "publicationEvidenceUrl": "https://www.sepe.es/noticia/SEPE/2026/Septiembre/paro-registrado-sube-agosto-44419-personas"
+      "publicationEvidenceUrl": "https://www.sepe.es/noticia/SEPE/2026/Septiembre/paro-registrado-sube-agosto-44419-personas",
+      "qualityStatus": "pending",
+      "lastAttemptAt": "2026-12-23T20:40:15.214Z",
+      "lastVerifiedAt": null,
+      "qualityMessage": "La fuente responde, pero este verificador aún no puede demostrar automáticamente que el periodo sea el último publicado.",
+      "verificationEvidence": {
+        "source": "SEPE",
+        "url": "https://www.sepe.es/SiteSepe/contenidos/que_es_el_sepe/estadisticas/datos_avance/pdf/empleo/evolparo.pdf",
+        "period": "Noviembre de 2026",
+        "value": 2418399,
+        "unit": "personas",
+        "officialPublishedAt": "2026-11-30",
+        "checkedAt": "2026-12-23T20:40:15.214Z",
+        "state": "pending",
+        "reason": "La fuente responde, pero este verificador aún no puede demostrar automáticamente que el periodo sea el último publicado.",
+        "sourceResponded": true
+      }
     },
     {
       "id": "tasa-paro-epa",
@@ -5001,7 +5049,23 @@
       "officialPublishedAt": "2026-10-27",
       "ingestedAt": "2026-12-18",
       "publicationEvidenceUrl": "https://www.ine.es/dyngs/Prensa/EPA3T26.htm",
-      "publicationEvidenceNote": "Nota de prensa EPA: tercer trimestre 2026."
+      "publicationEvidenceNote": "Nota de prensa EPA: tercer trimestre 2026.",
+      "qualityStatus": "pending",
+      "lastAttemptAt": "2026-12-23T20:40:15.214Z",
+      "lastVerifiedAt": null,
+      "qualityMessage": "La fuente responde, pero este verificador aún no puede demostrar automáticamente que el periodo sea el último publicado.",
+      "verificationEvidence": {
+        "source": "INE · EPA",
+        "url": "https://www.ine.es/dyngs/Prensa/EPA3T26.htm",
+        "period": "2026 T3",
+        "value": 10.18,
+        "unit": "%",
+        "officialPublishedAt": "2026-10-27",
+        "checkedAt": "2026-12-23T20:40:15.214Z",
+        "state": "pending",
+        "reason": "La fuente responde, pero este verificador aún no puede demostrar automáticamente que el periodo sea el último publicado.",
+        "sourceResponded": true
+      }
     },
     {
       "id": "pib-tasa-interanual",
@@ -6866,7 +6930,23 @@
       "ingestedAt": "2026-12-18",
       "officialPublishedAt": "2026-10-30",
       "publicationEvidenceUrl": "https://www.ine.es/dyngs/Prensa/avCNTR3T26.htm",
-      "publicationEvidenceNote": "Nota de prensa CNTR: tercer trimestre 2026, avance."
+      "publicationEvidenceNote": "Nota de prensa CNTR: tercer trimestre 2026, avance.",
+      "qualityStatus": "pending",
+      "lastAttemptAt": "2026-12-23T20:40:15.214Z",
+      "lastVerifiedAt": null,
+      "qualityMessage": "La fuente responde, pero este verificador aún no puede demostrar automáticamente que el periodo sea el último publicado.",
+      "verificationEvidence": {
+        "source": "INE · Contabilidad Nacional",
+        "url": "https://www.ine.es/dyngs/Prensa/avCNTR3T26.htm",
+        "period": "2026 T3",
+        "value": 5.7393,
+        "unit": "%",
+        "officialPublishedAt": "2026-10-30",
+        "checkedAt": "2026-12-23T20:40:15.214Z",
+        "state": "pending",
+        "reason": "La fuente responde, pero este verificador aún no puede demostrar automáticamente que el periodo sea el último publicado.",
+        "sourceResponded": true
+      }
     },
     {
       "id": "pib-real",
@@ -7859,7 +7939,23 @@
       "ingestedAt": "2026-12-18",
       "officialPublishedAt": "2026-10-30",
       "publicationEvidenceUrl": "https://www.ine.es/dyngs/Prensa/avCNTR3T26.htm",
-      "publicationEvidenceNote": "Nota de prensa CNTR: tercer trimestre 2026, avance."
+      "publicationEvidenceNote": "Nota de prensa CNTR: tercer trimestre 2026, avance.",
+      "qualityStatus": "pending",
+      "lastAttemptAt": "2026-12-23T20:40:15.214Z",
+      "lastVerifiedAt": null,
+      "qualityMessage": "La fuente responde, pero este verificador aún no puede demostrar automáticamente que el periodo sea el último publicado.",
+      "verificationEvidence": {
+        "source": "INE · Contabilidad Nacional",
+        "url": "https://www.ine.es/dyngs/Prensa/avCNTR3T26.htm",
+        "period": "2026 T1–T3 acumulado",
+        "value": 2.6764780146448786,
+        "unit": "%",
+        "officialPublishedAt": "2026-10-30",
+        "checkedAt": "2026-12-23T20:40:15.214Z",
+        "state": "pending",
+        "reason": "La fuente responde, pero este verificador aún no puede demostrar automáticamente que el periodo sea el último publicado.",
+        "sourceResponded": true
+      }
     },
     {
       "id": "ipc-general",
@@ -8593,6 +8689,22 @@
         "last": "2025",
         "observations": 26,
         "source": "INE · tabla 76134 · diciembre de cada año"
+      },
+      "qualityStatus": "pending",
+      "lastAttemptAt": "2026-12-23T20:40:15.214Z",
+      "lastVerifiedAt": null,
+      "qualityMessage": "La fuente responde, pero este verificador aún no puede demostrar automáticamente que el periodo sea el último publicado.",
+      "verificationEvidence": {
+        "source": "INE · IPC",
+        "url": "https://servicios.ine.es/wstempus/js/ES/DATOS_TABLA/76134",
+        "period": "Noviembre de 2026",
+        "value": 4,
+        "unit": "% interanual",
+        "officialPublishedAt": null,
+        "checkedAt": "2026-12-23T20:40:15.214Z",
+        "state": "pending",
+        "reason": "La fuente responde, pero este verificador aún no puede demostrar automáticamente que el periodo sea el último publicado.",
+        "sourceResponded": true
       }
     },
     {
@@ -8637,7 +8749,23 @@
       "initialPublishedAt": "2026-11-30",
       "officialPublishedAt": "2026-09-07",
       "ingestedAt": "2026-12-18",
-      "publicationEvidenceUrl": "https://ine.es/dyngs/Prensa/IPV2T26.htm"
+      "publicationEvidenceUrl": "https://ine.es/dyngs/Prensa/IPV2T26.htm",
+      "qualityStatus": "pending",
+      "lastAttemptAt": "2026-12-23T20:40:15.214Z",
+      "lastVerifiedAt": null,
+      "qualityMessage": "La fuente responde, pero este verificador aún no puede demostrar automáticamente que el periodo sea el último publicado.",
+      "verificationEvidence": {
+        "source": "INE · IPV",
+        "url": "https://ine.es/dyngs/Prensa/IPV2T26.htm",
+        "period": "2026 T2",
+        "value": 12.2,
+        "unit": "% interanual",
+        "officialPublishedAt": "2026-09-07",
+        "checkedAt": "2026-12-23T20:40:15.214Z",
+        "state": "pending",
+        "reason": "La fuente responde, pero este verificador aún no puede demostrar automáticamente que el periodo sea el último publicado.",
+        "sourceResponded": true
+      }
     },
     {
       "id": "deuda-publica",
@@ -8681,7 +8809,23 @@
       "initialPublishedAt": "2026-11-30",
       "officialPublishedAt": "2026-11-17",
       "ingestedAt": "2026-12-18",
-      "publicationEvidenceUrl": "https://www.bde.es/f/webbe/GAP/Secciones/SalaPrensa/NotasInformativas/26/presbe2026-106.pdf"
+      "publicationEvidenceUrl": "https://www.bde.es/f/webbe/GAP/Secciones/SalaPrensa/NotasInformativas/26/presbe2026-106.pdf",
+      "qualityStatus": "pending",
+      "lastAttemptAt": "2026-12-23T20:40:15.214Z",
+      "lastVerifiedAt": null,
+      "qualityMessage": "La fuente responde, pero este verificador aún no puede demostrar automáticamente que el periodo sea el último publicado.",
+      "verificationEvidence": {
+        "source": "Banco de España",
+        "url": "https://www.bde.es/f/webbe/GAP/Secciones/SalaPrensa/NotasInformativas/26/presbe2026-106.pdf",
+        "period": "Septiembre de 2026",
+        "value": 100.3,
+        "unit": "% del PIB",
+        "officialPublishedAt": "2026-11-17",
+        "checkedAt": "2026-12-23T20:40:15.214Z",
+        "state": "pending",
+        "reason": "La fuente responde, pero este verificador aún no puede demostrar automáticamente que el periodo sea el último publicado.",
+        "sourceResponded": true
+      }
     },
     {
       "id": "pension-jubilacion-media",
@@ -8725,7 +8869,23 @@
       "provisional": false,
       "officialPublishedAt": "2026-12-03",
       "ingestedAt": "2026-12-18",
-      "publicationEvidenceUrl": "https://revista.seg-social.es/-/nomina-pensiones-noviembre-2026"
+      "publicationEvidenceUrl": "https://revista.seg-social.es/-/nomina-pensiones-noviembre-2026",
+      "qualityStatus": "pending",
+      "lastAttemptAt": "2026-12-23T20:40:15.214Z",
+      "lastVerifiedAt": null,
+      "qualityMessage": "La fuente responde, pero este verificador aún no puede demostrar automáticamente que el periodo sea el último publicado.",
+      "verificationEvidence": {
+        "source": "Seguridad Social",
+        "url": "https://revista.seg-social.es/-/nomina-pensiones-noviembre-2026",
+        "period": "Noviembre de 2026",
+        "value": 1580.6,
+        "unit": "euros al mes",
+        "officialPublishedAt": "2026-12-03",
+        "checkedAt": "2026-12-23T20:40:15.214Z",
+        "state": "pending",
+        "reason": "La fuente responde, pero este verificador aún no puede demostrar automáticamente que el periodo sea el último publicado.",
+        "sourceResponded": true
+      }
     },
     {
       "id": "pension-media",
@@ -8769,7 +8929,23 @@
       "initialPublishedAt": "2026-11-30",
       "officialPublishedAt": "2026-11-27",
       "ingestedAt": "2026-12-18",
-      "publicationEvidenceUrl": "https://revista.seg-social.es/-/nomina-pensiones-noviembre-2026?redirect=%2F"
+      "publicationEvidenceUrl": "https://revista.seg-social.es/-/nomina-pensiones-noviembre-2026?redirect=%2F",
+      "qualityStatus": "pending",
+      "lastAttemptAt": "2026-12-23T20:40:15.214Z",
+      "lastVerifiedAt": null,
+      "qualityMessage": "La fuente responde, pero este verificador aún no puede demostrar automáticamente que el periodo sea el último publicado.",
+      "verificationEvidence": {
+        "source": "Seguridad Social",
+        "url": "https://revista.seg-social.es/-/nomina-pensiones-noviembre-2026?redirect=%2F",
+        "period": "Noviembre de 2026",
+        "value": 1379.1,
+        "unit": "euros al mes",
+        "officialPublishedAt": "2026-11-27",
+        "checkedAt": "2026-12-23T20:40:15.214Z",
+        "state": "pending",
+        "reason": "La fuente responde, pero este verificador aún no puede demostrar automáticamente que el periodo sea el último publicado.",
+        "sourceResponded": true
+      }
     },
     {
       "id": "smi",
@@ -8815,7 +8991,23 @@
       "provisional": false,
       "officialPublishedAt": "2026-12-03",
       "ingestedAt": "2026-12-18",
-      "publicationEvidenceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-3815&lang=es"
+      "publicationEvidenceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-3815&lang=es",
+      "qualityStatus": "pending",
+      "lastAttemptAt": "2026-12-23T20:40:15.214Z",
+      "lastVerifiedAt": null,
+      "qualityMessage": "La fuente responde, pero este verificador aún no puede demostrar automáticamente que el periodo sea el último publicado.",
+      "verificationEvidence": {
+        "source": "BOE · Ministerio de Trabajo",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-3815&lang=es",
+        "period": "2026",
+        "value": 1221,
+        "unit": "euros al mes",
+        "officialPublishedAt": "2026-12-03",
+        "checkedAt": "2026-12-23T20:40:15.214Z",
+        "state": "pending",
+        "reason": "La fuente responde, pero este verificador aún no puede demostrar automáticamente que el periodo sea el último publicado.",
+        "sourceResponded": true
+      }
     },
     {
       "id": "arope",
@@ -8931,7 +9123,23 @@
       "initialPublishedAt": "2026-11-30",
       "officialPublishedAt": "2026-02-05",
       "ingestedAt": "2026-12-18",
-      "publicationEvidenceUrl": "https://ec.europa.eu/eurostat/databrowser/view/ilc_peps01n/default/table?lang=es"
+      "publicationEvidenceUrl": "https://ec.europa.eu/eurostat/databrowser/view/ilc_peps01n/default/table?lang=es",
+      "qualityStatus": "pending",
+      "lastAttemptAt": "2026-12-23T20:40:15.214Z",
+      "lastVerifiedAt": null,
+      "qualityMessage": "La fuente responde, pero este verificador aún no puede demostrar automáticamente que el periodo sea el último publicado.",
+      "verificationEvidence": {
+        "source": "Eurostat · EU-SILC",
+        "url": "https://ec.europa.eu/eurostat/databrowser/view/ilc_peps01n/default/table?lang=es",
+        "period": "2025",
+        "value": 25.7,
+        "unit": "%",
+        "officialPublishedAt": "2026-02-05",
+        "checkedAt": "2026-12-23T20:40:15.214Z",
+        "state": "pending",
+        "reason": "La fuente responde, pero este verificador aún no puede demostrar automáticamente que el periodo sea el último publicado.",
+        "sourceResponded": true
+      }
     },
     {
       "id": "deficit-publico",
@@ -9151,7 +9359,23 @@
       "initialPublishedAt": "2026-11-30",
       "officialPublishedAt": "2026-10-21",
       "ingestedAt": "2026-12-18",
-      "publicationEvidenceUrl": "https://ec.europa.eu/eurostat/databrowser/view/gov_10dd_edpt1/default/table?lang=es"
+      "publicationEvidenceUrl": "https://ec.europa.eu/eurostat/databrowser/view/gov_10dd_edpt1/default/table?lang=es",
+      "qualityStatus": "pending",
+      "lastAttemptAt": "2026-12-23T20:40:15.214Z",
+      "lastVerifiedAt": null,
+      "qualityMessage": "La fuente responde, pero este verificador aún no puede demostrar automáticamente que el periodo sea el último publicado.",
+      "verificationEvidence": {
+        "source": "Eurostat · Government finance statistics",
+        "url": "https://ec.europa.eu/eurostat/databrowser/view/gov_10dd_edpt1/default/table?lang=es",
+        "period": "2025",
+        "value": -2.4,
+        "unit": "% del PIB",
+        "officialPublishedAt": "2026-10-21",
+        "checkedAt": "2026-12-23T20:40:15.214Z",
+        "state": "pending",
+        "reason": "La fuente responde, pero este verificador aún no puede demostrar automáticamente que el periodo sea el último publicado.",
+        "sourceResponded": true
+      }
     },
     {
       "id": "salario-medio",
@@ -9195,7 +9419,23 @@
       "initialPublishedAt": "2026-11-30",
       "officialPublishedAt": "2026-11-25",
       "ingestedAt": "2026-12-18",
-      "publicationEvidenceUrl": "https://www.ine.es/dyngs/Prensa/dsEPA2025.htm"
+      "publicationEvidenceUrl": "https://www.ine.es/dyngs/Prensa/dsEPA2025.htm",
+      "qualityStatus": "pending",
+      "lastAttemptAt": "2026-12-23T20:40:15.214Z",
+      "lastVerifiedAt": null,
+      "qualityMessage": "La fuente responde, pero este verificador aún no puede demostrar automáticamente que el periodo sea el último publicado.",
+      "verificationEvidence": {
+        "source": "INE · EPA",
+        "url": "https://www.ine.es/dyngs/Prensa/dsEPA2025.htm",
+        "period": "2025",
+        "value": 2497.2,
+        "unit": "euros al mes",
+        "officialPublishedAt": "2026-11-25",
+        "checkedAt": "2026-12-23T20:40:15.214Z",
+        "state": "pending",
+        "reason": "La fuente responde, pero este verificador aún no puede demostrar automáticamente que el periodo sea el último publicado.",
+        "sourceResponded": true
+      }
     },
     {
       "id": "gini",
@@ -9388,7 +9628,23 @@
       "initialPublishedAt": "2026-11-30",
       "officialPublishedAt": "2026-11-30",
       "ingestedAt": "2026-12-18",
-      "publicationEvidenceUrl": "https://www.ine.es/dyngs/ODS/indicador.htm?id=7741"
+      "publicationEvidenceUrl": "https://www.ine.es/dyngs/ODS/indicador.htm?id=7741",
+      "qualityStatus": "pending",
+      "lastAttemptAt": "2026-12-23T20:40:15.214Z",
+      "lastVerifiedAt": null,
+      "qualityMessage": "La fuente responde, pero este verificador aún no puede demostrar automáticamente que el periodo sea el último publicado.",
+      "verificationEvidence": {
+        "source": "INE · Encuesta de Condiciones de Vida",
+        "url": "https://www.ine.es/dyngs/ODS/indicador.htm?id=7741",
+        "period": "2025",
+        "value": 30.8,
+        "unit": "puntos",
+        "officialPublishedAt": "2026-11-30",
+        "checkedAt": "2026-12-23T20:40:15.214Z",
+        "state": "pending",
+        "reason": "La fuente responde, pero este verificador aún no puede demostrar automáticamente que el periodo sea el último publicado.",
+        "sourceResponded": true
+      }
     },
     {
       "id": "pensionistas-total",
@@ -9432,7 +9688,23 @@
       "initialPublishedAt": "2026-11-30",
       "officialPublishedAt": "2026-11-30",
       "ingestedAt": "2026-12-18",
-      "publicationEvidenceUrl": "https://www.seg-social.es/wps/wcm/connect/wss/a59fc4a1-faa7-48dd-9a0e-a20302891ae3/PTAS202610.pdf"
+      "publicationEvidenceUrl": "https://www.seg-social.es/wps/wcm/connect/wss/a59fc4a1-faa7-48dd-9a0e-a20302891ae3/PTAS202610.pdf",
+      "qualityStatus": "unavailable",
+      "lastAttemptAt": "2026-12-23T20:40:15.214Z",
+      "lastVerifiedAt": null,
+      "qualityMessage": "La fuente respondió HTTP 404.",
+      "verificationEvidence": {
+        "source": "Seguridad Social",
+        "url": "https://www.seg-social.es/wps/wcm/connect/wss/a59fc4a1-faa7-48dd-9a0e-a20302891ae3/PTAS202610.pdf",
+        "period": "Pensionistas en alta a 1 de noviembre de 2026",
+        "value": 9555064,
+        "unit": "personas",
+        "officialPublishedAt": "2026-11-30",
+        "checkedAt": "2026-12-23T20:40:15.214Z",
+        "state": "unavailable",
+        "reason": "La fuente respondió HTTP 404.",
+        "sourceResponded": false
+      }
     },
     {
       "id": "coste-pensiones-mensual",
@@ -9474,7 +9746,23 @@
       "initialPublishedAt": "2026-11-30",
       "officialPublishedAt": "2026-11-27",
       "ingestedAt": "2026-12-18",
-      "publicationEvidenceUrl": "https://revista.seg-social.es/-/nomina-pensiones-noviembre-2026"
+      "publicationEvidenceUrl": "https://revista.seg-social.es/-/nomina-pensiones-noviembre-2026",
+      "qualityStatus": "pending",
+      "lastAttemptAt": "2026-12-23T20:40:15.214Z",
+      "lastVerifiedAt": null,
+      "qualityMessage": "La fuente responde, pero este verificador aún no puede demostrar automáticamente que el periodo sea el último publicado.",
+      "verificationEvidence": {
+        "source": "Seguridad Social",
+        "url": "https://revista.seg-social.es/-/nomina-pensiones-noviembre-2026",
+        "period": "Noviembre de 2026",
+        "value": 14573.9,
+        "unit": "millones de euros",
+        "officialPublishedAt": "2026-11-27",
+        "checkedAt": "2026-12-23T20:40:15.214Z",
+        "state": "pending",
+        "reason": "La fuente responde, pero este verificador aún no puede demostrar automáticamente que el periodo sea el último publicado.",
+        "sourceResponded": true
+      }
     },
     {
       "id": "tasa-empleo",
@@ -10117,7 +10405,23 @@
       "ingestedAt": "2026-12-18",
       "officialPublishedAt": "2026-10-27",
       "publicationEvidenceUrl": "https://www.ine.es/dyngs/Prensa/EPA3T26.htm",
-      "publicationEvidenceNote": "La EPA publica el trimestre de referencia y sus tasas de empleo."
+      "publicationEvidenceNote": "La EPA publica el trimestre de referencia y sus tasas de empleo.",
+      "qualityStatus": "pending",
+      "lastAttemptAt": "2026-12-23T20:40:15.214Z",
+      "lastVerifiedAt": null,
+      "qualityMessage": "La fuente responde, pero este verificador aún no puede demostrar automáticamente que el periodo sea el último publicado.",
+      "verificationEvidence": {
+        "source": "Eurostat · Labour Force Survey",
+        "url": "https://ec.europa.eu/eurostat/databrowser/view/lfsi_emp_q/default/table?lang=es",
+        "period": "2026-Q3",
+        "value": 73.2,
+        "unit": "%",
+        "officialPublishedAt": "2026-10-27",
+        "checkedAt": "2026-12-23T20:40:15.214Z",
+        "state": "pending",
+        "reason": "La fuente responde, pero este verificador aún no puede demostrar automáticamente que el periodo sea el último publicado.",
+        "sourceResponded": true
+      }
     },
     {
       "id": "tasa-temporalidad",
@@ -10760,7 +11064,23 @@
       "ingestedAt": "2026-12-18",
       "officialPublishedAt": "2026-10-27",
       "publicationEvidenceUrl": "https://www.ine.es/dyngs/Prensa/EPA3T26.htm",
-      "publicationEvidenceNote": "La EPA publica el trimestre de referencia y la temporalidad."
+      "publicationEvidenceNote": "La EPA publica el trimestre de referencia y la temporalidad.",
+      "qualityStatus": "pending",
+      "lastAttemptAt": "2026-12-23T20:40:15.214Z",
+      "lastVerifiedAt": null,
+      "qualityMessage": "La fuente responde, pero este verificador aún no puede demostrar automáticamente que el periodo sea el último publicado.",
+      "verificationEvidence": {
+        "source": "Eurostat · Labour Force Survey",
+        "url": "https://ec.europa.eu/eurostat/databrowser/view/lfsi_pt_q/default/table?lang=es",
+        "period": "2026-Q3",
+        "value": 13.4,
+        "unit": "%",
+        "officialPublishedAt": "2026-10-27",
+        "checkedAt": "2026-12-23T20:40:15.214Z",
+        "state": "pending",
+        "reason": "La fuente responde, pero este verificador aún no puede demostrar automáticamente que el periodo sea el último publicado.",
+        "sourceResponded": true
+      }
     },
     {
       "id": "pib-real-per-capita",
@@ -10966,7 +11286,23 @@
       "period": "2025",
       "publishedAt": "2026-12-18",
       "interpretation": "El crecimiento del 1,6 % en 2025 indica más producción real media por habitante que el ejercicio anterior. Es una señal favorable, pero no significa que los ingresos de todos hayan crecido en esa proporción.",
-      "ingestedAt": "2026-12-18"
+      "ingestedAt": "2026-12-18",
+      "qualityStatus": "pending",
+      "lastAttemptAt": "2026-12-23T20:40:15.214Z",
+      "lastVerifiedAt": null,
+      "qualityMessage": "La fuente responde, pero este verificador aún no puede demostrar automáticamente que el periodo sea el último publicado.",
+      "verificationEvidence": {
+        "source": "Eurostat · National accounts",
+        "url": "https://ec.europa.eu/eurostat/databrowser/view/nama_10_pc/default/table?lang=es",
+        "period": "2025",
+        "value": 1.6,
+        "unit": "%",
+        "officialPublishedAt": null,
+        "checkedAt": "2026-12-23T20:40:15.214Z",
+        "state": "pending",
+        "reason": "La fuente responde, pero este verificador aún no puede demostrar automáticamente que el periodo sea el último publicado.",
+        "sourceResponded": true
+      }
     },
     {
       "id": "ipc-pensiones-comparativa",
@@ -11234,7 +11570,23 @@
           "value": 2.8,
           "officialPublishedAt": "2025-01-01"
         }
-      ]
+      ],
+      "qualityStatus": "pending",
+      "lastAttemptAt": "2026-12-23T20:40:15.214Z",
+      "lastVerifiedAt": null,
+      "qualityMessage": "La fuente responde, pero este verificador aún no puede demostrar automáticamente que el periodo sea el último publicado.",
+      "verificationEvidence": {
+        "source": "INE · IPC / BOE · normas anuales de revalorización",
+        "url": "https://www.seg-social.es/wps/portal/wss/internet/Pensionistas/Revalorizacion/30431",
+        "period": "2025",
+        "value": 2.8,
+        "unit": "%",
+        "officialPublishedAt": null,
+        "checkedAt": "2026-12-23T20:40:15.214Z",
+        "state": "pending",
+        "reason": "La fuente responde, pero este verificador aún no puede demostrar automáticamente que el periodo sea el último publicado.",
+        "sourceResponded": true
+      }
     }
   ],
   "updatePlan": {

@@ -1,6 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { mergeIndicatorObservations } from '../scripts/indicator-history.mjs';
+import { classifyIndicatorQuality } from '../scripts/indicator-quality.mjs';
 
 test('does not duplicate an existing period', () => {
   const result = mergeIndicatorObservations({ id: 'ipc', observations: [{ period: 'Enero 2026', value: 3.2 }] }, [
@@ -47,4 +48,12 @@ test('merges a mid-month label into the same monthly observation', () => {
   assert.equal(result.period, 'noviembre de 2026');
   assert.equal(result.value, 110);
   assert.equal(result.observations[0].revised, true);
+});
+
+test('quality states require complete direct evidence', () => {
+  const base = { sourceResponded: true, validValue: true, valueMatches: true, periodMatches: true, unitMatches: true };
+  assert.equal(classifyIndicatorQuality({ ...base, latestConfirmed: true }), 'verified');
+  assert.equal(classifyIndicatorQuality({ ...base, latestConfirmed: false }), 'pending');
+  assert.equal(classifyIndicatorQuality({ ...base, latestConfirmed: false, sourcePeriodNewer: true }), 'stale');
+  assert.equal(classifyIndicatorQuality({ ...base, sourceResponded: false }), 'unavailable');
 });
