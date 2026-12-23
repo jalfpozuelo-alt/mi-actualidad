@@ -72,6 +72,28 @@ function publicationLabel(i: Indicator) {
     ? `Publicado: ${formatDate(i.officialPublishedAt)}`
     : "Fecha oficial de publicación no disponible";
 }
+function dynamicInterpretation(i: Indicator) {
+  if (i.value == null || !i.period) {
+    return i.interpretation || "Interpretación pendiente hasta disponer de un dato oficial.";
+  }
+  const value = formatNumber(i.value);
+  const unit = i.unit === "%" ? "%" : i.unit;
+  const current = `${value} ${unit}`.trim();
+  switch (i.id) {
+    case "paro-registrado":
+      return `En ${i.period} hay ${current} personas registradas como paradas. Es una medida administrativa del desempleo registrado y no incluye a todas las personas sin trabajo.`;
+    case "afiliacion":
+      return `El dato de ${i.period} muestra ${current} personas afiliadas. Un aumento suele indicar más empleo registrado y cotización; una caída, menos altas.`;
+    case "tasa-paro-epa":
+      return `En ${i.period}, el ${current} de la población activa estaba en paro según la EPA. Un valor más bajo suele ser favorable, aunque no coincide necesariamente con el paro registrado.`;
+    case "ipc-general":
+      return `En ${i.period}, los precios fueron un ${current} más altos que un año antes. Una inflación más baja significa que suben más despacio, no que bajen.`;
+    case "pib-real":
+      return `El PIB real del periodo ${i.period} varió un ${current} frente al periodo comparable anterior. Mide la evolución de la producción descontando el efecto de los precios.`;
+    default:
+      return `El último dato disponible corresponde a ${i.period}: ${current}. Debe interpretarse junto con la definición, la frecuencia y la fuente oficial del indicador.`;
+  }
+}
 const GRAPHABLE_IDS = new Set([
   "equilibrio-financiero-seguridad-social",
   "afiliacion",
@@ -853,8 +875,7 @@ export default function IndicadoresSocioeconomicos(props: {
                         </p>
                         <h5>Interpretación del dato</h5>
                         <p>
-                          {i.interpretation ||
-                            "Interpretación pendiente hasta disponer de un dato oficial validado."}
+                          {dynamicInterpretation(i)}
                         </p>
                       </div>
                     </details>
