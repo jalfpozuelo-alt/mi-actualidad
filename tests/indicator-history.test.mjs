@@ -27,3 +27,24 @@ test('marks a revised period without duplicating it', () => {
   assert.equal(result.observations[0].value, 3.3);
   assert.match(result.observations[0].statisticalChangeAt, /^\d{4}-\d{2}-\d{2}/);
 });
+
+test('selects the latest calendar month instead of lexical order', () => {
+  const result = mergeIndicatorObservations({ id: 'paro', observations: [] }, [
+    { period: 'Noviembre de 2026', value: 10 },
+    { period: 'Octubre de 2026', value: 9 },
+  ]);
+  assert.equal(result.period, 'Noviembre de 2026');
+  assert.equal(result.value, 10);
+});
+
+test('merges a mid-month label into the same monthly observation', () => {
+  const result = mergeIndicatorObservations({ id: 'afiliacion', observations: [
+    { period: 'Mitad de noviembre de 2026', value: 100 },
+  ] }, [
+    { period: 'noviembre de 2026', value: 110 },
+  ]);
+  assert.equal(result.observations.length, 1);
+  assert.equal(result.period, 'noviembre de 2026');
+  assert.equal(result.value, 110);
+  assert.equal(result.observations[0].revised, true);
+});

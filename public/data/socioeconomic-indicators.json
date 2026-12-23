@@ -1,5 +1,5 @@
 {
-  "snapshotDate": "2026-12-22",
+  "snapshotDate": "2026-12-23",
   "referenceLabel": "Fotografía inicial · 30 de noviembre de 2026",
   "indicators": [
     {
@@ -8,22 +8,23 @@
       "name": "Afiliación a la Seguridad Social",
       "unit": "personas",
       "frequency": "Mensual",
-      "value": 22596757,
+      "value": 22619211,
       "previousValue": null,
       "status": "verificado",
       "sourceName": "Seguridad Social",
       "sourceUrl": "https://revista.seg-social.es/-/la-afiliacion-a-la-seguridad-social-gana-788.965-ocupados-en-el-%C3%BAltimo-ano",
-      "period": "Mitad de noviembre de 2026",
-      "publishedAt": "2026-11-30",
+      "period": "noviembre de 2026",
+      "publishedAt": "2026-12-02",
       "observations": [
         {
-          "period": "Mitad de noviembre de 2026",
-          "value": 22596757,
-          "publishedAt": "2026-11-30",
+          "period": "noviembre de 2026",
+          "value": 22619211,
+          "publishedAt": "2026-12-02",
           "provisional": false,
           "revised": true,
-          "ingestedAt": "2026-11-30",
-          "officialPublishedAt": "2026-11-30"
+          "ingestedAt": "2026-12-23T20:30:31.189Z",
+          "officialPublishedAt": "2026-12-02",
+          "statisticalChangeAt": "2026-12-02"
         }
       ],
       "query": {
@@ -3855,6 +3856,23 @@
           "source": "https://www.seg-social.es/wps/wcm/connect/wss/a3ce0c08-8068-486b-b7ed-c69ba179f3ce/L_Sistema_Diciembre%2BProvisional_2025.pdf?MOD=AJPERES"
         },
         {
+          "period": "Enero 2026",
+          "value": 7207,
+          "income": 210010,
+          "expenses": 202803,
+          "contributions": 7.4,
+          "transfers": 45616,
+          "autonomyPct": 81.0609310513158,
+          "dependencePct": 21.7208704347412,
+          "contributionCoveragePct": 0.0036488612101398896,
+          "publishedAt": "2026-11-30",
+          "officialPublishedAt": "2026-11-30",
+          "provisional": true,
+          "ingestedAt": "2026-12-23T20:30:31.189Z",
+          "revised": false,
+          "statisticalChangeAt": "2026-11-30"
+        },
+        {
           "period": "Enero–octubre 2026",
           "value": 7207,
           "publishedAt": "2026-11-30",
@@ -3899,11 +3917,11 @@
       "name": "Paro registrado",
       "unit": "personas",
       "frequency": "Mensual",
-      "value": 2355918,
+      "value": 2418399,
       "previousValue": null,
       "status": "verificado",
       "sourceName": "SEPE",
-      "sourceUrl": "https://www.sepe.es/noticia/SEPE/2026/Septiembre/paro-registrado-sube-agosto-44419-personas",
+      "sourceUrl": "https://www.sepe.es/SiteSepe/contenidos/que_es_el_sepe/estadisticas/datos_avance/pdf/empleo/evolparo.pdf",
       "query": {
         "provider": "SEPE",
         "cadence": "monthly",
@@ -3916,8 +3934,8 @@
         "nextWindow": "Primeros días de enero de 2027",
         "scheduleNote": "Publicación mensual del SEPE"
       },
-      "period": "Agosto de 2026",
-      "publishedAt": "2026-11-30",
+      "period": "Noviembre de 2026",
+      "publishedAt": "2026-12-23",
       "observations": [
         {
           "period": "Agosto de 2026",
@@ -3927,6 +3945,17 @@
           "revised": true,
           "ingestedAt": "2026-11-30",
           "officialPublishedAt": "2026-11-30"
+        },
+        {
+          "period": "Noviembre de 2026",
+          "value": 2418399,
+          "publishedAt": "2026-12-23",
+          "officialPublishedAt": "2026-12-23",
+          "provisional": false,
+          "sourceUrl": "https://www.sepe.es/SiteSepe/contenidos/que_es_el_sepe/estadisticas/datos_avance/pdf/empleo/evolparo.pdf",
+          "ingestedAt": "2026-12-23T20:30:31.190Z",
+          "revised": false,
+          "statisticalChangeAt": "2026-12-23"
         }
       ],
       "description": "Personas inscritas como demandantes de empleo y clasificadas administrativamente como paradas por el SEPE. Mide desempleo registrado, no toda la falta de empleo.",
@@ -6775,27 +6804,30 @@
         },
         {
           "period": "2026 1767222000000",
-          "value": 6.257,
-          "publishedAt": "2026-12-16",
+          "value": 6.2289,
+          "publishedAt": "2026-12-23",
           "provisional": false,
-          "revised": false,
-          "ingestedAt": "2026-12-16"
+          "revised": true,
+          "ingestedAt": "2026-12-23T20:30:31.191Z",
+          "statisticalChangeAt": "2026-12-23"
         },
         {
           "period": "2026 1774994400000",
-          "value": 5.5377,
-          "publishedAt": "2026-12-16",
+          "value": 5.5887,
+          "publishedAt": "2026-12-23",
           "provisional": false,
-          "revised": false,
-          "ingestedAt": "2026-12-16"
+          "revised": true,
+          "ingestedAt": "2026-12-23T20:30:31.191Z",
+          "statisticalChangeAt": "2026-12-23"
         },
         {
           "period": "2026 1782856800000",
-          "value": 5.7393,
-          "publishedAt": "2026-12-16",
+          "value": 5.9409,
+          "publishedAt": "2026-12-23",
           "provisional": false,
-          "revised": false,
-          "ingestedAt": "2026-12-16"
+          "revised": true,
+          "ingestedAt": "2026-12-23T20:30:31.191Z",
+          "statisticalChangeAt": "2026-12-23"
         },
         {
           "period": "2026 T1",
@@ -6842,7 +6874,7 @@
       "name": "PIB real · variación interanual acumulada",
       "unit": "%",
       "frequency": "Anual y trimestral",
-      "value": 0.6,
+      "value": 2.6764780146448786,
       "previousValue": 2.6,
       "status": "verificado",
       "sourceName": "INE · Contabilidad Nacional",
@@ -6859,8 +6891,8 @@
         "nextWindow": "Primer trimestre de 2027, según calendario del INE",
         "scheduleNote": "Avances y revisiones trimestrales"
       },
-      "period": "2026-Q3",
-      "publishedAt": "2026-12-18",
+      "period": "2026 T1–T3 acumulado",
+      "publishedAt": "2026-12-23",
       "observations": [
         {
           "period": "2000",
@@ -7773,23 +7805,6 @@
           "ingestedAt": "2026-12-18"
         },
         {
-          "period": "2026 T1–T3 acumulado",
-          "value": 2.6626045022322575,
-          "publishedAt": "2026-12-18",
-          "provisional": false,
-          "ingestedAt": "2026-12-18T20:35:30.171Z",
-          "revised": true,
-          "statisticalChangeAt": "2026-12-18"
-        },
-        {
-          "period": "2026 T3",
-          "value": 0.6,
-          "publishedAt": "2026-12-16",
-          "provisional": true,
-          "revised": false,
-          "ingestedAt": "2026-12-16"
-        },
-        {
           "period": "2026-Q1",
           "value": 2.6,
           "publishedAt": "2026-12-18",
@@ -7804,6 +7819,14 @@
           "ingestedAt": "2026-12-18"
         },
         {
+          "period": "2026 T3",
+          "value": 0.6,
+          "publishedAt": "2026-12-16",
+          "provisional": true,
+          "revised": false,
+          "ingestedAt": "2026-12-16"
+        },
+        {
           "period": "2026-Q3",
           "value": 0.6,
           "publishedAt": "2026-12-18",
@@ -7811,6 +7834,15 @@
           "ingestedAt": "2026-12-18T20:02:18.263Z",
           "revised": true,
           "statisticalChangeAt": "2026-12-18"
+        },
+        {
+          "period": "2026 T1–T3 acumulado",
+          "value": 2.6764780146448786,
+          "publishedAt": "2026-12-23",
+          "provisional": false,
+          "ingestedAt": "2026-12-23T20:30:31.192Z",
+          "revised": true,
+          "statisticalChangeAt": "2026-12-23"
         }
       ],
       "description": "Variación del producto interior bruto en volumen, descontando el efecto de los precios. Mide la evolución de la producción real de la economía.",
@@ -7864,212 +7896,680 @@
       },
       "observations": [
         {
-          "period": "2000",
-          "value": 4,
-          "publishedAt": "2000-11-30",
-          "officialPublishedAt": "2000-11-30",
+          "period": "1962",
+          "value": 0.4,
+          "publishedAt": "1962-01-01",
+          "officialPublishedAt": "1962-01-01",
           "provisional": false,
-          "source": "INE · tabla 76134"
+          "ingestedAt": "2026-12-23T20:30:31.196Z",
+          "revised": true,
+          "statisticalChangeAt": "1962-01-01"
+        },
+        {
+          "period": "1963",
+          "value": 10.4,
+          "publishedAt": "1963-01-01",
+          "officialPublishedAt": "1963-01-01",
+          "provisional": false,
+          "ingestedAt": "2026-12-23T20:30:31.196Z",
+          "revised": true,
+          "statisticalChangeAt": "1963-01-01"
+        },
+        {
+          "period": "1964",
+          "value": 5.1,
+          "publishedAt": "1964-01-01",
+          "officialPublishedAt": "1964-01-01",
+          "provisional": false,
+          "ingestedAt": "2026-12-23T20:30:31.196Z",
+          "revised": true,
+          "statisticalChangeAt": "1964-01-01"
+        },
+        {
+          "period": "1965",
+          "value": 14,
+          "publishedAt": "1965-01-01",
+          "officialPublishedAt": "1965-01-01",
+          "provisional": false,
+          "ingestedAt": "2026-12-23T20:30:31.195Z",
+          "revised": true,
+          "statisticalChangeAt": "1965-01-01"
+        },
+        {
+          "period": "1966",
+          "value": 8.1,
+          "publishedAt": "1966-01-01",
+          "officialPublishedAt": "1966-01-01",
+          "provisional": false,
+          "ingestedAt": "2026-12-23T20:30:31.195Z",
+          "revised": true,
+          "statisticalChangeAt": "1966-01-01"
+        },
+        {
+          "period": "1967",
+          "value": 5.5,
+          "publishedAt": "1967-01-01",
+          "officialPublishedAt": "1967-01-01",
+          "provisional": false,
+          "ingestedAt": "2026-12-23T20:30:31.195Z",
+          "revised": true,
+          "statisticalChangeAt": "1967-01-01"
+        },
+        {
+          "period": "1968",
+          "value": 6.8,
+          "publishedAt": "1968-01-01",
+          "officialPublishedAt": "1968-01-01",
+          "provisional": false,
+          "ingestedAt": "2026-12-23T20:30:31.195Z",
+          "revised": true,
+          "statisticalChangeAt": "1968-01-01"
+        },
+        {
+          "period": "1969",
+          "value": 2.4,
+          "publishedAt": "1969-01-01",
+          "officialPublishedAt": "1969-01-01",
+          "provisional": false,
+          "ingestedAt": "2026-12-23T20:30:31.195Z",
+          "revised": true,
+          "statisticalChangeAt": "1969-01-01"
+        },
+        {
+          "period": "1970",
+          "value": 4.2,
+          "publishedAt": "1970-01-01",
+          "officialPublishedAt": "1970-01-01",
+          "provisional": false,
+          "ingestedAt": "2026-12-23T20:30:31.195Z",
+          "revised": true,
+          "statisticalChangeAt": "1970-01-01"
+        },
+        {
+          "period": "1971",
+          "value": 7.4,
+          "publishedAt": "1970-12-31",
+          "officialPublishedAt": "1970-12-31",
+          "provisional": false,
+          "ingestedAt": "2026-12-23T20:30:31.195Z",
+          "revised": true,
+          "statisticalChangeAt": "1970-12-31"
+        },
+        {
+          "period": "1972",
+          "value": 8.6,
+          "publishedAt": "1972-01-31",
+          "officialPublishedAt": "1972-01-31",
+          "provisional": false,
+          "ingestedAt": "2026-12-23T20:30:31.195Z",
+          "revised": true,
+          "statisticalChangeAt": "1972-01-31"
+        },
+        {
+          "period": "1973",
+          "value": 8.1,
+          "publishedAt": "1972-12-31",
+          "officialPublishedAt": "1972-12-31",
+          "provisional": false,
+          "ingestedAt": "2026-12-23T20:30:31.195Z",
+          "revised": true,
+          "statisticalChangeAt": "1972-12-31"
+        },
+        {
+          "period": "1974",
+          "value": 14,
+          "publishedAt": "1973-12-31",
+          "officialPublishedAt": "1973-12-31",
+          "provisional": false,
+          "ingestedAt": "2026-12-23T20:30:31.195Z",
+          "revised": true,
+          "statisticalChangeAt": "1973-12-31"
+        },
+        {
+          "period": "1975",
+          "value": 18.8,
+          "publishedAt": "1974-12-31",
+          "officialPublishedAt": "1974-12-31",
+          "provisional": false,
+          "ingestedAt": "2026-12-23T20:30:31.195Z",
+          "revised": true,
+          "statisticalChangeAt": "1974-12-31"
+        },
+        {
+          "period": "1976",
+          "value": 13.9,
+          "publishedAt": "1975-12-31",
+          "officialPublishedAt": "1975-12-31",
+          "provisional": false,
+          "ingestedAt": "2026-12-23T20:30:31.195Z",
+          "revised": true,
+          "statisticalChangeAt": "1975-12-31"
+        },
+        {
+          "period": "1977",
+          "value": 22.2,
+          "publishedAt": "1976-12-31",
+          "officialPublishedAt": "1976-12-31",
+          "provisional": false,
+          "ingestedAt": "2026-12-23T20:30:31.195Z",
+          "revised": true,
+          "statisticalChangeAt": "1976-12-31"
+        },
+        {
+          "period": "1978",
+          "value": 24.4,
+          "publishedAt": "1977-12-31",
+          "officialPublishedAt": "1977-12-31",
+          "provisional": false,
+          "ingestedAt": "2026-12-23T20:30:31.195Z",
+          "revised": true,
+          "statisticalChangeAt": "1977-12-31"
+        },
+        {
+          "period": "1979",
+          "value": 16.7,
+          "publishedAt": "1978-12-31",
+          "officialPublishedAt": "1978-12-31",
+          "provisional": false,
+          "ingestedAt": "2026-12-23T20:30:31.195Z",
+          "revised": true,
+          "statisticalChangeAt": "1978-12-31"
+        },
+        {
+          "period": "1980",
+          "value": 16.8,
+          "publishedAt": "1979-12-31",
+          "officialPublishedAt": "1979-12-31",
+          "provisional": false,
+          "ingestedAt": "2026-12-23T20:30:31.195Z",
+          "revised": true,
+          "statisticalChangeAt": "1979-12-31"
+        },
+        {
+          "period": "1981",
+          "value": 14.4,
+          "publishedAt": "1980-12-31",
+          "officialPublishedAt": "1980-12-31",
+          "provisional": false,
+          "ingestedAt": "2026-12-23T20:30:31.195Z",
+          "revised": true,
+          "statisticalChangeAt": "1980-12-31"
+        },
+        {
+          "period": "1982",
+          "value": 14.5,
+          "publishedAt": "1981-12-31",
+          "officialPublishedAt": "1981-12-31",
+          "provisional": false,
+          "ingestedAt": "2026-12-23T20:30:31.195Z",
+          "revised": true,
+          "statisticalChangeAt": "1981-12-31"
+        },
+        {
+          "period": "1983",
+          "value": 13.6,
+          "publishedAt": "1982-12-31",
+          "officialPublishedAt": "1982-12-31",
+          "provisional": false,
+          "ingestedAt": "2026-12-23T20:30:31.195Z",
+          "revised": true,
+          "statisticalChangeAt": "1982-12-31"
+        },
+        {
+          "period": "1984",
+          "value": 12.1,
+          "publishedAt": "1983-12-31",
+          "officialPublishedAt": "1983-12-31",
+          "provisional": false,
+          "ingestedAt": "2026-12-23T20:30:31.195Z",
+          "revised": true,
+          "statisticalChangeAt": "1983-12-31"
+        },
+        {
+          "period": "1985",
+          "value": 9.4,
+          "publishedAt": "1984-12-31",
+          "officialPublishedAt": "1984-12-31",
+          "provisional": false,
+          "ingestedAt": "2026-12-23T20:30:31.195Z",
+          "revised": true,
+          "statisticalChangeAt": "1984-12-31"
+        },
+        {
+          "period": "1986",
+          "value": 9.3,
+          "publishedAt": "1985-12-31",
+          "officialPublishedAt": "1985-12-31",
+          "provisional": false,
+          "ingestedAt": "2026-12-23T20:30:31.195Z",
+          "revised": true,
+          "statisticalChangeAt": "1985-12-31"
+        },
+        {
+          "period": "1987",
+          "value": 6,
+          "publishedAt": "1987-01-31",
+          "officialPublishedAt": "1987-01-31",
+          "provisional": false,
+          "ingestedAt": "2026-12-23T20:30:31.195Z",
+          "revised": true,
+          "statisticalChangeAt": "1987-01-31"
+        },
+        {
+          "period": "1988",
+          "value": 4.5,
+          "publishedAt": "1987-12-31",
+          "officialPublishedAt": "1987-12-31",
+          "provisional": false,
+          "ingestedAt": "2026-12-23T20:30:31.195Z",
+          "revised": true,
+          "statisticalChangeAt": "1987-12-31"
+        },
+        {
+          "period": "1989",
+          "value": 6.4,
+          "publishedAt": "1988-12-31",
+          "officialPublishedAt": "1988-12-31",
+          "provisional": false,
+          "ingestedAt": "2026-12-23T20:30:31.195Z",
+          "revised": true,
+          "statisticalChangeAt": "1988-12-31"
+        },
+        {
+          "period": "1990",
+          "value": 6.7,
+          "publishedAt": "1989-12-31",
+          "officialPublishedAt": "1989-12-31",
+          "provisional": false,
+          "ingestedAt": "2026-12-23T20:30:31.195Z",
+          "revised": true,
+          "statisticalChangeAt": "1989-12-31"
+        },
+        {
+          "period": "1991",
+          "value": 6.7,
+          "publishedAt": "1990-12-31",
+          "officialPublishedAt": "1990-12-31",
+          "provisional": false,
+          "ingestedAt": "2026-12-23T20:30:31.195Z",
+          "revised": true,
+          "statisticalChangeAt": "1990-12-31"
+        },
+        {
+          "period": "1992",
+          "value": 6,
+          "publishedAt": "1991-12-31",
+          "officialPublishedAt": "1991-12-31",
+          "provisional": false,
+          "ingestedAt": "2026-12-23T20:30:31.195Z",
+          "revised": true,
+          "statisticalChangeAt": "1991-12-31"
+        },
+        {
+          "period": "1993",
+          "value": 4.7,
+          "publishedAt": "1992-12-31",
+          "officialPublishedAt": "1992-12-31",
+          "provisional": false,
+          "ingestedAt": "2026-12-23T20:30:31.195Z",
+          "revised": true,
+          "statisticalChangeAt": "1992-12-31"
+        },
+        {
+          "period": "1994",
+          "value": 5,
+          "publishedAt": "1994-02-28",
+          "officialPublishedAt": "1994-02-28",
+          "provisional": false,
+          "ingestedAt": "2026-12-23T20:30:31.195Z",
+          "revised": true,
+          "statisticalChangeAt": "1994-02-28"
+        },
+        {
+          "period": "1995",
+          "value": 4.4,
+          "publishedAt": "1994-12-31",
+          "officialPublishedAt": "1994-12-31",
+          "provisional": false,
+          "ingestedAt": "2026-12-23T20:30:31.194Z",
+          "revised": true,
+          "statisticalChangeAt": "1994-12-31"
+        },
+        {
+          "period": "1996",
+          "value": 3.9,
+          "publishedAt": "1995-12-31",
+          "officialPublishedAt": "1995-12-31",
+          "provisional": false,
+          "ingestedAt": "2026-12-23T20:30:31.194Z",
+          "revised": true,
+          "statisticalChangeAt": "1995-12-31"
+        },
+        {
+          "period": "1997",
+          "value": 2.9,
+          "publishedAt": "1996-12-31",
+          "officialPublishedAt": "1996-12-31",
+          "provisional": false,
+          "ingestedAt": "2026-12-23T20:30:31.194Z",
+          "revised": true,
+          "statisticalChangeAt": "1996-12-31"
+        },
+        {
+          "period": "1998",
+          "value": 2,
+          "publishedAt": "1997-12-31",
+          "officialPublishedAt": "1997-12-31",
+          "provisional": false,
+          "ingestedAt": "2026-12-23T20:30:31.194Z",
+          "revised": true,
+          "statisticalChangeAt": "1997-12-31"
+        },
+        {
+          "period": "1999",
+          "value": 1.5,
+          "publishedAt": "1998-12-31",
+          "officialPublishedAt": "1998-12-31",
+          "provisional": false,
+          "ingestedAt": "2026-12-23T20:30:31.194Z",
+          "revised": true,
+          "statisticalChangeAt": "1998-12-31"
+        },
+        {
+          "period": "2000",
+          "value": 2.9,
+          "publishedAt": "1999-12-31",
+          "officialPublishedAt": "1999-12-31",
+          "provisional": false,
+          "source": "INE · tabla 76134",
+          "ingestedAt": "2026-12-23T20:30:31.194Z",
+          "revised": true,
+          "statisticalChangeAt": "1999-12-31"
         },
         {
           "period": "2001",
-          "value": 2.7,
-          "publishedAt": "2001-11-30",
-          "officialPublishedAt": "2001-11-30",
+          "value": 3.7,
+          "publishedAt": "2000-12-31",
+          "officialPublishedAt": "2000-12-31",
           "provisional": false,
-          "source": "INE · tabla 76134"
+          "source": "INE · tabla 76134",
+          "ingestedAt": "2026-12-23T20:30:31.194Z",
+          "revised": true,
+          "statisticalChangeAt": "2000-12-31"
         },
         {
           "period": "2002",
-          "value": 4,
-          "publishedAt": "2002-11-30",
-          "officialPublishedAt": "2002-11-30",
+          "value": 3.1,
+          "publishedAt": "2002-02-28",
+          "officialPublishedAt": "2002-02-28",
           "provisional": false,
-          "source": "INE · tabla 76134"
+          "source": "INE · tabla 76134",
+          "ingestedAt": "2026-12-23T20:30:31.194Z",
+          "revised": true,
+          "statisticalChangeAt": "2002-02-28"
         },
         {
           "period": "2003",
-          "value": 2.6,
-          "publishedAt": "2003-11-30",
-          "officialPublishedAt": "2003-11-30",
+          "value": 3.7,
+          "publishedAt": "2002-12-31",
+          "officialPublishedAt": "2002-12-31",
           "provisional": false,
-          "source": "INE · tabla 76134"
+          "source": "INE · tabla 76134",
+          "ingestedAt": "2026-12-23T20:30:31.194Z",
+          "revised": true,
+          "statisticalChangeAt": "2002-12-31"
         },
         {
           "period": "2004",
-          "value": 3.2,
-          "publishedAt": "2004-11-30",
-          "officialPublishedAt": "2004-11-30",
+          "value": 2.3,
+          "publishedAt": "2003-12-31",
+          "officialPublishedAt": "2003-12-31",
           "provisional": false,
-          "source": "INE · tabla 76134"
+          "source": "INE · tabla 76134",
+          "ingestedAt": "2026-12-23T20:30:31.194Z",
+          "revised": true,
+          "statisticalChangeAt": "2003-12-31"
         },
         {
           "period": "2005",
-          "value": 3.7,
-          "publishedAt": "2005-11-30",
-          "officialPublishedAt": "2005-11-30",
+          "value": 3.1,
+          "publishedAt": "2004-12-31",
+          "officialPublishedAt": "2004-12-31",
           "provisional": false,
-          "source": "INE · tabla 76134"
+          "source": "INE · tabla 76134",
+          "ingestedAt": "2026-12-23T20:30:31.194Z",
+          "revised": true,
+          "statisticalChangeAt": "2004-12-31"
         },
         {
           "period": "2006",
-          "value": 2.7,
-          "publishedAt": "2006-11-30",
-          "officialPublishedAt": "2006-11-30",
+          "value": 4.2,
+          "publishedAt": "2005-12-31",
+          "officialPublishedAt": "2005-12-31",
           "provisional": false,
-          "source": "INE · tabla 76134"
+          "source": "INE · tabla 76134",
+          "ingestedAt": "2026-12-23T20:30:31.194Z",
+          "revised": true,
+          "statisticalChangeAt": "2005-12-31"
         },
         {
           "period": "2007",
-          "value": 4.2,
-          "publishedAt": "2007-11-30",
-          "officialPublishedAt": "2007-11-30",
+          "value": 2.4,
+          "publishedAt": "2007-01-31",
+          "officialPublishedAt": "2007-01-31",
           "provisional": false,
-          "source": "INE · tabla 76134"
+          "source": "INE · tabla 76134",
+          "ingestedAt": "2026-12-23T20:30:31.194Z",
+          "revised": true,
+          "statisticalChangeAt": "2007-01-31"
         },
         {
           "period": "2008",
-          "value": 1.4,
-          "publishedAt": "2008-11-30",
-          "officialPublishedAt": "2008-11-30",
+          "value": 4.3,
+          "publishedAt": "2007-12-31",
+          "officialPublishedAt": "2007-12-31",
           "provisional": false,
-          "source": "INE · tabla 76134"
+          "source": "INE · tabla 76134",
+          "ingestedAt": "2026-12-23T20:30:31.194Z",
+          "revised": true,
+          "statisticalChangeAt": "2007-12-31"
         },
         {
           "period": "2009",
           "value": 0.8,
-          "publishedAt": "2009-11-30",
-          "officialPublishedAt": "2009-11-30",
+          "publishedAt": "2008-12-31",
+          "officialPublishedAt": "2008-12-31",
           "provisional": false,
-          "source": "INE · tabla 76134"
+          "source": "INE · tabla 76134",
+          "ingestedAt": "2026-12-23T20:30:31.194Z",
+          "revised": true,
+          "statisticalChangeAt": "2008-12-31"
         },
         {
           "period": "2010",
-          "value": 3,
-          "publishedAt": "2010-11-30",
-          "officialPublishedAt": "2010-11-30",
+          "value": 1,
+          "publishedAt": "2009-12-31",
+          "officialPublishedAt": "2009-12-31",
           "provisional": false,
-          "source": "INE · tabla 76134"
+          "source": "INE · tabla 76134",
+          "ingestedAt": "2026-12-23T20:30:31.194Z",
+          "revised": true,
+          "statisticalChangeAt": "2009-12-31"
         },
         {
           "period": "2011",
-          "value": 2.4,
-          "publishedAt": "2011-11-30",
-          "officialPublishedAt": "2011-11-30",
+          "value": 3.3,
+          "publishedAt": "2010-12-31",
+          "officialPublishedAt": "2010-12-31",
           "provisional": false,
-          "source": "INE · tabla 76134"
+          "source": "INE · tabla 76134",
+          "ingestedAt": "2026-12-23T20:30:31.194Z",
+          "revised": true,
+          "statisticalChangeAt": "2010-12-31"
         },
         {
           "period": "2012",
-          "value": 2.9,
-          "publishedAt": "2012-11-30",
-          "officialPublishedAt": "2012-11-30",
+          "value": 2,
+          "publishedAt": "2012-01-31",
+          "officialPublishedAt": "2012-01-31",
           "provisional": false,
-          "source": "INE · tabla 76134"
+          "source": "INE · tabla 76134",
+          "ingestedAt": "2026-12-23T20:30:31.194Z",
+          "revised": true,
+          "statisticalChangeAt": "2012-01-31"
         },
         {
           "period": "2013",
-          "value": 0.3,
-          "publishedAt": "2013-11-30",
-          "officialPublishedAt": "2013-11-30",
+          "value": 2.7,
+          "publishedAt": "2012-12-31",
+          "officialPublishedAt": "2012-12-31",
           "provisional": false,
-          "source": "INE · tabla 76134"
+          "source": "INE · tabla 76134",
+          "ingestedAt": "2026-12-23T20:30:31.194Z",
+          "revised": true,
+          "statisticalChangeAt": "2012-12-31"
         },
         {
           "period": "2014",
-          "value": -1,
-          "publishedAt": "2014-11-30",
-          "officialPublishedAt": "2014-11-30",
+          "value": 0.2,
+          "publishedAt": "2013-12-31",
+          "officialPublishedAt": "2013-12-31",
           "provisional": false,
-          "source": "INE · tabla 76134"
+          "source": "INE · tabla 76134",
+          "ingestedAt": "2026-12-23T20:30:31.194Z",
+          "revised": true,
+          "statisticalChangeAt": "2013-12-31"
         },
         {
           "period": "2015",
-          "value": 0,
-          "publishedAt": "2015-11-30",
-          "officialPublishedAt": "2015-11-30",
+          "value": -1.3,
+          "publishedAt": "2014-12-31",
+          "officialPublishedAt": "2014-12-31",
           "provisional": false,
-          "source": "INE · tabla 76134"
+          "source": "INE · tabla 76134",
+          "ingestedAt": "2026-12-23T20:30:31.194Z",
+          "revised": true,
+          "statisticalChangeAt": "2014-12-31"
         },
         {
           "period": "2016",
-          "value": 1.6,
-          "publishedAt": "2016-11-30",
-          "officialPublishedAt": "2016-11-30",
+          "value": -0.3,
+          "publishedAt": "2015-12-31",
+          "officialPublishedAt": "2015-12-31",
           "provisional": false,
-          "source": "INE · tabla 76134"
+          "source": "INE · tabla 76134",
+          "ingestedAt": "2026-12-23T20:30:31.194Z",
+          "revised": true,
+          "statisticalChangeAt": "2015-12-31"
         },
         {
           "period": "2017",
-          "value": 1.1,
-          "publishedAt": "2017-11-30",
-          "officialPublishedAt": "2017-11-30",
+          "value": 3,
+          "publishedAt": "2017-01-31",
+          "officialPublishedAt": "2017-01-31",
           "provisional": false,
-          "source": "INE · tabla 76134"
+          "source": "INE · tabla 76134",
+          "ingestedAt": "2026-12-23T20:30:31.194Z",
+          "revised": true,
+          "statisticalChangeAt": "2017-01-31"
         },
         {
           "period": "2018",
-          "value": 1.2,
-          "publishedAt": "2018-11-30",
-          "officialPublishedAt": "2018-11-30",
+          "value": 0.6,
+          "publishedAt": "2017-12-31",
+          "officialPublishedAt": "2017-12-31",
           "provisional": false,
-          "source": "INE · tabla 76134"
+          "source": "INE · tabla 76134",
+          "ingestedAt": "2026-12-23T20:30:31.194Z",
+          "revised": true,
+          "statisticalChangeAt": "2017-12-31"
         },
         {
           "period": "2019",
-          "value": 0.8,
-          "publishedAt": "2019-11-30",
-          "officialPublishedAt": "2019-11-30",
+          "value": 1,
+          "publishedAt": "2018-12-31",
+          "officialPublishedAt": "2018-12-31",
           "provisional": false,
-          "source": "INE · tabla 76134"
+          "source": "INE · tabla 76134",
+          "ingestedAt": "2026-12-23T20:30:31.193Z",
+          "revised": true,
+          "statisticalChangeAt": "2018-12-31"
         },
         {
           "period": "2020",
-          "value": -0.5,
-          "publishedAt": "2020-11-30",
-          "officialPublishedAt": "2020-11-30",
+          "value": 1.1,
+          "publishedAt": "2019-12-31",
+          "officialPublishedAt": "2019-12-31",
           "provisional": false,
-          "source": "INE · tabla 76134"
+          "source": "INE · tabla 76134",
+          "ingestedAt": "2026-12-23T20:30:31.193Z",
+          "revised": true,
+          "statisticalChangeAt": "2019-12-31"
         },
         {
           "period": "2021",
-          "value": 6.5,
-          "publishedAt": "2021-11-30",
-          "officialPublishedAt": "2021-11-30",
+          "value": 0.5,
+          "publishedAt": "2020-12-31",
+          "officialPublishedAt": "2020-12-31",
           "provisional": false,
-          "source": "INE · tabla 76134"
+          "source": "INE · tabla 76134",
+          "ingestedAt": "2026-12-23T20:30:31.193Z",
+          "revised": true,
+          "statisticalChangeAt": "2020-12-31"
         },
         {
           "period": "2022",
-          "value": 5.7,
-          "publishedAt": "2022-11-30",
-          "officialPublishedAt": "2022-11-30",
+          "value": 6.1,
+          "publishedAt": "2021-12-31",
+          "officialPublishedAt": "2021-12-31",
           "provisional": false,
-          "source": "INE · tabla 76134"
+          "source": "INE · tabla 76134",
+          "ingestedAt": "2026-12-23T20:30:31.193Z",
+          "revised": true,
+          "statisticalChangeAt": "2021-12-31"
         },
         {
           "period": "2023",
-          "value": 3.1,
-          "publishedAt": "2023-11-30",
-          "officialPublishedAt": "2023-11-30",
+          "value": 5.9,
+          "publishedAt": "2022-12-31",
+          "officialPublishedAt": "2022-12-31",
           "provisional": false,
-          "source": "INE · tabla 76134"
+          "source": "INE · tabla 76134",
+          "ingestedAt": "2026-12-23T20:30:31.193Z",
+          "revised": true,
+          "statisticalChangeAt": "2022-12-31"
         },
         {
           "period": "2024",
-          "value": 2.8,
-          "publishedAt": "2024-11-30",
-          "officialPublishedAt": "2024-11-30",
+          "value": 3.4,
+          "publishedAt": "2023-12-31",
+          "officialPublishedAt": "2023-12-31",
           "provisional": false,
-          "source": "INE · tabla 76134"
+          "source": "INE · tabla 76134",
+          "ingestedAt": "2026-12-23T20:30:31.193Z",
+          "revised": true,
+          "statisticalChangeAt": "2023-12-31"
         },
         {
           "period": "2025",
           "value": 2.9,
-          "publishedAt": "2025-11-30",
-          "officialPublishedAt": "2025-11-30",
+          "publishedAt": "2024-12-31",
+          "officialPublishedAt": "2024-12-31",
           "provisional": false,
-          "source": "INE · tabla 76134"
+          "source": "INE · tabla 76134",
+          "ingestedAt": "2026-12-23T20:30:31.193Z",
+          "revised": true,
+          "statisticalChangeAt": "2024-12-31"
+        },
+        {
+          "period": "2026",
+          "value": 2.3,
+          "publishedAt": "2026-01-31",
+          "officialPublishedAt": "2026-01-31",
+          "provisional": false,
+          "ingestedAt": "2026-12-23T20:30:31.193Z",
+          "revised": true,
+          "statisticalChangeAt": "2026-01-31"
         },
         {
           "period": "Noviembre de 2026",
