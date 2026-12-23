@@ -1,5 +1,6 @@
 import fs from "node:fs/promises";
 import { inflateRawSync } from "node:zlib";
+import { PDFParse } from "pdf-parse";
 import { mergeIndicatorDataset } from "./indicator-history.mjs";
 import { mergeFinancialAnnualObservations } from "./financial-autonomy-adapter.mjs";
 const DATA = "public/data/socioeconomic-indicators.json";
@@ -60,11 +61,28 @@ async function fetchOfficialPageValue(indicator, pattern, label) {
   ];
 }
 async function fetchSepe(indicator) {
-  return fetchOfficialPageValue(
-    indicator,
-    /se sit[uú]a en\s*([\d.]+)/i,
-    "SEPE",
-  );
+  const indexUrl = "https://www.sepe.es/HomeSepe/que-es-el-sepe/estadisticas/datos-avance/paro.html";
+  const index = await fetch(indexUrl, { headers: { "user-agent": "Mozilla/5.0" } });
+  if (!index.ok) throw new Error(`SEPE: índice HTTP ${index.status}`);
+  const html = await index.text();
+  const hrefs = [...html.matchAll(/href=["']([^"']+evolparo\.pdf)["']/gi)].map((m) => new URL(m[1], indexUrl).href);
+  const pdfUrl = hrefs[0];
+  if (!pdfUrl) throw new Error("SEPE: no se encontró el PDF nacional en el índice oficial");
+  const pdf = await fetch(pdfUrl, { headers: { "user-agent": "Mozilla/5.0" } });
+  if (!pdf.ok) throw new Error(`SEPE: PDF HTTP ${pdf.status}`);
+  const parser = new PDFParse({ data: Buffer.from(await pdf.arrayBuffer()) });
+  const text = (await parser.getText()).text.replace(/\s+/g, " ");
+  await parser.destroy();
+  const years = [...text.matchAll(/AÑO\s+(20\d{2})/gi)].map((m) => Number(m[1]));
+  const latestYear = Math.max(...years);
+  if (!Number.isFinite(latestYear)) throw new Error("SEPE: el PDF no contiene años identificables");
+  const months = "ENERO|FEBRERO|MARZO|ABRIL|MAYO|JUNIO|JULIO|AGOSTO|SEPTIEMBRE|OCTUBRE|NOVIEMBRE|DICIEMBRE";
+  const rowPattern = new RegExp(`(${months})\\s+([\\d.]+)\\s+[-\\d,]+\\s+[-\\d,]+\\s+([\\d.]+)`, "gi");
+  let latest = null;
+  for (const match of text.matchAll(rowPattern)) latest = { month: match[1], value: Number(match[3].replace(/\./g, "")) };
+  if (!latest || !Number.isFinite(latest.value)) throw new Error("SEPE: no se encontró el último total nacional en el PDF");
+  const monthNumber = { ENERO: "01", FEBRERO: "02", MARZO: "03", ABRIL: "04", MAYO: "05", JUNIO: "06", JULIO: "07", AGOSTO: "08", SEPTIEMBRE: "09", OCTUBRE: "10", NOVIEMBRE: "11", DICIEMBRE: "12" }[latest.month.toUpperCase()];
+  return [{ period: `${latest.month[0]}${latest.month.slice(1).toLowerCase()} de ${latestYear}`, value: latest.value, publishedAt: new Date().toISOString().slice(0, 10), officialPublishedAt: new Date().toISOString().slice(0, 10), provisional: false, sourceUrl: pdfUrl }];
 }
 function zipEntry(buffer, filename) {
   const bytes = new Uint8Array(buffer);
@@ -105,7 +123,7 @@ async function fetchAffiliationHistory() {
   const index = await fetch(indexUrl, { headers: { "user-agent": "Mozilla/5.0" } });
   if (!index.ok) throw new Error(`Seguridad Social: índice XLSX HTTP ${index.status}`);
   const html = await index.text();
-  const links = [...html.matchAll(/href=["']([^"']+\.xlsx[^"']*)["']/gi)].map((m) => decodeURIComponent(m[1].replace(/&amp;/g, "&")));
+  const links = [...html.matchAll(/href=["']([^"']+\.xlsx[^"']*)["']/gi)].map((m) => new URL(decodeURIComponent(m[1].replace(/&amp;/g, "&")), indexUrl).href);
   const preferred = links.find((url) => /serie.{0,80}afiliaci[oó]n|afiliaci[oó]n.{0,80}serie/i.test(url)) || "https://www.seg-social.es/wps/wcm/connect/wss/5ccf558a-868f-48b3-b832-04fe9f524960/19_Serie+afiliaci%C3%B3n+media+por+reg%C3%ADmenes+%28Total+Sistema%29.xlsx?MOD=AJPERES";
   const response = await fetch(preferred, { headers: { "user-agent": "Mozilla/5.0" } });
   if (!response.ok) throw new Error(`Seguridad Social: XLSX HTTP ${response.status}`);
@@ -120,7 +138,11 @@ async function fetchSeguridadSocial(indicator) {
   const indexText = await index.text();
   const links = [...indexText.matchAll(/href=["']([^"']*afiliaci[^"']*20\d{2})["']/gi)]
     .map((match) => decodeURIComponent(match[1].replace(/&amp;/g, "&")));
-  const articleUrl = links.find((url) => /afiliaci[oó]n-(?:enero|febrero|marzo|abril|mayo|junio|julio|agosto|septiembre|octubre|noviembre|diciembre)-20\d{2}/i.test(url));
+  const months = { enero: 1, febrero: 2, marzo: 3, abril: 4, mayo: 5, junio: 6, julio: 7, agosto: 8, septiembre: 9, octubre: 10, noviembre: 11, diciembre: 12 };
+  const articleUrl = links.filter((url) => /afiliaci[oó]n-(?:enero|febrero|marzo|abril|mayo|junio|julio|agosto|septiembre|octubre|noviembre|diciembre)-20\d{2}/i.test(url)).sort((a, b) => {
+    const key = (url) => { const m = url.match(/afiliaci[oó]n-([a-záéíóú]+)-(20\d{2})/i); return m ? Number(m[2]) * 100 + (months[m[1].toLowerCase()] || 0) : 0; };
+    return key(b) - key(a);
+  })[0];
   if (!articleUrl) throw new Error("Seguridad Social: no se encontró la última publicación de afiliación");
   const response = await fetch(articleUrl, { headers: { "user-agent": "Mozilla/5.0" } });
   if (!response.ok) throw new Error("Seguridad Social: publicación no disponible");
@@ -614,6 +636,16 @@ for (const indicator of dataset.indicators) {
   }
 }
 const merged = mergeIndicatorDataset(dataset, incoming);
+for (const id of ["paro-registrado", "afiliacion"]) {
+  const latest = incoming[id]?.at(-1);
+  const item = merged.indicators.find((indicator) => indicator.id === id);
+  if (latest && item) {
+    item.value = latest.value;
+    item.period = latest.period;
+    item.publishedAt = latest.publishedAt;
+    if (latest.sourceUrl) item.sourceUrl = latest.sourceUrl;
+  }
+}
 await fs.writeFile(DATA, JSON.stringify(merged, null, 2) + "\n");
 if (errors.length) console.warn(JSON.stringify({ checked, errors }, null, 2));
 console.log(
