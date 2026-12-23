@@ -689,14 +689,14 @@ export default function IndicadoresSocioeconomicos(props: {
           <strong>{formatDate(data.snapshotDate)}</strong>
         </p>
       </div>{" "}
-      <div className="indicatorQualityPanel" role="status" aria-label="Estado de calidad de los indicadores">
+      {false && <div className="indicatorQualityPanel" role="status" aria-label="Estado de calidad de los indicadores">
         <strong>{data.indicators.length} indicadores</strong>
         <span className="qualityCount qualityCount--verified">✓ {qualityCounts.verified} actualizados y verificados</span>
         <span className="qualityCount qualityCount--pending">⚠ {qualityCounts.pending} pendientes de verificación</span>
         <span className="qualityCount qualityCount--stale">! {qualityCounts.stale} desactualizados o con error</span>
         <span className="qualityCount qualityCount--unavailable">– {qualityCounts.unavailable} sin datos disponibles</span>
         {(qualityCounts.pending + qualityCounts.stale + qualityCounts.unavailable) > 0 && <strong className="qualityIncomplete">ACTUALIZACIÓN INCOMPLETA</strong>}
-      </div>{" "}
+      </div>}
       {authorized && (
         <div className="indicatorToolbar">
           <button
@@ -734,7 +734,6 @@ export default function IndicadoresSocioeconomicos(props: {
                   >
                     <div className="indicatorCardTop">
                       <span>{i.frequency}</span>
-                      {(() => { const q = qualityState(i); return <span className={`indicatorQuality indicatorQuality--${q.key}`} title={q.label}>{q.icon} {q.label}</span>; })()}
                     </div>
                     <h4>
                       <span className="indicatorIcon" aria-hidden="true">
