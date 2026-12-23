@@ -448,9 +448,10 @@ async function fetchIpcAnnual(indicator) {
   const annualSeries = series.find((item) => /Nacional\. Índice general\. Variación anual/i.test(item.Nombre || ""));
   if (annualSeries?.Data?.length) {
     const months = ["", "enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre", "octubre", "noviembre", "diciembre"];
-    const rows = annualSeries.Data.map((item) => ({ period: String(item.Anyo), value: Number(item.Valor), publishedAt: new Date(item.Fecha).toISOString().slice(0, 10), officialPublishedAt: new Date(item.Fecha).toISOString().slice(0, 10), provisional: false })).filter((row) => /^\d{4}$/.test(row.period) && Number.isFinite(row.value));
+    const dateOf = (item) => { const date = new Date(item.Fecha || item.fecha || `${item.Anyo || 2000}-01-01`); return Number.isNaN(date.getTime()) ? new Date().toISOString().slice(0, 10) : date.toISOString().slice(0, 10); };
+    const rows = annualSeries.Data.map((item) => ({ period: String(item.Anyo), value: Number(item.Valor), publishedAt: dateOf(item), officialPublishedAt: dateOf(item), provisional: false })).filter((row) => /^\d{4}$/.test(row.period) && Number.isFinite(row.value));
     const latest = annualSeries.Data[0];
-    if (latest) rows.push({ period: `${months[latest.FK_Periodo] || "mes"} de ${latest.Anyo}`, value: Number(latest.Valor), publishedAt: new Date(latest.Fecha).toISOString().slice(0, 10), officialPublishedAt: new Date(latest.Fecha).toISOString().slice(0, 10), provisional: false });
+    if (latest) rows.push({ period: `${months[latest.FK_Periodo] || "mes"} de ${latest.Anyo}`, value: Number(latest.Valor), publishedAt: dateOf(latest), officialPublishedAt: dateOf(latest), provisional: false });
     return rows;
   }
   // Discover the latest definitive INE release instead of relying on a fixed month.
