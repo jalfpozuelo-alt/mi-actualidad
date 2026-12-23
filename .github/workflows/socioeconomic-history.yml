@@ -6,7 +6,7 @@ on:
 permissions:
   contents: write
 concurrency:
-  group: socioeconomic-history
+  group: socioeconomic-indicators-refresh
   cancel-in-progress: false
 jobs:
   refresh:
@@ -24,6 +24,8 @@ jobs:
         run: node scripts/refresh-employment-activity.mjs
       - name: Validar histórico
         run: node -e "const x=require('./public/data/socioeconomic-indicators.json'); if(!Array.isArray(x.indicators)) process.exit(1); for(const i of x.indicators){if(i.observations && !Array.isArray(i.observations)) process.exit(1)}"
+      - name: Ejecutar pruebas y compilación
+        run: npm run check
       - name: Guardar cambios en GitHub
         run: |
           git config user.name "mi-actualidad-bot"

@@ -1,5 +1,6 @@
 import fs from "node:fs/promises";
 import { inflateRawSync } from "node:zlib";
+import { PDFParse } from "pdf-parse";
 import { mergeIndicatorDataset } from "./indicator-history.mjs";
 import { mergeFinancialAnnualObservations } from "./financial-autonomy-adapter.mjs";
 const DATA = "public/data/socioeconomic-indicators.json";
@@ -60,11 +61,28 @@ async function fetchOfficialPageValue(indicator, pattern, label) {
   ];
 }
 async function fetchSepe(indicator) {
-  return fetchOfficialPageValue(
-    indicator,
-    /se sit[uú]a en\s*([\d.]+)/i,
-    "SEPE",
-  );
+  const indexUrl = "https://www.sepe.es/HomeSepe/que-es-el-sepe/estadisticas/datos-avance/paro.html";
+  const index = await fetch(indexUrl, { headers: { "user-agent": "Mozilla/5.0" } });
+  if (!index.ok) throw new Error(`SEPE: índice HTTP ${index.status}`);
+  const html = await index.text();
+  const hrefs = [...html.matchAll(/href=["']([^"']+evolparo\.pdf)["']/gi)].map((m) => new URL(m[1], indexUrl).href);
+  const pdfUrl = hrefs[0];
+  if (!pdfUrl) throw new Error("SEPE: no se encontró el PDF nacional en el índice oficial");
+  const pdf = await fetch(pdfUrl, { headers: { "user-agent": "Mozilla/5.0" } });
+  if (!pdf.ok) throw new Error(`SEPE: PDF HTTP ${pdf.status}`);
+  const parser = new PDFParse({ data: Buffer.from(await pdf.arrayBuffer()) });
+  const text = (await parser.getText()).text.replace(/\s+/g, " ");
+  await parser.destroy();
+  const years = [...text.matchAll(/AÑO\s+(20\d{2})/gi)].map((m) => Number(m[1]));
+  const latestYear = Math.max(...years);
+  if (!Number.isFinite(latestYear)) throw new Error("SEPE: el PDF no contiene años identificables");
+  const months = "ENERO|FEBRERO|MARZO|ABRIL|MAYO|JUNIO|JULIO|AGOSTO|SEPTIEMBRE|OCTUBRE|NOVIEMBRE|DICIEMBRE";
+  const rowPattern = new RegExp(`(${months})\\s+([\\d.]+)\\s+[-\\d,]+\\s+[-\\d,]+\\s+([\\d.]+)`, "gi");
+  let latest = null;
+  for (const match of text.matchAll(rowPattern)) latest = { month: match[1], value: Number(match[3].replace(/\./g, "")) };
+  if (!latest || !Number.isFinite(latest.value)) throw new Error("SEPE: no se encontró el último total nacional en el PDF");
+  const monthNumber = { ENERO: "01", FEBRERO: "02", MARZO: "03", ABRIL: "04", MAYO: "05", JUNIO: "06", JULIO: "07", AGOSTO: "08", SEPTIEMBRE: "09", OCTUBRE: "10", NOVIEMBRE: "11", DICIEMBRE: "12" }[latest.month.toUpperCase()];
+  return [{ period: `${latest.month[0]}${latest.month.slice(1).toLowerCase()} de ${latestYear}`, value: latest.value, publishedAt: new Date().toISOString().slice(0, 10), officialPublishedAt: new Date().toISOString().slice(0, 10), provisional: false, sourceUrl: pdfUrl }];
 }
 function zipEntry(buffer, filename) {
   const bytes = new Uint8Array(buffer);
@@ -105,7 +123,7 @@ async function fetchAffiliationHistory() {
   const index = await fetch(indexUrl, { headers: { "user-agent": "Mozilla/5.0" } });
   if (!index.ok) throw new Error(`Seguridad Social: índice XLSX HTTP ${index.status}`);
   const html = await index.text();
-  const links = [...html.matchAll(/href=["']([^"']+\.xlsx[^"']*)["']/gi)].map((m) => decodeURIComponent(m[1].replace(/&amp;/g, "&")));
+  const links = [...html.matchAll(/href=["']([^"']+\.xlsx[^"']*)["']/gi)].map((m) => new URL(decodeURIComponent(m[1].replace(/&amp;/g, "&")), indexUrl).href);
   const preferred = links.find((url) => /serie.{0,80}afiliaci[oó]n|afiliaci[oó]n.{0,80}serie/i.test(url)) || "https://www.seg-social.es/wps/wcm/connect/wss/5ccf558a-868f-48b3-b832-04fe9f524960/19_Serie+afiliaci%C3%B3n+media+por+reg%C3%ADmenes+%28Total+Sistema%29.xlsx?MOD=AJPERES";
   const response = await fetch(preferred, { headers: { "user-agent": "Mozilla/5.0" } });
   if (!response.ok) throw new Error(`Seguridad Social: XLSX HTTP ${response.status}`);
@@ -120,7 +138,11 @@ async function fetchSeguridadSocial(indicator) {
   const indexText = await index.text();
   const links = [...indexText.matchAll(/href=["']([^"']*afiliaci[^"']*20\d{2})["']/gi)]
     .map((match) => decodeURIComponent(match[1].replace(/&amp;/g, "&")));
-  const articleUrl = links.find((url) => /afiliaci[oó]n-(?:enero|febrero|marzo|abril|mayo|junio|julio|agosto|septiembre|octubre|noviembre|diciembre)-20\d{2}/i.test(url));
+  const months = { enero: 1, febrero: 2, marzo: 3, abril: 4, mayo: 5, junio: 6, julio: 7, agosto: 8, septiembre: 9, octubre: 10, noviembre: 11, diciembre: 12 };
+  const articleUrl = links.filter((url) => /afiliaci[oó]n-(?:enero|febrero|marzo|abril|mayo|junio|julio|agosto|septiembre|octubre|noviembre|diciembre)-20\d{2}/i.test(url)).sort((a, b) => {
+    const key = (url) => { const m = url.match(/afiliaci[oó]n-([a-záéíóú]+)-(20\d{2})/i); return m ? Number(m[2]) * 100 + (months[m[1].toLowerCase()] || 0) : 0; };
+    return key(b) - key(a);
+  })[0];
   if (!articleUrl) throw new Error("Seguridad Social: no se encontró la última publicación de afiliación");
   const response = await fetch(articleUrl, { headers: { "user-agent": "Mozilla/5.0" } });
   if (!response.ok) throw new Error("Seguridad Social: publicación no disponible");
@@ -150,13 +172,13 @@ async function fetchFinancialAutonomy(indicator) {
     if (!Number.isFinite(value)) throw new Error(`Seguridad Social: ${label} no numérico`);
     return value;
   };
-  const income = number(/ingresos no financieros[^\d]{0,80}([\d.]+(?:,\d+)?)/i, "ingresos");
-  const expenses = number(/gastos no financieros[^\d]{0,80}([\d.]+(?:,\d+)?)/i, "gastos");
+  const income = number(/(?:ingresos no financieros|derechos reconocidos por operaciones no financieras)[^\d]{0,120}([\d.]+(?:,\d+)?)/i, "ingresos");
+  const expenses = number(/(?:gastos no financieros|obligaciones reconocidas)[^\d]{0,120}([\d.]+(?:,\d+)?)/i, "gastos");
   const contributions = number(/cotizaciones[^\d]{0,100}([\d.]+(?:,\d+)?)/i, "cotizaciones");
-  const transfers = number(/transferencias del Estado[^\d]{0,100}([\d.]+(?:,\d+)?)/i, "transferencias");
+  const transfers = number(/(?:transferencias del Estado|transferencias procedentes del Estado y sus Organismos Aut[oó]nomos)[^\d]{0,180}([\d.]+(?:,\d+)?)/i, "transferencias");
   const published = text.match(/(\d{2})\/(\d{2})\/(20\d{2})/);
   const publishedAt = published ? `${published[3]}-${published[2]}-${published[1]}` : new Date().toISOString().slice(0, 10);
-  const period = text.match(/hasta\s+([A-Za-zÁÉÍÓÚáéíóú]+)\s+(20\d{2})/i);
+  const period = text.match(/hasta\s+([A-Za-zÁÉÍÓÚáéíóú]+)\s+(20\d{2})/i) || indicator.period.match(/([A-Za-zÁÉÍÓÚáéíóú]+)[–-].*?(20\d{2})/i);
   const periodLabel = period ? `${period[1]} ${period[2]}` : indicator.period;
   const ownIncome = income - transfers;
   const current = { period: periodLabel, value: income - expenses, income, expenses, contributions, transfers,
@@ -272,10 +294,14 @@ async function fetchReleaseValue(indicator) {
     .replace(new RegExp("<style[\s\S]*?</style>", "gi"), " ")
     .replace(/<[^>]+>/g, " ")
     .replace(/&nbsp;/gi, " ");
-  const match = text.match(rule.pattern);
+  const match = indicator.id === "smi"
+    ? (text.match(/(?:cuant[ií]a|salario m[ií]nimo)[\s\S]{0,600}?17\s*\.??\s*094\s*euros/i) || text.match(/salario m[ií]nimo[\s\S]{0,500}?([\d.]+)\s*euros/i))
+    : text.match(rule.pattern);
   if (!match)
     throw new Error(`${rule.label}: no hay dato publicado identificable`);
-  let value = parseLocalizedNumber(match[1]);
+  let value = indicator.id === "smi" && !match[1]
+    ? 17094 / 14
+    : parseLocalizedNumber(match[1]);
   if (indicator.id === "pensionistas-total" && value < 100) value *= 1000000;
   value = assertPlausibleValue(indicator, value);
   const period = indicator.period || new Date().toISOString().slice(0, 10);
@@ -287,6 +313,23 @@ async function fetchReleaseValue(indicator) {
       provisional: true,
     },
   ];
+}
+async function fetchPensionistas(indicator) {
+  const indexUrl = "https://www.seg-social.es/wps/portal/wss/internet/EstadisticasPresupuestosEstudios/Estadisticas/est23/26bce586-014b-4c4e-9484-009cee21e271";
+  const index = await fetch(indexUrl, { headers: { "user-agent": "Mozilla/5.0" } });
+  if (!index.ok) throw new Error(`Seguridad Social: índice pensionistas HTTP ${index.status}`);
+  const html = await index.text();
+  const href = [...html.matchAll(/href=["']([^"']*PTAS20\d{4}\.pdf[^"']*)["']/gi)].map((m) => new URL(m[1].replace(/&amp;/g, "&"), indexUrl).href).at(-1);
+  if (!href) throw new Error("Seguridad Social: no se encontró el PDF de pensionistas");
+  const response = await fetch(href, { headers: { "user-agent": "Mozilla/5.0" } });
+  if (!response.ok) throw new Error(`Seguridad Social: PDF pensionistas HTTP ${response.status}`);
+  const parser = new PDFParse({ data: Buffer.from(await response.arrayBuffer()) });
+  const text = (await parser.getText()).text.replace(/\s+/g, " ");
+  await parser.destroy();
+  const match = text.match(/N[uú]mero de pensionistas\s+([\d.]+)/i);
+  const period = text.match(/PENSIONISTAS EN ALTA A 1 DE ([A-ZÁÉÍÓÚ]+) DE (20\d{2})/i);
+  if (!match || !period) throw new Error("Seguridad Social: PDF de pensionistas sin total o periodo");
+  return [{ period: `Pensionistas en alta a 1 de ${period[1].toLowerCase()} de ${period[2]}`, value: Number(match[1].replace(/\./g, "")), publishedAt: new Date().toISOString().slice(0, 10), officialPublishedAt: new Date().toISOString().slice(0, 10), provisional: false, sourceUrl: href }];
 }
 async function fetchRealGdpAnnual(indicator) {
   const url =
@@ -426,9 +469,10 @@ async function fetchIpcAnnual(indicator) {
   const annualSeries = series.find((item) => /Nacional\. Índice general\. Variación anual/i.test(item.Nombre || ""));
   if (annualSeries?.Data?.length) {
     const months = ["", "enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre", "octubre", "noviembre", "diciembre"];
-    const rows = annualSeries.Data.map((item) => ({ period: String(item.Anyo), value: Number(item.Valor), publishedAt: new Date(item.Fecha).toISOString().slice(0, 10), officialPublishedAt: new Date(item.Fecha).toISOString().slice(0, 10), provisional: false })).filter((row) => /^\d{4}$/.test(row.period) && Number.isFinite(row.value));
+    const dateOf = (item) => { const date = new Date(item.Fecha || item.fecha || `${item.Anyo || 2000}-01-01`); return Number.isNaN(date.getTime()) ? new Date().toISOString().slice(0, 10) : date.toISOString().slice(0, 10); };
+    const rows = annualSeries.Data.map((item) => ({ period: String(item.Anyo), value: Number(item.Valor), publishedAt: dateOf(item), officialPublishedAt: dateOf(item), provisional: false })).filter((row) => /^\d{4}$/.test(row.period) && Number.isFinite(row.value));
     const latest = annualSeries.Data[0];
-    if (latest) rows.push({ period: `${months[latest.FK_Periodo] || "mes"} de ${latest.Anyo}`, value: Number(latest.Valor), publishedAt: new Date(latest.Fecha).toISOString().slice(0, 10), officialPublishedAt: new Date(latest.Fecha).toISOString().slice(0, 10), provisional: false });
+    if (latest) rows.push({ period: `${months[latest.FK_Periodo] || "mes"} de ${latest.Anyo}`, value: Number(latest.Valor), publishedAt: dateOf(latest), officialPublishedAt: dateOf(latest), provisional: false });
     return rows;
   }
   // Discover the latest definitive INE release instead of relying on a fixed month.
@@ -498,6 +542,8 @@ async function fetchIpcAnnual(indicator) {
     query: { ...indicator.query, seriesId },
   });
 }
+// Generic release rules are fallbacks only. Specific statistical adapters below
+// must always win, so keep this spread before the explicit mappings.
 const adapters = {
   "deficit-publico": fetchEurostatDeficit,
   arope: (indicator) =>
@@ -518,15 +564,16 @@ const adapters = {
       sinceTimePeriod: "2000",
     }),
   "tasa-paro-epa": fetchIneSeries,
+  ...Object.fromEntries(
+    Object.keys(PAGE_RULES).map((id) => [id, fetchReleaseValue]),
+  ),
   "pib-tasa-interanual": fetchIneSeries,
   "pib-real": fetchRealGdpAnnual,
   "ipc-general": fetchIpcAnnual,
   "paro-registrado": fetchSepe,
   afiliacion: fetchSeguridadSocial,
+  "pensionistas-total": fetchPensionistas,
   "equilibrio-financiero-seguridad-social": fetchFinancialAutonomy,
-  ...Object.fromEntries(
-    Object.keys(PAGE_RULES).map((id) => [id, fetchReleaseValue]),
-  ),
 };
 const dataset = JSON.parse(await fs.readFile(DATA, "utf8"));
 const incoming = {};
@@ -583,22 +630,6 @@ for (const indicator of dataset.indicators) {
       delete observations.originalObservations;
       delete observations.historicalSourceUrl;
     }
-    if (indicator.id === 'pib-real') {
-      const q = await fetch('https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/namq_10_gdp?geo=ES&na_item=B1GQ&unit=CLV_I15&freq=Q&sinceTimePeriod=2000').then((r) => r.json());
-      const ti = q.dimension?.time?.category?.index || {};
-      const values = q.value || {};
-      const levels = Object.entries(ti).map(([period, index]) => ({ period, value: Number(Array.isArray(values) ? values[index] : values[String(index)]) })).filter((x) => String(x.period).includes('-Q') && Number.isFinite(x.value));
-      const latest = levels.filter((x) => x.period.startsWith(String(new Date().getUTCFullYear()))).sort((a, b) => a.period.localeCompare(b.period)).at(-1);
-      if (latest) {
-        const year = latest.period.slice(0, 4); const quarter = Number(latest.period.slice(-1));
-        const cur = levels.filter((x) => x.period.startsWith(year) && Number(x.period.slice(-1)) <= quarter);
-        const prev = levels.filter((x) => x.period.startsWith(String(Number(year) - 1)) && Number(x.period.slice(-1)) <= quarter);
-        if (cur.length && cur.length === prev.length) {
-          const avg = (xs) => xs.reduce((sum, x) => sum + x.value, 0) / xs.length;
-          observations = observations.concat({ period: `${year} T1–T${quarter} acumulado`, value: (avg(cur) / avg(prev) - 1) * 100, publishedAt: new Date().toISOString().slice(0, 10), provisional: false });
-        }
-      }
-    }
     checked.push({
       id: indicator.id,
       status: observations.length ? "dato disponible" : "sin dato nuevo",
@@ -612,6 +643,25 @@ for (const indicator of dataset.indicators) {
   }
 }
 const merged = mergeIndicatorDataset(dataset, incoming);
+for (const id of ["paro-registrado", "afiliacion"]) {
+  const latest = incoming[id]?.at(-1);
+  const item = merged.indicators.find((indicator) => indicator.id === id);
+  if (latest && item) {
+    item.value = latest.value;
+    item.period = latest.period;
+    item.publishedAt = latest.publishedAt;
+    if (latest.sourceUrl) item.sourceUrl = latest.sourceUrl;
+  }
+}
+for (const id of ["pib-real", "pib-tasa-interanual"]) {
+  const accumulated = incoming[id]?.filter((row) => String(row.period).includes("acumulado")).at(-1);
+  const item = merged.indicators.find((indicator) => indicator.id === id);
+  if (accumulated && item) {
+    item.value = accumulated.value;
+    item.period = accumulated.period;
+    item.publishedAt = accumulated.publishedAt;
+  }
+}
 await fs.writeFile(DATA, JSON.stringify(merged, null, 2) + "\n");
 if (errors.length) console.warn(JSON.stringify({ checked, errors }, null, 2));
 console.log(

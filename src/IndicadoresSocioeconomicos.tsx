@@ -48,6 +48,10 @@ type Indicator = {
   };
   sourceName: string;
   sourceUrl: string;
+  qualityStatus?: "verified" | "pending" | "stale" | "unavailable";
+  qualityMessage?: string;
+  lastAttemptAt?: string;
+  lastVerifiedAt?: string;
 };
 type Dataset = {
   snapshotDate: string;
@@ -98,6 +102,20 @@ function changedInLatestUpdate(i: Indicator, snapshotDate: string) {
   if (!changedAt) return false;
   const age = (Date.parse(snapshotDate) - Date.parse(changedAt)) / 86400000;
   return age >= 0 && age < 3;
+}
+function qualityState(i: Indicator): { key: "verified" | "pending" | "stale" | "unavailable"; label: string; icon: string } {
+  if (i.qualityStatus) {
+    const labels = { verified: "Actualizado y verificado", pending: "Pendiente de verificación", stale: "Dato desactualizado", unavailable: "Dato no disponible" };
+    const icons = { verified: "✓", pending: "⚠", stale: "!", unavailable: "–" };
+    return { key: i.qualityStatus, label: labels[i.qualityStatus], icon: icons[i.qualityStatus] };
+  }
+  if (i.value === null) return { key: "unavailable", label: "Dato no disponible", icon: "–" };
+  if (i.status === "error" || i.status === "stale") return { key: "stale", label: "Dato desactualizado o con error", icon: "!" };
+  // A publication date alone is not evidence that the stored observation is
+  // the latest official one. Until the independent verifier records a real
+  // qualityStatus/lastVerifiedAt result, keep the card amber rather than
+  // creating a false green certification.
+  return { key: "pending", label: "Pendiente de verificación", icon: "⚠" };
 }
 const ANNUAL_GRAPH_IDS = new Set([
   "ipc-general",
@@ -641,6 +659,11 @@ export default function IndicadoresSocioeconomicos(props: {
         : [],
     [data],
   );
+  const qualityCounts = useMemo(() => {
+    const counts = { verified: 0, pending: 0, stale: 0, unavailable: 0 };
+    data?.indicators.forEach((i) => { counts[qualityState(i).key] += 1; });
+    return counts;
+  }, [data]);
   if (error)
     return (
       <section className="indicatorsPanel">
@@ -666,6 +689,14 @@ export default function IndicadoresSocioeconomicos(props: {
           <strong>{formatDate(data.snapshotDate)}</strong>
         </p>
       </div>{" "}
+      {false && <div className="indicatorQualityPanel" role="status" aria-label="Estado de calidad de los indicadores">
+        <strong>{data.indicators.length} indicadores</strong>
+        <span className="qualityCount qualityCount--verified">✓ {qualityCounts.verified} actualizados y verificados</span>
+        <span className="qualityCount qualityCount--pending">⚠ {qualityCounts.pending} pendientes de verificación</span>
+        <span className="qualityCount qualityCount--stale">! {qualityCounts.stale} desactualizados o con error</span>
+        <span className="qualityCount qualityCount--unavailable">– {qualityCounts.unavailable} sin datos disponibles</span>
+        {(qualityCounts.pending + qualityCounts.stale + qualityCounts.unavailable) > 0 && <strong className="qualityIncomplete">ACTUALIZACIÓN INCOMPLETA</strong>}
+      </div>}
       {authorized && (
         <div className="indicatorToolbar">
           <button
