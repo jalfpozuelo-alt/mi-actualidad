@@ -10,6 +10,8 @@ Las fuentes incluyen INE, Seguridad Social, SEPE, Eurostat e IGAE según el indi
 
 El lector XLSX de afiliación resuelve las celdas con `t="s"` mediante `xl/sharedStrings.xml`, independientemente del orden de sus atributos XML, y conserva el periodo textual, el valor y las variaciones de cada observación. El histórico se deduplica por periodo al fusionarse con el catálogo.
 
+El refresco no sustituye el histórico de afiliación si el XLS descargado no contiene la serie completa (al menos desde enero de 2001 y sin periodos duplicados); conserva entonces la última serie válida y registra el fallo de la fuente. El IPC anual solo incorpora ejercicios cerrados.
+
 El catálogo actual conserva 21 indicadores: se retiraron Producción industrial, Comercio minorista, Productividad por hora, Inversión y Coste salarial. El IPC usa la tabla INE 76134 para recuperar la variación anual y mantiene el último dato mensual oficial.
 
 El histórico anual del IPC general nacional usa la tabla 76134 del INE y cubre 1962–2025, con un registro por año y orden cronológico. El gráfico colorea los tramos según el gobierno vigente (incluye Franquismo, UCD, PSOE y PP); los colores son una referencia temporal y no atribuyen causalidad política a la inflación.

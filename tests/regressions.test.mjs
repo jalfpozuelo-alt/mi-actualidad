@@ -97,3 +97,9 @@ test('la verificación de Vercel exige el commit exacto', () => {
   assert.doesNotMatch(status, /createdAt\|\|0\).*after/);
 });
 
+test('el refresco conserva afiliación ante un XLS histórico incompleto y excluye años IPC no cerrados', () => {
+  assert.match(socioeconomicRefresh, /histórico incompleto/);
+  assert.match(socioeconomicRefresh, /completeAffiliationHistory\(indicator\.originalObservations\)/);
+  assert.match(socioeconomicRefresh, /lastCompleteYear = new Date\(\)\.getUTCFullYear\(\) - 1/);
+});
+

@@ -145,6 +145,11 @@ async function fetchAffiliationHistory() {
   if (!response.ok) throw new Error(`Seguridad Social: XLSX HTTP ${response.status}`);
   return { rows: parseAffiliationXlsx(await response.arrayBuffer()), sourceUrl: preferred };
 }
+function completeAffiliationHistory(rows) {
+  if (!Array.isArray(rows) || rows.length < 311) return false;
+  const periods = rows.map((row) => row.period);
+  return periods[0] === "Enero 2001" && new Set(periods).size === periods.length;
+}
 async function fetchSeguridadSocial(indicator) {
   const index = await fetch(
     "https://revista.seg-social.es/estadisticas",
@@ -173,8 +178,15 @@ async function fetchSeguridadSocial(indicator) {
   const period = articleUrl.match(/afiliaci[oó]n-([^?]+)-20(\d{2})/i);
   const history = await fetchAffiliationHistory();
   const incoming = [{ period: period ? `${period[1]} de 20${period[2]}` : indicator.period, value, publishedAt, officialPublishedAt: publishedAt, provisional: false }];
-  incoming.originalObservations = history.rows;
-  incoming.historicalSourceUrl = history.sourceUrl;
+  if (completeAffiliationHistory(history.rows)) {
+    incoming.originalObservations = history.rows;
+    incoming.historicalSourceUrl = history.sourceUrl;
+  } else if (completeAffiliationHistory(indicator.originalObservations)) {
+    incoming.originalObservations = indicator.originalObservations;
+    incoming.historicalSourceUrl = indicator.historicalSourceUrl;
+  } else {
+    throw new Error(`Seguridad Social: histórico incompleto (${history.rows.length} observaciones)`);
+  }
   return incoming;
 }
 async function fetchFinancialAutonomy(indicator) {
@@ -486,7 +498,8 @@ async function fetchIpcAnnual(indicator) {
   if (annualSeries?.Data?.length) {
     const months = ["", "enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre", "octubre", "noviembre", "diciembre"];
     const dateOf = (item) => { const date = new Date(item.Fecha || item.fecha || `${item.Anyo || 2000}-01-01`); return Number.isNaN(date.getTime()) ? new Date().toISOString().slice(0, 10) : date.toISOString().slice(0, 10); };
-    const rows = annualSeries.Data.map((item) => ({ period: String(item.Anyo), value: Number(item.Valor), publishedAt: dateOf(item), officialPublishedAt: dateOf(item), provisional: false })).filter((row) => /^\d{4}$/.test(row.period) && Number.isFinite(row.value));
+    const lastCompleteYear = new Date().getUTCFullYear() - 1;
+    const rows = annualSeries.Data.map((item) => ({ period: String(item.Anyo), value: Number(item.Valor), publishedAt: dateOf(item), officialPublishedAt: dateOf(item), provisional: false })).filter((row) => /^\d{4}$/.test(row.period) && Number(row.period) <= lastCompleteYear && Number.isFinite(row.value));
     const latest = annualSeries.Data[0];
     if (latest) rows.push({ period: `${months[latest.FK_Periodo] || "mes"} de ${latest.Anyo}`, value: Number(latest.Valor), publishedAt: dateOf(latest), officialPublishedAt: dateOf(latest), provisional: false });
     return rows;

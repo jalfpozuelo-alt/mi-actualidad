@@ -31,3 +31,9 @@ test("un periodo antiguo no sustituye al último periodo", () => {
   const latest = rows.reduce((a, b) => (order(a.period) > order(b.period) ? a : b));
   assert.equal(latest.period, "Noviembre 2026");
 });
+
+test("el histórico de afiliación publicado conserva una serie completa", () => {
+  assert.equal(indicator.originalObservations[0].period, "Enero 2001");
+  assert.ok(indicator.originalObservations.length >= 311);
+  assert.equal(new Set(indicator.originalObservations.map((row) => row.period)).size, indicator.originalObservations.length);
+});
