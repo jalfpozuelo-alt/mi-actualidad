@@ -22,6 +22,7 @@ const fetchFeedText = async url => {
   return response.text();
 };
 const spanishSources = new Set(catalog.sources.filter(source => source.language === 'es').map(source => source.id));
+const noTranslationSources = new Set(['japan-times']);
 const translationEmail = process.env.MYMEMORY_EMAIL || '';
 const googleTranslateKey = process.env.ENABLE_GOOGLE_TRANSLATION === 'true' ? (process.env.GOOGLE_TRANSLATE_API_KEY || '') : '';
 const cachePath = 'generated/translation-cache.json';
@@ -174,8 +175,8 @@ for (const source of sourceQueue) {
       const publishedAt = item.isoDate || item.pubDate || null;
       const maxAgeDays = source.sections.includes('Tecnología') ? 2 : editorial.maxAgeDays;
       if (!url || !originalTitle || !publishedAt || genericLiveTitle.test(originalTitle.trim()) || Date.now() - new Date(publishedAt).getTime() > maxAgeDays * 86400000) continue;
-      const translatedTitle = spanishSources.has(source.id) ? originalTitle : await withTimeout(translateTitle.call(source, originalTitle), translationTitleTimeout, `Traducción de ${source.name}`).catch(() => null);
-      if (!translatedTitle && !spanishSources.has(source.id)) {
+      const translatedTitle = spanishSources.has(source.id) || noTranslationSources.has(source.id) ? originalTitle : await withTimeout(translateTitle.call(source, originalTitle), translationTitleTimeout, `Traducción de ${source.name}`).catch(() => null);
+      if (!translatedTitle && !spanishSources.has(source.id) && !noTranslationSources.has(source.id)) {
         translationStats.fallbackOriginal++;
         continue;
       }
@@ -185,7 +186,7 @@ for (const source of sourceQueue) {
       if (source.sections.includes('Tecnología') && source.sections.length === 1 && !isTechnologyTitle(title)) continue;
       const hours = Math.max(0, (Date.now() - new Date(publishedAt).getTime()) / 3_600_000);
       const importance = Math.max(1, 100 - Math.min(70, hours * 2) + impactBoost({ section }) + sourceQuality(source));
-      const summary = spanishSources.has(source.id) ? (item.contentSnippet || item.summary || '').replace(/\s+/g, ' ').trim().slice(0, 600) : '';
+      const summary = spanishSources.has(source.id) || noTranslationSources.has(source.id) ? (item.contentSnippet || item.summary || '').replace(/\s+/g, ' ').trim().slice(0, 600) : '';
       stories.push({ id: `${source.id}-${crypto.createHash('sha1').update(url).digest('hex').slice(0, 16)}`, title, summary, publishedAt, updatedAt: new Date().toISOString(), country: source.country, countryCode: source.countryCode, section, category: section, importance, source: { name: source.name, url, editorialProfile: source.editorialProfile || 'generalist' }, topicKey: topicKey(title), image: imageUrl(item), isVerifiedSource: true, isEditorialSummary: false });
     }
   } catch { console.warn(`Fuente no disponible: ${source.name}`); }

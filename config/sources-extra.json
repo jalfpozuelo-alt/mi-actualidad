@@ -542,10 +542,25 @@
         "Tecnología"
       ],
       "format": "RSS",
-      "url": "https://www3.nhk.or.jp/rss/news/cat0.xml",
+      "url": "https://www.nhk.or.jp/rss/news/cat0.xml",
       "usage": "Titular y enlace original; no copiar artículos.",
       "language": "ja",
       "editorialProfile": "public"
+    },
+    {
+      "id": "japan-times",
+      "name": "The Japan Times",
+      "country": "JapÃ³n",
+      "countryCode": "JP",
+      "sections": [
+        "Internacional",
+        "Sociedad"
+      ],
+      "format": "RSS",
+      "url": "https://www.japantimes.co.jp/feed/",
+      "usage": "Titular y enlace original; no copiar artÃ­culos.",
+      "language": "en",
+      "editorialProfile": "generalist"
     },
     {
       "id": "agencia-brasil",

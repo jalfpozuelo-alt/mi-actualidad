@@ -94,8 +94,20 @@ test('NHK registra el RSS y solo publica titulares traducidos', () => {
   assert.match(feedCollector, /nhkRss = \{ response: true, titles:/);
   assert.match(feedCollector, /translate\.googleapis\.com\/translate_a\/single/);
   assert.match(feedCollector, /nhkSuccess/);
-  assert.match(feedCollector, /if \(!translatedTitle && !spanishSources\.has\(source\.id\)\)/);
+  assert.match(feedCollector, /if \(!translatedTitle && !spanishSources\.has\(source\.id\) && !noTranslationSources\.has\(source\.id\)\)/);
   assert.match(feedCollector, /if \(!title \|\| containsCjk\(title\)\) continue/);
+});
+
+test('Japón usa Japan Times reciente y NHK alternativo con ventana de actualidad', () => {
+  const sources = JSON.parse(fs.readFileSync('config/sources-extra.json', 'utf8')).sources;
+  const nhk = sources.find(source => source.id === 'nhk-world-japan');
+  const japanTimes = sources.find(source => source.id === 'japan-times');
+  assert.equal(nhk.url, 'https://www.nhk.or.jp/rss/news/cat0.xml');
+  assert.equal(japanTimes.url, 'https://www.japantimes.co.jp/feed/');
+  assert.equal(japanTimes.language, 'en');
+  assert.match(feedCollector, /noTranslationSources\.has\(source\.id\)/);
+  assert.match(feedCollector, /Date\.now\(\) - new Date\(publishedAt\)\.getTime\(\) > maxAgeDays \* 86400000/);
+  assert.match(feedCollector, /maxAgeDays/);
 });
 
 test('un fallo de efemérides conserva la última edición válida', () => {
