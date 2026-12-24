@@ -61,6 +61,12 @@ test('la interpretación de la pestaña IPC usa dinámicamente el último period
   assert.match(source, /corresponde a \$\{latestLabel\} y muestra una vari/);
 });
 
+test('el renderizado principal no depende de dateStyle ni timeStyle de Safari', () => {
+  const source = fs.readFileSync('src/main.tsx', 'utf8');
+  assert.doesNotMatch(source, /dateStyle|timeStyle/);
+  assert.match(source, /const formatDate=/);
+});
+
 test('la coloración temporal asigna cada tramo al gobierno que correspondía', () => {
   const source = fs.readFileSync('src/IndicadoresSocioeconomicos.tsx', 'utf8');
   assert.match(source, /if \(d < 1976 \* 12 \+ 7\) return "Franquismo"/);
