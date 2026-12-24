@@ -94,7 +94,7 @@ test('NHK registra el RSS y solo publica titulares traducidos', () => {
   assert.match(feedCollector, /nhkRss = \{ response: true, titles:/);
   assert.match(feedCollector, /translate\.googleapis\.com\/translate_a\/single/);
   assert.match(feedCollector, /nhkSuccess/);
-  assert.match(feedCollector, /if \(!translatedTitle && !spanishSources\.has\(source\.id\) && !noTranslationSources\.has\(source\.id\)\)/);
+  assert.match(feedCollector, /if \(!translatedTitle && !spanishSources\.has\(source\.id\)\)/);
   assert.match(feedCollector, /if \(!title \|\| containsCjk\(title\)\) continue/);
 });
 
@@ -105,7 +105,12 @@ test('Japón usa Japan Times reciente y NHK alternativo con ventana de actualida
   assert.equal(nhk.url, 'https://www.nhk.or.jp/rss/news/cat0.xml');
   assert.equal(japanTimes.url, 'https://www.japantimes.co.jp/feed/');
   assert.equal(japanTimes.language, 'en');
-  assert.match(feedCollector, /noTranslationSources\.has\(source\.id\)/);
+  assert.equal(japanTimes.country, 'Japón');
+  assert.equal(japanTimes.countryCode, 'JP');
+  assert.match(feedCollector, /normalizeCountry/);
+  assert.match(feedCollector, /translateTitle\.call\(source, originalTitle\)/);
+  assert.match(feedCollector, /this\.id === 'nhk-world-japan' \|\| this\.id === 'japan-times'/);
+  assert.match(feedCollector, /sl=\$\{sourceLanguage\}/);
   assert.match(feedCollector, /Date\.now\(\) - new Date\(publishedAt\)\.getTime\(\) > maxAgeDays \* 86400000/);
   assert.match(feedCollector, /maxAgeDays/);
 });

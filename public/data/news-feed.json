@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T16:29:40.368Z",
+  "generatedAt": "2026-12-24T16:42:41.944Z",
   "isEditoriallyValidated": false,
   "summaryStatus": "pending-editorial-review",
   "stories": [
@@ -194,27 +194,6 @@
       "isEditorialSummary": false
     },
     {
-      "id": "nhk-world-japan-ceab903e8037f431",
-      "title": "Ganadores de \"Uta Kai Hajime\" de Año Nuevo: 10 estudiantes de secundaria de Sendai seleccionados",
-      "summary": "",
-      "publishedAt": "2026-12-24T15:24:00.000Z",
-      "updatedAt": "2026-12-24T16:29:31.617Z",
-      "country": "Japón",
-      "countryCode": "JP",
-      "section": "Internacional",
-      "category": "Internacional",
-      "importance": 109.81576833333334,
-      "source": {
-        "name": "NHK WORLD-JAPAN",
-        "url": "https://news.web.nhk/newsweb/na/nd-20261224de97235",
-        "editorialProfile": "public"
-      },
-      "topicKey": "estudiantes|ganadores|hajime|nuevo|secundaria|seleccionados|sendai",
-      "image": null,
-      "isVerifiedSource": true,
-      "isEditorialSummary": false
-    },
-    {
       "id": "chinanews-cn-e57e40ab12687c42",
       "title": "Siguiendo el gran río hasta el mar | Al final del río está la marea: un año después del cierre del puerto de libre comercio de Hainan, observamos Haikou",
       "summary": "",
@@ -294,27 +273,6 @@
         "editorialProfile": "progressive"
       },
       "topicKey": "autor|beneficia|clase|desorden|nigeria|politica|violencia",
-      "image": null,
-      "isVerifiedSource": true,
-      "isEditorialSummary": false
-    },
-    {
-      "id": "nhk-world-japan-3ac766b65a750c9e",
-      "title": "La Guardia Costera de Japón acusa penalmente a 152 personas, incluido el capitán, por recibir dietas de forma fraudulenta",
-      "summary": "",
-      "publishedAt": "2026-12-24T15:09:47.000Z",
-      "updatedAt": "2026-12-24T16:29:30.619Z",
-      "country": "Japón",
-      "countryCode": "JP",
-      "section": "Internacional",
-      "category": "Internacional",
-      "importance": 109.34243388888889,
-      "source": {
-        "name": "NHK WORLD-JAPAN",
-        "url": "https://news.web.nhk/newsweb/na/nd-20261224de97221",
-        "editorialProfile": "public"
-      },
-      "topicKey": "acusa|capitan|costera|guardia|incluido|japon|penalmente|personas",
       "image": null,
       "isVerifiedSource": true,
       "isEditorialSummary": false
@@ -572,27 +530,6 @@
       "isEditorialSummary": false
     },
     {
-      "id": "japan-times-65ff3bdaa2bf2f13",
-      "title": "Toyota car sales fall for tenth month as China slump worsens",
-      "summary": "Toyota's sales in November, including those of subsidiary Daihatsu Motor, declined 7.8% from a year earlier to 890,849 units, it said Thursday.",
-      "publishedAt": "2026-12-24T11:49:00.000Z",
-      "updatedAt": "2026-12-24T16:29:33.153Z",
-      "country": "JapÃ³n",
-      "countryCode": "JP",
-      "section": "Internacional",
-      "category": "Internacional",
-      "importance": 102.64824833333333,
-      "source": {
-        "name": "The Japan Times",
-        "url": "https://www.japantimes.co.jp/business/2026/12/24/toyota-sales-fall-tenth-month/",
-        "editorialProfile": "generalist"
-      },
-      "topicKey": "china|fall|month|sales|slump|tenth|toyota|worsens",
-      "image": null,
-      "isVerifiedSource": true,
-      "isEditorialSummary": false
-    },
-    {
       "id": "elpais-5f3201eccf5f954c",
       "title": "El Gobierno de Ayuso aprueba 426 millones más para Quirón y Ribera Salud y su portavoz lo omite en la última rueda de prensa del año",
       "summary": "La Comunidad de Madrid celebró el miércoles el último Consejo de Gobierno de 2026, tras el que destacó ante los periodistas gastos menores, como una rotonda en Aranjuez, pero no mencionó los pagos millonarios a varios hospitales privados",
@@ -630,27 +567,6 @@
         "editorialProfile": "public"
       },
       "topicKey": "alto|caos|comienza|durante|enfrentan|gran|vacaciones|viajes",
-      "image": null,
-      "isVerifiedSource": true,
-      "isEditorialSummary": false
-    },
-    {
-      "id": "japan-times-53ae1b5e73334b47",
-      "title": "Recovery work continues after train derailment in Tokyo",
-      "summary": "Train services remained suspended between Oshiage and Aoto stations on the line from the start of services on Thursday.",
-      "publishedAt": "2026-12-24T11:13:00.000Z",
-      "updatedAt": "2026-12-24T16:29:33.153Z",
-      "country": "JapÃ³n",
-      "countryCode": "JP",
-      "section": "Internacional",
-      "category": "Internacional",
-      "importance": 101.44824833333334,
-      "source": {
-        "name": "The Japan Times",
-        "url": "https://www.japantimes.co.jp/news/2026/12/24/japan/recovery-work-train-derailment-tokyo/",
-        "editorialProfile": "generalist"
-      },
-      "topicKey": "after|continues|derailment|recovery|tokyo|train|work",
       "image": null,
       "isVerifiedSource": true,
       "isEditorialSummary": false
@@ -840,6 +756,90 @@
         "editorialProfile": "conservative"
       },
       "topicKey": "alvarez|armengol|etapa|frente|giro|promete|radical|toledo",
+      "image": null,
+      "isVerifiedSource": true,
+      "isEditorialSummary": false
+    },
+    {
+      "id": "nhk-world-japan-ceab903e8037f431",
+      "title": "Ganadores de \"Uta Kai Hajime\" de Año Nuevo: 10 estudiantes de secundaria de Sendai seleccionados",
+      "summary": "",
+      "publishedAt": "2026-12-24T15:24:00.000Z",
+      "updatedAt": "2026-12-24T16:42:35.567Z",
+      "country": "Japón",
+      "countryCode": "JP",
+      "section": "Internacional",
+      "category": "Internacional",
+      "importance": 109.38024055555556,
+      "source": {
+        "name": "NHK WORLD-JAPAN",
+        "url": "https://news.web.nhk/newsweb/na/nd-20261224de97235",
+        "editorialProfile": "public"
+      },
+      "topicKey": "estudiantes|ganadores|hajime|nuevo|secundaria|seleccionados|sendai",
+      "image": null,
+      "isVerifiedSource": true,
+      "isEditorialSummary": false
+    },
+    {
+      "id": "nhk-world-japan-3ac766b65a750c9e",
+      "title": "La Guardia Costera de Japón acusa penalmente a 152 personas, incluido el capitán, por recibir dietas de forma fraudulenta",
+      "summary": "",
+      "publishedAt": "2026-12-24T15:09:47.000Z",
+      "updatedAt": "2026-12-24T16:42:35.567Z",
+      "country": "Japón",
+      "countryCode": "JP",
+      "section": "Internacional",
+      "category": "Internacional",
+      "importance": 108.90635166666667,
+      "source": {
+        "name": "NHK WORLD-JAPAN",
+        "url": "https://news.web.nhk/newsweb/na/nd-20261224de97221",
+        "editorialProfile": "public"
+      },
+      "topicKey": "acusa|capitan|costera|guardia|incluido|japon|penalmente|personas",
+      "image": null,
+      "isVerifiedSource": true,
+      "isEditorialSummary": false
+    },
+    {
+      "id": "japan-times-65ff3bdaa2bf2f13",
+      "title": "Las ventas de automóviles Toyota caen por décimo mes mientras la crisis en China empeora",
+      "summary": "",
+      "publishedAt": "2026-12-24T11:49:00.000Z",
+      "updatedAt": "2026-12-24T16:42:38.607Z",
+      "country": "Japón",
+      "countryCode": "JP",
+      "section": "Internacional",
+      "category": "Internacional",
+      "importance": 102.211885,
+      "source": {
+        "name": "The Japan Times",
+        "url": "https://www.japantimes.co.jp/business/2026/12/24/toyota-sales-fall-tenth-month/",
+        "editorialProfile": "generalist"
+      },
+      "topicKey": "automoviles|caen|china|crisis|decimo|mientras|toyota|ventas",
+      "image": null,
+      "isVerifiedSource": true,
+      "isEditorialSummary": false
+    },
+    {
+      "id": "japan-times-53ae1b5e73334b47",
+      "title": "Continúan los trabajos de recuperación tras el descarrilamiento de un tren en Tokio",
+      "summary": "",
+      "publishedAt": "2026-12-24T11:13:00.000Z",
+      "updatedAt": "2026-12-24T16:42:39.081Z",
+      "country": "Japón",
+      "countryCode": "JP",
+      "section": "Internacional",
+      "category": "Internacional",
+      "importance": 101.01162166666667,
+      "source": {
+        "name": "The Japan Times",
+        "url": "https://www.japantimes.co.jp/news/2026/12/24/japan/recovery-work-train-derailment-tokyo/",
+        "editorialProfile": "generalist"
+      },
+      "topicKey": "continuan|descarrilamiento|recuperacion|tokio|trabajos|tren",
       "image": null,
       "isVerifiedSource": true,
       "isEditorialSummary": false
