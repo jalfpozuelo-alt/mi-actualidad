@@ -61,6 +61,19 @@ test('la interpretación de la pestaña IPC usa dinámicamente el último period
   assert.match(source, /corresponde a \$\{latestLabel\} y muestra una vari/);
 });
 
+test('IPC no lee datos nulos antes de comprobar la carga', () => {
+  const source = fs.readFileSync('src/IPC.tsx', 'utf8');
+  assert.match(source, /if\(!data\).*loadError/s);
+  assert.ok(source.indexOf('if(!data)') < source.indexOf('data.latestMonth'));
+});
+
+test('IPC valida JSON incompleto y muestra un error controlado', () => {
+  const source = fs.readFileSync('src/IPC.tsx', 'utf8');
+  assert.match(source, /const isData=/);
+  assert.match(source, /El JSON del IPC no tiene la estructura esperada/);
+  assert.match(source, /No se pudo cargar el IPC/);
+});
+
 test('el renderizado principal no depende de dateStyle ni timeStyle de Safari', () => {
   const source = fs.readFileSync('src/main.tsx', 'utf8');
   assert.doesNotMatch(source, /dateStyle|timeStyle/);

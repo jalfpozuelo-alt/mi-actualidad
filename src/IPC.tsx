@@ -4,6 +4,7 @@ import './ipc.css';
 type Subgroup={name:string;weight:number|null;yearly:number|null};
 type Group={name:string;weight:number|null;yearly:number|null;contribution:number|null;subgroups?:Subgroup[]};
 type Data={latestMonth:string|null;general:{yearly:number|null};groups:Group[];sourceName:string;sourceUrl:string;updatedAt:string|null};
+const isData=(value:unknown):value is Data=>{if(!value||typeof value!=='object')return false;const candidate=value as Partial<Data>;return Boolean(candidate.general&&typeof candidate.general==='object'&&Array.isArray(candidate.groups))};
 const nf=new Intl.NumberFormat('es-ES',{maximumFractionDigits:2});
 const fmt=(n:number|null)=>n==null?'No disponible':`${nf.format(n)} %`;
 const monthNames=['enero','febrero','marzo','abril','mayo','junio','julio','agosto','septiembre','octubre','noviembre','diciembre'];
@@ -11,8 +12,9 @@ const monthLabel=(value:string|null)=>{if(!value)return 'el último periodo publ
 
 export default function IPC(){
   const [data,setData]=useState<Data|null>(null);
+  const [loadError,setLoadError]=useState('');
   const [open,setOpen]=useState<string|null>(null);
-  useEffect(()=>{fetch('./data/ipc.json?'+Date.now(),{cache:'no-store'}).then(r=>r.json()).then(setData).catch(()=>setData(null))},[]);
+  useEffect(()=>{fetch('./data/ipc.json?'+Date.now(),{cache:'no-store'}).then(r=>{if(!r.ok)throw new Error(`HTTP ${r.status}`);return r.json()}).then(value=>{if(!isData(value))throw new Error('El JSON del IPC no tiene la estructura esperada');setData(value);setLoadError('')}).catch(error=>{setData(null);setLoadError(error instanceof Error?error.message:'No se pudo cargar el IPC')})},[]);
   const rows=useMemo(()=>{
     if(!data)return [];
     const raw=data.groups.map(g=>({...g,contribution:g.weight!=null&&g.yearly!=null?g.weight*g.yearly/100:null}));
@@ -20,9 +22,9 @@ export default function IPC(){
     const scale=target!=null&&total?target/total:1;
     return raw.map(g=>({...g,contribution:g.contribution==null?null:g.contribution*scale})).sort((a,b)=>(b.weight??-1)-(a.weight??-1));
   },[data]);
+  if(!data)return <section className="ipcPanel"><p>{loadError?`No se pudo cargar el IPC: ${loadError}`:'Cargando IPC…'}</p></section>;
   const latestLabel=monthLabel(data.latestMonth);
   const latestValue=fmt(data.general.yearly);
-  if(!data)return <section className="ipcPanel"><p>Cargando IPC…</p></section>;
   return <section className="ipcPanel">
     <div className="ipcHero"><p className="kicker">IPC · ECONOMÍA PERSONAL</p><h1>¿Cómo está subiendo el IPC?</h1><p>El Índice de Precios de Consumo mide cómo cambia el coste de una cesta representativa de bienes y servicios.</p></div>
     <div className="ipcSummary">
