@@ -497,9 +497,13 @@ async function fetchIpcAnnual(indicator) {
   const annualSeries = series.find((item) => /Nacional\. Índice general\. Variación anual/i.test(item.Nombre || ""));
   if (annualSeries?.Data?.length) {
     const months = ["", "enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre", "octubre", "noviembre", "diciembre"];
-    const dateOf = (item) => { const date = new Date(item.Fecha || item.fecha || `${item.Anyo || 2000}-01-01`); return Number.isNaN(date.getTime()) ? new Date().toISOString().slice(0, 10) : date.toISOString().slice(0, 10); };
+    const dateOf = (item) => { if (item.Fecha == null && item.fecha == null) return null; const date = new Date(item.Fecha || item.fecha); return Number.isNaN(date.getTime()) ? null : new Date(date.getTime() + 86400000).toISOString().slice(0, 10); };
     const lastCompleteYear = new Date().getUTCFullYear() - 1;
-    const rows = annualSeries.Data.map((item) => ({ period: String(item.Anyo), value: Number(item.Valor), publishedAt: dateOf(item), officialPublishedAt: dateOf(item), provisional: false })).filter((row) => /^\d{4}$/.test(row.period) && Number(row.period) <= lastCompleteYear && Number.isFinite(row.value));
+    const rows = annualSeries.Data
+      .filter((item) => Number(item.FK_Periodo) === 12)
+      .map((item) => ({ period: String(item.Anyo), value: Number(item.Valor), publishedAt: dateOf(item), officialPublishedAt: dateOf(item), provisional: false, sourceUrl: "https://servicios.ine.es/wstempus/js/ES/DATOS_TABLA/76134" }))
+      .filter((row) => /^\d{4}$/.test(row.period) && Number(row.period) <= lastCompleteYear && Number.isFinite(row.value))
+      .sort((a, b) => Number(a.period) - Number(b.period));
     const latest = annualSeries.Data[0];
     if (latest) rows.push({ period: `${months[latest.FK_Periodo] || "mes"} de ${latest.Anyo}`, value: Number(latest.Valor), publishedAt: dateOf(latest), officialPublishedAt: dateOf(latest), provisional: false });
     return rows;

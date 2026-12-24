@@ -36,6 +36,22 @@ test('el histórico anual procede del IPC general nacional del INE y cubre 1962-
   assert.ok(annual.every(row => Number.isFinite(row.value)));
   assert.equal(indicator.historicalCoverage.first, '1962');
   assert.equal(indicator.historicalCoverage.last, '2025');
+  assert.ok(annual.every(row => row.sourceUrl === 'https://servicios.ine.es/wstempus/js/ES/DATOS_TABLA/76134'));
+  assert.ok(annual.every(row => row.officialPublishedAt === null || /^\d{4}-12-\d{2}$/.test(row.officialPublishedAt)));
+  assert.equal(annual.find(row => row.period === '1978').value, 16.5);
+});
+
+test('el adaptador anual solo acepta diciembre del IPC general nacional', () => {
+  const source = fs.readFileSync('scripts/refresh-socioeconomic.mjs', 'utf8');
+  assert.match(source, /Number\(item\.FK_Periodo\) === 12/);
+  assert.doesNotMatch(source, /annualSeries\.Data\.map\(\(item\) => \(\{ period: String\(item\.Anyo\)/);
+});
+
+test('el gráfico y la tabla del IPC reutilizan exactamente la serie anual filtrada', () => {
+  const source = fs.readFileSync('src/IndicadoresSocioeconomicos.tsx', 'utf8');
+  assert.match(source, /<LineChart observations=\{historyFor\(i\)\}/);
+  assert.match(source, /historyFor\(i\)\.map/);
+  assert.match(source, /annual\.set\(String\(observation\.period\), observation\)/);
 });
 
 test('la coloración temporal asigna cada tramo al gobierno que correspondía', () => {

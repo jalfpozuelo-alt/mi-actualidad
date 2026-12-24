@@ -14,7 +14,7 @@ El refresco no sustituye el histórico de afiliación si el XLS descargado no co
 
 El catálogo actual conserva 21 indicadores: se retiraron Producción industrial, Comercio minorista, Productividad por hora, Inversión y Coste salarial. El IPC usa la tabla INE 76134 para recuperar la variación anual y mantiene el último dato mensual oficial.
 
-El histórico anual del IPC general nacional usa la tabla 76134 del INE y cubre 1962–2025, con un registro por año y orden cronológico. El gráfico colorea los tramos según el gobierno vigente (incluye Franquismo, UCD, PSOE y PP); los colores son una referencia temporal y no atribuyen causalidad política a la inflación.
+El histórico anual del IPC general nacional usa la tabla 76134 del INE y cubre 1962–2025, con un registro por año correspondiente exclusivamente a `FK_Periodo=12` (diciembre), su variación interanual, URL oficial y fecha del registro. No se usan enero, medias anuales ni el primer dato disponible; si falta diciembre, se conserva la ausencia. El gráfico y la tabla consumen esos mismos registros y colorean los tramos según el gobierno vigente (incluye Franquismo, UCD, PSOE y PP); los colores son una referencia temporal y no atribuyen causalidad política a la inflación.
 
 ## Seguridad Social
 
