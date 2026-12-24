@@ -101,17 +101,33 @@ function zipEntry(buffer, filename) {
   }
   throw new Error(`Seguridad Social: no se encontró ${filename} en el XLSX`);
 }
+function decodeXmlText(value) {
+  return value
+    .replace(/&amp;/g, "&")
+    .replace(/&lt;/g, "<")
+    .replace(/&gt;/g, ">")
+    .replace(/&quot;/g, '"')
+    .replace(/&apos;/g, "'")
+    .replace(/&#(x[0-9a-f]+|\d+);/gi, (_, code) => String.fromCodePoint(code[0].toLowerCase() === "x" ? Number.parseInt(code.slice(1), 16) : Number(code)));
+}
 function parseAffiliationXlsx(buffer) {
   const sharedXml = new TextDecoder().decode(zipEntry(buffer, "xl/sharedStrings.xml"));
-  const strings = [...sharedXml.matchAll(/<si>([\s\S]*?)<\/si>/g)].map((m) => [...m[1].matchAll(/<t[^>]*>([\s\S]*?)<\/t>/g)].map((x) => x[1]).join(""));
+  const strings = [...sharedXml.matchAll(/<si(?:\s[^>]*)?>([\s\S]*?)<\/si>/g)].map((m) =>
+    decodeXmlText([...m[1].matchAll(/<t(?:\s[^>]*)?>([\s\S]*?)<\/t>/g)].map((x) => x[1]).join("")),
+  );
   const sheet = new TextDecoder().decode(zipEntry(buffer, "xl/worksheets/sheet1.xml"));
   const rows = [];
   for (const row of sheet.matchAll(/<row[^>]*>([\s\S]*?)<\/row>/g)) {
     const cells = {};
-    for (const cell of row[1].matchAll(/<c[^>]*r="([A-Z]+)\d+"[^>]*>(?:<v>([\s\S]*?)<\/v>)?<\/c>/g)) {
-      let value = cell[2] ?? "";
-      if (/t="s"/.test(cell[0]) && value !== "") value = strings[Number(value)] ?? value;
-      cells[cell[1]] = value;
+    for (const cell of row[1].matchAll(/<c\b([^>]*)>([\s\S]*?)<\/c>/g)) {
+      const attributes = cell[1];
+      const reference = attributes.match(/\br="([A-Z]+)\d+"/i);
+      if (!reference) continue;
+      const rawValue = cell[2].match(/<v(?:\s[^>]*)?>([\s\S]*?)<\/v>/)?.[1] ?? "";
+      let value = decodeXmlText(rawValue);
+      const type = attributes.match(/\bt="([^\"]+)"/i)?.[1];
+      if (type === "s" && value !== "") value = strings[Number(value)] ?? "";
+      cells[reference[1].toUpperCase()] = value;
     }
     if (cells.A && cells.N && Number.isFinite(Number(cells.N))) rows.push({ period: cells.A.replace(/\s+/g, " ").trim(), value: Number(cells.N) });
   }

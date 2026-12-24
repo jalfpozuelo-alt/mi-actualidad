@@ -8,6 +8,8 @@ Las fuentes incluyen INE, Seguridad Social, SEPE, Eurostat e IGAE según el indi
 
 `paro-registrado` descubre el índice oficial de [datos de avance del SEPE](https://www.sepe.es/HomeSepe/que-es-el-sepe/estadisticas/datos-avance/paro.html), localiza el PDF nacional `evolparo.pdf` y extrae la última fila mensual publicada. No suma ficheros municipales, que contienen valores ocultos `<5` y no reproducen el total nacional. `afiliacion` descubre la última noticia mensual de la [Seguridad Social](https://revista.seg-social.es/estadisticas), ordena las publicaciones por año y mes y descarga el XLS de serie histórica enlazado desde el índice oficial. Ambos adaptadores conservan el dato anterior si la fuente falla y no usan fechas fijadas en el código.
 
+El lector XLSX de afiliación resuelve las celdas con `t="s"` mediante `xl/sharedStrings.xml`, independientemente del orden de sus atributos XML, y conserva el periodo textual, el valor y las variaciones de cada observación. El histórico se deduplica por periodo al fusionarse con el catálogo.
+
 El catálogo actual conserva 21 indicadores: se retiraron Producción industrial, Comercio minorista, Productividad por hora, Inversión y Coste salarial. El IPC usa la tabla INE 76134 para recuperar la variación anual y mantiene el último dato mensual oficial.
 
 ## Seguridad Social
