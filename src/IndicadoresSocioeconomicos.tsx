@@ -391,7 +391,11 @@ function observationDate(period: string) {
   return Number(y[1]) * 12 + (m ? months.indexOf(m[1].toLowerCase()) : 0);
 }
 function governmentFor(period: string) {
+  // Solo identifica el tramo temporal del gobierno, sin atribuir causalidad política.
   const d = observationDate(period);
+  if (d < 1976 * 12 + 7) return "Franquismo";
+  if (d < 1982 * 12 + 11) return "UCD";
+  if (d < 1996 * 12) return "PSOE";
   if (d < 2004 * 12 + 3) return "PP";
   if (d < 2011 * 12 + 11) return "PSOE";
   if (d < 2018 * 12 + 5) return "PP";
@@ -427,14 +431,22 @@ function LineChart({ observations }: { observations: Observation[] }) {
     const labels = observations.map((o) => shortPeriod(o.period));
     const values = observations.map((o) => o.value);
     const governments = observations.map((o) => governmentFor(o.period));
-    const ppValues = observations.map((o, i) =>
-      governments[i] === "PP" || governments[i - 1] === "PP" ? values[i] : null,
-    );
-    const psoeValues = observations.map((o, i) =>
-      governments[i] === "PSOE" || governments[i - 1] === "PSOE"
-        ? values[i]
-        : null,
-    );
+    const palette: Record<string, string> = {
+      Franquismo: "#6b7280",
+      UCD: "#d28b22",
+      PSOE: "#c43d4b",
+      PP: "#1c5aa6",
+    };
+    const series = [...new Set(governments)].map((government) => ({
+      name: government,
+      type: "line",
+      data: observations.map((_, i) => governments[i] === government ? values[i] : null),
+      connectNulls: false,
+      smooth: false,
+      symbol: "none",
+      lineStyle: { width: 3, color: palette[government] },
+      itemStyle: { color: palette[government] },
+    }));
     chart.setOption({
       animation: true,
       grid: { left: 48, right: 18, top: 18, bottom: 42 },
@@ -488,28 +500,7 @@ function LineChart({ observations }: { observations: Observation[] }) {
           zoomOnMouseWheel: false,
         },
       ],
-      series: [
-        {
-          name: "PP",
-          type: "line",
-          data: ppValues,
-          connectNulls: false,
-          smooth: false,
-          symbol: "none",
-          lineStyle: { width: 3, color: "#1c5aa6" },
-          itemStyle: { color: "#1c5aa6" },
-        },
-        {
-          name: "PSOE",
-          type: "line",
-          data: psoeValues,
-          connectNulls: false,
-          smooth: false,
-          symbol: "none",
-          lineStyle: { width: 3, color: "#c43d4b" },
-          itemStyle: { color: "#c43d4b" },
-        },
-      ],
+      series,
     });
     chart.setOption({ tooltip: { position: (_p: any, _q: any, _d: any, _r: any, size: any) => [0, Math.max(0, -size.contentSize[1] - 12)] } });
     chart.on("click", (event: any) => {

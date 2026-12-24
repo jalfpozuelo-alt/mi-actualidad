@@ -24,3 +24,26 @@ test('ponderaciones de subgrupos suman cada grupo dentro del redondeo', () => {
     assert.ok(Math.abs(sum - Number(group.weight)) < 0.02, `${group.name}: ${sum} frente a ${group.weight}`);
   }
 });
+
+test('el histórico anual procede del IPC general nacional del INE y cubre 1962-2025 sin huecos', () => {
+  const data = JSON.parse(fs.readFileSync('public/data/socioeconomic-indicators.json', 'utf8'));
+  const indicator = data.indicators.find(item => item.id === 'ipc-general');
+  assert.match(indicator.sourceUrl, /servicios\.ine\.es\/wstempus\/js\/ES\/DATOS_TABLA\/76134/);
+  const annual = indicator.observations.filter(row => /^\d{4}$/.test(row.period));
+  assert.equal(annual.length, 64);
+  assert.deepEqual(annual.map(row => Number(row.period)), Array.from({length: 64}, (_, i) => 1962 + i));
+  assert.equal(new Set(annual.map(row => row.period)).size, annual.length);
+  assert.ok(annual.every(row => Number.isFinite(row.value)));
+  assert.equal(indicator.historicalCoverage.first, '1962');
+  assert.equal(indicator.historicalCoverage.last, '2025');
+});
+
+test('la coloración temporal asigna cada tramo al gobierno que correspondía', () => {
+  const source = fs.readFileSync('src/IndicadoresSocioeconomicos.tsx', 'utf8');
+  assert.match(source, /if \(d < 1976 \* 12 \+ 7\) return "Franquismo"/);
+  assert.match(source, /if \(d < 1982 \* 12 \+ 11\) return "UCD"/);
+  assert.match(source, /if \(d < 1996 \* 12\) return "PSOE"/);
+  assert.match(source, /if \(d < 2004 \* 12 \+ 3\) return "PP"/);
+  assert.match(source, /const palette: Record<string, string>/);
+  assert.match(source, /sin atribuir causalidad política/i);
+});

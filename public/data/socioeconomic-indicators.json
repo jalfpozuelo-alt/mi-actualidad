@@ -8656,25 +8656,6 @@
           "ingestedAt": "2026-12-23T20:30:31.193Z",
           "revised": true,
           "statisticalChangeAt": "2024-12-31"
-        },
-        {
-          "period": "2026",
-          "value": 2.3,
-          "publishedAt": "2026-01-31",
-          "officialPublishedAt": "2026-01-31",
-          "provisional": false,
-          "ingestedAt": "2026-12-23T20:30:31.193Z",
-          "revised": true,
-          "statisticalChangeAt": "2026-01-31"
-        },
-        {
-          "period": "Noviembre de 2026",
-          "value": 4,
-          "publishedAt": "2026-12-20",
-          "provisional": true,
-          "ingestedAt": "2026-12-20T16:23:22.165Z",
-          "revised": false,
-          "statisticalChangeAt": "2026-12-20"
         }
       ],
       "description": "Mide la evolución media de los precios que pagan los hogares por una cesta de bienes y servicios.",
@@ -8685,10 +8666,10 @@
       "ingestedAt": "2026-12-18",
       "publicationEvidenceUrl": "https://www.ine.es/dyngs/Prensa/IPC1026.htm",
       "historicalCoverage": {
-        "first": "2000",
+        "first": "1962",
         "last": "2025",
-        "observations": 26,
-        "source": "INE · tabla 76134 · diciembre de cada año"
+        "observations": 64,
+        "source": "INE · tabla 76134 · IPC general nacional anual"
       },
       "qualityStatus": "pending",
       "lastAttemptAt": "2026-12-23T20:40:15.214Z",

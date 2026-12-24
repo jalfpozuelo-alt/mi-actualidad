@@ -12,6 +12,8 @@ El lector XLSX de afiliación resuelve las celdas con `t="s"` mediante `xl/share
 
 El catálogo actual conserva 21 indicadores: se retiraron Producción industrial, Comercio minorista, Productividad por hora, Inversión y Coste salarial. El IPC usa la tabla INE 76134 para recuperar la variación anual y mantiene el último dato mensual oficial.
 
+El histórico anual del IPC general nacional usa la tabla 76134 del INE y cubre 1962–2025, con un registro por año y orden cronológico. El gráfico colorea los tramos según el gobierno vigente (incluye Franquismo, UCD, PSOE y PP); los colores son una referencia temporal y no atribuyen causalidad política a la inflación.
+
 ## Seguridad Social
 
 La ficha «Autonomía financiera de la Seguridad Social» conserva tres series: autonomía, dependencia estatal y cobertura mediante cotizaciones. Los gráficos principales comienzan en 2003. 2025 está incorporado como ejecución provisional de diciembre y 2026 como acumulado corriente separado.
