@@ -1,21 +1,21 @@
 {
-  "generatedAt": "2026-12-24T16:35:28.856Z",
+  "generatedAt": "2026-12-24T16:44:55.964Z",
   "stats": {
     "googleAttempts": 0,
     "googleSuccess": 0,
     "googleErrors": 0,
     "googleHttpErrors": 0,
     "googleInvalidResponses": 0,
-    "myMemoryAttempts": 25,
-    "myMemorySuccess": 19,
+    "myMemoryAttempts": 17,
+    "myMemorySuccess": 0,
     "myMemoryErrors": 0,
-    "myMemoryHttpErrors": 0,
-    "myMemoryInvalidResponses": 12,
-    "nhkAttempts": 6,
-    "nhkSuccess": 6,
+    "myMemoryHttpErrors": 34,
+    "myMemoryInvalidResponses": 0,
+    "nhkAttempts": 0,
+    "nhkSuccess": 0,
     "nhkErrors": 0,
     "skippedNoProvider": 0,
-    "fallbackOriginal": 6,
+    "fallbackOriginal": 17,
     "nhkRss": {
       "response": true,
       "titles": 7,
@@ -32,42 +32,66 @@
     "diagnostics": [
       {
         "provider": "mymemory",
-        "kind": "invalid",
-        "status": 200,
-        "message": "traducción rechazada por validación"
+        "kind": "http",
+        "status": 429,
+        "message": "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  24 HOURS 00 MINUTES 00 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE"
       },
       {
         "provider": "mymemory",
-        "kind": "invalid",
-        "status": 200,
-        "message": "traducción rechazada por validación"
+        "kind": "http",
+        "status": 429,
+        "message": "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  24 HOURS 00 MINUTES 00 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE"
       },
       {
         "provider": "mymemory",
-        "kind": "invalid",
-        "status": 200,
-        "message": "traducción rechazada por validación"
+        "kind": "http",
+        "status": 429,
+        "message": "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  24 HOURS 00 MINUTES 00 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE"
       },
       {
         "provider": "mymemory",
-        "kind": "invalid",
-        "status": 200,
-        "message": "traducción rechazada por validación"
+        "kind": "http",
+        "status": 429,
+        "message": "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  24 HOURS 00 MINUTES 00 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE"
       },
       {
         "provider": "mymemory",
-        "kind": "invalid",
-        "status": 200,
-        "message": "traducción rechazada por validación"
+        "kind": "http",
+        "status": 429,
+        "message": "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  24 HOURS 00 MINUTES 00 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE"
       },
       {
         "provider": "mymemory",
-        "kind": "invalid",
-        "status": 200,
-        "message": "traducción rechazada por validación"
+        "kind": "http",
+        "status": 429,
+        "message": "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  24 HOURS 00 MINUTES 00 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE"
+      },
+      {
+        "provider": "mymemory",
+        "kind": "http",
+        "status": 429,
+        "message": "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  24 HOURS 00 MINUTES 00 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE"
+      },
+      {
+        "provider": "mymemory",
+        "kind": "http",
+        "status": 429,
+        "message": "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  24 HOURS 00 MINUTES 00 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE"
+      },
+      {
+        "provider": "mymemory",
+        "kind": "http",
+        "status": 429,
+        "message": "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  24 HOURS 00 MINUTES 00 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE"
+      },
+      {
+        "provider": "mymemory",
+        "kind": "http",
+        "status": 429,
+        "message": "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  24 HOURS 00 MINUTES 00 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE"
       }
     ]
   },
-  "publishedStories": 44,
+  "publishedStories": 42,
   "untranslated": []
 }
