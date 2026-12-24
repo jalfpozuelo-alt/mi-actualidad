@@ -72,6 +72,13 @@ test('los indicadores no dependen de Array.prototype.at en Safari antiguo', () =
   assert.doesNotMatch(source, /\.at\(/);
 });
 
+test('el fallback de arranque conserva el diagnóstico de la excepción real', () => {
+  const source = fs.readFileSync('src/main.tsx', 'utf8');
+  assert.match(source, /errorText/);
+  assert.match(source, /componentDidCatch/);
+  assert.doesNotMatch(source, /Estamos recargando la edici/);
+});
+
 test('la coloración temporal asigna cada tramo al gobierno que correspondía', () => {
   const source = fs.readFileSync('src/IndicadoresSocioeconomicos.tsx', 'utf8');
   assert.match(source, /if \(d < 1976 \* 12 \+ 7\) return "Franquismo"/);
