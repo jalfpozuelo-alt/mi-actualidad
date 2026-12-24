@@ -37,6 +37,7 @@ export function mergeIndicatorObservations(indicator, incoming) {
     const rankDifference = periodRank(a.period) - periodRank(b.period);
     return rankDifference || String(a.period).localeCompare(String(b.period), 'es');
   });
+  if (observations.length < existing.length) throw new Error(`La actualización reduciría el histórico de ${indicator.id}`);
   const latest = observations.at(-1);
   return latest ? { ...indicator, value: latest.value, period: latest.period, publishedAt: latest.publishedAt, observations } : { ...indicator, observations };
 }

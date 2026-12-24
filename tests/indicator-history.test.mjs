@@ -29,6 +29,14 @@ test('marks a revised period without duplicating it', () => {
   assert.match(result.observations[0].statisticalChangeAt, /^\d{4}-\d{2}-\d{2}/);
 });
 
+test('preserves every existing observation when an update contains only the latest period', () => {
+  const result = mergeIndicatorObservations({ id: 'ipc', observations: [
+    { period: '2024', value: 2 }, { period: '2025', value: 3 }
+  ] }, [{ period: '2025', value: 3.1 }]);
+  assert.deepEqual(result.observations.map(item => item.period), ['2024', '2025']);
+  assert.equal(result.observations[0].value, 2);
+});
+
 test('selects the latest calendar month instead of lexical order', () => {
   const result = mergeIndicatorObservations({ id: 'paro', observations: [] }, [
     { period: 'Noviembre de 2026', value: 10 },

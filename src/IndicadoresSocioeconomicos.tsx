@@ -72,15 +72,28 @@ function publicationLabel(i: Indicator) {
     ? `Publicado: ${formatDate(i.officialPublishedAt)}`
     : "Fecha oficial de publicación no disponible";
 }
-function dynamicInterpretation(i: Indicator, displayed = accumulatedGdp(i)) {
+function financialLatest(i: Indicator) {
+  return i.observations?.find((o) => /2026/.test(String(o.period))) || i.observations?.at(-1);
+}
+function displayedIndicator(i: Indicator) {
+  if (i.id === "equilibrio-financiero-seguridad-social") {
+    const row = financialLatest(i) as (Observation & { autonomyPct?: number }) | undefined;
+    return { value: row?.autonomyPct ?? null, period: row?.period || i.period, unit: "%" };
+  }
+  const current = accumulatedGdp(i);
+  return { ...current, unit: i.unit };
+}
+function dynamicInterpretation(i: Indicator, displayed = displayedIndicator(i)) {
   if (displayed.value == null || !displayed.period) {
     return i.interpretation || "Interpretación pendiente hasta disponer de un dato oficial.";
   }
   const value = formatNumber(displayed.value);
-  const unit = i.unit === "%" ? "%" : i.unit;
+  const unit = displayed.unit || i.unit;
   const current = `${value} ${unit}`.trim();
   const period = displayed.period || i.period;
   switch (i.id) {
+    case "equilibrio-financiero-seguridad-social":
+      return `En ${period}, la autonomía financiera fue del ${current}. Se calcula como (ingresos no financieros menos transferencias estatales) dividido entre gastos no financieros. La dependencia estatal y la cobertura mediante cotizaciones son métricas relacionadas, pero distintas.`;
     case "paro-registrado":
       return `En ${period} hay ${current} personas registradas como paradas. Es una medida administrativa del desempleo registrado y no incluye a todas las personas sin trabajo.`;
     case "afiliacion":
@@ -760,13 +773,13 @@ export default function IndicadoresSocioeconomicos(props: {
                         </span>
                       )}
                     </h4>
-                    {i.id !== "equilibrio-financiero-seguridad-social" && (
+                    {(
                       <strong
                         className={`indicatorValue indicatorValue--${trendFor(i).tone}`}
                       >
-                        {i.value === null
+                        {displayedIndicator(i).value === null
                           ? "Pendiente de fuente oficial"
-                          : formatNumber(accumulatedGdp(i).value)}
+                          : formatNumber(displayedIndicator(i).value as number)}
                       </strong>
                     )}
                     {(() => {
@@ -782,8 +795,8 @@ export default function IndicadoresSocioeconomicos(props: {
                       );
                     })()}
                     <p>
-                      Unidad: {i.unit}
-                      {i.period && <> · Periodo: {accumulatedGdp(i).period}</>}
+                      Unidad: {displayedIndicator(i).unit}
+                      {displayedIndicator(i).period && <> · Periodo: {displayedIndicator(i).period}</>}
                     </p>
                     <p>
                       <strong>Frecuencia:</strong> {i.frequency}
@@ -867,7 +880,7 @@ export default function IndicadoresSocioeconomicos(props: {
                         </p>
                         <h5>Interpretación del dato</h5>
                         <p>
-                          {dynamicInterpretation(i, accumulatedGdp(i))}
+                          {dynamicInterpretation(i, displayedIndicator(i))}
                         </p>
                       </div>
                     </details>

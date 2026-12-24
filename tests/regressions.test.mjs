@@ -21,6 +21,21 @@ test('el seguimiento valida respuestas HTTP y JSON y reintenta', () => {
   assert.doesNotMatch(statusApi, /fetch\(\\`https:\/\/api\.vercel\.com/);
 });
 
+test('autonomía financiera nunca presenta el saldo monetario como porcentaje', () => {
+  assert.match(indicatorsComponent, /displayedIndicator\(i\)/);
+  assert.match(indicatorsComponent, /unit: "%"/);
+  assert.match(indicatorsComponent, /autonomyPct/);
+  const financial = JSON.parse(fs.readFileSync('public/data/socioeconomic-indicators.json', 'utf8')).indicators.find(i => i.id === 'equilibrio-financiero-seguridad-social');
+  const latest = financial.observations.find(o => /2026/.test(o.period));
+  assert.notEqual(latest.value, latest.autonomyPct);
+  assert.equal(typeof latest.autonomyPct, 'number');
+});
+
+test('gráfico y Ver datos comparten la misma serie histórica', () => {
+  assert.match(indicatorsComponent, /<LineChart observations=\{historyFor\(i\)\}/);
+  assert.match(indicatorsComponent, /historyFor\(i\)\.map/);
+});
+
 test('los conectores estadísticos específicos prevalecen sobre el fallback de notas', () => {
   const fallback = socioeconomicRefresh.indexOf('...Object.fromEntries(');
   const realGdp = socioeconomicRefresh.indexOf('"pib-real": fetchRealGdpAnnual');
@@ -106,6 +121,6 @@ test('el refresco conserva afiliación ante un XLS histórico incompleto y exclu
 test('la extracción financiera ancla las cotizaciones al importe oficial y las tarjetas usan el valor mostrado', () => {
   assert.match(socioeconomicRefresh, /cotizaciones sociales/);
   assert.match(socioeconomicRefresh, /ascienden a/);
-  assert.match(indicatorsComponent, /dynamicInterpretation\(i, accumulatedGdp\(i\)\)/);
+  assert.match(indicatorsComponent, /dynamicInterpretation\(i, displayedIndicator\(i\)\)/);
 });
 
