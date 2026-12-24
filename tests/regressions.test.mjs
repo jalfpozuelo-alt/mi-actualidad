@@ -38,8 +38,10 @@ test('gráfico y Ver datos comparten la misma serie histórica', () => {
 });
 
 test('las fichas internacionales conservan el tamaño común en escritorio y móvil', () => {
-  assert.match(styles, /body:has\(nav button:nth-child\(2\)\.active\) \.grid \.card\{height:350px;min-height:350px;overflow:hidden\}/);
-  assert.match(styles, /@media\(max-width:600px\)\{body:has\(nav button:nth-child\(2\)\.active\) \.grid \.card\{height:350px;min-height:350px;overflow:hidden\}\}/);
+  assert.doesNotMatch(styles, /body:has\(nav button:nth-child\(2\)\.active\).*height:350px/);
+  assert.doesNotMatch(styles, /body:has\(nav button:nth-child\(2\)\.active\).*overflow:hidden/);
+  assert.match(styles, /\.card\{background:#fffdf8;padding:18px;min-height:350px;display:flex;flex-direction:column/);
+  assert.match(styles, /\.storyImage\{display:block;width:calc\(100% \+ 36px\);height:170px;object-fit:cover/);
 });
 
 test('los conectores estadísticos específicos prevalecen sobre el fallback de notas', () => {

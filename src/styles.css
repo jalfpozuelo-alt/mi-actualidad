@@ -61,4 +61,3 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #b15f
 @media(max-width:700px){main{padding-bottom:118px}}
 .scheduleInfo{display:none!important}
 .dark .euPolitics{background:linear-gradient(145deg,#202b28,#17201e);border-color:#43504b;box-shadow:0 14px 36px rgba(0,0,0,.24)}
-body:has(nav button:nth-child(2).active) .grid .card{height:350px;min-height:350px;overflow:hidden}@media(max-width:600px){body:has(nav button:nth-child(2).active) .grid .card{height:350px;min-height:350px;overflow:hidden}}
