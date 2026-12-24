@@ -39,7 +39,7 @@ test('gráfico y Ver datos comparten la misma serie histórica', () => {
 
 test('las fichas internacionales conservan el tamaño común en escritorio y móvil', () => {
   assert.match(styles, /body:has\(nav button:nth-child\(2\)\.active\) \.grid \.card\{height:350px;min-height:350px;overflow:hidden\}/);
-  assert.match(styles, /body:has\(nav button:nth-child\(2\)\.active\) \.grid \.card\{height:auto;min-height:0;overflow:visible\}/);
+  assert.match(styles, /@media\(max-width:600px\)\{body:has\(nav button:nth-child\(2\)\.active\) \.grid \.card\{height:350px;min-height:350px;overflow:hidden\}\}/);
 });
 
 test('los conectores estadísticos específicos prevalecen sobre el fallback de notas', () => {
