@@ -1,264 +1,1070 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "source": "Wikimedia",
   "items": [
     {
-      "text": "el presidente chileno Sebastián Piñera promulga la reforma constitucional que da inicio al Proceso constituyente en Chile.",
+      "text": "Inglaterra y los Estados Unidos firman en Gante un tratado que termina con la guerra anglo-estadounidense.",
       "pages": [
         {
           "type": "standard",
-          "title": "Sebastián_Piñera",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Sebastián Piñera</span></span>",
+          "title": "Inglaterra",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Inglaterra</span></span>",
           "namespace": {
             "id": 0,
             "text": ""
           },
-          "wikibase_item": "Q306",
+          "wikibase_item": "Q21",
           "titles": {
-            "canonical": "Sebastián_Piñera",
-            "normalized": "Sebastián Piñera",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Sebastián Piñera</span></span>"
+            "canonical": "Inglaterra",
+            "normalized": "Inglaterra",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Inglaterra</span></span>"
           },
-          "pageid": 133453,
+          "pageid": 8690,
           "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Retrato_Oficial_Presidente_Pi%C3%B1era_2018.jpg/330px-Retrato_Oficial_Presidente_Pi%C3%B1era_2018.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Flag_of_England.svg/langes-330px-Flag_of_England.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
             "width": 330,
-            "height": 427
+            "height": 198
           },
           "originalimage": {
-            "source": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Retrato_Oficial_Presidente_Pi%C3%B1era_2018.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-            "width": 2008,
-            "height": 2598
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Flag_of_England.svg/langes-960px-Flag_of_England.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 800,
+            "height": 480
           },
           "lang": "es",
           "dir": "ltr",
-          "revision": "176574759",
-          "tid": "611610ff-eec5-11f1-beef-b1e4a1da6d1f",
-          "timestamp": "2026-12-03T02:58:13Z",
-          "description": "empresario y político chileno, presidente de Chile",
+          "revision": "176791465",
+          "tid": "ae06f4c2-fa38-11f1-888c-3f1dd05fcc62",
+          "timestamp": "2026-12-17T16:41:17Z",
+          "description": "país del noroeste de Europa, parte del Reino Unido",
           "description_source": "central",
+          "coordinates": {
+            "lat": 53,
+            "lon": -1
+          },
           "content_urls": {
             "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Sebasti%C3%A1n_Pi%C3%B1era",
-              "revisions": "https://es.wikipedia.org/wiki/Sebasti%C3%A1n_Pi%C3%B1era?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Sebasti%C3%A1n_Pi%C3%B1era?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Sebasti%C3%A1n_Pi%C3%B1era"
+              "page": "https://es.wikipedia.org/wiki/Inglaterra",
+              "revisions": "https://es.wikipedia.org/wiki/Inglaterra?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Inglaterra?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Inglaterra"
             },
             "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Sebasti%C3%A1n_Pi%C3%B1era",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Sebasti%C3%A1n_Pi%C3%B1era",
-              "edit": "https://es.wikipedia.org/wiki/Sebasti%C3%A1n_Pi%C3%B1era?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Sebasti%C3%A1n_Pi%C3%B1era"
+              "page": "https://es.wikipedia.org/wiki/Inglaterra",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Inglaterra",
+              "edit": "https://es.wikipedia.org/wiki/Inglaterra?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Inglaterra"
             }
           },
-          "extract": "Miguel Juan Sebastián Piñera Echenique fue un político, ingeniero comercial y empresario chileno. Ejerció como presidente de la República de Chile en dos períodos no consecutivos entre 2010-2014 y 2018-2022; además fue el primer Presidente pro tempore de la CELAC (2011-2013), primer Presidente pro tempore de la Alianza del Pacifico y el primer Presidente pro tempore del PROSUR (2019-2020).",
-          "extract_html": "<p><b>Miguel Juan Sebastián Piñera Echenique</b> fue un político, ingeniero comercial y empresario chileno. Ejerció como presidente de la República de Chile en dos períodos no consecutivos entre 2010-2014 y 2018-2022; además fue el primer <span>Presidente <i>pro tempore</i> de la CELAC</span> (2011-2013), primer Presidente pro tempore de la Alianza del Pacifico y el primer Presidente pro tempore del PROSUR (2019-2020).</p>",
-          "normalizedtitle": "Sebastián Piñera"
+          "extract": "Inglaterra es una de las cuatro naciones constituyentes del Reino Unido. Su territorio está formado por la parte sur y central de Gran Bretaña, isla que comparte junto a Escocia y Gales, y cerca de cien islas más pequeñas como las islas Sorlingas y la isla de Wight. Su capital y ciudad más poblada es Londres. Limita al norte con Escocia, al oeste con Gales —sus dos fronteras terrestres—, al noroeste con el mar de Irlanda, al suroeste con el mar Celta, al este con el mar del Norte y al sur con el canal de la Mancha. Inglaterra contiene el 84 % de la población y produce el 85 % del PIB del Reino Unido.",
+          "extract_html": "<p><b>Inglaterra</b> es una de las cuatro naciones constituyentes del Reino Unido. Su territorio está formado por la parte sur y central de Gran Bretaña, isla que comparte junto a Escocia y Gales, y cerca de cien islas más pequeñas como las islas Sorlingas y la isla de Wight. Su capital y ciudad más poblada es Londres. Limita al norte con Escocia, al oeste con Gales —sus dos fronteras terrestres—, al noroeste con el mar de Irlanda, al suroeste con el mar Celta, al este con el mar del Norte y al sur con el canal de la Mancha. Inglaterra contiene el 84 % de la población y produce el 85 % del PIB del Reino Unido.</p>",
+          "normalizedtitle": "Inglaterra"
         },
         {
           "type": "standard",
-          "title": "Proceso_constituyente",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Proceso constituyente</span></span>",
+          "title": "Estados_Unidos",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Estados Unidos</span></span>",
           "namespace": {
             "id": 0,
             "text": ""
           },
-          "wikibase_item": "Q17626054",
+          "wikibase_item": "Q30",
           "titles": {
-            "canonical": "Proceso_constituyente",
-            "normalized": "Proceso constituyente",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Proceso constituyente</span></span>"
+            "canonical": "Estados_Unidos",
+            "normalized": "Estados Unidos",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Estados Unidos</span></span>"
           },
-          "pageid": 6321577,
+          "pageid": 2400722,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Flag_of_the_United_States_%28Pantone%29.svg/langes-330px-Flag_of_the_United_States_%28Pantone%29.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 174
+          },
+          "originalimage": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Flag_of_the_United_States_%28Pantone%29.svg/langes-1280px-Flag_of_the_United_States_%28Pantone%29.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 1235,
+            "height": 650
+          },
           "lang": "es",
           "dir": "ltr",
-          "revision": "173862850",
-          "tid": "30f32a1f-63e8-11f1-9704-fb2c96809a2e",
-          "timestamp": "2026-06-09T09:47:13Z",
+          "revision": "176821715",
+          "tid": "6b871c73-fbee-11f1-8832-177f0e16d6ee",
+          "timestamp": "2026-12-19T20:54:45Z",
+          "description": "país ubicado principalmente en América del Norte",
+          "description_source": "central",
           "content_urls": {
             "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Proceso_constituyente",
-              "revisions": "https://es.wikipedia.org/wiki/Proceso_constituyente?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Proceso_constituyente?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Proceso_constituyente"
+              "page": "https://es.wikipedia.org/wiki/Estados_Unidos",
+              "revisions": "https://es.wikipedia.org/wiki/Estados_Unidos?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Estados_Unidos?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Estados_Unidos"
             },
             "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Proceso_constituyente",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Proceso_constituyente",
-              "edit": "https://es.wikipedia.org/wiki/Proceso_constituyente?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Proceso_constituyente"
+              "page": "https://es.wikipedia.org/wiki/Estados_Unidos",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Estados_Unidos",
+              "edit": "https://es.wikipedia.org/wiki/Estados_Unidos?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Estados_Unidos"
             }
           },
-          "extract": "Un proceso constituyente es el proceso fundacional de un Estado democrático que crea una nueva Constitución según la voluntad y las necesidades de los ciudadanos.",
-          "extract_html": "<p>Un <b>proceso constituyente</b> es el proceso fundacional de un Estado democrático que crea una nueva Constitución según la voluntad y las necesidades de los ciudadanos.</p>",
-          "normalizedtitle": "Proceso constituyente"
+          "extract": "Estados Unidos, oficialmente Estados Unidos de América, es una federación constituida en una república constitucional compuesta por cincuenta estados y un distrito federal. Su capital es Washington D. C. y su ciudad más poblada es Nueva York. La mayor parte del país se ubica en el medio de América del Norte ―donde se encuentran sus cuarenta y ocho estados contiguos y Washington D. C.―, entre los océanos Pacífico y Atlántico. Este territorio limita al norte con Canadá y al sur con México.",
+          "extract_html": "<p><b>Estados Unidos</b>, oficialmente <b>Estados Unidos de América</b>, es una federación constituida en una república constitucional compuesta por cincuenta estados y un distrito federal. Su capital es <span>Washington D. C.</span> y su ciudad más poblada es Nueva York. La mayor parte del país se ubica en el medio de América del Norte ―donde se encuentran sus cuarenta y ocho estados contiguos y <span>Washington D. C.</span>―, entre los océanos Pacífico y Atlántico. Este territorio limita al norte con Canadá y al sur con México.</p>",
+          "normalizedtitle": "Estados Unidos"
+        },
+        {
+          "type": "standard",
+          "title": "Gante",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Gante</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q1296",
+          "titles": {
+            "canonical": "Gante",
+            "normalized": "Gante",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Gante</span></span>"
+          },
+          "pageid": 7198,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Ghent_-_centre.jpg/330px-Ghent_-_centre.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 248
+          },
+          "originalimage": {
+            "source": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Ghent_-_centre.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "width": 1600,
+            "height": 1200
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "174442521",
+          "tid": "8f40eef0-8338-11f1-b147-a3ae2a57b340",
+          "timestamp": "2026-07-19T06:10:37Z",
+          "description": "ciudad de Bélgica",
+          "description_source": "central",
+          "coordinates": {
+            "lat": 51.05361111,
+            "lon": 3.72527778
+          },
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Gante",
+              "revisions": "https://es.wikipedia.org/wiki/Gante?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Gante?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Gante"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Gante",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Gante",
+              "edit": "https://es.wikipedia.org/wiki/Gante?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Gante"
+            }
+          },
+          "extract": "Gante es una ciudad de Bélgica, capital de la provincia de Flandes Oriental, en la Región Flamenca. Tiene una población estimada, a inicios de 2025, de 272 657 habitantes. La ciudad está situada entre Brujas y Bruselas, a media hora de ambas en tren.",
+          "extract_html": "<p><b>Gante</b> es una ciudad de Bélgica, capital de la provincia de Flandes Oriental, en la Región Flamenca. Tiene una población estimada, a inicios de 2025, de 272 657 habitantes. La ciudad está situada entre Brujas y Bruselas, a media hora de ambas en tren.</p>",
+          "normalizedtitle": "Gante"
+        },
+        {
+          "type": "standard",
+          "title": "Tratado_de_Gante",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Tratado de Gante</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q1324198",
+          "titles": {
+            "canonical": "Tratado_de_Gante",
+            "normalized": "Tratado de Gante",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Tratado de Gante</span></span>"
+          },
+          "pageid": 1892583,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Am%C3%A9d%C3%A9e_Forestier_-_Signing_of_Treaty_of_Ghent_%281814%29.jpg/330px-Am%C3%A9d%C3%A9e_Forestier_-_Signing_of_Treaty_of_Ghent_%281814%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 228
+          },
+          "originalimage": {
+            "source": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Am%C3%A9d%C3%A9e_Forestier_-_Signing_of_Treaty_of_Ghent_%281814%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "width": 1400,
+            "height": 967
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "171869710",
+          "tid": "dde82d78-00fa-11f1-9481-16efab55b173",
+          "timestamp": "2026-02-03T12:21:29Z",
+          "description": "tratado de paz de diciembre de 1814 que puso fin a la Guerra anglo-estadounidense de 1812",
+          "description_source": "central",
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Tratado_de_Gante",
+              "revisions": "https://es.wikipedia.org/wiki/Tratado_de_Gante?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Tratado_de_Gante?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Tratado_de_Gante"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Tratado_de_Gante",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Tratado_de_Gante",
+              "edit": "https://es.wikipedia.org/wiki/Tratado_de_Gante?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Tratado_de_Gante"
+            }
+          },
+          "extract": "El Tratado de Gante, firmado el 24 de diciembre de 1814 en Gante, fue la paz que dio fin a la guerra anglo-estadounidense de 1812 entre los Estados Unidos y el Reino Unido. El tratado restauró en su mayor parte las relaciones entre los dos países al statu quo ante bellum. Debido a la poca velocidad de las comunicaciones de la época, tomó varias semanas para que las noticias de la paz llegaran a América, mucho después de que terminara la batalla de Nueva Orleans.",
+          "extract_html": "<p>El <b>Tratado de Gante</b>, firmado el 24 de diciembre de 1814 en Gante, fue la paz que dio fin a la guerra anglo-estadounidense de 1812 entre los Estados Unidos y el Reino Unido. El tratado restauró en su mayor parte las relaciones entre los dos países al <i>statu quo ante bellum</i>. Debido a la poca velocidad de las comunicaciones de la época, tomó varias semanas para que las noticias de la paz llegaran a América, mucho después de que terminara la batalla de Nueva Orleans.</p>",
+          "normalizedtitle": "Tratado de Gante"
+        }
+      ],
+      "year": 1814
+    },
+    {
+      "text": "en Colombia suceden dos sismos de magnitudes 6.2 y 5.7 grados en escala de Richter con epicentro en el departamento de Meta.",
+      "pages": [
+        {
+          "type": "standard",
+          "title": "Colombia",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Colombia</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q739",
+          "titles": {
+            "canonical": "Colombia",
+            "normalized": "Colombia",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Colombia</span></span>"
+          },
+          "pageid": 456,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Flag_of_Colombia.svg/langes-330px-Flag_of_Colombia.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 220
+          },
+          "originalimage": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Flag_of_Colombia.svg/langes-960px-Flag_of_Colombia.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 900,
+            "height": 600
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "176836500",
+          "tid": "7ad6974f-fcc0-11f1-a8cc-10e9f7d9450a",
+          "timestamp": "2026-12-20T21:58:25Z",
+          "description": "país de América del Sur",
+          "description_source": "central",
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Colombia",
+              "revisions": "https://es.wikipedia.org/wiki/Colombia?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Colombia?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Colombia"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Colombia",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Colombia",
+              "edit": "https://es.wikipedia.org/wiki/Colombia?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Colombia"
+            }
+          },
+          "extract": "Colombia, oficialmente la República de Colombia, es un país soberano situado en la región noroccidental de América del Sur, con territorios en América Central como la Isla de San Andrés y el Urabá. Se constituye en un Estado unitario, democrático y social de derecho, organizado en 32 departamentos y el distrito Capital de Bogotá. Es el único país de América del Sur con costas en dos océanos: en el océano Pacífico donde posee la Isla de Malpelo y la Isla Gorgona y en el océano Atlántico a través del Mar Caribe donde posee el Archipiélago de San Bernardo, el Archipiélago de San Andrés, Providencia y Santa Catalina, las Islas Corales del Rosario, y la Isla Tierra Bomba. Su ubicación geográfica, entre el mar Caribe, el océano Pacífico, América Central y la cuenca amazónica, le confiere una posición estratégica en el continente americano.",
+          "extract_html": "<p><b>Colombia</b>, oficialmente la <b>República de Colombia</b>, es un país soberano situado en la región noroccidental de América del Sur, con territorios en América Central como la Isla de San Andrés y el Urabá. Se constituye en un Estado unitario, democrático y social de derecho, organizado en 32 departamentos y el distrito Capital de Bogotá. Es el único país de América del Sur con costas en dos océanos: en el océano Pacífico donde posee la Isla de Malpelo y la Isla Gorgona y en el océano Atlántico a través del Mar Caribe donde posee el Archipiélago de San Bernardo, el Archipiélago de San Andrés, Providencia y Santa Catalina, las Islas Corales del Rosario, y la Isla Tierra Bomba. Su ubicación geográfica, entre el mar Caribe, el océano Pacífico, América Central y la cuenca amazónica, le confiere una posición estratégica en el continente americano.</p>",
+          "normalizedtitle": "Colombia"
+        },
+        {
+          "type": "standard",
+          "title": "Terremoto_de_Colombia_de_2019",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Terremoto de Colombia de 2019</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q80131841",
+          "titles": {
+            "canonical": "Terremoto_de_Colombia_de_2019",
+            "normalized": "Terremoto de Colombia de 2019",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Terremoto de Colombia de 2019</span></span>"
+          },
+          "pageid": 9231370,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Colombia_continental_relief_location_map.jpg/330px-Colombia_continental_relief_location_map.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 446
+          },
+          "originalimage": {
+            "source": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Colombia_continental_relief_location_map.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "width": 1378,
+            "height": 1864
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "174826625",
+          "tid": "b8e5fefa-96c5-11f1-b6b5-8952731c407f",
+          "timestamp": "2026-08-13T03:18:58Z",
+          "description": "sismo muy fuerte de magnitud 6.0 en el centro del país",
+          "description_source": "central",
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Terremoto_de_Colombia_de_2019",
+              "revisions": "https://es.wikipedia.org/wiki/Terremoto_de_Colombia_de_2019?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Terremoto_de_Colombia_de_2019?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Terremoto_de_Colombia_de_2019"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Terremoto_de_Colombia_de_2019",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Terremoto_de_Colombia_de_2019",
+              "edit": "https://es.wikipedia.org/wiki/Terremoto_de_Colombia_de_2019?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Terremoto_de_Colombia_de_2019"
+            }
+          },
+          "extract": "El terremoto de Mesetas de 2019 fue un sismo ocurrido a las 14:03 hora local del día martes 24 de diciembre de 2019. Tuvo una magnitud de 6.0 en la escala sismológica de magnitud de momento, y se percibió en los departamentos colombianos de Santander, Norte de Santander, Boyacá, Cundinamarca, Antioquia, Caldas, Casanare, Quindío, Risaralda, Valle del Cauca, Tolima, Huila y Meta.",
+          "extract_html": "<p>El <b>terremoto de Mesetas de 2019</b> fue un sismo ocurrido a las 14:03 hora local del día martes 24 de diciembre de 2019. Tuvo una magnitud de 6.0 en la escala sismológica de magnitud de momento, y se percibió en los departamentos colombianos de Santander, Norte de Santander, Boyacá, Cundinamarca, Antioquia, Caldas, Casanare, Quindío, Risaralda, Valle del Cauca, Tolima, Huila y Meta.</p>",
+          "normalizedtitle": "Terremoto de Colombia de 2019"
+        },
+        {
+          "type": "standard",
+          "title": "Meta_(Colombia)",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Meta (Colombia)</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q238629",
+          "titles": {
+            "canonical": "Meta_(Colombia)",
+            "normalized": "Meta (Colombia)",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Meta (Colombia)</span></span>"
+          },
+          "pageid": 76494,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/CA%C3%91O_CRISTALES_R%C3%8DO_EN_LA_MACARENA_META.jpg/330px-CA%C3%91O_CRISTALES_R%C3%8DO_EN_LA_MACARENA_META.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 220
+          },
+          "originalimage": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/CA%C3%91O_CRISTALES_R%C3%8DO_EN_LA_MACARENA_META.jpg/3840px-CA%C3%91O_CRISTALES_R%C3%8DO_EN_LA_MACARENA_META.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 3965,
+            "height": 2638
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "176770399",
+          "tid": "709e4f8c-f8fe-11f1-b2e3-94be771f1e46",
+          "timestamp": "2026-12-16T03:11:52Z",
+          "description": "departamento de Colombia",
+          "description_source": "central",
+          "coordinates": {
+            "lat": 3.46305556,
+            "lon": -73.70888889
+          },
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Meta_(Colombia)",
+              "revisions": "https://es.wikipedia.org/wiki/Meta_(Colombia)?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Meta_(Colombia)?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Meta_(Colombia)"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Meta_(Colombia)",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Meta_(Colombia)",
+              "edit": "https://es.wikipedia.org/wiki/Meta_(Colombia)?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Meta_(Colombia)"
+            }
+          },
+          "extract": "Meta es uno de los treinta y dos departamentos que forman la República de Colombia. Su capital es Villavicencio. Está ubicado en el centro del país, en la región Orinoquía. Con 85 635 km² es el cuarto departamento más extenso, por detrás de Amazonas, Vichada y Caquetá.",
+          "extract_html": "<p><b>Meta</b> es uno de los treinta y dos departamentos que forman la República de Colombia. Su capital es Villavicencio. Está ubicado en el centro del país, en la región Orinoquía. Con 85 635 km² es el cuarto departamento más extenso, por detrás de Amazonas, Vichada y Caquetá.</p>",
+          "normalizedtitle": "Meta (Colombia)"
         }
       ],
       "year": 2019
     },
     {
-      "text": "el ciclista español Óscar Freire se retira del ciclismo.",
+      "text": "En la Ciudad de México, un incendio en el mercado de La Merced consume más de 600 locales y provoca la muerte de 2 personas.",
       "pages": [
         {
           "type": "standard",
-          "title": "Óscar_Freire",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Óscar Freire</span></span>",
+          "title": "Ciudad_de_México",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Ciudad de México</span></span>",
           "namespace": {
             "id": 0,
             "text": ""
           },
-          "wikibase_item": "Q138393",
+          "wikibase_item": "Q1489",
           "titles": {
-            "canonical": "Óscar_Freire",
-            "normalized": "Óscar Freire",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Óscar Freire</span></span>"
+            "canonical": "Ciudad_de_México",
+            "normalized": "Ciudad de México",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Ciudad de México</span></span>"
           },
-          "pageid": 58153,
+          "pageid": 122118,
           "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Oscar_Freire_2012.jpg/330px-Oscar_Freire_2012.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Catedral_Metropolitana_de_la_Ciudad_de_M%C3%A9xico_1.jpg/330px-Catedral_Metropolitana_de_la_Ciudad_de_M%C3%A9xico_1.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
             "width": 330,
-            "height": 496
+            "height": 186
           },
           "originalimage": {
-            "source": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Oscar_Freire_2012.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-            "width": 628,
-            "height": 943
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Catedral_Metropolitana_de_la_Ciudad_de_M%C3%A9xico_1.jpg/3840px-Catedral_Metropolitana_de_la_Ciudad_de_M%C3%A9xico_1.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 3921,
+            "height": 2206
           },
           "lang": "es",
           "dir": "ltr",
-          "revision": "176849625",
-          "tid": "8beada9d-fd88-11f1-bf64-0652a1f0f360",
-          "timestamp": "2026-12-21T21:50:33Z",
-          "description": "ciclista español",
+          "revision": "176819501",
+          "tid": "d9bee510-fbd4-11f1-9e7a-47daf1ceeeb1",
+          "timestamp": "2026-12-19T17:51:43Z",
+          "description": "capital de México",
           "description_source": "central",
+          "coordinates": {
+            "lat": 19.353773,
+            "lon": -99.13589
+          },
           "content_urls": {
             "desktop": {
-              "page": "https://es.wikipedia.org/wiki/%C3%93scar_Freire",
-              "revisions": "https://es.wikipedia.org/wiki/%C3%93scar_Freire?action=history",
-              "edit": "https://es.wikipedia.org/wiki/%C3%93scar_Freire?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:%C3%93scar_Freire"
+              "page": "https://es.wikipedia.org/wiki/Ciudad_de_M%C3%A9xico",
+              "revisions": "https://es.wikipedia.org/wiki/Ciudad_de_M%C3%A9xico?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Ciudad_de_M%C3%A9xico?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Ciudad_de_M%C3%A9xico"
             },
             "mobile": {
-              "page": "https://es.wikipedia.org/wiki/%C3%93scar_Freire",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/%C3%93scar_Freire",
-              "edit": "https://es.wikipedia.org/wiki/%C3%93scar_Freire?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:%C3%93scar_Freire"
+              "page": "https://es.wikipedia.org/wiki/Ciudad_de_M%C3%A9xico",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Ciudad_de_M%C3%A9xico",
+              "edit": "https://es.wikipedia.org/wiki/Ciudad_de_M%C3%A9xico?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Ciudad_de_M%C3%A9xico"
             }
           },
-          "extract": "Óscar Freire Gómez es un exciclista español que posee el récord de victorias en el Campeonato Mundial de Ciclismo en Ruta (3) junto con Alfredo Binda, Eddy Merckx, Rik Van Steenbergen y Peter Sagan. También poseyó el récord Ruban Jaune (2010). Actualmente es comentarista de ciclismo en la Cadena COPE con Óscar Pereiro, Samuel Sánchez y «Matxin».",
-          "extract_html": "<p><b>Óscar Freire Gómez</b> es un exciclista español que posee el récord de victorias en el Campeonato Mundial de Ciclismo en Ruta (3) junto con Alfredo Binda, Eddy Merckx, Rik Van Steenbergen y Peter Sagan. También poseyó el récord Ruban Jaune (2010). Actualmente es comentarista de ciclismo en la Cadena COPE con Óscar Pereiro, Samuel Sánchez y «Matxin».</p>",
-          "normalizedtitle": "Óscar Freire"
+          "extract": "La Ciudad de México, antes denominada también México, Distrito Federal, es la capital de los Estados Unidos Mexicanos, sede de los Poderes de la Unión y una de las entidades federativas que, junto con los treinta y un estados, conforman el país. Está dividida en dieciséis demarcaciones territoriales. Se localiza en el valle de México en la región centro sur del país; colinda al norte, oeste y este con el Estado de México y al sur con Morelos. Tiene una extensión territorial de 1495 km², lo que representa el 0.1 % del territorio nacional, siendo la entidad más pequeña del país.",
+          "extract_html": "<p>La <b>Ciudad de México</b>, antes denominada también <b>México, Distrito Federal</b>, es la capital de los Estados Unidos Mexicanos, sede de los Poderes de la Unión y una de las entidades federativas que, junto con los treinta y un estados, conforman el país. Está dividida en dieciséis demarcaciones territoriales. Se localiza en el valle de México en la región centro sur del país; colinda al norte, oeste y este con el Estado de México y al sur con Morelos. Tiene una extensión territorial de 1495 km², lo que representa el 0.1 % del territorio nacional, siendo la entidad más pequeña del país.</p>",
+          "normalizedtitle": "Ciudad de México"
         },
         {
           "type": "standard",
-          "title": "Ciclismo",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Ciclismo</span></span>",
+          "title": "Mercado_de_la_Merced",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Mercado de la Merced</span></span>",
           "namespace": {
             "id": 0,
             "text": ""
           },
-          "wikibase_item": "Q53121",
+          "wikibase_item": "Q3377015",
           "titles": {
-            "canonical": "Ciclismo",
-            "normalized": "Ciclismo",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Ciclismo</span></span>"
+            "canonical": "Mercado_de_la_Merced",
+            "normalized": "Mercado de la Merced",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Mercado de la Merced</span></span>"
           },
-          "pageid": 5329,
+          "pageid": 2574388,
           "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Military_cyclists_in_pace_line.jpg/330px-Military_cyclists_in_pace_line.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Hall2MercedDF.JPG/330px-Hall2MercedDF.JPG?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
             "width": 330,
-            "height": 224
+            "height": 493
           },
           "originalimage": {
-            "source": "https://upload.wikimedia.org/wikipedia/commons/0/05/Military_cyclists_in_pace_line.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-            "width": 2836,
-            "height": 1928
+            "source": "https://upload.wikimedia.org/wikipedia/commons/0/06/Hall2MercedDF.JPG?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "width": 2592,
+            "height": 3872
           },
           "lang": "es",
           "dir": "ltr",
-          "revision": "175337194",
-          "tid": "f4166d16-af9e-11f1-84f4-65a8354d6a16",
-          "timestamp": "2026-09-13T18:14:26Z",
-          "description": "actividad física en que se usa una bicicleta",
+          "revision": "172890446",
+          "tid": "fdefd0c5-336d-11f1-b09d-1a0192e14b69",
+          "timestamp": "2026-04-08T17:11:33Z",
+          "description": "mercado tradicional en Ciudad de México",
           "description_source": "central",
+          "coordinates": {
+            "lat": 19.42592222,
+            "lon": -99.12405833
+          },
           "content_urls": {
             "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Ciclismo",
-              "revisions": "https://es.wikipedia.org/wiki/Ciclismo?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Ciclismo?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Ciclismo"
+              "page": "https://es.wikipedia.org/wiki/Mercado_de_la_Merced",
+              "revisions": "https://es.wikipedia.org/wiki/Mercado_de_la_Merced?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Mercado_de_la_Merced?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Mercado_de_la_Merced"
             },
             "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Ciclismo",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Ciclismo",
-              "edit": "https://es.wikipedia.org/wiki/Ciclismo?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Ciclismo"
+              "page": "https://es.wikipedia.org/wiki/Mercado_de_la_Merced",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Mercado_de_la_Merced",
+              "edit": "https://es.wikipedia.org/wiki/Mercado_de_la_Merced?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Mercado_de_la_Merced"
             }
           },
-          "extract": "El ciclismo es un deporte en el que se utiliza una bicicleta para recorrer circuitos al aire libre o en pista cubierta y que engloba diferentes especialidades.",
-          "extract_html": "<p>El <b>ciclismo</b> es un deporte en el que se utiliza una bicicleta para recorrer circuitos al aire libre o en pista cubierta y que engloba diferentes especialidades.</p>",
-          "normalizedtitle": "Ciclismo"
+          "extract": "El Mercado de la Merced se encuentra en el extremo oriente del Centro Histórico de la Ciudad de México y es el mayor mercado minorista de alimentos tradicionales en toda la ciudad. La zona en que está ubicado, también llamada barrio de la Merced, ha sido sinónimo de actividad comercial desde principios del período de la Colonia, cuando llegaron comerciantes de otras partes de la Nueva España. En una época, casi todo el barrio estaba lleno de puestos de mercado y en la década de 1860 se decidió construir un mercado permanente en los terrenos del antiguo Convento de la Merced. En la primera mitad del siglo XX, este mercado fue el principal mayorista para toda la ciudad. Esto terminó cuando la Central de Abasto fue inaugurada en la década de 1980, pero la Merced sigue siendo el mayor mercado minorista tradicional. El área que rodea el mercado también es conocida por la prostitución flagrante que ocurre a cualquier hora del día y de la noche. Se estima que aproximadamente un tercio de las trabajadoras sexuales son menores de edad. Se puede entrar al mercado a través de la entrada de la estación del metro Merced, de la línea 1 del Metro de la Ciudad de México.",
+          "extract_html": "<p>El <b>Mercado de la Merced</b> se encuentra en el extremo oriente del Centro Histórico de la Ciudad de México y es el mayor mercado minorista de alimentos tradicionales en toda la ciudad. La zona en que está ubicado, también llamada barrio de la Merced, ha sido sinónimo de actividad comercial desde principios del período de la Colonia, cuando llegaron comerciantes de otras partes de la Nueva España. En una época, casi todo el barrio estaba lleno de puestos de mercado y en la década de 1860 se decidió construir un mercado permanente en los terrenos del antiguo Convento de la Merced. En la primera mitad del siglo <span style=\"text-transform:lowercase\">XX</span>, este mercado fue el principal mayorista para toda la ciudad. Esto terminó cuando la Central de Abasto fue inaugurada en la década de 1980, pero la Merced sigue siendo el mayor mercado minorista tradicional. El área que rodea el mercado también es conocida por la prostitución flagrante que ocurre a cualquier hora del día y de la noche. Se estima que aproximadamente un tercio de las trabajadoras sexuales son menores de edad. Se puede entrar al mercado a través de la entrada de la estación del metro Merced, de la línea 1 del Metro de la Ciudad de México.</p>",
+          "normalizedtitle": "Mercado de la Merced"
         }
       ],
-      "year": 2012
+      "year": 2019
     },
     {
-      "text": "en el municipio de Dosquebradas (Colombia) explota un poliducto, dejando un saldo de 13  muertos y al menos 80  heridos.",
+      "text": "en Coronango (México) cae un helicóptero que transportaba a la gobernadora del estado de Puebla Martha Erika Alonso junto a su esposo Rafael Moreno Valle quienes murieron en el accidente.",
       "pages": [
         {
           "type": "standard",
-          "title": "Dosquebradas",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Dosquebradas</span></span>",
+          "title": "Municipio_de_Coronango",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Municipio de Coronango</span></span>",
           "namespace": {
             "id": 0,
             "text": ""
           },
-          "wikibase_item": "Q1093584",
+          "wikibase_item": "Q1998853",
           "titles": {
-            "canonical": "Dosquebradas",
-            "normalized": "Dosquebradas",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Dosquebradas</span></span>"
+            "canonical": "Municipio_de_Coronango",
+            "normalized": "Municipio de Coronango",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Municipio de Coronango</span></span>"
           },
-          "pageid": 213565,
+          "pageid": 320467,
           "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Vista_de_Dosquebradas_y_Pereira_desde_el_alto_del_Boquer%C3%B3n_-_Flickr_-_Alejandro_Bayer.jpg/330px-Vista_de_Dosquebradas_y_Pereira_desde_el_alto_del_Boquer%C3%B3n_-_Flickr_-_Alejandro_Bayer.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Parroquia_de_San_Francisco_Ocotl%C3%A1n_%285%29.jpg/330px-Parroquia_de_San_Francisco_Ocotl%C3%A1n_%285%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 248
+          },
+          "originalimage": {
+            "source": "https://upload.wikimedia.org/wikipedia/commons/9/92/Parroquia_de_San_Francisco_Ocotl%C3%A1n_%285%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "width": 1036,
+            "height": 780
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "172053853",
+          "tid": "cd8b4a3f-0965-11f1-be73-b3148a15144f",
+          "timestamp": "2026-02-14T05:27:07Z",
+          "description": "municipio del estado de Puebla, México",
+          "description_source": "central",
+          "coordinates": {
+            "lat": 19.13333333,
+            "lon": -98.29166667
+          },
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Municipio_de_Coronango",
+              "revisions": "https://es.wikipedia.org/wiki/Municipio_de_Coronango?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Municipio_de_Coronango?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Municipio_de_Coronango"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Municipio_de_Coronango",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Municipio_de_Coronango",
+              "edit": "https://es.wikipedia.org/wiki/Municipio_de_Coronango?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Municipio_de_Coronango"
+            }
+          },
+          "extract": "El municipio de Coronango es uno de los 217 municipios que conforman al estado mexicano de Puebla. Su cabecera es Santa María Coronango.",
+          "extract_html": "<p>El <b>municipio de Coronango</b> es uno de los 217 municipios que conforman al estado mexicano de Puebla. Su cabecera es Santa María Coronango.</p>",
+          "normalizedtitle": "Municipio de Coronango"
+        },
+        {
+          "type": "standard",
+          "title": "México",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">México</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q96",
+          "titles": {
+            "canonical": "México",
+            "normalized": "México",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">México</span></span>"
+          },
+          "pageid": 1830,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Flag_of_Mexico.svg/langes-330px-Flag_of_Mexico.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 189
+          },
+          "originalimage": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Flag_of_Mexico.svg/langes-1280px-Flag_of_Mexico.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 980,
+            "height": 560
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "176812623",
+          "tid": "945bcf0d-fb56-11f1-9416-7db116a47c72",
+          "timestamp": "2026-12-19T02:47:50Z",
+          "description": "país de América del Norte",
+          "description_source": "central",
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/M%C3%A9xico",
+              "revisions": "https://es.wikipedia.org/wiki/M%C3%A9xico?action=history",
+              "edit": "https://es.wikipedia.org/wiki/M%C3%A9xico?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:M%C3%A9xico"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/M%C3%A9xico",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/M%C3%A9xico",
+              "edit": "https://es.wikipedia.org/wiki/M%C3%A9xico?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:M%C3%A9xico"
+            }
+          },
+          "extract": "México, oficialmente Estados Unidos Mexicanos, es un país soberano ubicado en la parte meridional de América del Norte; su capital y ciudad más poblada es la Ciudad de México. De acuerdo con la constitución vigente, su forma de gobierno consiste en una república representativa, democrática, laica y federal, compuesta por 32 entidades federativas.",
+          "extract_html": "<p><b>México</b>, oficialmente <b>Estados Unidos Mexicanos</b>, es un país soberano ubicado en la parte meridional de América del Norte; su capital y ciudad más poblada es la Ciudad de México. De acuerdo con la constitución vigente, su forma de gobierno consiste en una república representativa, democrática, laica y federal, compuesta por 32 entidades federativas.</p>",
+          "normalizedtitle": "México"
+        },
+        {
+          "type": "standard",
+          "title": "Puebla",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Puebla</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q79923",
+          "titles": {
+            "canonical": "Puebla",
+            "normalized": "Puebla",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Puebla</span></span>"
+          },
+          "pageid": 27090,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Mexico-Popocatepetl.jpg/330px-Mexico-Popocatepetl.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 219
+          },
+          "originalimage": {
+            "source": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Mexico-Popocatepetl.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "width": 3072,
+            "height": 2040
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "176247357",
+          "tid": "aeec9cc8-dd8f-11f1-b1ab-8b8057220b00",
+          "timestamp": "2026-11-11T05:21:01Z",
+          "description": "estado de México",
+          "description_source": "central",
+          "coordinates": {
+            "lat": 19.00361111,
+            "lon": -97.88833333
+          },
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Puebla",
+              "revisions": "https://es.wikipedia.org/wiki/Puebla?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Puebla?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Puebla"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Puebla",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Puebla",
+              "edit": "https://es.wikipedia.org/wiki/Puebla?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Puebla"
+            }
+          },
+          "extract": "Puebla, oficialmente el Estado Libre y Soberano de Puebla, es uno de los treinta y un estados que, junto con la Ciudad de México, conforman México; ubicado en el altiplano central de México, su capital y ciudad más poblada es Puebla de Zaragoza. Políticamente es un estado autónomo, democrático y laico, compuesto por 217 municipios, agrupados en 22 regiones.",
+          "extract_html": "<p><b>Puebla</b>, oficialmente el <b>Estado Libre y Soberano de Puebla</b>, es uno de los treinta y un estados que, junto con la Ciudad de México, conforman México; ubicado en el altiplano central de México, su capital y ciudad más poblada es Puebla de Zaragoza. Políticamente es un estado autónomo, democrático y laico, compuesto por 217 municipios, agrupados en 22 regiones.</p>",
+          "normalizedtitle": "Puebla"
+        },
+        {
+          "type": "standard",
+          "title": "Martha_Érika_Alonso",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Martha Érika Alonso</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q55357013",
+          "titles": {
+            "canonical": "Martha_Érika_Alonso",
+            "normalized": "Martha Érika Alonso",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Martha Érika Alonso</span></span>"
+          },
+          "pageid": 8559113,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Martha_Erika_Alonso_de_Moreno_Valle.jpg/330px-Martha_Erika_Alonso_de_Moreno_Valle.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 495
+          },
+          "originalimage": {
+            "source": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Martha_Erika_Alonso_de_Moreno_Valle.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "width": 1500,
+            "height": 2251
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "170921953",
+          "tid": "99d030cf-d649-11f0-9f14-31c4cc2a7d9c",
+          "timestamp": "2025-12-11T04:26:45Z",
+          "description": "política mexicana",
+          "description_source": "central",
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Martha_%C3%89rika_Alonso",
+              "revisions": "https://es.wikipedia.org/wiki/Martha_%C3%89rika_Alonso?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Martha_%C3%89rika_Alonso?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Martha_%C3%89rika_Alonso"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Martha_%C3%89rika_Alonso",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Martha_%C3%89rika_Alonso",
+              "edit": "https://es.wikipedia.org/wiki/Martha_%C3%89rika_Alonso?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Martha_%C3%89rika_Alonso"
+            }
+          },
+          "extract": "Martha Érika Alonso Hidalgo fue una diseñadora gráfica y política mexicana, miembro del Partido Acción Nacional. Fue gobernadora del estado de Puebla, la primera mujer en ocupar el cargo. Dicho mandato lo ejerció durante diez días, del 14 de diciembre de 2018 hasta su fallecimiento, el 24 de diciembre del mismo año, en un accidente aéreo. Fue esposa de Rafael Moreno Valle Rosas, quien fue gobernador de Puebla de 2011 a 2017 y falleció en su compañía.",
+          "extract_html": "<p><b>Martha Érika Alonso Hidalgo</b> fue una diseñadora gráfica y política mexicana, miembro del Partido Acción Nacional. Fue gobernadora del estado de Puebla, la primera mujer en ocupar el cargo. Dicho mandato lo ejerció durante diez días, del 14 de diciembre de 2018 hasta su fallecimiento, el 24 de diciembre del mismo año, en un accidente aéreo. Fue esposa de Rafael Moreno Valle Rosas, quien fue gobernador de Puebla de 2011 a 2017 y falleció en su compañía.</p>",
+          "normalizedtitle": "Martha Érika Alonso"
+        },
+        {
+          "type": "standard",
+          "title": "Rafael_Moreno_Valle_Rosas",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Rafael Moreno Valle Rosas</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q3417250",
+          "titles": {
+            "canonical": "Rafael_Moreno_Valle_Rosas",
+            "normalized": "Rafael Moreno Valle Rosas",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Rafael Moreno Valle Rosas</span></span>"
+          },
+          "pageid": 464012,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Rafael_Moreno_Valle.jpg/330px-Rafael_Moreno_Valle.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 479
+          },
+          "originalimage": {
+            "source": "https://upload.wikimedia.org/wikipedia/commons/0/07/Rafael_Moreno_Valle.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "width": 1357,
+            "height": 1968
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "176476256",
+          "tid": "5d622742-e9bd-11f1-aba4-a99f8b5a19fc",
+          "timestamp": "2026-11-26T17:18:15Z",
+          "description": "político mexicano",
+          "description_source": "central",
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Rafael_Moreno_Valle_Rosas",
+              "revisions": "https://es.wikipedia.org/wiki/Rafael_Moreno_Valle_Rosas?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Rafael_Moreno_Valle_Rosas?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Rafael_Moreno_Valle_Rosas"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Rafael_Moreno_Valle_Rosas",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Rafael_Moreno_Valle_Rosas",
+              "edit": "https://es.wikipedia.org/wiki/Rafael_Moreno_Valle_Rosas?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Rafael_Moreno_Valle_Rosas"
+            }
+          },
+          "extract": "Rafael Moreno Valle Rosas fue un político mexicano, miembro del Partido Acción Nacional. Fue gobernador de Puebla entre 2011 y 2017.",
+          "extract_html": "<p><b>Rafael Moreno Valle Rosas</b> fue un político mexicano, miembro del Partido Acción Nacional. Fue gobernador de Puebla entre 2011 y 2017.</p>",
+          "normalizedtitle": "Rafael Moreno Valle Rosas"
+        }
+      ],
+      "year": 2018
+    },
+    {
+      "text": "en Perú, el Vuelo 508 de LANSA se accidenta en el Departamento de Huánuco, resultando 91 pasajeros muertos y una sobreviviente (Juliane Koepcke).",
+      "pages": [
+        {
+          "type": "standard",
+          "title": "Perú",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Perú</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q419",
+          "titles": {
+            "canonical": "Perú",
+            "normalized": "Perú",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Perú</span></span>"
+          },
+          "pageid": 2145,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Flag_of_Peru.svg/langes-330px-Flag_of_Peru.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
             "width": 330,
             "height": 220
           },
           "originalimage": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Vista_de_Dosquebradas_y_Pereira_desde_el_alto_del_Boquer%C3%B3n_-_Flickr_-_Alejandro_Bayer.jpg/3840px-Vista_de_Dosquebradas_y_Pereira_desde_el_alto_del_Boquer%C3%B3n_-_Flickr_-_Alejandro_Bayer.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 4608,
-            "height": 3072
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Flag_of_Peru.svg/langes-960px-Flag_of_Peru.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 900,
+            "height": 600
           },
           "lang": "es",
           "dir": "ltr",
-          "revision": "176411355",
-          "tid": "990a9628-e643-11f1-a423-984c198ffc0f",
-          "timestamp": "2026-11-22T07:09:03Z",
-          "description": "Municipio colombiano del departamento de Risaralda",
+          "revision": "176746846",
+          "tid": "32f6d4a8-f7df-11f1-9e81-45cd4bbb428d",
+          "timestamp": "2026-12-14T16:55:43Z",
+          "description": "país de América del Sur",
+          "description_source": "central",
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Per%C3%BA",
+              "revisions": "https://es.wikipedia.org/wiki/Per%C3%BA?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Per%C3%BA?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Per%C3%BA"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Per%C3%BA",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Per%C3%BA",
+              "edit": "https://es.wikipedia.org/wiki/Per%C3%BA?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Per%C3%BA"
+            }
+          },
+          "extract": "El Perú, oficialmente República del Perú, es un Estado soberano ubicado en el oeste de América del Sur. Limita al norte, con Ecuador y Colombia; al este, con Brasil y Bolivia; al sur, con Chile; y al oeste, con el océano Pacífico, que bordea sus 2250 km de costa. Su territorio se compone de diversos paisajes: los valles, las mesetas y las altas cumbres de los Andes se despliegan al oeste hacia la costa desértica y el este hacia la Amazonia. Es uno de los países con mayor diversidad biológica y mayores recursos minerales del mundo.",
+          "extract_html": "<p>El <b>Perú</b>, oficialmente <b>República del Perú</b>, es un Estado soberano ubicado en el oeste de América del Sur. Limita al norte, con Ecuador y Colombia; al este, con Brasil y Bolivia; al sur, con Chile; y al oeste, con el océano Pacífico, que bordea sus 2250 km de costa. Su territorio se compone de diversos paisajes: los valles, las mesetas y las altas cumbres de los Andes se despliegan al oeste hacia la costa desértica y el este hacia la Amazonia. Es uno de los países con mayor diversidad biológica y mayores recursos minerales del mundo.</p>",
+          "normalizedtitle": "Perú"
+        },
+        {
+          "type": "standard",
+          "title": "Vuelo_508_de_LANSA_(Perú)",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Vuelo 508 de LANSA (Perú)</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q1797867",
+          "titles": {
+            "canonical": "Vuelo_508_de_LANSA_(Perú)",
+            "normalized": "Vuelo 508 de LANSA (Perú)",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Vuelo 508 de LANSA (Perú)</span></span>"
+          },
+          "pageid": 2039288,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/LANSA_Lockheed_L-188A_Electra.png/330px-LANSA_Lockheed_L-188A_Electra.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 115
+          },
+          "originalimage": {
+            "source": "https://upload.wikimedia.org/wikipedia/commons/1/18/LANSA_Lockheed_L-188A_Electra.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "width": 1002,
+            "height": 350
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "176586252",
+          "tid": "a1729f54-ef58-11f1-bf86-c9d0c46b9a8f",
+          "timestamp": "2026-12-03T20:32:17Z",
+          "description": "accidente de aviación en Perú en 1971",
+          "description_source": "central",
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Vuelo_508_de_LANSA_(Per%C3%BA)",
+              "revisions": "https://es.wikipedia.org/wiki/Vuelo_508_de_LANSA_(Per%C3%BA)?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Vuelo_508_de_LANSA_(Per%C3%BA)?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Vuelo_508_de_LANSA_(Per%C3%BA)"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Vuelo_508_de_LANSA_(Per%C3%BA)",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Vuelo_508_de_LANSA_(Per%C3%BA)",
+              "edit": "https://es.wikipedia.org/wiki/Vuelo_508_de_LANSA_(Per%C3%BA)?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Vuelo_508_de_LANSA_(Per%C3%BA)"
+            }
+          },
+          "extract": "El vuelo 508 de LANSA, que volaba entre Lima e Iquitos con escala en Pucallpa, sufrió un accidente aéreo ocurrido el 24 de diciembre de 1971 sobre la selva amazónica peruana con un saldo de 91 fallecidos y con una única joven superviviente, Juliane Koepcke.",
+          "extract_html": "<p>El <b>vuelo 508 de LANSA</b>, que volaba entre Lima e Iquitos con escala en Pucallpa, sufrió un accidente aéreo ocurrido el 24 de diciembre de 1971 sobre la selva amazónica peruana con un saldo de 91 fallecidos y con una única joven superviviente, Juliane Koepcke.</p>",
+          "normalizedtitle": "Vuelo 508 de LANSA (Perú)"
+        },
+        {
+          "type": "standard",
+          "title": "Departamento_de_Huánuco",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Departamento de Huánuco</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q215221",
+          "titles": {
+            "canonical": "Departamento_de_Huánuco",
+            "normalized": "Departamento de Huánuco",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Departamento de Huánuco</span></span>"
+          },
+          "pageid": 53955,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/R%C3%ADo_Mara%C3%B1%C3%B3n_03296.JPG/330px-R%C3%ADo_Mara%C3%B1%C3%B3n_03296.JPG?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 248
+          },
+          "originalimage": {
+            "source": "https://upload.wikimedia.org/wikipedia/commons/1/1f/R%C3%ADo_Mara%C3%B1%C3%B3n_03296.JPG?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "width": 2816,
+            "height": 2112
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "176268994",
+          "tid": "9da0aeb8-debb-11f1-bfa1-076d4cc76833",
+          "timestamp": "2026-11-12T17:08:01Z",
+          "description": "departamento del Perú",
           "description_source": "central",
           "coordinates": {
-            "lat": 4.83611111,
-            "lon": -75.67611111
+            "lat": -9.92944444,
+            "lon": -76.23972222
           },
           "content_urls": {
             "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Dosquebradas",
-              "revisions": "https://es.wikipedia.org/wiki/Dosquebradas?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Dosquebradas?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Dosquebradas"
+              "page": "https://es.wikipedia.org/wiki/Departamento_de_Hu%C3%A1nuco",
+              "revisions": "https://es.wikipedia.org/wiki/Departamento_de_Hu%C3%A1nuco?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Departamento_de_Hu%C3%A1nuco?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Departamento_de_Hu%C3%A1nuco"
             },
             "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Dosquebradas",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Dosquebradas",
-              "edit": "https://es.wikipedia.org/wiki/Dosquebradas?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Dosquebradas"
+              "page": "https://es.wikipedia.org/wiki/Departamento_de_Hu%C3%A1nuco",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Departamento_de_Hu%C3%A1nuco",
+              "edit": "https://es.wikipedia.org/wiki/Departamento_de_Hu%C3%A1nuco?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Departamento_de_Hu%C3%A1nuco"
             }
           },
-          "extract": "Dosquebradas es un municipio colombiano perteneciente al departamento de Risaralda, contiguo a la ciudad capital del departamento, Pereira. Dosquebradas es la segunda ciudad del departamento a nivel poblacional, forma parte del área metropolitana de Centro Occidente (AMCO) y es uno de los principales centros industriales del Eje Cafetero.",
-          "extract_html": "<p><b>Dosquebradas</b> es un municipio colombiano perteneciente al departamento de Risaralda, contiguo a la ciudad capital del departamento, Pereira. Dosquebradas es la segunda ciudad del departamento a nivel poblacional, forma parte del área metropolitana de Centro Occidente (AMCO) y es uno de los principales centros industriales del Eje Cafetero.</p>",
-          "normalizedtitle": "Dosquebradas"
+          "extract": "Huánuco es uno de los veinticuatro departamentos que conforman la República del Perú ubicado en el centro norte del país, con capital en su ciudad más poblada: la homónima Huánuco. Limita al norte con La Libertad y San Martín, al norte con Loreto, al este con Ucayali, al sur con Pasco, al oeste con Áncash y al sudoeste con Lima.",
+          "extract_html": "<p><b>Huánuco</b> es uno de los veinticuatro departamentos que conforman la República del Perú ubicado en el centro norte del país, con capital en su ciudad más poblada: la homónima Huánuco. Limita al norte con La Libertad y San Martín, al norte con Loreto, al este con Ucayali, al sur con Pasco, al oeste con Áncash y al sudoeste con Lima.</p>",
+          "normalizedtitle": "Departamento de Huánuco"
+        },
+        {
+          "type": "standard",
+          "title": "Juliane_Koepcke",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Juliane Koepcke</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q95273",
+          "titles": {
+            "canonical": "Juliane_Koepcke",
+            "normalized": "Juliane Koepcke",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Juliane Koepcke</span></span>"
+          },
+          "pageid": 7676891,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Ceremonia_de_condecoraci%C3%B3n_a_la_doctora_Juliane_Koepcke_-_46808727544_%28cropped%29.jpg/330px-Ceremonia_de_condecoraci%C3%B3n_a_la_doctora_Juliane_Koepcke_-_46808727544_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 472
+          },
+          "originalimage": {
+            "source": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Ceremonia_de_condecoraci%C3%B3n_a_la_doctora_Juliane_Koepcke_-_46808727544_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "width": 644,
+            "height": 922
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "176344682",
+          "tid": "31abb5f1-e2c4-11f1-a2ac-1ca6f16f2207",
+          "timestamp": "2026-11-17T20:19:30Z",
+          "description": "mastozoóloga y única superviviente del vuelo 508 de LANSA",
+          "description_source": "central",
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Juliane_Koepcke",
+              "revisions": "https://es.wikipedia.org/wiki/Juliane_Koepcke?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Juliane_Koepcke?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Juliane_Koepcke"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Juliane_Koepcke",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Juliane_Koepcke",
+              "edit": "https://es.wikipedia.org/wiki/Juliane_Koepcke?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Juliane_Koepcke"
+            }
+          },
+          "extract": "Juliane Margaret Beate Koepcke es una zoóloga y bióloga germanoperuana, única sobreviviente del accidente del Vuelo 508 de LANSA, ocurrido el 24 de diciembre de 1971.",
+          "extract_html": "<p><b>Juliane Margaret Beate Koepcke</b> es una zoóloga y bióloga germanoperuana, única sobreviviente del accidente del Vuelo 508 de LANSA, ocurrido el 24 de diciembre de 1971.</p>",
+          "normalizedtitle": "Juliane Koepcke"
+        }
+      ],
+      "year": 1971
+    },
+    {
+      "text": "una avioneta comercial cae en la zona de Mesa de los Santos (Colombia), dejando fallecidos a los 7 ocupantes.",
+      "pages": [
+        {
+          "type": "standard",
+          "title": "Avión_ligero",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Avión ligero</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q1372231",
+          "titles": {
+            "canonical": "Avión_ligero",
+            "normalized": "Avión ligero",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Avión ligero</span></span>"
+          },
+          "pageid": 4165678,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/DHC-300_Twin_Otter_300_Air_Seychelles.jpg/330px-DHC-300_Twin_Otter_300_Air_Seychelles.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 248
+          },
+          "originalimage": {
+            "source": "https://upload.wikimedia.org/wikipedia/commons/9/9d/DHC-300_Twin_Otter_300_Air_Seychelles.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "width": 1024,
+            "height": 768
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "171431491",
+          "tid": "43bcfc67-ee48-11f0-8fdc-519103c7f526",
+          "timestamp": "2026-01-10T17:17:39Z",
+          "description": "Avión pequeño y de poca potencia",
+          "description_source": "central",
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Avi%C3%B3n_ligero",
+              "revisions": "https://es.wikipedia.org/wiki/Avi%C3%B3n_ligero?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Avi%C3%B3n_ligero?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Avi%C3%B3n_ligero"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Avi%C3%B3n_ligero",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Avi%C3%B3n_ligero",
+              "edit": "https://es.wikipedia.org/wiki/Avi%C3%B3n_ligero?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Avi%C3%B3n_ligero"
+            }
+          },
+          "extract": "Un avión ligero es un avión de tamaño relativamente pequeño. Si bien algunas entidades reguladoras aeronáuticas definen «avión ligero» como aeronaves de cierto rango de pesos, no existe una definición universal. Muchas de las aeronaves utilizadas para el transporte de mercancías, fotografía aérea, vuelos de fumigación, ambulancias aéreas y vuelos comerciales de corta duración se consideran aviones ligeros. Normalmente, este tipo de aviones no necesitan una pista demasiado larga para aterrizar o despegar.",
+          "extract_html": "<p>Un <b>avión ligero</b> es un avión de tamaño relativamente pequeño. Si bien algunas entidades reguladoras aeronáuticas definen «avión ligero» como aeronaves de cierto rango de pesos, no existe una definición universal. Muchas de las aeronaves utilizadas para el transporte de mercancías, fotografía aérea, vuelos de fumigación, ambulancias aéreas y vuelos comerciales de corta duración se consideran aviones ligeros. Normalmente, este tipo de aviones no necesitan una pista demasiado larga para aterrizar o despegar.</p>",
+          "normalizedtitle": "Avión ligero"
+        },
+        {
+          "type": "standard",
+          "title": "Vuelo_4892_de_Alas",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Vuelo 4892 de Alas</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q18674871",
+          "titles": {
+            "canonical": "Vuelo_4892_de_Alas",
+            "normalized": "Vuelo 4892 de Alas",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Vuelo 4892 de Alas</span></span>"
+          },
+          "pageid": 6550117,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Cessna.206h.stationair2.arp.jpg/330px-Cessna.206h.stationair2.arp.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 224
+          },
+          "originalimage": {
+            "source": "https://upload.wikimedia.org/wikipedia/commons/9/91/Cessna.206h.stationair2.arp.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "width": 1824,
+            "height": 1237
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "174561419",
+          "tid": "65964f84-894e-11f1-aa42-5a74f2b0f9f5",
+          "timestamp": "2026-07-27T00:02:03Z",
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Vuelo_4892_de_Alas",
+              "revisions": "https://es.wikipedia.org/wiki/Vuelo_4892_de_Alas?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Vuelo_4892_de_Alas?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Vuelo_4892_de_Alas"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Vuelo_4892_de_Alas",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Vuelo_4892_de_Alas",
+              "edit": "https://es.wikipedia.org/wiki/Vuelo_4892_de_Alas?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Vuelo_4892_de_Alas"
+            }
+          },
+          "extract": "El vuelo 4892 de Alas tuvo lugar cuando una avioneta comercial que transportaba a seis pasajeros y al piloto se estrelló cerca del municipio de Piedecuesta, localizado en departamento de Santander (Colombia), el 24 de diciembre de 2014. Ningún ocupante sobrevivió.",
+          "extract_html": "<p>El <b>vuelo 4892 de Alas</b> tuvo lugar cuando una avioneta comercial que transportaba a seis pasajeros y al piloto se estrelló cerca del municipio de Piedecuesta, localizado en departamento de Santander (Colombia), el 24 de diciembre de 2014. Ningún ocupante sobrevivió.</p>",
+          "normalizedtitle": "Vuelo 4892 de Alas"
         },
         {
           "type": "standard",
@@ -311,285 +1117,7 @@
           "normalizedtitle": "Colombia"
         }
       ],
-      "year": 2011
-    },
-    {
-      "text": "en España, el líder de CIU, Artur Mas es investido como presidente de la Generalidad de Cataluña.",
-      "pages": [
-        {
-          "type": "standard",
-          "title": "Convergència_i_Unió",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Convergència i Unió</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q150398",
-          "titles": {
-            "canonical": "Convergència_i_Unió",
-            "normalized": "Convergència i Unió",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Convergència i Unió</span></span>"
-          },
-          "pageid": 37884,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Logo_CiU.png/330px-Logo_CiU.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 274
-          },
-          "originalimage": {
-            "source": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Logo_CiU.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-            "width": 1122,
-            "height": 932
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "176793929",
-          "tid": "2200ca81-fa50-11f1-b460-979e576a9ac6",
-          "timestamp": "2026-12-17T19:29:10Z",
-          "description": "coalición electoral y luego federación en España de partidos nacionalistas catalanes",
-          "description_source": "central",
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Converg%C3%A8ncia_i_Uni%C3%B3",
-              "revisions": "https://es.wikipedia.org/wiki/Converg%C3%A8ncia_i_Uni%C3%B3?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Converg%C3%A8ncia_i_Uni%C3%B3?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Converg%C3%A8ncia_i_Uni%C3%B3"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Converg%C3%A8ncia_i_Uni%C3%B3",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Converg%C3%A8ncia_i_Uni%C3%B3",
-              "edit": "https://es.wikipedia.org/wiki/Converg%C3%A8ncia_i_Uni%C3%B3?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Converg%C3%A8ncia_i_Uni%C3%B3"
-            }
-          },
-          "extract": "Convergència i Unió fue una coalición fundada en 1978, que se refundó como federación de partidos de cara a las elecciones al Parlamento de Cataluña de 2003, y que finalmente se disolvió en 2015. Esta coalición reconvertida en federación tuvo una ideología nacionalista catalana y estuvo integrada por los partidos Convergencia Democrática de Cataluña y Unión Democrática de Cataluña.",
-          "extract_html": "<p><b>Convergència i Unió</b> fue una coalición fundada en 1978, que se refundó como federación de partidos de cara a las elecciones al Parlamento de Cataluña de 2003, y que finalmente se disolvió en 2015. Esta coalición reconvertida en federación tuvo una ideología nacionalista catalana y estuvo integrada por los partidos Convergencia Democrática de Cataluña y Unión Democrática de Cataluña.</p>",
-          "normalizedtitle": "Convergència i Unió"
-        },
-        {
-          "type": "standard",
-          "title": "Artur_Mas",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Artur Mas</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q8015",
-          "titles": {
-            "canonical": "Artur_Mas",
-            "normalized": "Artur Mas",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Artur Mas</span></span>"
-          },
-          "pageid": 121955,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Artur_Mas_-_Fotografia_oficial.jpg/330px-Artur_Mas_-_Fotografia_oficial.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 498
-          },
-          "originalimage": {
-            "source": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Artur_Mas_-_Fotografia_oficial.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-            "width": 612,
-            "height": 923
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "176757742",
-          "tid": "b5c670c4-f86d-11f1-9c3b-7874b4647a13",
-          "timestamp": "2026-12-15T09:55:51Z",
-          "description": "político español, expresidente de la Generalidad de Cataluña",
-          "description_source": "central",
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Artur_Mas",
-              "revisions": "https://es.wikipedia.org/wiki/Artur_Mas?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Artur_Mas?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Artur_Mas"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Artur_Mas",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Artur_Mas",
-              "edit": "https://es.wikipedia.org/wiki/Artur_Mas?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Artur_Mas"
-            }
-          },
-          "extract": "Artur Mas i Gavarró es un economista y político español asociado al Partido Demócrata Europeo Catalán de 2016 a 2023, y presidente de la Generalidad de Cataluña entre 2010 y 2016.",
-          "extract_html": "<p><b>Artur Mas i Gavarró</b> es un economista y político español asociado al Partido Demócrata Europeo Catalán de 2016 a 2023, y presidente de la Generalidad de Cataluña entre 2010 y 2016.</p>",
-          "normalizedtitle": "Artur Mas"
-        },
-        {
-          "type": "standard",
-          "title": "Generalidad_de_Cataluña",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Generalidad de Cataluña</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q8022",
-          "titles": {
-            "canonical": "Generalidad_de_Cataluña",
-            "normalized": "Generalidad de Cataluña",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Generalidad de Cataluña</span></span>"
-          },
-          "pageid": 7382,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Palau_de_la_Generalitat_de_Catalunya_1.jpg/330px-Palau_de_la_Generalitat_de_Catalunya_1.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 241
-          },
-          "originalimage": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Palau_de_la_Generalitat_de_Catalunya_1.jpg/3840px-Palau_de_la_Generalitat_de_Catalunya_1.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 4125,
-            "height": 3011
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "176207498",
-          "tid": "c284e396-db9e-11f1-9f5f-148ce303bd54",
-          "timestamp": "2026-11-08T18:03:54Z",
-          "description": "institución de gobierno de Cataluña",
-          "description_source": "central",
-          "coordinates": {
-            "lat": 41.38289319,
-            "lon": 2.17677153
-          },
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Generalidad_de_Catalu%C3%B1a",
-              "revisions": "https://es.wikipedia.org/wiki/Generalidad_de_Catalu%C3%B1a?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Generalidad_de_Catalu%C3%B1a?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Generalidad_de_Catalu%C3%B1a"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Generalidad_de_Catalu%C3%B1a",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Generalidad_de_Catalu%C3%B1a",
-              "edit": "https://es.wikipedia.org/wiki/Generalidad_de_Catalu%C3%B1a?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Generalidad_de_Catalu%C3%B1a"
-            }
-          },
-          "extract": "La Generalidad de Cataluña es el sistema institucional y de autogobierno en que se organiza políticamente la comunidad autónoma española de Cataluña. Está formada por el Parlamento, el Consejo Ejecutivo o Gobierno, la Presidencia de la Generalidad, y por las otras instituciones que el Estatuto de Autonomía de Cataluña de 2006 y las leyes establecen.",
-          "extract_html": "<p>La <b>Generalidad de Cataluña</b> es el sistema institucional y de autogobierno en que se organiza políticamente la comunidad autónoma española de Cataluña. Está formada por el Parlamento, el Consejo Ejecutivo o Gobierno, la Presidencia de la Generalidad, y por las otras instituciones que el Estatuto de Autonomía de Cataluña de 2006 y las leyes establecen.</p>",
-          "normalizedtitle": "Generalidad de Cataluña"
-        }
-      ],
-      "year": 2010
-    },
-    {
-      "text": "en el BEC (Bilbao Exhibition Centre), en Galicia, los revolucionarios de Euskadi Ta Askatasuna|ETA realizan un  aviso de bomba.",
-      "pages": [
-        {
-          "type": "standard",
-          "title": "Bilbao_Exhibition_Centre",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Bilbao Exhibition Centre</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q4907607",
-          "titles": {
-            "canonical": "Bilbao_Exhibition_Centre",
-            "normalized": "Bilbao Exhibition Centre",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Bilbao Exhibition Centre</span></span>"
-          },
-          "pageid": 2104640,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Baracaldo_-_Bilbao_Exhibition_Center_%28BEC%29_49.jpg/330px-Baracaldo_-_Bilbao_Exhibition_Center_%28BEC%29_49.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 440
-          },
-          "originalimage": {
-            "source": "https://upload.wikimedia.org/wikipedia/commons/5/50/Baracaldo_-_Bilbao_Exhibition_Center_%28BEC%29_49.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-            "width": 1536,
-            "height": 2048
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "176559377",
-          "tid": "0371bded-ee0c-11f1-8f20-04985cc6fab8",
-          "timestamp": "2026-12-02T04:51:19Z",
-          "coordinates": {
-            "lat": 43.28944444,
-            "lon": -2.98972222
-          },
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Bilbao_Exhibition_Centre",
-              "revisions": "https://es.wikipedia.org/wiki/Bilbao_Exhibition_Centre?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Bilbao_Exhibition_Centre?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Bilbao_Exhibition_Centre"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Bilbao_Exhibition_Centre",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Bilbao_Exhibition_Centre",
-              "edit": "https://es.wikipedia.org/wiki/Bilbao_Exhibition_Centre?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Bilbao_Exhibition_Centre"
-            }
-          },
-          "extract": "Bilbao Exhibition Centre (BEC) es un recinto ferial ubicado en los terrenos antes ocupados por la empresa Altos Hornos de Vizcaya, en el barrio de Ansio del municipio vizcaíno de Baracaldo, en el País Vasco, España. Es la sede, entre otros certámenes, de la Feria de Muestras de Bilbao.",
-          "extract_html": "<p><b>Bilbao Exhibition Centre</b> (<b>BEC</b>) es un recinto ferial ubicado en los terrenos antes ocupados por la empresa Altos Hornos de Vizcaya, en el barrio de Ansio del municipio vizcaíno de Baracaldo, en el País Vasco, España. Es la sede, entre otros certámenes, de la Feria de Muestras de Bilbao.</p>",
-          "normalizedtitle": "Bilbao Exhibition Centre"
-        }
-      ],
-      "year": 2009
-    },
-    {
-      "text": "Bagdad (Irak) sucede una explosión en el metro.",
-      "pages": [
-        {
-          "type": "standard",
-          "title": "Bagdad",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Bagdad</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q1530",
-          "titles": {
-            "canonical": "Bagdad",
-            "normalized": "Bagdad",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Bagdad</span></span>"
-          },
-          "pageid": 5635,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Flag_of_Baghdad.svg/langes-330px-Flag_of_Baghdad.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 220
-          },
-          "originalimage": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Flag_of_Baghdad.svg/langes-960px-Flag_of_Baghdad.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 512,
-            "height": 341
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "176101126",
-          "tid": "a546982a-d62b-11f1-93b4-1945ed166c6f",
-          "timestamp": "2026-11-01T19:37:17Z",
-          "description": "capital y ciudad más poblada de Irak",
-          "description_source": "central",
-          "coordinates": {
-            "lat": 33.31527778,
-            "lon": 44.36611111
-          },
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Bagdad",
-              "revisions": "https://es.wikipedia.org/wiki/Bagdad?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Bagdad?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Bagdad"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Bagdad",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Bagdad",
-              "edit": "https://es.wikipedia.org/wiki/Bagdad?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Bagdad"
-            }
-          },
-          "extract": "Bagdad es la capital federal y la ciudad más poblada de Irak. Su número de habitantes es de 8 765 000, lo que la convierte en la mayor ciudad del país y la segunda del mundo árabe, solo por detrás de El Cairo.",
-          "extract_html": "<p><b>Bagdad</b> es la capital federal y la ciudad más poblada de Irak. Su número de habitantes es de 8 765 000, lo que la convierte en la mayor ciudad del país y la segunda del mundo árabe, solo por detrás de El Cairo.</p>",
-          "normalizedtitle": "Bagdad"
-        }
-      ],
-      "year": 2007
+      "year": 2014
     }
   ]
 }
