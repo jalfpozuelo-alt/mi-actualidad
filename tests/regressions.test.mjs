@@ -89,6 +89,15 @@ test('las fuentes RSS se pueden abortar sin dejar peticiones colgadas', () => {
   assert.doesNotMatch(feedCollector, /parser\.parseURL\(/);
 });
 
+test('NHK registra el RSS y solo publica titulares traducidos', () => {
+  assert.match(feedCollector, /source\.id === 'nhk-world-japan'/);
+  assert.match(feedCollector, /nhkRss = \{ response: true, titles:/);
+  assert.match(feedCollector, /translate\.googleapis\.com\/translate_a\/single/);
+  assert.match(feedCollector, /nhkSuccess/);
+  assert.match(feedCollector, /if \(!translatedTitle && !spanishSources\.has\(source\.id\)\)/);
+  assert.match(feedCollector, /if \(!title \|\| containsCjk\(title\)\) continue/);
+});
+
 test('un fallo de efemérides conserva la última edición válida', () => {
   assert.match(onThisDay, /public\/data\/on-this-day\.json/);
   assert.match(onThisDay, /Se conserva la última edición válida/);

@@ -57,7 +57,7 @@ const translationCache = await readCache();
 // Presupuesto amplio y controlado: el límite anterior de 40 dejaba fuera países enteros.
 const maxTranslationCalls = Number(process.env.MAX_TRANSLATION_CALLS || 120);
 let translationCalls = 0;
-const translationStats = { googleAttempts: 0, googleSuccess: 0, googleErrors: 0, googleHttpErrors: 0, googleInvalidResponses: 0, myMemoryAttempts: 0, myMemorySuccess: 0, myMemoryErrors: 0, myMemoryHttpErrors: 0, myMemoryInvalidResponses: 0, skippedNoProvider: 0, fallbackOriginal: 0, diagnostics: [] };
+const translationStats = { googleAttempts: 0, googleSuccess: 0, googleErrors: 0, googleHttpErrors: 0, googleInvalidResponses: 0, myMemoryAttempts: 0, myMemorySuccess: 0, myMemoryErrors: 0, myMemoryHttpErrors: 0, myMemoryInvalidResponses: 0, nhkAttempts: 0, nhkSuccess: 0, nhkErrors: 0, skippedNoProvider: 0, fallbackOriginal: 0, nhkRss: null, diagnostics: [] };
 
 async function translateTitle(title) {
   const sourceLanguage = this.language || 'en';
@@ -83,6 +83,17 @@ async function translateTitle(title) {
         if (translationStats.diagnostics.length < 10) translationStats.diagnostics.push({ provider: 'google', kind: 'invalid', status: response.status, message: translated ? 'traducción rechazada por validación' : 'respuesta sin traducción' });
       }
     } catch { translationStats.googleErrors++; }
+  }
+  if (this.id === 'nhk-world-japan') {
+    translationStats.nhkAttempts++;
+    try {
+      const response = await fetch(`https://translate.googleapis.com/translate_a/single?client=gtx&sl=ja&tl=es&dt=t&q=${encodeURIComponent(title)}`, { signal: AbortSignal.timeout(translationRequestTimeout) });
+      const payload = await response.json();
+      const translated = decodeHtml(String(payload?.[0]?.[0]?.[0] || '').trim());
+      if (accept(translated)) { translationStats.nhkSuccess++; translationCache.set(title, translated); return translated; }
+      if (translationStats.diagnostics.length < 10) translationStats.diagnostics.push({ provider: 'nhk-google', kind: 'invalid', message: 'traducción NHK rechazada por validación' });
+    } catch { translationStats.nhkErrors++; }
+    return null;
   }
   if (!translationEmail) { translationStats.skippedNoProvider++; return null; }
   translationStats.myMemoryAttempts++;
@@ -151,6 +162,11 @@ for (const source of sourceQueue) {
   if (Date.now() > deadline) break;
   try {
     const feed = await withTimeout(fetchFeedText(source.url).then(xml => parser.parseString(xml)), 12_000, source.name);
+    if (source.id === 'nhk-world-japan') {
+      const dates = (feed.items || []).map(item => item.isoDate || item.pubDate).filter(Boolean);
+      translationStats.nhkRss = { response: true, titles: feed.items?.length || 0, dates };
+      console.log(`NHK RSS: disponible; ${feed.items?.length || 0} titulares; fechas: ${dates.join(', ')}`);
+    }
     const perSource = source.id === 'clarin-ar' ? 5 : editorial.maxItemsPerSource;
     for (const item of (feed.items || []).slice(0, perSource)) {
       const url = item.link || item.guid;
