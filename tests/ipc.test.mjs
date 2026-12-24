@@ -67,6 +67,11 @@ test('el renderizado principal no depende de dateStyle ni timeStyle de Safari', 
   assert.match(source, /const formatDate=/);
 });
 
+test('los indicadores no dependen de Array.prototype.at en Safari antiguo', () => {
+  const source = fs.readFileSync('src/IndicadoresSocioeconomicos.tsx', 'utf8');
+  assert.doesNotMatch(source, /\.at\(/);
+});
+
 test('la coloración temporal asigna cada tramo al gobierno que correspondía', () => {
   const source = fs.readFileSync('src/IndicadoresSocioeconomicos.tsx', 'utf8');
   assert.match(source, /if \(d < 1976 \* 12 \+ 7\) return "Franquismo"/);

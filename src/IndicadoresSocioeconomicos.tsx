@@ -73,7 +73,7 @@ function publicationLabel(i: Indicator) {
     : "Fecha oficial de publicación no disponible";
 }
 function financialLatest(i: Indicator) {
-  return i.observations?.find((o) => /2026/.test(String(o.period))) || i.observations?.at(-1);
+  return i.observations?.find((o) => /2026/.test(String(o.period))) || i.observations?.[i.observations.length - 1];
 }
 function displayedIndicator(i: Indicator) {
   if (i.id === "equilibrio-financiero-seguridad-social") {
@@ -253,7 +253,7 @@ function PensionIpcComparison({ indicator }: { indicator: Indicator }) {
 function AffiliationDetail({ indicator }: { indicator: Indicator }) {
   const rows = indicator.originalObservations || [];
   const annual = annualAffiliation(rows);
-  const latest = rows.at(-1);
+  const latest = rows[rows.length - 1];
   const [showData, setShowData] = useState(false);
   return (
     <div
@@ -814,7 +814,7 @@ export default function IndicadoresSocioeconomicos(props: {
                       (i.observations?.find((o) =>
                         /2026/.test(String(o.period)),
                       ) ||
-                        i.observations?.at(-1)) && (
+                        i.observations?.[i.observations.length - 1]) && (
                         <div className="indicatorFinancialSummary">
                           <p>
                             <strong>Autonomía financiera</strong>
@@ -823,7 +823,7 @@ export default function IndicadoresSocioeconomicos(props: {
                               (
                                 (i.observations.find((o) =>
                                   /2026/.test(String(o.period)),
-                                ) || i.observations.at(-1)) as Observation & {
+                                ) || i.observations[i.observations.length - 1]) as Observation & {
                                   autonomyPct: number;
                                 }
                               ).autonomyPct,
@@ -840,7 +840,7 @@ export default function IndicadoresSocioeconomicos(props: {
                               (
                                 (i.observations.find((o) =>
                                   /2026/.test(String(o.period)),
-                                ) || i.observations.at(-1)) as Observation & {
+                                ) || i.observations[i.observations.length - 1]) as Observation & {
                                   dependencePct: number;
                                 }
                               ).dependencePct,
@@ -855,7 +855,7 @@ export default function IndicadoresSocioeconomicos(props: {
                               (
                                 (i.observations.find((o) =>
                                   /2026/.test(String(o.period)),
-                                ) || i.observations.at(-1)) as Observation & {
+                                ) || i.observations[i.observations.length - 1]) as Observation & {
                                   contributionCoveragePct: number;
                                 }
                               ).contributionCoveragePct,
