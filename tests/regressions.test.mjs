@@ -103,3 +103,9 @@ test('el refresco conserva afiliación ante un XLS histórico incompleto y exclu
   assert.match(socioeconomicRefresh, /lastCompleteYear = new Date\(\)\.getUTCFullYear\(\) - 1/);
 });
 
+test('la extracción financiera ancla las cotizaciones al importe oficial y las tarjetas usan el valor mostrado', () => {
+  assert.match(socioeconomicRefresh, /cotizaciones sociales/);
+  assert.match(socioeconomicRefresh, /ascienden a/);
+  assert.match(indicatorsComponent, /dynamicInterpretation\(i, accumulatedGdp\(i\)\)/);
+});
+

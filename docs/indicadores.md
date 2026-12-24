@@ -20,6 +20,8 @@ El histórico anual del IPC general nacional usa la tabla 76134 del INE y cubre 
 
 La ficha «Autonomía financiera de la Seguridad Social» conserva tres series: autonomía, dependencia estatal y cobertura mediante cotizaciones. Los gráficos principales comienzan en 2003. 2025 está incorporado como ejecución provisional de diciembre y 2026 como acumulado corriente separado.
 
+La cobertura mediante cotizaciones se calcula con las cotizaciones sociales acumuladas y las obligaciones no financieras de la misma ejecución oficial. El extractor ancla la cifra a la rúbrica «cotizaciones sociales ... ascienden a ... millones» para no confundirla con el porcentaje de variación interanual. Las interpretaciones de las tarjetas reciben explícitamente el valor y periodo que se muestran, y las líneas históricas conservan continuidad en los cambios de gobierno sin rellenar ausencias reales.
+
 Fuentes principales: portal de [información presupuestaria de la Seguridad Social](https://www.seg-social.es/wps/portal/wss/internet/InformacionEconomicoFinanciera/InformacionPresupuestariaFinanciera/393/396) y [ejecución de diciembre de 2025](https://www.seg-social.es/wps/wcm/connect/wss/a3ce0c08-8068-486b-b7ed-c69ba179f3ce/L_Sistema_Diciembre%2BProvisional_2025.pdf?MOD=AJPERES).
 
 Limitación conocida: el descubrimiento automático de nuevos PDF/XLS anuales desde el índice oficial aún necesita una integración específica; no se deben presentar como automática las cargas manuales históricas.

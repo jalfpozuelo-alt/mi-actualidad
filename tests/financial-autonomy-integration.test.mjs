@@ -10,3 +10,11 @@ test("adaptador anual incorpora ejercicio nuevo y revisa provisional sin duplica
   assert.equal(updated.find((row) => row.period === "2025").provisional, false);
   assert.equal(updated.find((row) => row.period === "2025").revised, true);
 });
+
+test("la cobertura mediante cotizaciones usa cotizaciones sociales y gasto no financiero", () => {
+  const row = buildFinancialAnnualRow({ period: 2026, income: 210010, expenses: 202803, contributions: 158023, transfers: 45616, provisional: true, source: "fuente oficial" });
+  assert.ok(row.contributionCoveragePct > 70 && row.contributionCoveragePct < 80);
+  assert.equal(Number(row.contributionCoveragePct.toFixed(2)), 77.92);
+  assert.equal(row.autonomyPct.toFixed(2), "81.06");
+  assert.equal(row.dependencePct.toFixed(2), "21.72");
+});

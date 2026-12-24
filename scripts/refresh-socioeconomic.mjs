@@ -202,12 +202,12 @@ async function fetchFinancialAutonomy(indicator) {
   };
   const income = number(/(?:ingresos no financieros|derechos reconocidos por operaciones no financieras)[^\d]{0,120}([\d.]+(?:,\d+)?)/i, "ingresos");
   const expenses = number(/(?:gastos no financieros|obligaciones reconocidas)[^\d]{0,120}([\d.]+(?:,\d+)?)/i, "gastos");
-  const contributions = number(/cotizaciones[^\d]{0,100}([\d.]+(?:,\d+)?)/i, "cotizaciones");
+  const contributions = number(/cotizaciones sociales[\s\S]{0,180}?ascienden a\s+([\d.]+)\s+millones/i, "cotizaciones");
   const transfers = number(/(?:transferencias del Estado|transferencias procedentes del Estado y sus Organismos Aut[oó]nomos)[^\d]{0,180}([\d.]+(?:,\d+)?)/i, "transferencias");
   const published = text.match(/(\d{2})\/(\d{2})\/(20\d{2})/);
   const publishedAt = published ? `${published[3]}-${published[2]}-${published[1]}` : new Date().toISOString().slice(0, 10);
-  const period = text.match(/hasta\s+([A-Za-zÁÉÍÓÚáéíóú]+)\s+(20\d{2})/i) || indicator.period.match(/([A-Za-zÁÉÍÓÚáéíóú]+)[–-].*?(20\d{2})/i);
-  const periodLabel = period ? `${period[1]} ${period[2]}` : indicator.period;
+  const period = text.match(/a\s+\d{1,2}\s+de\s+([A-Za-zÃÃ‰ÃÃ“ÃšÃ¡Ã©Ã­Ã³Ãº]+)\s+de\s+(20\d{2})/i);
+  const periodLabel = period ? `Enero–${period[1].toLowerCase()} ${period[2]}` : indicator.period;
   const ownIncome = income - transfers;
   const current = { period: periodLabel, value: income - expenses, income, expenses, contributions, transfers,
     autonomyPct: ownIncome / expenses * 100, dependencePct: transfers / income * 100,
