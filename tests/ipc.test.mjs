@@ -58,7 +58,7 @@ test('la interpretación de la pestaña IPC usa dinámicamente el último period
   const source = fs.readFileSync('src/IPC.tsx', 'utf8');
   assert.match(source, /const latestLabel=monthLabel\(data\.latestMonth\)/);
   assert.match(source, /const latestValue=fmt\(data\.general\.yearly\)/);
-  assert.match(source, /corresponde a \$\{latestLabel\} y muestra una vari/);
+  assert.match(source, /corresponde a \{latestLabel\} y muestra una vari/);
 });
 
 test('IPC no lee datos nulos antes de comprobar la carga', () => {

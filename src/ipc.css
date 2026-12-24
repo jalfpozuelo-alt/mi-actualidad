@@ -8,3 +8,5 @@
 .ipcCard strong{color:#3f3324}
 .ipcTable thead{background:#eee5d5;color:#514433}
 .dark .ipcCard{background:linear-gradient(145deg,#3b3226,#29251f);border-color:#806a49}.dark .ipcCard span,.dark .ipcCard strong{color:#f7e8c8}.dark .ipcTable thead{background:#35423b;color:#f3f0e9}
+/* IPC visual hierarchy: summary, interpretation, data and provenance. */
+.ipcSummary{margin-bottom:18px}.ipcExplain{box-shadow:0 6px 18px rgba(35,31,27,.05)}.ipcTableWrap{margin-top:18px}.ipcSource{padding-top:12px;border-top:1px solid #e2ded5}.ipcUpdate{margin-top:18px}

@@ -61,3 +61,13 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #b15f
 @media(max-width:700px){main{padding-bottom:118px}}
 .scheduleInfo{display:none!important}
 .dark .euPolitics{background:linear-gradient(145deg,#202b28,#17201e);border-color:#43504b;box-shadow:0 14px 36px rgba(0,0,0,.24)}
+/* Visual system: shared surfaces, responsive breakpoints and readable metadata. */
+:root{--surface:#fffdf8;--line:#e2ded5;--muted:#596760;--radius:14px;--space:18px;--shadow:0 6px 18px rgba(35,31,27,.06)}
+.card,.ipcCard,.talCard{border-radius:var(--radius)}
+.card{background:var(--surface);min-height:350px;height:auto;overflow:visible;box-shadow:none}
+.source,.dek,.scheduleInfo,.ipcSource,.ipcUpdate{color:var(--muted)}
+.storyImage{height:170px;max-width:none;object-fit:cover}
+button:focus-visible,a:focus-visible{outline:3px solid #e5b700;outline-offset:2px}
+.toolbar button,.actions button,.button,.euAction{border-radius:10px}
+@media (min-width:601px) and (max-width:900px){header,main,footer{padding-inline:22px}.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.card h3{font-size:22px}.euChartsGrid{grid-template-columns:1fr}}
+@media (max-width:600px){header,main,footer{padding-inline:18px}.card{min-height:0}.storyImage{height:150px}.card h3{font-size:22px}.source{font-size:11px}.grid{grid-template-columns:1fr;gap:14px}}
