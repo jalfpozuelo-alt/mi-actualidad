@@ -54,6 +54,13 @@ test('el gráfico y la tabla del IPC reutilizan exactamente la serie anual filtr
   assert.match(source, /annual\.set\(String\(observation\.period\), observation\)/);
 });
 
+test('la interpretación de la pestaña IPC usa dinámicamente el último periodo y valor publicados', () => {
+  const source = fs.readFileSync('src/IPC.tsx', 'utf8');
+  assert.match(source, /const latestLabel=monthLabel\(data\.latestMonth\)/);
+  assert.match(source, /const latestValue=fmt\(data\.general\.yearly\)/);
+  assert.match(source, /corresponde a \$\{latestLabel\} y muestra una vari/);
+});
+
 test('la coloración temporal asigna cada tramo al gobierno que correspondía', () => {
   const source = fs.readFileSync('src/IndicadoresSocioeconomicos.tsx', 'utf8');
   assert.match(source, /if \(d < 1976 \* 12 \+ 7\) return "Franquismo"/);
