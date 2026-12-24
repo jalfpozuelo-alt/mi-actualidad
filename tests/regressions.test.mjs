@@ -10,6 +10,7 @@ const bulletinWorkflow = fs.readFileSync('.github/workflows/generate.yml', 'utf8
 const deploymentWorkflow = fs.readFileSync('.github/workflows/deploy.yml', 'utf8');
 const ipcRefresh = fs.readFileSync('scripts/refresh-ipc.mjs', 'utf8');
 const indicatorsComponent = fs.readFileSync('src/IndicadoresSocioeconomicos.tsx', 'utf8');
+const styles = fs.readFileSync('src/styles.css', 'utf8');
 const statusApi = fs.readFileSync('api/status.ts', 'utf8');
 const socioeconomicRefresh = fs.readFileSync('scripts/refresh-socioeconomic.mjs', 'utf8');
 
@@ -34,6 +35,11 @@ test('autonomía financiera nunca presenta el saldo monetario como porcentaje', 
 test('gráfico y Ver datos comparten la misma serie histórica', () => {
   assert.match(indicatorsComponent, /<LineChart observations=\{historyFor\(i\)\}/);
   assert.match(indicatorsComponent, /historyFor\(i\)\.map/);
+});
+
+test('las fichas internacionales conservan el tamaño común en escritorio y móvil', () => {
+  assert.match(styles, /body:has\(nav button:nth-child\(2\)\.active\) \.grid \.card\{height:350px;min-height:350px\}/);
+  assert.match(styles, /body:has\(nav button:nth-child\(2\)\.active\) \.grid \.card\{height:auto;min-height:0\}/);
 });
 
 test('los conectores estadísticos específicos prevalecen sobre el fallback de notas', () => {
