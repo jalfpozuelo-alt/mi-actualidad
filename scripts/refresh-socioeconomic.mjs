@@ -108,9 +108,9 @@ function parseAffiliationXlsx(buffer) {
   const rows = [];
   for (const row of sheet.matchAll(/<row[^>]*>([\s\S]*?)<\/row>/g)) {
     const cells = {};
-    for (const cell of row[1].matchAll(/<c[^>]*r="([A-Z]+)\d+"[^>]*?(?:t="([^"]+)")?[^>]*>(?:<v>([\s\S]*?)<\/v>)?<\/c>/g)) {
-      let value = cell[3] ?? "";
-      if (cell[2] === "s" && value !== "") value = strings[Number(value)] ?? value;
+    for (const cell of row[1].matchAll(/<c[^>]*r="([A-Z]+)\d+"[^>]*>(?:<v>([\s\S]*?)<\/v>)?<\/c>/g)) {
+      let value = cell[2] ?? "";
+      if (/\bt="s"\b/.test(cell[0]) && value !== "") value = strings[Number(value)] ?? value;
       cells[cell[1]] = value;
     }
     if (cells.A && cells.N && Number.isFinite(Number(cells.N))) rows.push({ period: cells.A.replace(/\s+/g, " ").trim(), value: Number(cells.N) });
