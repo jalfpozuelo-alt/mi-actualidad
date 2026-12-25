@@ -1,1123 +1,1005 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "source": "Wikimedia",
   "items": [
     {
-      "text": "Inglaterra y los Estados Unidos firman en Gante un tratado que termina con la guerra anglo-estadounidense.",
+      "text": "Ucrania celebra por primera vez en esta fecha (en el Calendario Gregoriano) la Navidad Ortodoxa, esto como respuesta a Rusia, por los crímenes que ha cometido en contra de ese país en el contexto de la Invasión rusa de Ucrania, iniciada en 2022 y con el fin de apartarse de las celebraciones rusas por dicho motivo.",
       "pages": [
         {
           "type": "standard",
-          "title": "Inglaterra",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Inglaterra</span></span>",
+          "title": "Ucrania",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Ucrania</span></span>",
           "namespace": {
             "id": 0,
             "text": ""
           },
-          "wikibase_item": "Q21",
+          "wikibase_item": "Q212",
           "titles": {
-            "canonical": "Inglaterra",
-            "normalized": "Inglaterra",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Inglaterra</span></span>"
+            "canonical": "Ucrania",
+            "normalized": "Ucrania",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Ucrania</span></span>"
           },
-          "pageid": 8690,
+          "pageid": 7799,
           "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Flag_of_England.svg/langes-330px-Flag_of_England.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Flag_of_Ukraine.svg/langes-330px-Flag_of_Ukraine.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
             "width": 330,
-            "height": 198
+            "height": 220
           },
           "originalimage": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Flag_of_England.svg/langes-960px-Flag_of_England.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 800,
-            "height": 480
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Flag_of_Ukraine.svg/langes-1280px-Flag_of_Ukraine.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 1200,
+            "height": 800
           },
           "lang": "es",
           "dir": "ltr",
-          "revision": "176791465",
-          "tid": "ae06f4c2-fa38-11f1-888c-3f1dd05fcc62",
-          "timestamp": "2026-12-17T16:41:17Z",
-          "description": "país del noroeste de Europa, parte del Reino Unido",
+          "revision": "176833317",
+          "tid": "44d2edd3-fc9b-11f1-aa07-499c8fe88bc2",
+          "timestamp": "2026-12-20T17:32:03Z",
+          "description": "país de Europa Oriental",
           "description_source": "central",
-          "coordinates": {
-            "lat": 53,
-            "lon": -1
-          },
           "content_urls": {
             "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Inglaterra",
-              "revisions": "https://es.wikipedia.org/wiki/Inglaterra?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Inglaterra?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Inglaterra"
+              "page": "https://es.wikipedia.org/wiki/Ucrania",
+              "revisions": "https://es.wikipedia.org/wiki/Ucrania?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Ucrania?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Ucrania"
             },
             "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Inglaterra",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Inglaterra",
-              "edit": "https://es.wikipedia.org/wiki/Inglaterra?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Inglaterra"
+              "page": "https://es.wikipedia.org/wiki/Ucrania",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Ucrania",
+              "edit": "https://es.wikipedia.org/wiki/Ucrania?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Ucrania"
             }
           },
-          "extract": "Inglaterra es una de las cuatro naciones constituyentes del Reino Unido. Su territorio está formado por la parte sur y central de Gran Bretaña, isla que comparte junto a Escocia y Gales, y cerca de cien islas más pequeñas como las islas Sorlingas y la isla de Wight. Su capital y ciudad más poblada es Londres. Limita al norte con Escocia, al oeste con Gales —sus dos fronteras terrestres—, al noroeste con el mar de Irlanda, al suroeste con el mar Celta, al este con el mar del Norte y al sur con el canal de la Mancha. Inglaterra contiene el 84 % de la población y produce el 85 % del PIB del Reino Unido.",
-          "extract_html": "<p><b>Inglaterra</b> es una de las cuatro naciones constituyentes del Reino Unido. Su territorio está formado por la parte sur y central de Gran Bretaña, isla que comparte junto a Escocia y Gales, y cerca de cien islas más pequeñas como las islas Sorlingas y la isla de Wight. Su capital y ciudad más poblada es Londres. Limita al norte con Escocia, al oeste con Gales —sus dos fronteras terrestres—, al noroeste con el mar de Irlanda, al suroeste con el mar Celta, al este con el mar del Norte y al sur con el canal de la Mancha. Inglaterra contiene el 84 % de la población y produce el 85 % del PIB del Reino Unido.</p>",
-          "normalizedtitle": "Inglaterra"
+          "extract": "Ucrania es un Estado soberano ubicado en Europa Oriental. Su forma de Estado es la república que se rige por un sistema de gobierno semipresidencial, con la separación de los poderes ejecutivo, legislativo y judicial. Su territorio está organizado según un Estado unitario compuesto por veinticuatro óblast, la República Autónoma de Crimea y dos ciudades con estatus especial: Kiev y Sebastopol.\n Ucrania cuenta con una superficie de 603 628 km² y una población de 36 744 636 habitantes. La ciudad de Kiev es la capital y la ciudad más poblada del país. El idioma oficial de Ucrania es el idioma ucraniano y la religión predominante es el cristianismo ortodoxo.",
+          "extract_html": "<p><b>Ucrania</b> es un Estado soberano ubicado en Europa Oriental. Su forma de Estado es la república que se rige por un sistema de gobierno semipresidencial, con la separación de los poderes ejecutivo, legislativo y judicial. Su territorio está organizado según un Estado unitario compuesto por veinticuatro óblast, la República Autónoma de Crimea y dos ciudades con estatus especial: Kiev y Sebastopol.\n Ucrania cuenta con una superficie de 603 628 km² y una población de 36 744 636 habitantes. La ciudad de Kiev es la capital y la ciudad más poblada del país. El idioma oficial de Ucrania es el idioma ucraniano y la religión predominante es el cristianismo ortodoxo.</p>",
+          "normalizedtitle": "Ucrania"
         },
         {
           "type": "standard",
-          "title": "Estados_Unidos",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Estados Unidos</span></span>",
+          "title": "Calendario_gregoriano",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Calendario gregoriano</span></span>",
           "namespace": {
             "id": 0,
             "text": ""
           },
-          "wikibase_item": "Q30",
+          "wikibase_item": "Q12138",
           "titles": {
-            "canonical": "Estados_Unidos",
-            "normalized": "Estados Unidos",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Estados Unidos</span></span>"
+            "canonical": "Calendario_gregoriano",
+            "normalized": "Calendario gregoriano",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Calendario gregoriano</span></span>"
           },
-          "pageid": 2400722,
+          "pageid": 3625,
           "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Flag_of_the_United_States_%28Pantone%29.svg/langes-330px-Flag_of_the_United_States_%28Pantone%29.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Lavinia_Fontana_-_Portrait_of_Pope_Gregory_XIII.jpg/330px-Lavinia_Fontana_-_Portrait_of_Pope_Gregory_XIII.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
             "width": 330,
-            "height": 174
+            "height": 396
           },
           "originalimage": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Flag_of_the_United_States_%28Pantone%29.svg/langes-1280px-Flag_of_the_United_States_%28Pantone%29.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 1235,
-            "height": 650
+            "source": "https://upload.wikimedia.org/wikipedia/commons/1/12/Lavinia_Fontana_-_Portrait_of_Pope_Gregory_XIII.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "width": 1689,
+            "height": 2026
           },
           "lang": "es",
           "dir": "ltr",
-          "revision": "176821715",
-          "tid": "6b871c73-fbee-11f1-8832-177f0e16d6ee",
-          "timestamp": "2026-12-19T20:54:45Z",
-          "description": "país ubicado principalmente en América del Norte",
+          "revision": "175899857",
+          "tid": "4ce3b5cf-cbac-11f1-bb76-72419b3431f4",
+          "timestamp": "2026-10-19T11:00:31Z",
+          "description": "calendario que toma como referencia el movimiento de traslación de la Tierra",
           "description_source": "central",
           "content_urls": {
             "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Estados_Unidos",
-              "revisions": "https://es.wikipedia.org/wiki/Estados_Unidos?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Estados_Unidos?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Estados_Unidos"
+              "page": "https://es.wikipedia.org/wiki/Calendario_gregoriano",
+              "revisions": "https://es.wikipedia.org/wiki/Calendario_gregoriano?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Calendario_gregoriano?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Calendario_gregoriano"
             },
             "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Estados_Unidos",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Estados_Unidos",
-              "edit": "https://es.wikipedia.org/wiki/Estados_Unidos?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Estados_Unidos"
+              "page": "https://es.wikipedia.org/wiki/Calendario_gregoriano",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Calendario_gregoriano",
+              "edit": "https://es.wikipedia.org/wiki/Calendario_gregoriano?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Calendario_gregoriano"
             }
           },
-          "extract": "Estados Unidos, oficialmente Estados Unidos de América, es una federación constituida en una república constitucional compuesta por cincuenta estados y un distrito federal. Su capital es Washington D. C. y su ciudad más poblada es Nueva York. La mayor parte del país se ubica en el medio de América del Norte ―donde se encuentran sus cuarenta y ocho estados contiguos y Washington D. C.―, entre los océanos Pacífico y Atlántico. Este territorio limita al norte con Canadá y al sur con México.",
-          "extract_html": "<p><b>Estados Unidos</b>, oficialmente <b>Estados Unidos de América</b>, es una federación constituida en una república constitucional compuesta por cincuenta estados y un distrito federal. Su capital es <span>Washington D. C.</span> y su ciudad más poblada es Nueva York. La mayor parte del país se ubica en el medio de América del Norte ―donde se encuentran sus cuarenta y ocho estados contiguos y <span>Washington D. C.</span>―, entre los océanos Pacífico y Atlántico. Este territorio limita al norte con Canadá y al sur con México.</p>",
-          "normalizedtitle": "Estados Unidos"
+          "extract": "El calendario gregoriano es el modelo de calendario actualmente utilizado de manera oficial en casi todo el mundo, nombrado así por ser su promotor el papa Gregorio XIII. A partir de 1582, sustituyó gradualmente en distintos países al calendario juliano, utilizado desde que Julio César lo instaurara en el año 46 a. C. El calendario juliano era, básicamente, el calendario egipcio, el primer calendario solar conocido que estableció la duración del año en 365,25 días.",
+          "extract_html": "<p>El <b>calendario gregoriano</b> es el modelo de calendario actualmente utilizado de manera oficial en casi todo el mundo, nombrado así por ser su promotor el papa Gregorio XIII. A partir de 1582, sustituyó gradualmente en distintos países al calendario juliano, utilizado desde que Julio César lo instaurara en el año 46 a. C. El calendario juliano era, básicamente, el calendario egipcio, el primer calendario solar conocido que estableció la duración del año en 365,25 días.</p>",
+          "normalizedtitle": "Calendario gregoriano"
         },
         {
           "type": "standard",
-          "title": "Gante",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Gante</span></span>",
+          "title": "Navidad",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Navidad</span></span>",
           "namespace": {
             "id": 0,
             "text": ""
           },
-          "wikibase_item": "Q1296",
+          "wikibase_item": "Q19809",
           "titles": {
-            "canonical": "Gante",
-            "normalized": "Gante",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Gante</span></span>"
+            "canonical": "Navidad",
+            "normalized": "Navidad",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Navidad</span></span>"
           },
-          "pageid": 7198,
+          "pageid": 19621,
           "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Ghent_-_centre.jpg/330px-Ghent_-_centre.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Mural_-_Birth_of_Christ.jpg/330px-Mural_-_Birth_of_Christ.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
             "width": 330,
-            "height": 248
+            "height": 220
           },
           "originalimage": {
-            "source": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Ghent_-_centre.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-            "width": 1600,
+            "source": "https://upload.wikimedia.org/wikipedia/commons/9/97/Mural_-_Birth_of_Christ.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "width": 1800,
             "height": 1200
           },
           "lang": "es",
           "dir": "ltr",
-          "revision": "174442521",
-          "tid": "8f40eef0-8338-11f1-b147-a3ae2a57b340",
-          "timestamp": "2026-07-19T06:10:37Z",
-          "description": "ciudad de Bélgica",
+          "revision": "176494269",
+          "tid": "296a2ba2-eab5-11f1-89bd-6225bca8ba7c",
+          "timestamp": "2026-11-27T22:52:03Z",
+          "description": "festividad del cristianismo que celebra el nacimiento de Jesús",
           "description_source": "central",
-          "coordinates": {
-            "lat": 51.05361111,
-            "lon": 3.72527778
-          },
           "content_urls": {
             "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Gante",
-              "revisions": "https://es.wikipedia.org/wiki/Gante?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Gante?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Gante"
+              "page": "https://es.wikipedia.org/wiki/Navidad",
+              "revisions": "https://es.wikipedia.org/wiki/Navidad?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Navidad?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Navidad"
             },
             "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Gante",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Gante",
-              "edit": "https://es.wikipedia.org/wiki/Gante?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Gante"
+              "page": "https://es.wikipedia.org/wiki/Navidad",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Navidad",
+              "edit": "https://es.wikipedia.org/wiki/Navidad?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Navidad"
             }
           },
-          "extract": "Gante es una ciudad de Bélgica, capital de la provincia de Flandes Oriental, en la Región Flamenca. Tiene una población estimada, a inicios de 2025, de 272 657 habitantes. La ciudad está situada entre Brujas y Bruselas, a media hora de ambas en tren.",
-          "extract_html": "<p><b>Gante</b> es una ciudad de Bélgica, capital de la provincia de Flandes Oriental, en la Región Flamenca. Tiene una población estimada, a inicios de 2025, de 272 657 habitantes. La ciudad está situada entre Brujas y Bruselas, a media hora de ambas en tren.</p>",
-          "normalizedtitle": "Gante"
+          "extract": "La Navidad es una fiesta anual que conmemora el nacimiento de Jesucristo y que se celebra principalmente el 25 de diciembre como fiesta religiosa y cultural entre miles de millones de personas de todo el mundo. Fiesta central del año litúrgico en el cristianismo, sigue al tiempo de Adviento o al Ayuno de la Natividad, e inicia el tiempo de Navidad, que históricamente en Occidente dura doce días y culmina en la Noche de Reyes. El día de Navidad es festivo en muchos países, es celebrado religiosamente por la mayoría de los cristianos, así como culturalmente por muchos no cristianos, y forma parte integrante de la temporada festiva que lo rodea.",
+          "extract_html": "<p>La <b>Navidad</b> es una fiesta anual que conmemora el nacimiento de Jesucristo y que se celebra principalmente el 25 de diciembre como fiesta religiosa y cultural entre miles de millones de personas de todo el mundo. Fiesta central del año litúrgico en el cristianismo, sigue al tiempo de Adviento o al Ayuno de la Natividad, e inicia el tiempo de Navidad, que históricamente en Occidente dura doce días y culmina en la Noche de Reyes. El día de Navidad es festivo en muchos países, es celebrado religiosamente por la mayoría de los cristianos, así como culturalmente por muchos no cristianos, y forma parte integrante de la temporada festiva que lo rodea.</p>",
+          "normalizedtitle": "Navidad"
         },
         {
           "type": "standard",
-          "title": "Tratado_de_Gante",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Tratado de Gante</span></span>",
+          "title": "Ortodoxia",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Ortodoxia</span></span>",
           "namespace": {
             "id": 0,
             "text": ""
           },
-          "wikibase_item": "Q1324198",
+          "wikibase_item": "Q383258",
           "titles": {
-            "canonical": "Tratado_de_Gante",
-            "normalized": "Tratado de Gante",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Tratado de Gante</span></span>"
+            "canonical": "Ortodoxia",
+            "normalized": "Ortodoxia",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Ortodoxia</span></span>"
           },
-          "pageid": 1892583,
+          "pageid": 113719,
           "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Am%C3%A9d%C3%A9e_Forestier_-_Signing_of_Treaty_of_Ghent_%281814%29.jpg/330px-Am%C3%A9d%C3%A9e_Forestier_-_Signing_of_Treaty_of_Ghent_%281814%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/La_Fe_Triunfante_1691.jpg/330px-La_Fe_Triunfante_1691.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
             "width": 330,
-            "height": 228
+            "height": 449
           },
           "originalimage": {
-            "source": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Am%C3%A9d%C3%A9e_Forestier_-_Signing_of_Treaty_of_Ghent_%281814%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-            "width": 1400,
-            "height": 967
+            "source": "https://upload.wikimedia.org/wikipedia/commons/7/70/La_Fe_Triunfante_1691.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "width": 802,
+            "height": 1092
           },
           "lang": "es",
           "dir": "ltr",
-          "revision": "171869710",
-          "tid": "dde82d78-00fa-11f1-9481-16efab55b173",
-          "timestamp": "2026-02-03T12:21:29Z",
-          "description": "tratado de paz de diciembre de 1814 que puso fin a la Guerra anglo-estadounidense de 1812",
+          "revision": "174954422",
+          "tid": "478cf966-9d24-11f1-aadb-309d8f2f76c3",
+          "timestamp": "2026-08-21T05:50:57Z",
+          "description": "opinión o creencia tenida por correcta y verdadera",
           "description_source": "central",
           "content_urls": {
             "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Tratado_de_Gante",
-              "revisions": "https://es.wikipedia.org/wiki/Tratado_de_Gante?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Tratado_de_Gante?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Tratado_de_Gante"
+              "page": "https://es.wikipedia.org/wiki/Ortodoxia",
+              "revisions": "https://es.wikipedia.org/wiki/Ortodoxia?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Ortodoxia?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Ortodoxia"
             },
             "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Tratado_de_Gante",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Tratado_de_Gante",
-              "edit": "https://es.wikipedia.org/wiki/Tratado_de_Gante?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Tratado_de_Gante"
+              "page": "https://es.wikipedia.org/wiki/Ortodoxia",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Ortodoxia",
+              "edit": "https://es.wikipedia.org/wiki/Ortodoxia?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Ortodoxia"
             }
           },
-          "extract": "El Tratado de Gante, firmado el 24 de diciembre de 1814 en Gante, fue la paz que dio fin a la guerra anglo-estadounidense de 1812 entre los Estados Unidos y el Reino Unido. El tratado restauró en su mayor parte las relaciones entre los dos países al statu quo ante bellum. Debido a la poca velocidad de las comunicaciones de la época, tomó varias semanas para que las noticias de la paz llegaran a América, mucho después de que terminara la batalla de Nueva Orleans.",
-          "extract_html": "<p>El <b>Tratado de Gante</b>, firmado el 24 de diciembre de 1814 en Gante, fue la paz que dio fin a la guerra anglo-estadounidense de 1812 entre los Estados Unidos y el Reino Unido. El tratado restauró en su mayor parte las relaciones entre los dos países al <i>statu quo ante bellum</i>. Debido a la poca velocidad de las comunicaciones de la época, tomó varias semanas para que las noticias de la paz llegaran a América, mucho después de que terminara la batalla de Nueva Orleans.</p>",
-          "normalizedtitle": "Tratado de Gante"
-        }
-      ],
-      "year": 1814
-    },
-    {
-      "text": "en Colombia suceden dos sismos de magnitudes 6.2 y 5.7 grados en escala de Richter con epicentro en el departamento de Meta.",
-      "pages": [
+          "extract": "Ortodoxia es la opinión o creencia tenida por correcta y verdadera; en oposición a la heterodoxia, tenida por falsa, en ambos casos desde la perspectiva de la autoridad que fija tal ortodoxia, o en ausencia de tal autoridad, desde la perspectiva de las ideas o prácticas generalmente admitidas por consenso.",
+          "extract_html": "<p><b>Ortodoxia</b> es la opinión o creencia tenida por correcta y verdadera; en oposición a la heterodoxia, tenida por falsa, en ambos casos desde la perspectiva de la autoridad que fija tal ortodoxia, o en ausencia de tal autoridad, desde la perspectiva de las ideas o prácticas generalmente admitidas por consenso.</p>",
+          "normalizedtitle": "Ortodoxia"
+        },
         {
           "type": "standard",
-          "title": "Colombia",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Colombia</span></span>",
+          "title": "Rusia",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Rusia</span></span>",
           "namespace": {
             "id": 0,
             "text": ""
           },
-          "wikibase_item": "Q739",
+          "wikibase_item": "Q159",
           "titles": {
-            "canonical": "Colombia",
-            "normalized": "Colombia",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Colombia</span></span>"
+            "canonical": "Rusia",
+            "normalized": "Rusia",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Rusia</span></span>"
           },
-          "pageid": 456,
+          "pageid": 2400685,
           "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Flag_of_Colombia.svg/langes-330px-Flag_of_Colombia.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Flag_of_Russia.svg/langes-330px-Flag_of_Russia.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
             "width": 330,
             "height": 220
           },
           "originalimage": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Flag_of_Colombia.svg/langes-960px-Flag_of_Colombia.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Flag_of_Russia.svg/langes-960px-Flag_of_Russia.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
             "width": 900,
             "height": 600
           },
           "lang": "es",
           "dir": "ltr",
-          "revision": "176884469",
-          "tid": "984b7f91-ffa4-11f1-affb-90b5ad31c5e0",
-          "timestamp": "2026-12-24T14:16:22Z",
-          "description": "país de América del Sur",
+          "revision": "176858227",
+          "tid": "8dfd7e15-fe1a-11f1-941d-1ba632431fc4",
+          "timestamp": "2026-12-22T15:15:43Z",
+          "description": "País de Europa Oriental y Asia Occidental",
           "description_source": "central",
           "content_urls": {
             "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Colombia",
-              "revisions": "https://es.wikipedia.org/wiki/Colombia?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Colombia?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Colombia"
+              "page": "https://es.wikipedia.org/wiki/Rusia",
+              "revisions": "https://es.wikipedia.org/wiki/Rusia?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Rusia?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Rusia"
             },
             "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Colombia",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Colombia",
-              "edit": "https://es.wikipedia.org/wiki/Colombia?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Colombia"
+              "page": "https://es.wikipedia.org/wiki/Rusia",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Rusia",
+              "edit": "https://es.wikipedia.org/wiki/Rusia?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Rusia"
             }
           },
-          "extract": "Colombia, oficialmente la República de Colombia, es un país soberano situado en la región noroccidental de América del Sur, con territorios en América Central como la Isla de San Andrés y el Urabá. Se constituye en un Estado unitario, democrático y social de derecho, organizado en 32 departamentos y el distrito Capital de Bogotá. Es el único país de América del Sur con costas en dos océanos: en el océano Pacífico donde posee la Isla de Malpelo y la Isla Gorgona y en el océano Atlántico a través del Mar Caribe donde posee el Archipiélago de San Bernardo, el Archipiélago de San Andrés, Providencia y Santa Catalina, las Islas Corales del Rosario, y la Isla Tierra Bomba. Su ubicación geográfica, entre el mar Caribe, el océano Pacífico, América Central y la cuenca amazónica, le confiere una posición estratégica en el continente americano.",
-          "extract_html": "<p><b>Colombia</b>, oficialmente la <b>República de Colombia</b>, es un país soberano situado en la región noroccidental de América del Sur, con territorios en América Central como la Isla de San Andrés y el Urabá. Se constituye en un Estado unitario, democrático y social de derecho, organizado en 32 departamentos y el distrito Capital de Bogotá. Es el único país de América del Sur con costas en dos océanos: en el océano Pacífico donde posee la Isla de Malpelo y la Isla Gorgona y en el océano Atlántico a través del Mar Caribe donde posee el Archipiélago de San Bernardo, el Archipiélago de San Andrés, Providencia y Santa Catalina, las Islas Corales del Rosario, y la Isla Tierra Bomba. Su ubicación geográfica, entre el mar Caribe, el océano Pacífico, América Central y la cuenca amazónica, le confiere una posición estratégica en el continente americano.</p>",
-          "normalizedtitle": "Colombia"
+          "extract": "Rusia, conocida formalmente como Federación de Rusia, es un país euroasiático que se extiende sobre Europa del Este y Asia del Norte. Es el país más extenso del mundo, con una superficie de 17 125 191 km², equivalente a algo más de la novena parte de la tierra firme del planeta, y posee una gran variedad de relieve y de ecosistemas. Su capital es la ciudad federal de Moscú.",
+          "extract_html": "<p><b>Rusia</b>, conocida formalmente como <b>Federación de Rusia</b>, es un país euroasiático que se extiende sobre Europa del Este y Asia del Norte. Es el país más extenso del mundo, con una superficie de <span>17 125 191 km²</span>, equivalente a algo más de la novena parte de la tierra firme del planeta, y posee una gran variedad de relieve y de ecosistemas. Su capital es la ciudad federal de Moscú.</p>",
+          "normalizedtitle": "Rusia"
         },
         {
           "type": "standard",
-          "title": "Terremoto_de_Colombia_de_2019",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Terremoto de Colombia de 2019</span></span>",
+          "title": "Guerra_ruso-ucraniana",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Guerra ruso-ucraniana</span></span>",
           "namespace": {
             "id": 0,
             "text": ""
           },
-          "wikibase_item": "Q80131841",
+          "wikibase_item": "Q110999040",
           "titles": {
-            "canonical": "Terremoto_de_Colombia_de_2019",
-            "normalized": "Terremoto de Colombia de 2019",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Terremoto de Colombia de 2019</span></span>"
+            "canonical": "Guerra_ruso-ucraniana",
+            "normalized": "Guerra ruso-ucraniana",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Guerra ruso-ucraniana</span></span>"
           },
-          "pageid": 9231370,
+          "pageid": 10168390,
           "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Colombia_continental_relief_location_map.jpg/330px-Colombia_continental_relief_location_map.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/2022_Russian_invasion_of_Ukraine.svg/langes-330px-2022_Russian_invasion_of_Ukraine.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
             "width": 330,
-            "height": 446
+            "height": 222
           },
           "originalimage": {
-            "source": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Colombia_continental_relief_location_map.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-            "width": 1378,
-            "height": 1864
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/2022_Russian_invasion_of_Ukraine.svg/langes-3840px-2022_Russian_invasion_of_Ukraine.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 2199,
+            "height": 1478
           },
           "lang": "es",
           "dir": "ltr",
-          "revision": "174826625",
-          "tid": "b8e5fefa-96c5-11f1-b6b5-8952731c407f",
-          "timestamp": "2026-08-13T03:18:58Z",
-          "description": "sismo muy fuerte de magnitud 6.0 en el centro del país",
+          "revision": "176569692",
+          "tid": "33af6ff1-ee91-11f1-a4c4-0edcd9ec2208",
+          "timestamp": "2026-12-02T20:44:43Z",
+          "description": "conflicto armado en curso en Europa Oriental desde 2022",
           "description_source": "central",
           "content_urls": {
             "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Terremoto_de_Colombia_de_2019",
-              "revisions": "https://es.wikipedia.org/wiki/Terremoto_de_Colombia_de_2019?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Terremoto_de_Colombia_de_2019?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Terremoto_de_Colombia_de_2019"
+              "page": "https://es.wikipedia.org/wiki/Guerra_ruso-ucraniana",
+              "revisions": "https://es.wikipedia.org/wiki/Guerra_ruso-ucraniana?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Guerra_ruso-ucraniana?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Guerra_ruso-ucraniana"
             },
             "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Terremoto_de_Colombia_de_2019",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Terremoto_de_Colombia_de_2019",
-              "edit": "https://es.wikipedia.org/wiki/Terremoto_de_Colombia_de_2019?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Terremoto_de_Colombia_de_2019"
+              "page": "https://es.wikipedia.org/wiki/Guerra_ruso-ucraniana",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Guerra_ruso-ucraniana",
+              "edit": "https://es.wikipedia.org/wiki/Guerra_ruso-ucraniana?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Guerra_ruso-ucraniana"
             }
           },
-          "extract": "El terremoto de Mesetas de 2019 fue un sismo ocurrido a las 14:03 hora local del día martes 24 de diciembre de 2019. Tuvo una magnitud de 6.0 en la escala sismológica de magnitud de momento, y se percibió en los departamentos colombianos de Santander, Norte de Santander, Boyacá, Cundinamarca, Antioquia, Caldas, Casanare, Quindío, Risaralda, Valle del Cauca, Tolima, Huila y Meta.",
-          "extract_html": "<p>El <b>terremoto de Mesetas de 2019</b> fue un sismo ocurrido a las 14:03 hora local del día martes 24 de diciembre de 2019. Tuvo una magnitud de 6.0 en la escala sismológica de magnitud de momento, y se percibió en los departamentos colombianos de Santander, Norte de Santander, Boyacá, Cundinamarca, Antioquia, Caldas, Casanare, Quindío, Risaralda, Valle del Cauca, Tolima, Huila y Meta.</p>",
-          "normalizedtitle": "Terremoto de Colombia de 2019"
+          "extract": "La guerra ruso-ucraniana, también conocida como la Guerra de Ucrania, que se inició con la invasión rusa de Ucrania el 24 de febrero de 2022, constituye una escalada del conflicto ruso-ucraniano que comenzó tras los sucesos del Euromaidán en 2014. Se trata del mayor conflicto militar convencional en Europa desde la Segunda Guerra Mundial. La cifra precisa de víctimas se desconoce; se estima que hasta principios de 2026, había causado la muerte de más de 25 000 civiles ucranianos y más de 200 000 soldados entre ambos bandos. Los combates también han generado la mayor crisis de refugiados en el continente desde la Segunda Guerra Mundial: más de 7,3 millones de ucranianos han abandonado el país y más de 7,1 millones se han desplazado internamente. Además, la guerra ha causado daño ambiental significativo y ha puesto en peligro la disponibilidad de alimentos a nivel mundial.",
+          "extract_html": "<p>La <b>guerra ruso-ucraniana</b>, también conocida como la <b>Guerra de Ucrania</b>, que se inició con la invasión rusa de Ucrania el 24 de febrero de 2022, constituye una escalada del conflicto ruso-ucraniano que comenzó tras los sucesos del Euromaidán en 2014. Se trata del mayor conflicto militar convencional en Europa desde la Segunda Guerra Mundial. La cifra precisa de víctimas se desconoce; se estima que hasta principios de 2026, había causado la muerte de más de 25 000 civiles ucranianos y más de 200 000 soldados entre ambos bandos. Los combates también han generado la mayor crisis de refugiados en el continente desde la Segunda Guerra Mundial: más de 7,3 millones de ucranianos han abandonado el país y más de 7,1 millones se han desplazado internamente. Además, la guerra ha causado daño ambiental significativo y ha puesto en peligro la disponibilidad de alimentos a nivel mundial.</p>",
+          "normalizedtitle": "Guerra ruso-ucraniana"
         },
         {
           "type": "standard",
-          "title": "Meta_(Colombia)",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Meta (Colombia)</span></span>",
+          "title": "2022",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">2022</span></span>",
           "namespace": {
             "id": 0,
             "text": ""
           },
-          "wikibase_item": "Q238629",
+          "wikibase_item": "Q49625",
           "titles": {
-            "canonical": "Meta_(Colombia)",
-            "normalized": "Meta (Colombia)",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Meta (Colombia)</span></span>"
+            "canonical": "2022",
+            "normalized": "2022",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">2022</span></span>"
           },
-          "pageid": 76494,
+          "pageid": 21624,
           "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/CA%C3%91O_CRISTALES_R%C3%8DO_EN_LA_MACARENA_META.jpg/330px-CA%C3%91O_CRISTALES_R%C3%8DO_EN_LA_MACARENA_META.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Russian_bombardment_of_Kyiv_TV_Tower.jpg/330px-Russian_bombardment_of_Kyiv_TV_Tower.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 330
+          },
+          "originalimage": {
+            "source": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Russian_bombardment_of_Kyiv_TV_Tower.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "width": 1280,
+            "height": 1280
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "176848281",
+          "tid": "b41e0edb-fd77-11f1-8132-09dffca6b2bb",
+          "timestamp": "2026-12-21T19:49:59Z",
+          "description": "año",
+          "description_source": "central",
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/2022",
+              "revisions": "https://es.wikipedia.org/wiki/2022?action=history",
+              "edit": "https://es.wikipedia.org/wiki/2022?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:2022"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/2022",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/2022",
+              "edit": "https://es.wikipedia.org/wiki/2022?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:2022"
+            }
+          },
+          "extract": "2022 fue un año común que comenzó en sábado en el calendario gregoriano, el número 2022 anno Domini, además del vigésimo segundo año del siglo XXI y del iii milenio. Fue el tercer año del decenio de los 2020 y el segundo de la 2.ª década del siglo XXI.",
+          "extract_html": "<p><b>2022</b> fue un año común que comenzó en sábado en el calendario gregoriano, el número 2022 <i>anno Domini</i>, además del vigésimo segundo año del <span>siglo <span style=\"text-transform:lowercase\">XXI</span></span> y del <span><span>iii</span> milenio</span>. Fue el tercer año del decenio de los 2020 y el segundo de la 2.ª década del <span>siglo <span style=\"text-transform:lowercase\">XXI</span></span>.</p>",
+          "normalizedtitle": "2022"
+        }
+      ],
+      "year": 2023
+    },
+    {
+      "text": "se lanza el telescopio espacial James Webb, diseñado para observar los objetos más distantes del universo y la formación de las primeras galaxias.",
+      "pages": [
+        {
+          "type": "standard",
+          "title": "Telescopio_espacial_James_Webb",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Telescopio espacial James Webb</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q186447",
+          "titles": {
+            "canonical": "Telescopio_espacial_James_Webb",
+            "normalized": "Telescopio espacial James Webb",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Telescopio espacial James Webb</span></span>"
+          },
+          "pageid": 311787,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/James_Webb_Space_Telescope.jpg/330px-James_Webb_Space_Telescope.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 257
+          },
+          "originalimage": {
+            "source": "https://upload.wikimedia.org/wikipedia/commons/5/50/James_Webb_Space_Telescope.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "width": 1350,
+            "height": 1050
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "176526727",
+          "tid": "9d9802a7-ec66-11f1-b577-949c0f13d55c",
+          "timestamp": "2026-11-30T02:34:50Z",
+          "description": "observatorio espacial lanzado en 2021",
+          "description_source": "central",
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Telescopio_espacial_James_Webb",
+              "revisions": "https://es.wikipedia.org/wiki/Telescopio_espacial_James_Webb?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Telescopio_espacial_James_Webb?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Telescopio_espacial_James_Webb"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Telescopio_espacial_James_Webb",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Telescopio_espacial_James_Webb",
+              "edit": "https://es.wikipedia.org/wiki/Telescopio_espacial_James_Webb?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Telescopio_espacial_James_Webb"
+            }
+          },
+          "extract": "El telescopio espacial James Webb es un observatorio espacial desarrollado a través de la colaboración de 14 países, construido y operado conjuntamente por la Agencia Espacial Europea, la Agencia Espacial Canadiense y la NASA para sustituir los telescopios Hubble y Spitzer. El telescopio Webb ofrece una resolución y sensibilidad sin precedentes, y permite una amplia gama de investigaciones en los campos de la astronomía y la cosmología. Uno de sus principales objetivos es observar algunos de los eventos y objetos más distantes del universo, como la formación de las primeras galaxias. Este tipo de objetivos están fuera del alcance de los instrumentos terrestres y espaciales actuales. Entre sus objetivos están incluidos estudiar la formación de estrellas y planetas y obtener imágenes directas de exoplanetas y novas.",
+          "extract_html": "<p>El <b>telescopio espacial James Webb</b> es un observatorio espacial desarrollado a través de la colaboración de 14 países, construido y operado conjuntamente por la Agencia Espacial Europea, la Agencia Espacial Canadiense y la NASA para sustituir los telescopios Hubble y Spitzer. El telescopio Webb ofrece una resolución y sensibilidad sin precedentes, y permite una amplia gama de investigaciones en los campos de la astronomía y la cosmología. Uno de sus principales objetivos es observar algunos de los eventos y objetos más distantes del universo, como la formación de las primeras galaxias. Este tipo de objetivos están fuera del alcance de los instrumentos terrestres y espaciales actuales. Entre sus objetivos están incluidos estudiar la formación de estrellas y planetas y obtener imágenes directas de exoplanetas y novas.</p>",
+          "normalizedtitle": "Telescopio espacial James Webb"
+        },
+        {
+          "type": "standard",
+          "title": "Universo",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Universo</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q1",
+          "titles": {
+            "canonical": "Universo",
+            "normalized": "Universo",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Universo</span></span>"
+          },
+          "pageid": 6604,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Hubble_ultra_deep_field.jpg/330px-Hubble_ultra_deep_field.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 330
+          },
+          "originalimage": {
+            "source": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Hubble_ultra_deep_field.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "width": 3100,
+            "height": 3100
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "176789880",
+          "tid": "249af987-fa27-11f1-8600-168b64012078",
+          "timestamp": "2026-12-17T14:35:45Z",
+          "description": "la totalidad formada por el espacio, el tiempo, la materia y la energía",
+          "description_source": "central",
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Universo",
+              "revisions": "https://es.wikipedia.org/wiki/Universo?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Universo?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Universo"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Universo",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Universo",
+              "edit": "https://es.wikipedia.org/wiki/Universo?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Universo"
+            }
+          },
+          "extract": "El universo es el conjunto de todas las entidades físicamente detectables que interactúan entre ellas dentro del espacio-tiempo de acuerdo a las diversas leyes físicas definidas. Sin embargo, el término también se utiliza informalmente en sentidos contextuales ligeramente diferentes y alude a conceptos como cosmos, mundo, naturaleza o realidad. Su estudio, en las mayores escalas, es el objeto de la cosmología, disciplina basada en la astronomía y la física, en la cual se describen todos los aspectos de este universo con sus fenómenos.\nLas ciencias físicas modelizan el universo como un sistema cerrado que contiene energía y materia adscritas al espacio-tiempo y que se rige fundamentalmente por principios causales. Basándose en observaciones del universo observable, los físicos intentan describir el continuo espacio-tiempo en el que nos encontramos, junto con toda la materia y energía existentes en él.",
+          "extract_html": "<p>El <b>universo</b> es el conjunto de todas las entidades físicamente detectables que interactúan entre ellas dentro del espacio-tiempo de acuerdo a las diversas leyes físicas definidas. Sin embargo, el término también se utiliza informalmente en sentidos contextuales ligeramente diferentes y alude a conceptos como cosmos, mundo, naturaleza o realidad. Su estudio, en las mayores escalas, es el objeto de la cosmología, disciplina basada en la astronomía y la física, en la cual se describen todos los aspectos de este universo con sus fenómenos.\nLas ciencias físicas modelizan el universo como un sistema cerrado que contiene energía y materia adscritas al espacio-tiempo y que se rige fundamentalmente por principios causales. Basándose en observaciones del universo observable, los físicos intentan describir el continuo espacio-tiempo en el que nos encontramos, junto con toda la materia y energía existentes en él.</p>",
+          "normalizedtitle": "Universo"
+        },
+        {
+          "type": "standard",
+          "title": "Formación_y_evolución_de_las_galaxias",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Formación y evolución de las galaxias</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q1995140",
+          "titles": {
+            "canonical": "Formación_y_evolución_de_las_galaxias",
+            "normalized": "Formación y evolución de las galaxias",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Formación y evolución de las galaxias</span></span>"
+          },
+          "pageid": 389262,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Cartwheel.galaxy.arp.750pix.jpg/330px-Cartwheel.galaxy.arp.750pix.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 221
+          },
+          "originalimage": {
+            "source": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Cartwheel.galaxy.arp.750pix.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "width": 750,
+            "height": 502
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "173977884",
+          "tid": "96d5498d-69cc-11f1-b0f3-b0a678d2ea88",
+          "timestamp": "2026-06-16T21:44:45Z",
+          "description": "área de investigación de la astrofísica",
+          "description_source": "central",
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Formaci%C3%B3n_y_evoluci%C3%B3n_de_las_galaxias",
+              "revisions": "https://es.wikipedia.org/wiki/Formaci%C3%B3n_y_evoluci%C3%B3n_de_las_galaxias?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Formaci%C3%B3n_y_evoluci%C3%B3n_de_las_galaxias?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Formaci%C3%B3n_y_evoluci%C3%B3n_de_las_galaxias"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Formaci%C3%B3n_y_evoluci%C3%B3n_de_las_galaxias",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Formaci%C3%B3n_y_evoluci%C3%B3n_de_las_galaxias",
+              "edit": "https://es.wikipedia.org/wiki/Formaci%C3%B3n_y_evoluci%C3%B3n_de_las_galaxias?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Formaci%C3%B3n_y_evoluci%C3%B3n_de_las_galaxias"
+            }
+          },
+          "extract": "La formación de galaxias es una de las áreas de investigación más activas de la astrofísica, y en cierto sentido, esto también se aplica a la evolución de las galaxias. Sin embargo, hay algunas ideas que ya están ampliamente aceptadas.",
+          "extract_html": "<p><b>La <i>formación</i> de galaxias</b> es una de las áreas de investigación más activas de la astrofísica, y en cierto sentido, esto también se aplica a la <b><i>evolución</i> de las galaxias</b>. Sin embargo, hay algunas ideas que ya están ampliamente aceptadas.</p>",
+          "normalizedtitle": "Formación y evolución de las galaxias"
+        }
+      ],
+      "year": 2021
+    },
+    {
+      "text": "termina oficialmente la erupción del volcán Cumbre Vieja en la isla canaria de La Palma en España.",
+      "pages": [
+        {
+          "type": "standard",
+          "title": "La_Palma",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">La Palma</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q201689",
+          "titles": {
+            "canonical": "La_Palma",
+            "normalized": "La Palma",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">La Palma</span></span>"
+          },
+          "pageid": 6469,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/%28Isla_de_la_Palma%29_La_Palma_%26_La_Gomera_Islands%2C_Canary_Islands_%28cropped%29.jpg/330px-%28Isla_de_la_Palma%29_La_Palma_%26_La_Gomera_Islands%2C_Canary_Islands_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 330
+          },
+          "originalimage": {
+            "source": "https://upload.wikimedia.org/wikipedia/commons/f/f0/%28Isla_de_la_Palma%29_La_Palma_%26_La_Gomera_Islands%2C_Canary_Islands_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "width": 3566,
+            "height": 3564
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "176742110",
+          "tid": "8d29730b-f7aa-11f1-806b-8effc44e8865",
+          "timestamp": "2026-12-14T10:38:51Z",
+          "description": "isla del océano Atlántico perteneciente al archipiélago de Canarias, España",
+          "description_source": "central",
+          "coordinates": {
+            "lat": 28.66,
+            "lon": -17.86
+          },
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/La_Palma",
+              "revisions": "https://es.wikipedia.org/wiki/La_Palma?action=history",
+              "edit": "https://es.wikipedia.org/wiki/La_Palma?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:La_Palma"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/La_Palma",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/La_Palma",
+              "edit": "https://es.wikipedia.org/wiki/La_Palma?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:La_Palma"
+            }
+          },
+          "extract": "La Palma es una isla española del océano Atlántico, perteneciente al archipiélago de Canarias. Pertenece a la provincia de Santa Cruz de Tenerife, junto con Tenerife, La Gomera y El Hierro. Tiene una superficie estadística de referencia de 708,32 km² y una población de 86 194 habitantes a 1 de enero de 2025, lo que la convierte en la quinta isla del archipiélago tanto en extensión como en población. Su capital es Santa Cruz de La Palma, situada en la costa oriental, mientras que Los Llanos de Aridane, en el valle de Aridane, es el municipio más poblado. Administrativamente, la isla se divide en catorce municipios y cuenta con un gobierno insular propio, el Cabildo Insular de La Palma.",
+          "extract_html": "<p><b>La Palma</b> es una isla española del océano Atlántico, perteneciente al archipiélago de Canarias. Pertenece a la provincia de Santa Cruz de Tenerife, junto con Tenerife, La Gomera y El Hierro. Tiene una superficie estadística de referencia de 708,32 km² y una población de 86 194 habitantes a 1 de enero de 2025, lo que la convierte en la quinta isla del archipiélago tanto en extensión como en población. Su capital es Santa Cruz de La Palma, situada en la costa oriental, mientras que Los Llanos de Aridane, en el valle de Aridane, es el municipio más poblado. Administrativamente, la isla se divide en catorce municipios y cuenta con un gobierno insular propio, el Cabildo Insular de La Palma.</p>",
+          "normalizedtitle": "La Palma"
+        }
+      ],
+      "year": 2021
+    },
+    {
+      "text": "en Chile, los mapuches (al mando de Lautaro) vencen a los españoles en la Batalla de Tucapel y ejecutan al gobernador Pedro de Valdivia.",
+      "pages": [
+        {
+          "type": "standard",
+          "title": "Chile",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Chile</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q298",
+          "titles": {
+            "canonical": "Chile",
+            "normalized": "Chile",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Chile</span></span>"
+          },
+          "pageid": 276780,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Flag_of_Chile.svg/langes-330px-Flag_of_Chile.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
             "width": 330,
             "height": 220
           },
           "originalimage": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/CA%C3%91O_CRISTALES_R%C3%8DO_EN_LA_MACARENA_META.jpg/3840px-CA%C3%91O_CRISTALES_R%C3%8DO_EN_LA_MACARENA_META.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 3965,
-            "height": 2638
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Flag_of_Chile.svg/langes-960px-Flag_of_Chile.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 900,
+            "height": 600
           },
           "lang": "es",
           "dir": "ltr",
-          "revision": "176770399",
-          "tid": "709e4f8c-f8fe-11f1-b2e3-94be771f1e46",
-          "timestamp": "2026-12-16T03:11:52Z",
-          "description": "departamento de Colombia",
+          "revision": "176792330",
+          "tid": "34263995-fa3f-11f1-b416-cda9cb1c1480",
+          "timestamp": "2026-12-17T17:27:59Z",
+          "description": "país de América del Sur",
           "description_source": "central",
-          "coordinates": {
-            "lat": 3.46305556,
-            "lon": -73.70888889
-          },
           "content_urls": {
             "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Meta_(Colombia)",
-              "revisions": "https://es.wikipedia.org/wiki/Meta_(Colombia)?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Meta_(Colombia)?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Meta_(Colombia)"
+              "page": "https://es.wikipedia.org/wiki/Chile",
+              "revisions": "https://es.wikipedia.org/wiki/Chile?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Chile?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Chile"
             },
             "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Meta_(Colombia)",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Meta_(Colombia)",
-              "edit": "https://es.wikipedia.org/wiki/Meta_(Colombia)?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Meta_(Colombia)"
+              "page": "https://es.wikipedia.org/wiki/Chile",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Chile",
+              "edit": "https://es.wikipedia.org/wiki/Chile?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Chile"
             }
           },
-          "extract": "Meta es uno de los treinta y dos departamentos que forman la República de Colombia. Su capital es Villavicencio. Está ubicado en el centro del país, en la región Orinoquía. Con 85 635 km² es el cuarto departamento más extenso, por detrás de Amazonas, Vichada y Caquetá.",
-          "extract_html": "<p><b>Meta</b> es uno de los treinta y dos departamentos que forman la República de Colombia. Su capital es Villavicencio. Está ubicado en el centro del país, en la región Orinoquía. Con 85 635 km² es el cuarto departamento más extenso, por detrás de Amazonas, Vichada y Caquetá.</p>",
-          "normalizedtitle": "Meta (Colombia)"
-        }
-      ],
-      "year": 2019
-    },
-    {
-      "text": "En la Ciudad de México, un incendio en el mercado de La Merced consume más de 600 locales y provoca la muerte de 2 personas.",
-      "pages": [
-        {
-          "type": "standard",
-          "title": "Ciudad_de_México",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Ciudad de México</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q1489",
-          "titles": {
-            "canonical": "Ciudad_de_México",
-            "normalized": "Ciudad de México",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Ciudad de México</span></span>"
-          },
-          "pageid": 122118,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Catedral_Metropolitana_de_la_Ciudad_de_M%C3%A9xico_1.jpg/330px-Catedral_Metropolitana_de_la_Ciudad_de_M%C3%A9xico_1.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 186
-          },
-          "originalimage": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Catedral_Metropolitana_de_la_Ciudad_de_M%C3%A9xico_1.jpg/3840px-Catedral_Metropolitana_de_la_Ciudad_de_M%C3%A9xico_1.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 3921,
-            "height": 2206
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "176819501",
-          "tid": "d9bee510-fbd4-11f1-9e7a-47daf1ceeeb1",
-          "timestamp": "2026-12-19T17:51:43Z",
-          "description": "capital de México",
-          "description_source": "central",
-          "coordinates": {
-            "lat": 19.353773,
-            "lon": -99.13589
-          },
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Ciudad_de_M%C3%A9xico",
-              "revisions": "https://es.wikipedia.org/wiki/Ciudad_de_M%C3%A9xico?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Ciudad_de_M%C3%A9xico?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Ciudad_de_M%C3%A9xico"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Ciudad_de_M%C3%A9xico",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Ciudad_de_M%C3%A9xico",
-              "edit": "https://es.wikipedia.org/wiki/Ciudad_de_M%C3%A9xico?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Ciudad_de_M%C3%A9xico"
-            }
-          },
-          "extract": "La Ciudad de México, antes denominada también México, Distrito Federal, es la capital de los Estados Unidos Mexicanos, sede de los Poderes de la Unión y una de las entidades federativas que, junto con los treinta y un estados, conforman el país. Está dividida en dieciséis demarcaciones territoriales. Se localiza en el valle de México en la región centro sur del país; colinda al norte, oeste y este con el Estado de México y al sur con Morelos. Tiene una extensión territorial de 1495 km², lo que representa el 0.1 % del territorio nacional, siendo la entidad más pequeña del país.",
-          "extract_html": "<p>La <b>Ciudad de México</b>, antes denominada también <b>México, Distrito Federal</b>, es la capital de los Estados Unidos Mexicanos, sede de los Poderes de la Unión y una de las entidades federativas que, junto con los treinta y un estados, conforman el país. Está dividida en dieciséis demarcaciones territoriales. Se localiza en el valle de México en la región centro sur del país; colinda al norte, oeste y este con el Estado de México y al sur con Morelos. Tiene una extensión territorial de 1495 km², lo que representa el 0.1 % del territorio nacional, siendo la entidad más pequeña del país.</p>",
-          "normalizedtitle": "Ciudad de México"
+          "extract": "Chile, oficialmente República de Chile, es un país soberano ubicado en el extremo sudoeste de América del Sur. Adopta la forma de gobierno republicana, democrática, presidencialista y unitaria. Su capital y ciudad más poblada es Santiago.",
+          "extract_html": "<p><b>Chile</b>, oficialmente <b>República de Chile</b>, es un país soberano ubicado en el extremo sudoeste de América del Sur. Adopta la forma de gobierno republicana, democrática, presidencialista y unitaria. Su capital y ciudad más poblada es Santiago.</p>",
+          "normalizedtitle": "Chile"
         },
         {
           "type": "standard",
-          "title": "Mercado_de_la_Merced",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Mercado de la Merced</span></span>",
+          "title": "Pueblo_mapuche",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Pueblo mapuche</span></span>",
           "namespace": {
             "id": 0,
             "text": ""
           },
-          "wikibase_item": "Q3377015",
+          "wikibase_item": "Q178484",
           "titles": {
-            "canonical": "Mercado_de_la_Merced",
-            "normalized": "Mercado de la Merced",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Mercado de la Merced</span></span>"
+            "canonical": "Pueblo_mapuche",
+            "normalized": "Pueblo mapuche",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Pueblo mapuche</span></span>"
           },
-          "pageid": 2574388,
+          "pageid": 1215598,
           "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Hall2MercedDF.JPG/330px-Hall2MercedDF.JPG?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Mujeres_mapuches_en_la_entrega_terreno_a_Comunidad_Mapuche_Lorenzo_Quintrileo_de_Tir%C3%BAa.jpg/330px-Mujeres_mapuches_en_la_entrega_terreno_a_Comunidad_Mapuche_Lorenzo_Quintrileo_de_Tir%C3%BAa.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
             "width": 330,
-            "height": 493
+            "height": 220
           },
           "originalimage": {
-            "source": "https://upload.wikimedia.org/wikipedia/commons/0/06/Hall2MercedDF.JPG?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-            "width": 2592,
-            "height": 3872
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Mujeres_mapuches_en_la_entrega_terreno_a_Comunidad_Mapuche_Lorenzo_Quintrileo_de_Tir%C3%BAa.jpg/3840px-Mujeres_mapuches_en_la_entrega_terreno_a_Comunidad_Mapuche_Lorenzo_Quintrileo_de_Tir%C3%BAa.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 5184,
+            "height": 3456
           },
           "lang": "es",
           "dir": "ltr",
-          "revision": "172890446",
-          "tid": "fdefd0c5-336d-11f1-b09d-1a0192e14b69",
-          "timestamp": "2026-04-08T17:11:33Z",
-          "description": "mercado tradicional en Ciudad de México",
+          "revision": "176836733",
+          "tid": "d3a72f8b-fcc2-11f1-af79-450a5acf2f4d",
+          "timestamp": "2026-12-20T22:15:13Z",
+          "description": "pueblo indígena que habita la región de la Araucanía y Patagonia, en los Estados actuales de Chile y Argentina respectivamente",
           "description_source": "central",
-          "coordinates": {
-            "lat": 19.42592222,
-            "lon": -99.12405833
-          },
           "content_urls": {
             "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Mercado_de_la_Merced",
-              "revisions": "https://es.wikipedia.org/wiki/Mercado_de_la_Merced?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Mercado_de_la_Merced?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Mercado_de_la_Merced"
+              "page": "https://es.wikipedia.org/wiki/Pueblo_mapuche",
+              "revisions": "https://es.wikipedia.org/wiki/Pueblo_mapuche?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Pueblo_mapuche?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Pueblo_mapuche"
             },
             "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Mercado_de_la_Merced",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Mercado_de_la_Merced",
-              "edit": "https://es.wikipedia.org/wiki/Mercado_de_la_Merced?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Mercado_de_la_Merced"
+              "page": "https://es.wikipedia.org/wiki/Pueblo_mapuche",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Pueblo_mapuche",
+              "edit": "https://es.wikipedia.org/wiki/Pueblo_mapuche?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Pueblo_mapuche"
             }
           },
-          "extract": "El Mercado de la Merced se encuentra en el extremo oriente del Centro Histórico de la Ciudad de México y es el mayor mercado minorista de alimentos tradicionales en toda la ciudad. La zona en que está ubicado, también llamada barrio de la Merced, ha sido sinónimo de actividad comercial desde principios del período de la Colonia, cuando llegaron comerciantes de otras partes de la Nueva España. En una época, casi todo el barrio estaba lleno de puestos de mercado y en la década de 1860 se decidió construir un mercado permanente en los terrenos del antiguo Convento de la Merced. En la primera mitad del siglo XX, este mercado fue el principal mayorista para toda la ciudad. Esto terminó cuando la Central de Abasto fue inaugurada en la década de 1980, pero la Merced sigue siendo el mayor mercado minorista tradicional. El área que rodea el mercado también es conocida por la prostitución flagrante que ocurre a cualquier hora del día y de la noche. Se estima que aproximadamente un tercio de las trabajadoras sexuales son menores de edad. Se puede entrar al mercado a través de la entrada de la estación del metro Merced, de la línea 1 del Metro de la Ciudad de México.",
-          "extract_html": "<p>El <b>Mercado de la Merced</b> se encuentra en el extremo oriente del Centro Histórico de la Ciudad de México y es el mayor mercado minorista de alimentos tradicionales en toda la ciudad. La zona en que está ubicado, también llamada barrio de la Merced, ha sido sinónimo de actividad comercial desde principios del período de la Colonia, cuando llegaron comerciantes de otras partes de la Nueva España. En una época, casi todo el barrio estaba lleno de puestos de mercado y en la década de 1860 se decidió construir un mercado permanente en los terrenos del antiguo Convento de la Merced. En la primera mitad del siglo <span style=\"text-transform:lowercase\">XX</span>, este mercado fue el principal mayorista para toda la ciudad. Esto terminó cuando la Central de Abasto fue inaugurada en la década de 1980, pero la Merced sigue siendo el mayor mercado minorista tradicional. El área que rodea el mercado también es conocida por la prostitución flagrante que ocurre a cualquier hora del día y de la noche. Se estima que aproximadamente un tercio de las trabajadoras sexuales son menores de edad. Se puede entrar al mercado a través de la entrada de la estación del metro Merced, de la línea 1 del Metro de la Ciudad de México.</p>",
-          "normalizedtitle": "Mercado de la Merced"
-        }
-      ],
-      "year": 2019
-    },
-    {
-      "text": "en Coronango (México) cae un helicóptero que transportaba a la gobernadora del estado de Puebla Martha Erika Alonso junto a su esposo Rafael Moreno Valle quienes murieron en el accidente.",
-      "pages": [
+          "extract": "El pueblo mapuche son el pueblo originario más numeroso de Chile y Argentina. También se les llama araucanos y reches, especialmente en el siglo XVI. Actualmente, es el pueblo originario más numeroso de Chile con 1 623 073 en 2024 y la Argentina con 145 783 en 2022.",
+          "extract_html": "<p>El <b>pueblo mapuche</b> son el pueblo originario más numeroso de Chile y Argentina. También se les llama <b>araucanos</b> y <b>reches</b>, especialmente en el siglo <span style=\"text-transform:lowercase\">XVI</span>. Actualmente, es el pueblo originario más numeroso de Chile con 1 623 073 en 2024 y la Argentina con 145 783 en 2022.</p>",
+          "normalizedtitle": "Pueblo mapuche"
+        },
         {
           "type": "standard",
-          "title": "Municipio_de_Coronango",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Municipio de Coronango</span></span>",
+          "title": "Lautaro",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Lautaro</span></span>",
           "namespace": {
             "id": 0,
             "text": ""
           },
-          "wikibase_item": "Q1998853",
+          "wikibase_item": "Q453156",
           "titles": {
-            "canonical": "Municipio_de_Coronango",
-            "normalized": "Municipio de Coronango",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Municipio de Coronango</span></span>"
+            "canonical": "Lautaro",
+            "normalized": "Lautaro",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Lautaro</span></span>"
           },
-          "pageid": 320467,
+          "pageid": 15902,
           "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Parroquia_de_San_Francisco_Ocotl%C3%A1n_%285%29.jpg/330px-Parroquia_de_San_Francisco_Ocotl%C3%A1n_%285%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Lautaro_-_Mindef.jpg/330px-Lautaro_-_Mindef.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 424
+          },
+          "originalimage": {
+            "source": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Lautaro_-_Mindef.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "width": 797,
+            "height": 1024
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "175612124",
+          "tid": "4af7b2b2-bdab-11f1-bbea-1a3211c178e9",
+          "timestamp": "2026-10-01T15:18:02Z",
+          "description": "líder revolucionario y político araucano",
+          "description_source": "central",
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Lautaro",
+              "revisions": "https://es.wikipedia.org/wiki/Lautaro?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Lautaro?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Lautaro"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Lautaro",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Lautaro",
+              "edit": "https://es.wikipedia.org/wiki/Lautaro?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Lautaro"
+            }
+          },
+          "extract": "Lautaro (Leftraru) fue un destacado toqui en la guerra de Arauco durante la primera fase de la conquista española del territorio que llegaría a ser Chile.",
+          "extract_html": "<p><b>Lautaro</b> (Leftraru) fue un destacado toqui en la guerra de Arauco durante la primera fase de la conquista española del territorio que llegaría a ser Chile.</p>",
+          "normalizedtitle": "Lautaro"
+        },
+        {
+          "type": "standard",
+          "title": "Batalla_de_Tucapel",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Batalla de Tucapel</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q645257",
+          "titles": {
+            "canonical": "Batalla_de_Tucapel",
+            "normalized": "Batalla de Tucapel",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Batalla de Tucapel</span></span>"
+          },
+          "pageid": 199786,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/%C3%9Altimos_momentos_Valdivia.jpg/330px-%C3%9Altimos_momentos_Valdivia.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 203
+          },
+          "originalimage": {
+            "source": "https://upload.wikimedia.org/wikipedia/commons/e/e9/%C3%9Altimos_momentos_Valdivia.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "width": 1659,
+            "height": 1020
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "175698119",
+          "tid": "dc1dbea9-c1df-11f1-a348-2f763e5fd274",
+          "timestamp": "2026-10-06T23:44:24Z",
+          "coordinates": {
+            "lat": -37.79611111,
+            "lon": -73.40083333
+          },
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Batalla_de_Tucapel",
+              "revisions": "https://es.wikipedia.org/wiki/Batalla_de_Tucapel?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Batalla_de_Tucapel?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Batalla_de_Tucapel"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Batalla_de_Tucapel",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Batalla_de_Tucapel",
+              "edit": "https://es.wikipedia.org/wiki/Batalla_de_Tucapel?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Batalla_de_Tucapel"
+            }
+          },
+          "extract": "La batalla de Tucapel fue una pelea decisiva efectuada dentro del contexto de la guerra de Arauco entre los mapuches liderados por Lautaro y las huestes de Pedro de Valdivia en la loma de Tucapel, Chile el 25 de diciembre de 1553 o el 1 de enero de 1554. Resultó en una derrota para los españoles y la captura y muerte de Valdivia. Acabó el mito de la invencibilidad española en batallas campales entre los mapuches.",
+          "extract_html": "<p>La <b>batalla de Tucapel</b> fue una pelea decisiva efectuada dentro del contexto de la guerra de Arauco entre los mapuches liderados por Lautaro y las huestes de Pedro de Valdivia en la loma de Tucapel, Chile el 25 de diciembre de 1553 o el 1 de enero de 1554. Resultó en una derrota para los españoles y la captura y muerte de Valdivia. Acabó el mito de la invencibilidad española en batallas campales entre los mapuches.</p>",
+          "normalizedtitle": "Batalla de Tucapel"
+        },
+        {
+          "type": "standard",
+          "title": "Pedro_de_Valdivia",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Pedro de Valdivia</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q203534",
+          "titles": {
+            "canonical": "Pedro_de_Valdivia",
+            "normalized": "Pedro de Valdivia",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Pedro de Valdivia</span></span>"
+          },
+          "pageid": 46296,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Pedro_de_Valdivia.jpg/330px-Pedro_de_Valdivia.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 424
+          },
+          "originalimage": {
+            "source": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Pedro_de_Valdivia.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "width": 615,
+            "height": 790
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "176687413",
+          "tid": "85717f86-f4bd-11f1-81f8-02045432194c",
+          "timestamp": "2026-12-10T17:17:05Z",
+          "description": "conquistador español, primer gobernador de Chile",
+          "description_source": "central",
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Pedro_de_Valdivia",
+              "revisions": "https://es.wikipedia.org/wiki/Pedro_de_Valdivia?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Pedro_de_Valdivia?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Pedro_de_Valdivia"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Pedro_de_Valdivia",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Pedro_de_Valdivia",
+              "edit": "https://es.wikipedia.org/wiki/Pedro_de_Valdivia?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Pedro_de_Valdivia"
+            }
+          },
+          "extract": "Pedro Gutiérrez de Valdivia fue un militar y conquistador español de origen extremeño.",
+          "extract_html": "<p><b>Pedro Gutiérrez de Valdivia</b> fue un militar y conquistador español de origen extremeño.</p>",
+          "normalizedtitle": "Pedro de Valdivia"
+        }
+      ],
+      "year": 1553
+    },
+    {
+      "text": "en el Mar Negro, accidente de un avión militar ruso con 92 personas a bordo, sin supervivientes.",
+      "pages": [
+        {
+          "type": "standard",
+          "title": "Mar_Negro",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Mar Negro</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q166",
+          "titles": {
+            "canonical": "Mar_Negro",
+            "normalized": "Mar Negro",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Mar Negro</span></span>"
+          },
+          "pageid": 28365,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Black_Sea_Nasa_May_25_2004.jpg/330px-Black_Sea_Nasa_May_25_2004.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
             "width": 330,
             "height": 248
           },
           "originalimage": {
-            "source": "https://upload.wikimedia.org/wikipedia/commons/9/92/Parroquia_de_San_Francisco_Ocotl%C3%A1n_%285%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-            "width": 1036,
-            "height": 780
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Black_Sea_Nasa_May_25_2004.jpg/3840px-Black_Sea_Nasa_May_25_2004.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 4800,
+            "height": 3600
           },
           "lang": "es",
           "dir": "ltr",
-          "revision": "172053853",
-          "tid": "cd8b4a3f-0965-11f1-be73-b3148a15144f",
-          "timestamp": "2026-02-14T05:27:07Z",
-          "description": "municipio del estado de Puebla, México",
+          "revision": "176668404",
+          "tid": "b2d508e4-f3b9-11f1-925a-58e97b9e12a6",
+          "timestamp": "2026-12-09T10:17:12Z",
+          "description": "mar interior que separa Europa Oriental de Asia Occidental",
           "description_source": "central",
           "coordinates": {
-            "lat": 19.13333333,
-            "lon": -98.29166667
+            "lat": 43.41,
+            "lon": 34.26
           },
           "content_urls": {
             "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Municipio_de_Coronango",
-              "revisions": "https://es.wikipedia.org/wiki/Municipio_de_Coronango?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Municipio_de_Coronango?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Municipio_de_Coronango"
+              "page": "https://es.wikipedia.org/wiki/Mar_Negro",
+              "revisions": "https://es.wikipedia.org/wiki/Mar_Negro?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Mar_Negro?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Mar_Negro"
             },
             "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Municipio_de_Coronango",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Municipio_de_Coronango",
-              "edit": "https://es.wikipedia.org/wiki/Municipio_de_Coronango?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Municipio_de_Coronango"
+              "page": "https://es.wikipedia.org/wiki/Mar_Negro",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Mar_Negro",
+              "edit": "https://es.wikipedia.org/wiki/Mar_Negro?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Mar_Negro"
             }
           },
-          "extract": "El municipio de Coronango es uno de los 217 municipios que conforman al estado mexicano de Puebla. Su cabecera es Santa María Coronango.",
-          "extract_html": "<p>El <b>municipio de Coronango</b> es uno de los 217 municipios que conforman al estado mexicano de Puebla. Su cabecera es Santa María Coronango.</p>",
-          "normalizedtitle": "Municipio de Coronango"
+          "extract": "El mar Negro es un mar ubicado entre Europa Oriental y Asia Occidental. Se encuentra encerrado entre los Balcanes, la estepa póntica, Crimea, el Cáucaso y la península de Anatolia. El estrecho del Bósforo lo conecta con el pequeño mar de Mármara, y el estrecho de los Dardanelos conecta al mar anterior con el mar Egeo, que es una división del mar Mediterráneo. También está conectado con el mar de Azov, situado al noreste, por el estrecho de Kerch. El mar Negro forma una depresión elíptica con una pendiente de este a oeste, y tiene una superficie de 436 400 km², una profundidad máxima de 2212 m y un volumen de 547 000 km³. Los países ribereños del mar Negro son, empezando por el sur y en sentido horario, Turquía, Bulgaria, Rumania, Ucrania, Rusia y Georgia.",
+          "extract_html": "<p>El <b>mar Negro</b> es un mar ubicado entre Europa Oriental y Asia Occidental. Se encuentra encerrado entre los Balcanes, la estepa póntica, Crimea, el Cáucaso y la península de Anatolia. El estrecho del Bósforo lo conecta con el pequeño mar de Mármara, y el estrecho de los Dardanelos conecta al mar anterior con el mar Egeo, que es una división del mar Mediterráneo. También está conectado con el mar de Azov, situado al noreste, por el estrecho de Kerch. El mar Negro forma una depresión elíptica con una pendiente de este a oeste, y tiene una superficie de 436 400 km², una profundidad máxima de 2212 m y un volumen de 547 000 km³. Los países ribereños del mar Negro son, empezando por el sur y en sentido horario, Turquía, Bulgaria, Rumania, Ucrania, Rusia y Georgia.</p>",
+          "normalizedtitle": "Mar Negro"
         },
         {
           "type": "standard",
-          "title": "México",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">México</span></span>",
+          "title": "Accidente_del_Tu-154_del_Ministerio_de_Defensa_de_Rusia",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Accidente del Tu-154 del Ministerio de Defensa de Rusia</span></span>",
           "namespace": {
             "id": 0,
             "text": ""
           },
-          "wikibase_item": "Q96",
+          "wikibase_item": "Q28055770",
           "titles": {
-            "canonical": "México",
-            "normalized": "México",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">México</span></span>"
+            "canonical": "Accidente_del_Tu-154_del_Ministerio_de_Defensa_de_Rusia",
+            "normalized": "Accidente del Tu-154 del Ministerio de Defensa de Rusia",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Accidente del Tu-154 del Ministerio de Defensa de Rusia</span></span>"
           },
-          "pageid": 1830,
+          "pageid": 7714220,
           "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Flag_of_Mexico.svg/langes-330px-Flag_of_Mexico.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/%D0%A2%D1%83%D0%BF%D0%BE%D0%BB%D0%B5%D0%B2_%D0%A2%D1%83-154%D0%91-2_%28RA-85572%29.jpg/330px-%D0%A2%D1%83%D0%BF%D0%BE%D0%BB%D0%B5%D0%B2_%D0%A2%D1%83-154%D0%91-2_%28RA-85572%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
             "width": 330,
-            "height": 189
+            "height": 218
           },
           "originalimage": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Flag_of_Mexico.svg/langes-1280px-Flag_of_Mexico.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 980,
-            "height": 560
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "176812623",
-          "tid": "945bcf0d-fb56-11f1-9416-7db116a47c72",
-          "timestamp": "2026-12-19T02:47:50Z",
-          "description": "país de América del Norte",
-          "description_source": "central",
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/M%C3%A9xico",
-              "revisions": "https://es.wikipedia.org/wiki/M%C3%A9xico?action=history",
-              "edit": "https://es.wikipedia.org/wiki/M%C3%A9xico?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:M%C3%A9xico"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/M%C3%A9xico",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/M%C3%A9xico",
-              "edit": "https://es.wikipedia.org/wiki/M%C3%A9xico?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:M%C3%A9xico"
-            }
-          },
-          "extract": "México, oficialmente Estados Unidos Mexicanos, es un país soberano ubicado en la parte meridional de América del Norte; su capital y ciudad más poblada es la Ciudad de México. De acuerdo con la constitución vigente, su forma de gobierno consiste en una república representativa, democrática, laica y federal, compuesta por 32 entidades federativas.",
-          "extract_html": "<p><b>México</b>, oficialmente <b>Estados Unidos Mexicanos</b>, es un país soberano ubicado en la parte meridional de América del Norte; su capital y ciudad más poblada es la Ciudad de México. De acuerdo con la constitución vigente, su forma de gobierno consiste en una república representativa, democrática, laica y federal, compuesta por 32 entidades federativas.</p>",
-          "normalizedtitle": "México"
-        },
-        {
-          "type": "standard",
-          "title": "Puebla",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Puebla</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q79923",
-          "titles": {
-            "canonical": "Puebla",
-            "normalized": "Puebla",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Puebla</span></span>"
-          },
-          "pageid": 27090,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Mexico-Popocatepetl.jpg/330px-Mexico-Popocatepetl.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 219
-          },
-          "originalimage": {
-            "source": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Mexico-Popocatepetl.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-            "width": 3072,
-            "height": 2040
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "176247357",
-          "tid": "aeec9cc8-dd8f-11f1-b1ab-8b8057220b00",
-          "timestamp": "2026-11-11T05:21:01Z",
-          "description": "estado de México",
-          "description_source": "central",
-          "coordinates": {
-            "lat": 19.00361111,
-            "lon": -97.88833333
-          },
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Puebla",
-              "revisions": "https://es.wikipedia.org/wiki/Puebla?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Puebla?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Puebla"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Puebla",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Puebla",
-              "edit": "https://es.wikipedia.org/wiki/Puebla?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Puebla"
-            }
-          },
-          "extract": "Puebla, oficialmente el Estado Libre y Soberano de Puebla, es uno de los treinta y un estados que, junto con la Ciudad de México, conforman México; ubicado en el altiplano central de México, su capital y ciudad más poblada es Puebla de Zaragoza. Políticamente es un estado autónomo, democrático y laico, compuesto por 217 municipios, agrupados en 22 regiones.",
-          "extract_html": "<p><b>Puebla</b>, oficialmente el <b>Estado Libre y Soberano de Puebla</b>, es uno de los treinta y un estados que, junto con la Ciudad de México, conforman México; ubicado en el altiplano central de México, su capital y ciudad más poblada es Puebla de Zaragoza. Políticamente es un estado autónomo, democrático y laico, compuesto por 217 municipios, agrupados en 22 regiones.</p>",
-          "normalizedtitle": "Puebla"
-        },
-        {
-          "type": "standard",
-          "title": "Martha_Érika_Alonso",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Martha Érika Alonso</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q55357013",
-          "titles": {
-            "canonical": "Martha_Érika_Alonso",
-            "normalized": "Martha Érika Alonso",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Martha Érika Alonso</span></span>"
-          },
-          "pageid": 8559113,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Martha_Erika_Alonso_de_Moreno_Valle.jpg/330px-Martha_Erika_Alonso_de_Moreno_Valle.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 495
-          },
-          "originalimage": {
-            "source": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Martha_Erika_Alonso_de_Moreno_Valle.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "source": "https://upload.wikimedia.org/wikipedia/commons/a/aa/%D0%A2%D1%83%D0%BF%D0%BE%D0%BB%D0%B5%D0%B2_%D0%A2%D1%83-154%D0%91-2_%28RA-85572%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
             "width": 1500,
-            "height": 2251
+            "height": 989
           },
           "lang": "es",
           "dir": "ltr",
-          "revision": "170921953",
-          "tid": "99d030cf-d649-11f0-9f14-31c4cc2a7d9c",
-          "timestamp": "2025-12-11T04:26:45Z",
-          "description": "política mexicana",
-          "description_source": "central",
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Martha_%C3%89rika_Alonso",
-              "revisions": "https://es.wikipedia.org/wiki/Martha_%C3%89rika_Alonso?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Martha_%C3%89rika_Alonso?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Martha_%C3%89rika_Alonso"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Martha_%C3%89rika_Alonso",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Martha_%C3%89rika_Alonso",
-              "edit": "https://es.wikipedia.org/wiki/Martha_%C3%89rika_Alonso?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Martha_%C3%89rika_Alonso"
-            }
-          },
-          "extract": "Martha Érika Alonso Hidalgo fue una diseñadora gráfica y política mexicana, miembro del Partido Acción Nacional. Fue gobernadora del estado de Puebla, la primera mujer en ocupar el cargo. Dicho mandato lo ejerció durante diez días, del 14 de diciembre de 2018 hasta su fallecimiento, el 24 de diciembre del mismo año, en un accidente aéreo. Fue esposa de Rafael Moreno Valle Rosas, quien fue gobernador de Puebla de 2011 a 2017 y falleció en su compañía.",
-          "extract_html": "<p><b>Martha Érika Alonso Hidalgo</b> fue una diseñadora gráfica y política mexicana, miembro del Partido Acción Nacional. Fue gobernadora del estado de Puebla, la primera mujer en ocupar el cargo. Dicho mandato lo ejerció durante diez días, del 14 de diciembre de 2018 hasta su fallecimiento, el 24 de diciembre del mismo año, en un accidente aéreo. Fue esposa de Rafael Moreno Valle Rosas, quien fue gobernador de Puebla de 2011 a 2017 y falleció en su compañía.</p>",
-          "normalizedtitle": "Martha Érika Alonso"
-        },
-        {
-          "type": "standard",
-          "title": "Rafael_Moreno_Valle_Rosas",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Rafael Moreno Valle Rosas</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q3417250",
-          "titles": {
-            "canonical": "Rafael_Moreno_Valle_Rosas",
-            "normalized": "Rafael Moreno Valle Rosas",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Rafael Moreno Valle Rosas</span></span>"
-          },
-          "pageid": 464012,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Rafael_Moreno_Valle.jpg/330px-Rafael_Moreno_Valle.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 479
-          },
-          "originalimage": {
-            "source": "https://upload.wikimedia.org/wikipedia/commons/0/07/Rafael_Moreno_Valle.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-            "width": 1357,
-            "height": 1968
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "176476256",
-          "tid": "5d622742-e9bd-11f1-aba4-a99f8b5a19fc",
-          "timestamp": "2026-11-26T17:18:15Z",
-          "description": "político mexicano",
-          "description_source": "central",
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Rafael_Moreno_Valle_Rosas",
-              "revisions": "https://es.wikipedia.org/wiki/Rafael_Moreno_Valle_Rosas?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Rafael_Moreno_Valle_Rosas?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Rafael_Moreno_Valle_Rosas"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Rafael_Moreno_Valle_Rosas",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Rafael_Moreno_Valle_Rosas",
-              "edit": "https://es.wikipedia.org/wiki/Rafael_Moreno_Valle_Rosas?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Rafael_Moreno_Valle_Rosas"
-            }
-          },
-          "extract": "Rafael Moreno Valle Rosas fue un político mexicano, miembro del Partido Acción Nacional. Fue gobernador de Puebla entre 2011 y 2017.",
-          "extract_html": "<p><b>Rafael Moreno Valle Rosas</b> fue un político mexicano, miembro del Partido Acción Nacional. Fue gobernador de Puebla entre 2011 y 2017.</p>",
-          "normalizedtitle": "Rafael Moreno Valle Rosas"
-        }
-      ],
-      "year": 2018
-    },
-    {
-      "text": "en Perú, el Vuelo 508 de LANSA se accidenta en el Departamento de Huánuco, resultando 91 pasajeros muertos y una sobreviviente (Juliane Koepcke).",
-      "pages": [
-        {
-          "type": "standard",
-          "title": "Perú",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Perú</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q419",
-          "titles": {
-            "canonical": "Perú",
-            "normalized": "Perú",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Perú</span></span>"
-          },
-          "pageid": 2145,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Flag_of_Peru.svg/langes-330px-Flag_of_Peru.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 220
-          },
-          "originalimage": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Flag_of_Peru.svg/langes-960px-Flag_of_Peru.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 900,
-            "height": 600
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "176746846",
-          "tid": "32f6d4a8-f7df-11f1-9e81-45cd4bbb428d",
-          "timestamp": "2026-12-14T16:55:43Z",
-          "description": "país de América del Sur",
-          "description_source": "central",
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Per%C3%BA",
-              "revisions": "https://es.wikipedia.org/wiki/Per%C3%BA?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Per%C3%BA?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Per%C3%BA"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Per%C3%BA",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Per%C3%BA",
-              "edit": "https://es.wikipedia.org/wiki/Per%C3%BA?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Per%C3%BA"
-            }
-          },
-          "extract": "El Perú, oficialmente República del Perú, es un Estado soberano ubicado en el oeste de América del Sur. Limita al norte, con Ecuador y Colombia; al este, con Brasil y Bolivia; al sur, con Chile; y al oeste, con el océano Pacífico, que bordea sus 2250 km de costa. Su territorio se compone de diversos paisajes: los valles, las mesetas y las altas cumbres de los Andes se despliegan al oeste hacia la costa desértica y el este hacia la Amazonia. Es uno de los países con mayor diversidad biológica y mayores recursos minerales del mundo.",
-          "extract_html": "<p>El <b>Perú</b>, oficialmente <b>República del Perú</b>, es un Estado soberano ubicado en el oeste de América del Sur. Limita al norte, con Ecuador y Colombia; al este, con Brasil y Bolivia; al sur, con Chile; y al oeste, con el océano Pacífico, que bordea sus 2250 km de costa. Su territorio se compone de diversos paisajes: los valles, las mesetas y las altas cumbres de los Andes se despliegan al oeste hacia la costa desértica y el este hacia la Amazonia. Es uno de los países con mayor diversidad biológica y mayores recursos minerales del mundo.</p>",
-          "normalizedtitle": "Perú"
-        },
-        {
-          "type": "standard",
-          "title": "Vuelo_508_de_LANSA_(Perú)",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Vuelo 508 de LANSA (Perú)</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q1797867",
-          "titles": {
-            "canonical": "Vuelo_508_de_LANSA_(Perú)",
-            "normalized": "Vuelo 508 de LANSA (Perú)",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Vuelo 508 de LANSA (Perú)</span></span>"
-          },
-          "pageid": 2039288,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/LANSA_Lockheed_L-188A_Electra.png/330px-LANSA_Lockheed_L-188A_Electra.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 115
-          },
-          "originalimage": {
-            "source": "https://upload.wikimedia.org/wikipedia/commons/1/18/LANSA_Lockheed_L-188A_Electra.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-            "width": 1002,
-            "height": 350
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "176586252",
-          "tid": "a1729f54-ef58-11f1-bf86-c9d0c46b9a8f",
-          "timestamp": "2026-12-03T20:32:17Z",
-          "description": "accidente de aviación en Perú en 1971",
-          "description_source": "central",
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Vuelo_508_de_LANSA_(Per%C3%BA)",
-              "revisions": "https://es.wikipedia.org/wiki/Vuelo_508_de_LANSA_(Per%C3%BA)?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Vuelo_508_de_LANSA_(Per%C3%BA)?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Vuelo_508_de_LANSA_(Per%C3%BA)"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Vuelo_508_de_LANSA_(Per%C3%BA)",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Vuelo_508_de_LANSA_(Per%C3%BA)",
-              "edit": "https://es.wikipedia.org/wiki/Vuelo_508_de_LANSA_(Per%C3%BA)?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Vuelo_508_de_LANSA_(Per%C3%BA)"
-            }
-          },
-          "extract": "El vuelo 508 de LANSA, que volaba entre Lima e Iquitos con escala en Pucallpa, sufrió un accidente aéreo ocurrido el 24 de diciembre de 1971 sobre la selva amazónica peruana con un saldo de 91 fallecidos y con una única joven superviviente, Juliane Koepcke.",
-          "extract_html": "<p>El <b>vuelo 508 de LANSA</b>, que volaba entre Lima e Iquitos con escala en Pucallpa, sufrió un accidente aéreo ocurrido el 24 de diciembre de 1971 sobre la selva amazónica peruana con un saldo de 91 fallecidos y con una única joven superviviente, Juliane Koepcke.</p>",
-          "normalizedtitle": "Vuelo 508 de LANSA (Perú)"
-        },
-        {
-          "type": "standard",
-          "title": "Departamento_de_Huánuco",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Departamento de Huánuco</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q215221",
-          "titles": {
-            "canonical": "Departamento_de_Huánuco",
-            "normalized": "Departamento de Huánuco",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Departamento de Huánuco</span></span>"
-          },
-          "pageid": 53955,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/R%C3%ADo_Mara%C3%B1%C3%B3n_03296.JPG/330px-R%C3%ADo_Mara%C3%B1%C3%B3n_03296.JPG?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 248
-          },
-          "originalimage": {
-            "source": "https://upload.wikimedia.org/wikipedia/commons/1/1f/R%C3%ADo_Mara%C3%B1%C3%B3n_03296.JPG?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-            "width": 2816,
-            "height": 2112
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "176268994",
-          "tid": "9da0aeb8-debb-11f1-bfa1-076d4cc76833",
-          "timestamp": "2026-11-12T17:08:01Z",
-          "description": "departamento del Perú",
+          "revision": "165036200",
+          "tid": "2a45a28d-dd16-11ef-bc98-096fdb2a22ed",
+          "timestamp": "2025-01-28T01:21:14Z",
+          "description": "vuelo militar accidentado el 25 de diciembre de 2016",
           "description_source": "central",
           "coordinates": {
-            "lat": -9.92944444,
-            "lon": -76.23972222
+            "lat": 43.425,
+            "lon": 39.837
           },
           "content_urls": {
             "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Departamento_de_Hu%C3%A1nuco",
-              "revisions": "https://es.wikipedia.org/wiki/Departamento_de_Hu%C3%A1nuco?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Departamento_de_Hu%C3%A1nuco?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Departamento_de_Hu%C3%A1nuco"
+              "page": "https://es.wikipedia.org/wiki/Accidente_del_Tu-154_del_Ministerio_de_Defensa_de_Rusia",
+              "revisions": "https://es.wikipedia.org/wiki/Accidente_del_Tu-154_del_Ministerio_de_Defensa_de_Rusia?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Accidente_del_Tu-154_del_Ministerio_de_Defensa_de_Rusia?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Accidente_del_Tu-154_del_Ministerio_de_Defensa_de_Rusia"
             },
             "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Departamento_de_Hu%C3%A1nuco",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Departamento_de_Hu%C3%A1nuco",
-              "edit": "https://es.wikipedia.org/wiki/Departamento_de_Hu%C3%A1nuco?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Departamento_de_Hu%C3%A1nuco"
+              "page": "https://es.wikipedia.org/wiki/Accidente_del_Tu-154_del_Ministerio_de_Defensa_de_Rusia",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Accidente_del_Tu-154_del_Ministerio_de_Defensa_de_Rusia",
+              "edit": "https://es.wikipedia.org/wiki/Accidente_del_Tu-154_del_Ministerio_de_Defensa_de_Rusia?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Accidente_del_Tu-154_del_Ministerio_de_Defensa_de_Rusia"
             }
           },
-          "extract": "Huánuco es uno de los veinticuatro departamentos que conforman la República del Perú ubicado en el centro norte del país, con capital en su ciudad más poblada: la homónima Huánuco. Limita al norte con La Libertad y San Martín, al norte con Loreto, al este con Ucayali, al sur con Pasco, al oeste con Áncash y al sudoeste con Lima.",
-          "extract_html": "<p><b>Huánuco</b> es uno de los veinticuatro departamentos que conforman la República del Perú ubicado en el centro norte del país, con capital en su ciudad más poblada: la homónima Huánuco. Limita al norte con La Libertad y San Martín, al norte con Loreto, al este con Ucayali, al sur con Pasco, al oeste con Áncash y al sudoeste con Lima.</p>",
-          "normalizedtitle": "Departamento de Huánuco"
-        },
-        {
-          "type": "standard",
-          "title": "Juliane_Koepcke",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Juliane Koepcke</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q95273",
-          "titles": {
-            "canonical": "Juliane_Koepcke",
-            "normalized": "Juliane Koepcke",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Juliane Koepcke</span></span>"
-          },
-          "pageid": 7676891,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Ceremonia_de_condecoraci%C3%B3n_a_la_doctora_Juliane_Koepcke_-_46808727544_%28cropped%29.jpg/330px-Ceremonia_de_condecoraci%C3%B3n_a_la_doctora_Juliane_Koepcke_-_46808727544_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 472
-          },
-          "originalimage": {
-            "source": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Ceremonia_de_condecoraci%C3%B3n_a_la_doctora_Juliane_Koepcke_-_46808727544_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-            "width": 644,
-            "height": 922
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "176344682",
-          "tid": "31abb5f1-e2c4-11f1-a2ac-1ca6f16f2207",
-          "timestamp": "2026-11-17T20:19:30Z",
-          "description": "mastozoóloga y única superviviente del vuelo 508 de LANSA",
-          "description_source": "central",
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Juliane_Koepcke",
-              "revisions": "https://es.wikipedia.org/wiki/Juliane_Koepcke?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Juliane_Koepcke?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Juliane_Koepcke"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Juliane_Koepcke",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Juliane_Koepcke",
-              "edit": "https://es.wikipedia.org/wiki/Juliane_Koepcke?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Juliane_Koepcke"
-            }
-          },
-          "extract": "Juliane Margaret Beate Koepcke es una zoóloga y bióloga germanoperuana, única sobreviviente del accidente del Vuelo 508 de LANSA, ocurrido el 24 de diciembre de 1971.",
-          "extract_html": "<p><b>Juliane Margaret Beate Koepcke</b> es una zoóloga y bióloga germanoperuana, única sobreviviente del accidente del Vuelo 508 de LANSA, ocurrido el 24 de diciembre de 1971.</p>",
-          "normalizedtitle": "Juliane Koepcke"
+          "extract": "El accidente del Tu-154 del Ministerio de Defensa de Rusia se produjo el 25 de diciembre de 2016 cuando una aeronave Túpolev Tu-154 del Ministerio de Defensa de Rusia se estrelló en el mar Negro, durante un vuelo entre el Aeropuerto Internacional de Sochi en Rusia a la base aérea de Jmeimim en Siria.",
+          "extract_html": "<p>El <b>accidente del Tu-154 del Ministerio de Defensa de Rusia</b> se produjo el 25 de diciembre de 2016 cuando una aeronave Túpolev Tu-154 del Ministerio de Defensa de Rusia se estrelló en el mar Negro, durante un vuelo entre el Aeropuerto Internacional de Sochi en Rusia a la base aérea de Jmeimim en Siria.</p>",
+          "normalizedtitle": "Accidente del Tu-154 del Ministerio de Defensa de Rusia"
         }
       ],
-      "year": 1971
+      "year": 2016
     },
     {
-      "text": "una avioneta comercial cae en la zona de Mesa de los Santos (Colombia), dejando fallecidos a los 7 ocupantes.",
+      "text": "en el Congo se da las Masacres de la Navidad de 2008",
       "pages": [
         {
           "type": "standard",
-          "title": "Avión_ligero",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Avión ligero</span></span>",
+          "title": "Masacres_de_la_Navidad_de_2008",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Masacres de la Navidad de 2008</span></span>",
           "namespace": {
             "id": 0,
             "text": ""
           },
-          "wikibase_item": "Q1372231",
+          "wikibase_item": "Q4610765",
           "titles": {
-            "canonical": "Avión_ligero",
-            "normalized": "Avión ligero",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Avión ligero</span></span>"
+            "canonical": "Masacres_de_la_Navidad_de_2008",
+            "normalized": "Masacres de la Navidad de 2008",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Masacres de la Navidad de 2008</span></span>"
           },
-          "pageid": 4165678,
+          "pageid": 7236279,
           "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/DHC-300_Twin_Otter_300_Air_Seychelles.jpg/330px-DHC-300_Twin_Otter_300_Air_Seychelles.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/DCongoHautUele.png/330px-DCongoHautUele.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
             "width": 330,
-            "height": 248
+            "height": 330
           },
           "originalimage": {
-            "source": "https://upload.wikimedia.org/wikipedia/commons/9/9d/DHC-300_Twin_Otter_300_Air_Seychelles.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-            "width": 1024,
-            "height": 768
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "171431491",
-          "tid": "43bcfc67-ee48-11f0-8fdc-519103c7f526",
-          "timestamp": "2026-01-10T17:17:39Z",
-          "description": "Avión pequeño y de poca potencia",
-          "description_source": "central",
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Avi%C3%B3n_ligero",
-              "revisions": "https://es.wikipedia.org/wiki/Avi%C3%B3n_ligero?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Avi%C3%B3n_ligero?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Avi%C3%B3n_ligero"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Avi%C3%B3n_ligero",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Avi%C3%B3n_ligero",
-              "edit": "https://es.wikipedia.org/wiki/Avi%C3%B3n_ligero?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Avi%C3%B3n_ligero"
-            }
-          },
-          "extract": "Un avión ligero es un avión de tamaño relativamente pequeño. Si bien algunas entidades reguladoras aeronáuticas definen «avión ligero» como aeronaves de cierto rango de pesos, no existe una definición universal. Muchas de las aeronaves utilizadas para el transporte de mercancías, fotografía aérea, vuelos de fumigación, ambulancias aéreas y vuelos comerciales de corta duración se consideran aviones ligeros. Normalmente, este tipo de aviones no necesitan una pista demasiado larga para aterrizar o despegar.",
-          "extract_html": "<p>Un <b>avión ligero</b> es un avión de tamaño relativamente pequeño. Si bien algunas entidades reguladoras aeronáuticas definen «avión ligero» como aeronaves de cierto rango de pesos, no existe una definición universal. Muchas de las aeronaves utilizadas para el transporte de mercancías, fotografía aérea, vuelos de fumigación, ambulancias aéreas y vuelos comerciales de corta duración se consideran aviones ligeros. Normalmente, este tipo de aviones no necesitan una pista demasiado larga para aterrizar o despegar.</p>",
-          "normalizedtitle": "Avión ligero"
-        },
-        {
-          "type": "standard",
-          "title": "Vuelo_4892_de_Alas",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Vuelo 4892 de Alas</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q18674871",
-          "titles": {
-            "canonical": "Vuelo_4892_de_Alas",
-            "normalized": "Vuelo 4892 de Alas",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Vuelo 4892 de Alas</span></span>"
-          },
-          "pageid": 6550117,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Cessna.206h.stationair2.arp.jpg/330px-Cessna.206h.stationair2.arp.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 224
-          },
-          "originalimage": {
-            "source": "https://upload.wikimedia.org/wikipedia/commons/9/91/Cessna.206h.stationair2.arp.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-            "width": 1824,
-            "height": 1237
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "174561419",
-          "tid": "65964f84-894e-11f1-aa42-5a74f2b0f9f5",
-          "timestamp": "2026-07-27T00:02:03Z",
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Vuelo_4892_de_Alas",
-              "revisions": "https://es.wikipedia.org/wiki/Vuelo_4892_de_Alas?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Vuelo_4892_de_Alas?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Vuelo_4892_de_Alas"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Vuelo_4892_de_Alas",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Vuelo_4892_de_Alas",
-              "edit": "https://es.wikipedia.org/wiki/Vuelo_4892_de_Alas?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Vuelo_4892_de_Alas"
-            }
-          },
-          "extract": "El vuelo 4892 de Alas tuvo lugar cuando una avioneta comercial que transportaba a seis pasajeros y al piloto se estrelló cerca del municipio de Piedecuesta, localizado en departamento de Santander (Colombia), el 24 de diciembre de 2014. Ningún ocupante sobrevivió.",
-          "extract_html": "<p>El <b>vuelo 4892 de Alas</b> tuvo lugar cuando una avioneta comercial que transportaba a seis pasajeros y al piloto se estrelló cerca del municipio de Piedecuesta, localizado en departamento de Santander (Colombia), el 24 de diciembre de 2014. Ningún ocupante sobrevivió.</p>",
-          "normalizedtitle": "Vuelo 4892 de Alas"
-        },
-        {
-          "type": "standard",
-          "title": "Colombia",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Colombia</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q739",
-          "titles": {
-            "canonical": "Colombia",
-            "normalized": "Colombia",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Colombia</span></span>"
-          },
-          "pageid": 456,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Flag_of_Colombia.svg/langes-330px-Flag_of_Colombia.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 220
-          },
-          "originalimage": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Flag_of_Colombia.svg/langes-960px-Flag_of_Colombia.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 900,
+            "source": "https://upload.wikimedia.org/wikipedia/commons/1/1d/DCongoHautUele.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "width": 600,
             "height": 600
           },
           "lang": "es",
           "dir": "ltr",
-          "revision": "176884469",
-          "tid": "984b7f91-ffa4-11f1-affb-90b5ad31c5e0",
-          "timestamp": "2026-12-24T14:16:22Z",
-          "description": "país de América del Sur",
-          "description_source": "central",
+          "revision": "174908625",
+          "tid": "ac154118-9af3-11f1-8f5f-b0b32472860b",
+          "timestamp": "2026-08-18T10:57:58Z",
           "content_urls": {
             "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Colombia",
-              "revisions": "https://es.wikipedia.org/wiki/Colombia?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Colombia?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Colombia"
+              "page": "https://es.wikipedia.org/wiki/Masacres_de_la_Navidad_de_2008",
+              "revisions": "https://es.wikipedia.org/wiki/Masacres_de_la_Navidad_de_2008?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Masacres_de_la_Navidad_de_2008?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Masacres_de_la_Navidad_de_2008"
             },
             "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Colombia",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Colombia",
-              "edit": "https://es.wikipedia.org/wiki/Colombia?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Colombia"
+              "page": "https://es.wikipedia.org/wiki/Masacres_de_la_Navidad_de_2008",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Masacres_de_la_Navidad_de_2008",
+              "edit": "https://es.wikipedia.org/wiki/Masacres_de_la_Navidad_de_2008?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Masacres_de_la_Navidad_de_2008"
             }
           },
-          "extract": "Colombia, oficialmente la República de Colombia, es un país soberano situado en la región noroccidental de América del Sur, con territorios en América Central como la Isla de San Andrés y el Urabá. Se constituye en un Estado unitario, democrático y social de derecho, organizado en 32 departamentos y el distrito Capital de Bogotá. Es el único país de América del Sur con costas en dos océanos: en el océano Pacífico donde posee la Isla de Malpelo y la Isla Gorgona y en el océano Atlántico a través del Mar Caribe donde posee el Archipiélago de San Bernardo, el Archipiélago de San Andrés, Providencia y Santa Catalina, las Islas Corales del Rosario, y la Isla Tierra Bomba. Su ubicación geográfica, entre el mar Caribe, el océano Pacífico, América Central y la cuenca amazónica, le confiere una posición estratégica en el continente americano.",
-          "extract_html": "<p><b>Colombia</b>, oficialmente la <b>República de Colombia</b>, es un país soberano situado en la región noroccidental de América del Sur, con territorios en América Central como la Isla de San Andrés y el Urabá. Se constituye en un Estado unitario, democrático y social de derecho, organizado en 32 departamentos y el distrito Capital de Bogotá. Es el único país de América del Sur con costas en dos océanos: en el océano Pacífico donde posee la Isla de Malpelo y la Isla Gorgona y en el océano Atlántico a través del Mar Caribe donde posee el Archipiélago de San Bernardo, el Archipiélago de San Andrés, Providencia y Santa Catalina, las Islas Corales del Rosario, y la Isla Tierra Bomba. Su ubicación geográfica, entre el mar Caribe, el océano Pacífico, América Central y la cuenca amazónica, le confiere una posición estratégica en el continente americano.</p>",
-          "normalizedtitle": "Colombia"
+          "extract": "Las masacres de la Navidad de 2008 tuvieron lugar entre los días 24 y 27 de diciembre de dicho año, cuando el Ejército de Resistencia del Señor (ERS), un grupo rebelde ugandés, atacó varias aldeas en Alto Uele, República Democrática del Congo, dejando más de 400 muertos.",
+          "extract_html": "<p>Las <b>masacres de la Navidad de 2008</b> tuvieron lugar entre los días 24 y 27 de diciembre de dicho año, cuando el Ejército de Resistencia del Señor (ERS), un grupo rebelde ugandés, atacó varias aldeas en Alto Uele, República Democrática del Congo, dejando más de 400 muertos.</p>",
+          "normalizedtitle": "Masacres de la Navidad de 2008"
         }
       ],
-      "year": 2014
+      "year": 2008
     }
   ]
 }
