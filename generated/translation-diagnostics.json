@@ -1,32 +1,32 @@
 {
-  "generatedAt": "2026-12-25T12:39:21.884Z",
+  "generatedAt": "2026-12-26T07:46:30.763Z",
   "stats": {
     "googleAttempts": 0,
     "googleSuccess": 0,
     "googleErrors": 0,
     "googleHttpErrors": 0,
     "googleInvalidResponses": 0,
-    "myMemoryAttempts": 62,
-    "myMemorySuccess": 58,
+    "myMemoryAttempts": 81,
+    "myMemorySuccess": 78,
     "myMemoryErrors": 0,
     "myMemoryHttpErrors": 0,
-    "myMemoryInvalidResponses": 8,
+    "myMemoryInvalidResponses": 6,
     "nhkAttempts": 6,
     "nhkSuccess": 6,
     "nhkErrors": 0,
     "skippedNoProvider": 0,
-    "fallbackOriginal": 4,
+    "fallbackOriginal": 3,
     "nhkRss": {
       "response": true,
       "titles": 7,
       "dates": [
-        "2026-12-25T10:53:27.000Z",
-        "2026-12-25T11:18:26.000Z",
-        "2026-12-25T10:03:26.000Z",
-        "2026-12-25T10:10:32.000Z",
-        "2026-12-25T10:52:54.000Z",
-        "2026-12-25T09:40:00.000Z",
-        "2026-12-25T11:02:00.000Z"
+        "2026-12-26T06:29:36.000Z",
+        "2026-12-26T07:27:00.000Z",
+        "2026-12-26T07:29:31.000Z",
+        "2026-12-26T07:37:22.000Z",
+        "2026-12-26T06:45:36.000Z",
+        "2026-12-26T03:10:00.000Z",
+        "2026-12-26T07:20:00.000Z"
       ]
     },
     "diagnostics": [
@@ -47,15 +47,9 @@
         "kind": "invalid",
         "status": 200,
         "message": "traducción rechazada por validación"
-      },
-      {
-        "provider": "mymemory",
-        "kind": "invalid",
-        "status": 200,
-        "message": "traducción rechazada por validación"
       }
     ]
   },
-  "publishedStories": 45,
+  "publishedStories": 43,
   "untranslated": []
 }
