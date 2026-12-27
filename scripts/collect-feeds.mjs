@@ -219,7 +219,11 @@ for (const source of sourceQueue) {
       }
       const title = translatedTitle || originalTitle;
       if (!title || containsCjk(title)) continue;
-      if (!isRelevantToSourceOrSpain(title, source.countryCode)) continue;
+      // The country-matching rule is specific to International. Technology and
+      // AI sources are intentionally global: a valid technology story may
+      // concern any country, while Spain remains eligible everywhere.
+      const isTechnologySource = source.sections.includes('Tecnología');
+      if (!isTechnologySource && !isRelevantToSourceOrSpain(title, source.countryCode)) continue;
       const section = source.sections.includes('Tecnología') && isTechnologyTitle(title) ? 'Tecnología' : source.sections[0];
       if (source.sections.includes('Tecnología') && source.sections.length === 1 && !isTechnologyTitle(title)) continue;
       const hours = Math.max(0, (Date.now() - new Date(publishedAt).getTime()) / 3_600_000);
