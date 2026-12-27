@@ -1,1069 +1,604 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "source": "Wikimedia",
   "items": [
     {
-      "text": "Israel reconoce a Somalilandia como un estado independiente y soberano, siendo el primer país en reconocer a dicha nación en sus más de 30 años de existencia.",
+      "text": "en el Aeropuerto Internacional de Almatý (Kazajistán), el vuelo 2100 de Bek Air se estrella poco después de despegar. Fallecen 12 personas y 65 quedan heridas.",
       "pages": [
         {
           "type": "standard",
-          "title": "Israel",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Israel</span></span>",
+          "title": "Aeropuerto_Internacional_de_Almaty",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Aeropuerto Internacional de Almaty</span></span>",
           "namespace": {
             "id": 0,
             "text": ""
           },
-          "wikibase_item": "Q801",
+          "wikibase_item": "Q858844",
           "titles": {
-            "canonical": "Israel",
-            "normalized": "Israel",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Israel</span></span>"
+            "canonical": "Aeropuerto_Internacional_de_Almaty",
+            "normalized": "Aeropuerto Internacional de Almaty",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Aeropuerto Internacional de Almaty</span></span>"
           },
-          "pageid": 10005,
+          "pageid": 1668301,
           "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Flag_of_Israel.svg/langes-330px-Flag_of_Israel.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 240
-          },
-          "originalimage": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Flag_of_Israel.svg/langes-1280px-Flag_of_Israel.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 1100,
-            "height": 800
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "176849337",
-          "tid": "13cee5d8-fd85-11f1-8936-a037fb7a4ae7",
-          "timestamp": "2026-12-21T21:25:43Z",
-          "description": "país de Asia Occidental",
-          "description_source": "central",
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Israel",
-              "revisions": "https://es.wikipedia.org/wiki/Israel?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Israel?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Israel"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Israel",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Israel",
-              "edit": "https://es.wikipedia.org/wiki/Israel?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Israel"
-            }
-          },
-          "extract": "Israel, oficialmente Estado de Israel, es un estado soberano de Asia occidental ubicado en la región de Oriente Próximo, en el Levante mediterráneo. Limita al norte con el Líbano, al noreste con Siria, al este con Jordania, Cisjordania (Palestina) y el mar Muerto, al oeste con la Franja de Gaza (Palestina), al suroeste con la península del Sinaí (Egipto) y al sur con el golfo de Áqaba, en el mar Rojo. Con una población de casi 10 millones de habitantes, la mayoría de los cuales son judíos, Israel es el único Estado judío del mundo. Es también el hogar de árabes musulmanes, cristianos, drusos y samaritanos, así como otros grupos religiosos y étnicos minoritarios. La capital —con reconocimiento internacional limitado—, sede del gobierno y mayor ciudad del país es Jerusalén. El principal centro económico y financiero se encuentra en la ciudad de Tel Aviv, y el mayor centro industrial se localiza en Haifa.",
-          "extract_html": "<p><b>Israel</b>, oficialmente <b>Estado de Israel</b>, es un estado soberano de Asia occidental ubicado en la región de Oriente Próximo, en el Levante mediterráneo. Limita al norte con el Líbano, al noreste con Siria, al este con Jordania, Cisjordania (Palestina) y el mar Muerto, al oeste con la Franja de Gaza (Palestina), al suroeste con la península del Sinaí (Egipto) y al sur con el golfo de Áqaba, en el mar Rojo. Con una población de casi 10 millones de habitantes, la mayoría de los cuales son judíos, Israel es el único Estado judío del mundo. Es también el hogar de árabes musulmanes, cristianos, drusos y samaritanos, así como otros grupos religiosos y étnicos minoritarios. La capital —con reconocimiento internacional limitado—, sede del gobierno y mayor ciudad del país es Jerusalén. El principal centro económico y financiero se encuentra en la ciudad de Tel Aviv, y el mayor centro industrial se localiza en Haifa.</p>",
-          "normalizedtitle": "Israel"
-        },
-        {
-          "type": "standard",
-          "title": "Somalilandia",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Somalilandia</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q34754",
-          "titles": {
-            "canonical": "Somalilandia",
-            "normalized": "Somalilandia",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Somalilandia</span></span>"
-          },
-          "pageid": 195825,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Flag_of_Somaliland.svg/langes-330px-Flag_of_Somaliland.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 165
-          },
-          "originalimage": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Flag_of_Somaliland.svg/langes-1280px-Flag_of_Somaliland.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 1200,
-            "height": 600
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "176852868",
-          "tid": "8904e0cc-fdb2-11f1-ab17-f77e7898d9f3",
-          "timestamp": "2026-12-22T02:51:07Z",
-          "description": "país de África con reconocimiento internacional limitado",
-          "description_source": "central",
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Somalilandia",
-              "revisions": "https://es.wikipedia.org/wiki/Somalilandia?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Somalilandia?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Somalilandia"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Somalilandia",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Somalilandia",
-              "edit": "https://es.wikipedia.org/wiki/Somalilandia?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Somalilandia"
-            }
-          },
-          "extract": "Somalilandia, oficialmente República de Somalilandia, es un Estado con reconocimiento limitado ubicado en el Cuerno de África. Limita al norte con el golfo de Adén, al este con Puntlandia (Somalia), al sur y suroeste con Etiopía, y al oeste con Yibuti. Su territorio reclamado tiene una superficie de 176 120 kilómetros cuadrados, con una población de aproximadamente 6,2 millones de personas para 2024. La capital y ciudad más grande es Hargeisa.",
-          "extract_html": "<p><b>Somalilandia</b>, oficialmente <b>República de Somalilandia</b>, es un Estado con reconocimiento limitado ubicado en el Cuerno de África. Limita al norte con el golfo de Adén, al este con Puntlandia (Somalia), al sur y suroeste con Etiopía, y al oeste con Yibuti. Su territorio reclamado tiene una superficie de 176 120 kilómetros cuadrados, con una población de aproximadamente 6,2 millones de personas para 2024. La capital y ciudad más grande es Hargeisa.</p>",
-          "normalizedtitle": "Somalilandia"
-        }
-      ],
-      "year": 2025
-    },
-    {
-      "text": "en el lago Alberto (Uganda) fallecen al menos 9 personas y desaparecen otras 21 al naufragar un barco en el que viajaban un equipo de fútbol ugandés y sus seguidores.",
-      "pages": [
-        {
-          "type": "standard",
-          "title": "Lago_Alberto_(África)",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Lago Alberto (África)</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q125888",
-          "titles": {
-            "canonical": "Lago_Alberto_(África)",
-            "normalized": "Lago Alberto (África)",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Lago Alberto (África)</span></span>"
-          },
-          "pageid": 56070,
-          "thumbnail": {
-            "source": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Lake_Albert_%28Uganda%29_%28NASA%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-            "width": 249,
-            "height": 388
-          },
-          "originalimage": {
-            "source": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Lake_Albert_%28Uganda%29_%28NASA%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-            "width": 249,
-            "height": 388
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "175097181",
-          "tid": "0bb7fbb0-a3da-11f1-a8a6-c883d84b3727",
-          "timestamp": "2026-08-29T18:47:12Z",
-          "description": "lago situado en Uganda y la República Democrática del Congo",
-          "description_source": "central",
-          "coordinates": {
-            "lat": 1.68333333,
-            "lon": 30.91666667
-          },
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Lago_Alberto_(%C3%81frica)",
-              "revisions": "https://es.wikipedia.org/wiki/Lago_Alberto_(%C3%81frica)?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Lago_Alberto_(%C3%81frica)?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Lago_Alberto_(%C3%81frica)"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Lago_Alberto_(%C3%81frica)",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Lago_Alberto_(%C3%81frica)",
-              "edit": "https://es.wikipedia.org/wiki/Lago_Alberto_(%C3%81frica)?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Lago_Alberto_(%C3%81frica)"
-            }
-          },
-          "extract": "El lago Alberto es un lago situado en el corazón de África Central, específicamente en el Gran Valle del Rift. Este lago se encuentra en la frontera entre Uganda y la República Democrática del Congo (RDC), anteriormente conocida como el Zaire o el Congo Belga hasta su independencia en 1960. El lago Alberto desempeña un papel crucial en la geografía de la región, ya que ha servido como límite natural entre ambos países desde la delimitación de las fronteras coloniales en 1894, cuando se establecieron las fronteras del Congo Belga bajo el dominio de Bélgica.",
-          "extract_html": "<p>El <b>lago Alberto</b> es un lago situado en el corazón de África Central, específicamente en el Gran Valle del Rift. Este lago se encuentra en la frontera entre Uganda y la República Democrática del Congo (RDC), anteriormente conocida como el Zaire o el Congo Belga hasta su independencia en 1960. El lago Alberto desempeña un papel crucial en la geografía de la región, ya que ha servido como límite natural entre ambos países desde la delimitación de las fronteras coloniales en 1894, cuando se establecieron las fronteras del Congo Belga bajo el dominio de Bélgica.</p>",
-          "normalizedtitle": "Lago Alberto (África)"
-        },
-        {
-          "type": "standard",
-          "title": "Fútbol",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Fútbol</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q2736",
-          "titles": {
-            "canonical": "Fútbol",
-            "normalized": "Fútbol",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Fútbol</span></span>"
-          },
-          "pageid": 674732,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Football_in_Bloomington%2C_Indiana%2C_1995.jpg/330px-Football_in_Bloomington%2C_Indiana%2C_1995.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 225
-          },
-          "originalimage": {
-            "source": "https://upload.wikimedia.org/wikipedia/commons/4/42/Football_in_Bloomington%2C_Indiana%2C_1995.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-            "width": 3420,
-            "height": 2328
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "176522984",
-          "tid": "454d0bc6-ec3e-11f1-9e07-c038c85432a6",
-          "timestamp": "2026-11-29T21:46:02Z",
-          "description": "deporte que se practica entre dos equipos de once jugadores",
-          "description_source": "central",
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/F%C3%BAtbol",
-              "revisions": "https://es.wikipedia.org/wiki/F%C3%BAtbol?action=history",
-              "edit": "https://es.wikipedia.org/wiki/F%C3%BAtbol?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:F%C3%BAtbol"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/F%C3%BAtbol",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/F%C3%BAtbol",
-              "edit": "https://es.wikipedia.org/wiki/F%C3%BAtbol?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:F%C3%BAtbol"
-            }
-          },
-          "extract": "El fútbol, futbol o balompié es un deporte de equipo jugado entre dos conjuntos de once jugadores cada uno, mientras que los árbitros se ocupan de que las reglas se cumplan correctamente. Es considerado, ampliamente, como el deporte más popular del mundo, pues lo practican unas 270 millones de personas. También se le conoce como fútbol 11 por el número de jugadores de un equipo o fútbol asociación, nombre derivado de la «Asociación del Fútbol», primera federación oficial del mundo en este deporte y que utilizó ese nombre para distinguirlo de otros deportes que incluyen la palabra «fútbol» o «futbol». En algunos países de habla inglesa, también se lo conoce como soccer, abreviatura de association, puesto que el nombre de football en esos países se asocia mayoritariamente a otros deportes con esa denominación.",
-          "extract_html": "<p>El <b>fútbol</b>, <b>futbol</b> o <b>balompié</b> es un deporte de equipo jugado entre dos conjuntos de once jugadores cada uno, mientras que los árbitros se ocupan de que las reglas se cumplan correctamente. Es considerado, ampliamente, como el deporte más popular del mundo, pues lo practican unas 270 millones de personas. También se le conoce como <b>fútbol 11</b> por el número de jugadores de un equipo o <b>fútbol asociación</b>, nombre derivado de la «Asociación del Fútbol», primera federación oficial del mundo en este deporte y que utilizó ese nombre para distinguirlo de otros deportes que incluyen la palabra «fútbol» o «futbol». En algunos países de habla inglesa, también se lo conoce como <i><b>soccer</b></i>, abreviatura de <i>association</i>, puesto que el nombre de <i>football</i> en esos países se asocia mayoritariamente a otros deportes con esa denominación.</p>",
-          "normalizedtitle": "Fútbol"
-        }
-      ],
-      "year": 2016
-    },
-    {
-      "text": "en Lagos (Nigeria) explota un oleoducto, matando al menos a 200 personas.",
-      "pages": [
-        {
-          "type": "standard",
-          "title": "Lagos",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Lagos</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q8673",
-          "titles": {
-            "canonical": "Lagos",
-            "normalized": "Lagos",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Lagos</span></span>"
-          },
-          "pageid": 49190,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/View_Tarkwa_Bay_Beach_with_Eko_Atlantic_Buildings_at_Background%2C_in_Lagos_State._Nigeria_%282%29.jpg/330px-View_Tarkwa_Bay_Beach_with_Eko_Atlantic_Buildings_at_Background%2C_in_Lagos_State._Nigeria_%282%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 220
-          },
-          "originalimage": {
-            "source": "https://upload.wikimedia.org/wikipedia/commons/c/c5/View_Tarkwa_Bay_Beach_with_Eko_Atlantic_Buildings_at_Background%2C_in_Lagos_State._Nigeria_%282%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-            "width": 900,
-            "height": 600
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "176797522",
-          "tid": "298799de-fa77-11f1-bfa4-95aab2879258",
-          "timestamp": "2026-12-18T00:08:33Z",
-          "description": "ciudad más poblada de Nigeria",
-          "description_source": "central",
-          "coordinates": {
-            "lat": 6.45611111,
-            "lon": 3.39361111
-          },
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Lagos",
-              "revisions": "https://es.wikipedia.org/wiki/Lagos?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Lagos?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Lagos"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Lagos",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Lagos",
-              "edit": "https://es.wikipedia.org/wiki/Lagos?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Lagos"
-            }
-          },
-          "extract": "Lagos es una ciudad portuaria ubicada en las costas de Nigeria, en el estado homónimo, del que fue capital hasta 1991, en la costa de la bahía de Benín y en un archipiélago frente al continente. Con una población de 16 536 000 habitantes se trata de la ciudad más poblada del país y de África. Es además la ciudad de mayor crecimiento demográfico del continente africano y la séptima en el mundo así como el núcleo de la mayor área metropolitana de África y la 24.ª del mundo en cuanto a población.",
-          "extract_html": "<p><b>Lagos</b> es una ciudad portuaria ubicada en las costas de Nigeria, en el estado homónimo, del que fue capital hasta 1991, en la costa de la bahía de Benín y en un archipiélago frente al continente. Con una población de 16 536 000 habitantes se trata de la ciudad más poblada del país y de África. Es además la ciudad de mayor crecimiento demográfico del continente africano y la séptima en el mundo así como el núcleo de la mayor área metropolitana de África y la 24.ª del mundo en cuanto a población.</p>",
-          "normalizedtitle": "Lagos"
-        }
-      ],
-      "year": 2006
-    },
-    {
-      "text": "una cadena de maremotos, provocados por un terremoto de magnitud 9,3 cerca de Sumatra afectan, principalmente, a Indonesia, Sri Lanka, India y Tailandia. En todo el índico se contabilizan más de 230 000 muertos mientras que miles de personas quedaron desaparecidas.",
-      "pages": [
-        {
-          "type": "standard",
-          "title": "Tsunami",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Tsunami</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q8070",
-          "titles": {
-            "canonical": "Tsunami",
-            "normalized": "Tsunami",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Tsunami</span></span>"
-          },
-          "pageid": 8221,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Simulaci%C3%B3n_Tsunami.ogv/330px-Simulaci%C3%B3n_Tsunami.ogv.jpg",
-            "width": 330,
-            "height": 186
-          },
-          "originalimage": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Simulaci%C3%B3n_Tsunami.ogv/1280px-Simulaci%C3%B3n_Tsunami.ogv.jpg",
-            "width": 1280,
-            "height": 720
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "176434639",
-          "tid": "f22a1564-e77c-11f1-9746-0e9ddcfc1207",
-          "timestamp": "2026-11-23T20:32:05Z",
-          "description": "serie de ondas de agua causadas por el desplazamiento de un gran volumen de un cuerpo de agua",
-          "description_source": "central",
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Tsunami",
-              "revisions": "https://es.wikipedia.org/wiki/Tsunami?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Tsunami?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Tsunami"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Tsunami",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Tsunami",
-              "edit": "https://es.wikipedia.org/wiki/Tsunami?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Tsunami"
-            }
-          },
-          "extract": "Un tsunami o sunami, también llamado maremoto, es un evento complejo que involucra un grupo de olas en un cuerpo de agua de gran energía y de tamaño variable que se produce cuando se desplaza verticalmente una gran masa de agua por algún fenómeno extraordinario, por ejemplo, terremotos, erupciones volcánicas, detonaciones nucleares submarinas, deslizamientos de terreno, impacto de meteoritos, etc. A diferencia de las olas oceánicas normales producidas por el viento, y de las mareas, que son generadas por la atracción gravitatoria del Sol y la Luna, un tsunami es generado por el desplazamiento de agua. Los tsunamis con olas excepcionalmente altas se denominan megatsunamis.",
-          "extract_html": "<p>Un <b>tsunami</b> o <b>sunami</b>, también llamado <b>maremoto</b>, es un evento complejo que involucra un grupo de olas en un cuerpo de agua de gran energía y de tamaño variable que se produce cuando se desplaza verticalmente una gran masa de agua por algún fenómeno extraordinario, por ejemplo, terremotos, erupciones volcánicas, detonaciones nucleares submarinas, deslizamientos de terreno, impacto de meteoritos, etc. A diferencia de las olas oceánicas normales producidas por el viento, y de las mareas, que son generadas por la atracción gravitatoria del Sol y la Luna, un tsunami es generado por el desplazamiento de agua. Los tsunamis con olas excepcionalmente altas se denominan megatsunamis.</p>",
-          "normalizedtitle": "Tsunami"
-        },
-        {
-          "type": "standard",
-          "title": "Terremoto_y_tsunami_del_océano_Índico_de_2004",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Terremoto y tsunami del océano Índico de 2004</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q130754",
-          "titles": {
-            "canonical": "Terremoto_y_tsunami_del_océano_Índico_de_2004",
-            "normalized": "Terremoto y tsunami del océano Índico de 2004",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Terremoto y tsunami del océano Índico de 2004</span></span>"
-          },
-          "pageid": 94034,
-          "thumbnail": {
-            "source": "https://upload.wikimedia.org/wikipedia/commons/4/47/2004_Indonesia_Tsunami_Complete.gif?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-            "width": 300,
-            "height": 276
-          },
-          "originalimage": {
-            "source": "https://upload.wikimedia.org/wikipedia/commons/4/47/2004_Indonesia_Tsunami_Complete.gif?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-            "width": 300,
-            "height": 276
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "176808354",
-          "tid": "3b6f46d4-fb1c-11f1-9a47-5d2fc2dafe7b",
-          "timestamp": "2026-12-18T19:50:10Z",
-          "description": "megasismo tsunamigénico, violento y mortífero de 9.3 Mw, con hipocentro submarino, (c. Indonesia) el 26 de diciembre",
-          "description_source": "central",
-          "coordinates": {
-            "lat": 3.295,
-            "lon": 95.982
-          },
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Terremoto_y_tsunami_del_oc%C3%A9ano_%C3%8Dndico_de_2004",
-              "revisions": "https://es.wikipedia.org/wiki/Terremoto_y_tsunami_del_oc%C3%A9ano_%C3%8Dndico_de_2004?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Terremoto_y_tsunami_del_oc%C3%A9ano_%C3%8Dndico_de_2004?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Terremoto_y_tsunami_del_oc%C3%A9ano_%C3%8Dndico_de_2004"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Terremoto_y_tsunami_del_oc%C3%A9ano_%C3%8Dndico_de_2004",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Terremoto_y_tsunami_del_oc%C3%A9ano_%C3%8Dndico_de_2004",
-              "edit": "https://es.wikipedia.org/wiki/Terremoto_y_tsunami_del_oc%C3%A9ano_%C3%8Dndico_de_2004?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Terremoto_y_tsunami_del_oc%C3%A9ano_%C3%8Dndico_de_2004"
-            }
-          },
-          "extract": "El terremoto y maremoto del océano Índico de 2004, conocido por la comunidad científica como el terremoto de Sumatra-Andamán, fue un potente terremoto submarino que ocurrió a las 07:58:53, hora local (UTC+7), del domingo 26 de diciembre de 2004, con epicentro en la costa de Banda Aceh (Indonesia).",
-          "extract_html": "<p>El <b>terremoto y maremoto del océano Índico de 2004</b>, conocido por la comunidad científica como el <b>terremoto de Sumatra-Andamán</b>, fue un potente terremoto submarino que ocurrió a las 07:58:53, hora local (UTC+7), del domingo 26 de diciembre de 2004, con epicentro en la costa de Banda Aceh (Indonesia).</p>",
-          "normalizedtitle": "Terremoto y tsunami del océano Índico de 2004"
-        },
-        {
-          "type": "standard",
-          "title": "Sumatra",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Sumatra</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q3492",
-          "titles": {
-            "canonical": "Sumatra",
-            "normalized": "Sumatra",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Sumatra</span></span>"
-          },
-          "pageid": 41155,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Sumatra_Topography.png/330px-Sumatra_Topography.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 335
-          },
-          "originalimage": {
-            "source": "https://upload.wikimedia.org/wikipedia/commons/0/06/Sumatra_Topography.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-            "width": 2080,
-            "height": 2109
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "176863830",
-          "tid": "96c56eec-fe61-11f1-ba1f-3d91e99c39d1",
-          "timestamp": "2026-12-22T23:44:12Z",
-          "description": "isla de Asia",
-          "description_source": "central",
-          "coordinates": {
-            "lat": -0.29888889,
-            "lon": 101.27083056
-          },
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Sumatra",
-              "revisions": "https://es.wikipedia.org/wiki/Sumatra?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Sumatra?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Sumatra"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Sumatra",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Sumatra",
-              "edit": "https://es.wikipedia.org/wiki/Sumatra?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Sumatra"
-            }
-          },
-          "extract": "Sumatra es una gran isla del Sudeste Asiático localizada en aguas del océano Índico y perteneciente a Indonesia. Con una superficie de 473 605 km², es la sexta isla más grande del mundo y la mayor isla de Indonesia.",
-          "extract_html": "<p><b>Sumatra</b> es una gran isla del Sudeste Asiático localizada en aguas del océano Índico y perteneciente a Indonesia. Con una superficie de 473 605 km², es la sexta isla más grande del mundo y la mayor isla de Indonesia.</p>",
-          "normalizedtitle": "Sumatra"
-        },
-        {
-          "type": "standard",
-          "title": "Indonesia",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Indonesia</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q252",
-          "titles": {
-            "canonical": "Indonesia",
-            "normalized": "Indonesia",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Indonesia</span></span>"
-          },
-          "pageid": 2400709,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Flag_of_Indonesia.svg/langes-330px-Flag_of_Indonesia.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 220
-          },
-          "originalimage": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Flag_of_Indonesia.svg/langes-960px-Flag_of_Indonesia.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 900,
-            "height": 600
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "176757503",
-          "tid": "71859eba-f86a-11f1-83c0-cc3b8acce9e4",
-          "timestamp": "2026-12-15T09:32:28Z",
-          "description": "país insular de Asia Sudoriental y Oceanía",
-          "description_source": "central",
-          "coordinates": {
-            "lat": -0.97305556,
-            "lon": 116.70888889
-          },
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Indonesia",
-              "revisions": "https://es.wikipedia.org/wiki/Indonesia?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Indonesia?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Indonesia"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Indonesia",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Indonesia",
-              "edit": "https://es.wikipedia.org/wiki/Indonesia?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Indonesia"
-            }
-          },
-          "extract": "Indonesia, oficialmente la República de Indonesia, es un país ubicado al sudeste de Asia y al norte de Oceanía, entre los océanos Índico y Pacífico. Se compone de más de 17 000 islas, incluidas Sumatra, Java, Célebes y partes de Borneo y Nueva Guinea. Indonesia es el mayor Estado archipelágico del mundo y el decimocuarto país más extenso, con una superficie de 1 904 569 kilómetros cuadrados (735 354,8 mi²). Con más de 280 millones de habitantes, Indonesia es el cuarto país más poblado del mundo y el país con mayor población de mayoría musulmana. Java, la isla más poblada del mundo, alberga a más de la mitad de la población del país.",
-          "extract_html": "<p><b>Indonesia</b>, oficialmente la <b>República de Indonesia</b>, es un país ubicado al sudeste de Asia y al norte de Oceanía, entre los océanos Índico y Pacífico. Se compone de más de 17 000 islas, incluidas Sumatra, Java, Célebes y partes de Borneo y Nueva Guinea. Indonesia es el mayor Estado archipelágico del mundo y el decimocuarto país más extenso, con una superficie de 1 904 569 kilómetros cuadrados (735 354,8 mi²). Con más de 280 millones de habitantes, Indonesia es el cuarto país más poblado del mundo y el país con mayor población de mayoría musulmana. Java, la isla más poblada del mundo, alberga a más de la mitad de la población del país.</p>",
-          "normalizedtitle": "Indonesia"
-        },
-        {
-          "type": "standard",
-          "title": "Sri_Lanka",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Sri Lanka</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q854",
-          "titles": {
-            "canonical": "Sri_Lanka",
-            "normalized": "Sri Lanka",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Sri Lanka</span></span>"
-          },
-          "pageid": 8109,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Flag_of_Sri_Lanka.svg/langes-330px-Flag_of_Sri_Lanka.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 165
-          },
-          "originalimage": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Flag_of_Sri_Lanka.svg/langes-1280px-Flag_of_Sri_Lanka.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 1200,
-            "height": 600
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "176763834",
-          "tid": "057b598a-f8b3-11f1-9516-a22d75caa213",
-          "timestamp": "2026-12-15T18:12:00Z",
-          "description": "país insular de Asia del Sur",
-          "description_source": "central",
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Sri_Lanka",
-              "revisions": "https://es.wikipedia.org/wiki/Sri_Lanka?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Sri_Lanka?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Sri_Lanka"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Sri_Lanka",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Sri_Lanka",
-              "edit": "https://es.wikipedia.org/wiki/Sri_Lanka?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Sri_Lanka"
-            }
-          },
-          "extract": "Sri Lanka, oficialmente la República Socialista Democrática de Sri Lanka, es un país soberano insular de Asia del Sur, cuya forma de gobierno es la república semipresidencialista. Su territorio está organizado en nueve provincias y veinticuatro distritos. Sus capitales son Kotte, que alberga la sede del poder legislativo, y Colombo, que alberga la sede de los poderes ejecutivo y judicial, siendo esta última la ciudad más poblada y sede del gobierno del país.",
-          "extract_html": "<p><b>Sri Lanka</b>, oficialmente la <b>República Socialista Democrática de Sri Lanka</b>, es un país soberano insular de Asia del Sur, cuya forma de gobierno es la república semipresidencialista. Su territorio está organizado en nueve provincias y veinticuatro distritos. Sus capitales son Kotte, que alberga la sede del poder legislativo, y Colombo, que alberga la sede de los poderes ejecutivo y judicial, siendo esta última la ciudad más poblada y sede del gobierno del país.</p>",
-          "normalizedtitle": "Sri Lanka"
-        },
-        {
-          "type": "standard",
-          "title": "India",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">India</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q668",
-          "titles": {
-            "canonical": "India",
-            "normalized": "India",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">India</span></span>"
-          },
-          "pageid": 7722,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Flag_of_India.svg/langes-330px-Flag_of_India.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 220
-          },
-          "originalimage": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Flag_of_India.svg/langes-960px-Flag_of_India.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 900,
-            "height": 600
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "176842068",
-          "tid": "34198893-fd22-11f1-ac10-41b2b51c0910",
-          "timestamp": "2026-12-21T09:37:57Z",
-          "description": "país de Asia del Sur",
-          "description_source": "central",
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/India",
-              "revisions": "https://es.wikipedia.org/wiki/India?action=history",
-              "edit": "https://es.wikipedia.org/wiki/India?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:India"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/India",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/India",
-              "edit": "https://es.wikipedia.org/wiki/India?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:India"
-            }
-          },
-          "extract": "La India, oficialmente República de la India, es un país soberano ubicado en Asia del Sur. Con un estimado de más de 1476 millones de habitantes, es el país más poblado del mundo desde el año 2023. Su superficie es de 3 287 263 km2, lo cual lo ubica en el séptimo lugar entre los países más extensos del planeta.",
-          "extract_html": "<p>La <b>India</b>, oficialmente <b>República de la India</b>, es un país soberano ubicado en Asia del Sur. Con un estimado de más de 1476 millones de habitantes, es el país más poblado del mundo desde el año 2023. Su superficie es de <span>3 287 263 km<sup>2</sup></span>, lo cual lo ubica en el séptimo lugar entre los países más extensos del planeta.</p>",
-          "normalizedtitle": "India"
-        },
-        {
-          "type": "standard",
-          "title": "Tailandia",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Tailandia</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q869",
-          "titles": {
-            "canonical": "Tailandia",
-            "normalized": "Tailandia",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Tailandia</span></span>"
-          },
-          "pageid": 7255815,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Flag_of_Thailand.svg/langes-330px-Flag_of_Thailand.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 220
-          },
-          "originalimage": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Flag_of_Thailand.svg/langes-960px-Flag_of_Thailand.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 900,
-            "height": 600
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "176774481",
-          "tid": "95b6ad08-f946-11f1-a440-cf4561e6990c",
-          "timestamp": "2026-12-16T11:48:18Z",
-          "description": "país de Asia Sudoriental",
-          "description_source": "central",
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Tailandia",
-              "revisions": "https://es.wikipedia.org/wiki/Tailandia?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Tailandia?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Tailandia"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Tailandia",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Tailandia",
-              "edit": "https://es.wikipedia.org/wiki/Tailandia?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Tailandia"
-            }
-          },
-          "extract": "Tailandia, oficialmente denominado Reino de Tailandia, es un país ubicado en el Sudeste Asiático. Su capital y ciudad más poblada es Bangkok, centro de la actividad política, comercial e industrial.",
-          "extract_html": "<p><b>Tailandia</b>, oficialmente denominado <b>Reino de Tailandia</b>, es un país ubicado en el Sudeste Asiático. Su capital y ciudad más poblada es Bangkok, centro de la actividad política, comercial e industrial.</p>",
-          "normalizedtitle": "Tailandia"
-        },
-        {
-          "type": "standard",
-          "title": "Océano_Índico",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Océano Índico</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q1239",
-          "titles": {
-            "canonical": "Océano_Índico",
-            "normalized": "Océano Índico",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Océano Índico</span></span>"
-          },
-          "pageid": 40712,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Indian_Ocean.svg/langes-330px-Indian_Ocean.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 330
-          },
-          "originalimage": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Indian_Ocean.svg/langes-500px-Indian_Ocean.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 440,
-            "height": 440
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "176275409",
-          "tid": "6527c4dc-df09-11f1-801a-56fb1a16ab3c",
-          "timestamp": "2026-11-13T02:24:47Z",
-          "description": "océano que baña las costas del este de África, Oriente Medio, sur de Asia, Sureste Asiático y Australia",
-          "description_source": "central",
-          "coordinates": {
-            "lat": -20,
-            "lon": 80
-          },
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Oc%C3%A9ano_%C3%8Dndico",
-              "revisions": "https://es.wikipedia.org/wiki/Oc%C3%A9ano_%C3%8Dndico?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Oc%C3%A9ano_%C3%8Dndico?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Oc%C3%A9ano_%C3%8Dndico"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Oc%C3%A9ano_%C3%8Dndico",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Oc%C3%A9ano_%C3%8Dndico",
-              "edit": "https://es.wikipedia.org/wiki/Oc%C3%A9ano_%C3%8Dndico?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Oc%C3%A9ano_%C3%8Dndico"
-            }
-          },
-          "extract": "El océano Índico es la parte del océano mundial de la Tierra que baña las costas de África Oriental, Oriente Medio, Asia del Sur y Australia. Es el tercer océano más grande por superficie y cubre aproximadamente el 15 % de la superficie del planeta. Delimita con el océano Atlántico por el meridiano 20° este, con el océano Pacífico por el meridiano 147° este y con el océano Austral por el paralelo 60° sur. El punto más al norte del Índico está aproximadamente a 30° norte de latitud en el golfo Pérsico. El océano mide aproximadamente 10 000 km de ancho entre las puntas sur de África y Australia; su área es 68 556 000 km², incluyendo el mar Rojo y el golfo Pérsico. El volumen del océano se estima en 292 131 000 km³.",
-          "extract_html": "<p>El <b>océano Índico</b> es la parte del océano mundial de la Tierra que baña las costas de África Oriental, Oriente Medio, Asia del Sur y Australia. Es el tercer océano más grande por superficie y cubre aproximadamente el 15 % de la superficie del planeta. Delimita con el océano Atlántico por el meridiano 20° este, con el océano Pacífico por el meridiano 147° este y con el océano Austral por el paralelo 60° sur. El punto más al norte del Índico está aproximadamente a 30° norte de latitud en el golfo Pérsico. El océano mide aproximadamente 10 000 km de ancho entre las puntas sur de África y Australia; su área es 68 556 000 km², incluyendo el mar Rojo y el golfo Pérsico. El volumen del océano se estima en 292 131 000 km³.</p>",
-          "normalizedtitle": "Océano Índico"
-        }
-      ],
-      "year": 2004
-    },
-    {
-      "text": "en Córdoba (Argentina) se produce un fuerte tornado de intensidad F3 con vientos de hasta 200 km/h provocando, al menos, tres muertos, dos desaparecidos, 45 heridos, cientos de evacuados y numerosos daños materiales.",
-      "pages": [
-        {
-          "type": "standard",
-          "title": "Córdoba_(Argentina)",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Córdoba (Argentina)</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q44210",
-          "titles": {
-            "canonical": "Córdoba_(Argentina)",
-            "normalized": "Córdoba (Argentina)",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Córdoba (Argentina)</span></span>"
-          },
-          "pageid": 68959,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Cathedral_Main_Square.jpg/330px-Cathedral_Main_Square.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/E8643-Almaty-Airport.jpg/330px-E8643-Almaty-Airport.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
             "width": 330,
             "height": 248
           },
           "originalimage": {
-            "source": "https://upload.wikimedia.org/wikipedia/commons/2/26/Cathedral_Main_Square.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-            "width": 3648,
-            "height": 2736
+            "source": "https://upload.wikimedia.org/wikipedia/commons/3/36/E8643-Almaty-Airport.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "width": 2048,
+            "height": 1536
           },
           "lang": "es",
           "dir": "ltr",
-          "revision": "176557073",
-          "tid": "520d623d-ede8-11f1-a68e-7709904836b8",
-          "timestamp": "2026-12-02T00:35:49Z",
-          "description": "capital de la provincia de Córdoba, Argentina",
+          "revision": "167456126",
+          "tid": "0f8d4f9e-334a-11f0-b207-395f47df60bd",
+          "timestamp": "2025-05-17T18:09:23Z",
+          "coordinates": {
+            "lat": 43.35194444,
+            "lon": 77.04055556
+          },
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Aeropuerto_Internacional_de_Almaty",
+              "revisions": "https://es.wikipedia.org/wiki/Aeropuerto_Internacional_de_Almaty?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Aeropuerto_Internacional_de_Almaty?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Aeropuerto_Internacional_de_Almaty"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Aeropuerto_Internacional_de_Almaty",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Aeropuerto_Internacional_de_Almaty",
+              "edit": "https://es.wikipedia.org/wiki/Aeropuerto_Internacional_de_Almaty?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Aeropuerto_Internacional_de_Almaty"
+            }
+          },
+          "extract": "El Aeropuerto Internacional de Almatý es un aeropuerto situado a 18 km del centro de Almatý, la segunda ciudad más poblada por detrás de la capital de Kazajistán Astaná y segunda ciudad comercial de Kazajistán. Es el segundo principal aeropuerto del país, solo por detrás del aeropuerto internacional de Astaná.",
+          "extract_html": "<p>El <b>Aeropuerto Internacional de Almatý</b> es un aeropuerto situado a 18 km del centro de Almatý, la segunda ciudad más poblada por detrás de la capital de Kazajistán Astaná y segunda ciudad comercial de Kazajistán. Es el segundo principal aeropuerto del país, solo por detrás del aeropuerto internacional de Astaná.</p>",
+          "normalizedtitle": "Aeropuerto Internacional de Almaty"
+        },
+        {
+          "type": "standard",
+          "title": "Vuelo_2100_de_Bek_Air",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Vuelo 2100 de Bek Air</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q7453539",
+          "titles": {
+            "canonical": "Vuelo_2100_de_Bek_Air",
+            "normalized": "Vuelo 2100 de Bek Air",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Vuelo 2100 de Bek Air</span></span>"
+          },
+          "pageid": 9228877,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/UP-F1007_Fokker_100_Kam_Air.jpg/330px-UP-F1007_Fokker_100_Kam_Air.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 168
+          },
+          "originalimage": {
+            "source": "https://upload.wikimedia.org/wikipedia/commons/8/8c/UP-F1007_Fokker_100_Kam_Air.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "width": 1512,
+            "height": 770
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "161926175",
+          "tid": "d22c5e8b-5cea-11ef-aff7-1a659a5ec1e0",
+          "timestamp": "2024-08-17T22:48:29Z",
+          "description": "vuelo entre Almaty y Nursultán accidentado el 27 de diciembre de 2019",
           "description_source": "central",
           "coordinates": {
-            "lat": -31.41666667,
-            "lon": -64.18333333
+            "lat": 43.36527778,
+            "lon": 77.07138889
           },
           "content_urls": {
             "desktop": {
-              "page": "https://es.wikipedia.org/wiki/C%C3%B3rdoba_(Argentina)",
-              "revisions": "https://es.wikipedia.org/wiki/C%C3%B3rdoba_(Argentina)?action=history",
-              "edit": "https://es.wikipedia.org/wiki/C%C3%B3rdoba_(Argentina)?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:C%C3%B3rdoba_(Argentina)"
+              "page": "https://es.wikipedia.org/wiki/Vuelo_2100_de_Bek_Air",
+              "revisions": "https://es.wikipedia.org/wiki/Vuelo_2100_de_Bek_Air?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Vuelo_2100_de_Bek_Air?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Vuelo_2100_de_Bek_Air"
             },
             "mobile": {
-              "page": "https://es.wikipedia.org/wiki/C%C3%B3rdoba_(Argentina)",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/C%C3%B3rdoba_(Argentina)",
-              "edit": "https://es.wikipedia.org/wiki/C%C3%B3rdoba_(Argentina)?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:C%C3%B3rdoba_(Argentina)"
+              "page": "https://es.wikipedia.org/wiki/Vuelo_2100_de_Bek_Air",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Vuelo_2100_de_Bek_Air",
+              "edit": "https://es.wikipedia.org/wiki/Vuelo_2100_de_Bek_Air?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Vuelo_2100_de_Bek_Air"
             }
           },
-          "extract": "Córdoba es la capital de la provincia de Córdoba, Argentina. Con una superficie de 576 km², es la ciudad más grande de Argentina y, con 1 637 000 habitantes, la segunda más poblada. Su aglomerado con continuidad edilicia, llamado Gran Córdoba, integra localidades como Villa Allende, La Calera y Malvinas Argentinas, y el área metropolitana alcanza una población aproximada de 2 millones de personas. Se sitúa en la región central a orillas del río Suquía o Primero y es reconocida históricamente como \"La Docta\" o \"La Ciudad de las Campanas\".",
-          "extract_html": "<p><b>Córdoba</b> es la capital de la provincia de Córdoba, Argentina. Con una superficie de 576 km², es la ciudad más grande de Argentina y, con 1 637 000 habitantes, la segunda más poblada. Su aglomerado con continuidad edilicia, llamado Gran Córdoba, integra localidades como Villa Allende, La Calera y Malvinas Argentinas, y el área metropolitana alcanza una población aproximada de 2 millones de personas. Se sitúa en la región central a orillas del río Suquía o Primero y es reconocida históricamente como \"La Docta\" o \"La Ciudad de las Campanas\".</p>",
-          "normalizedtitle": "Córdoba (Argentina)"
-        },
-        {
-          "type": "standard",
-          "title": "Argentina",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Argentina</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q414",
-          "titles": {
-            "canonical": "Argentina",
-            "normalized": "Argentina",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Argentina</span></span>"
-          },
-          "pageid": 10,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Flag_of_Argentina.svg/langes-330px-Flag_of_Argentina.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 206
-          },
-          "originalimage": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Flag_of_Argentina.svg/langes-960px-Flag_of_Argentina.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 800,
-            "height": 500
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "176720455",
-          "tid": "6ff783c1-f67e-11f1-b7ca-1100135211cb",
-          "timestamp": "2026-12-12T22:50:33Z",
-          "description": "país de América del Sur",
-          "description_source": "central",
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Argentina",
-              "revisions": "https://es.wikipedia.org/wiki/Argentina?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Argentina?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Argentina"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Argentina",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Argentina",
-              "edit": "https://es.wikipedia.org/wiki/Argentina?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Argentina"
-            }
-          },
-          "extract": "Argentina, oficialmente República Argentina, es un país soberano ubicado en el extremo sur y sudeste de América del Sur. Adopta la forma de gobierno democrática, federal, representativa y republicana. Se constituye como un país federal descentralizado, compuesto por veintitrés provincias más la Ciudad Autónoma de Buenos Aires, designada como capital federal.",
-          "extract_html": "<p><b>Argentina</b>, oficialmente <b>República Argentina</b>, es un país soberano ubicado en el extremo sur y sudeste de América del Sur. Adopta la forma de gobierno democrática, federal, representativa y republicana. Se constituye como un país federal descentralizado, compuesto por veintitrés provincias más la Ciudad Autónoma de Buenos Aires, designada como capital federal.</p>",
-          "normalizedtitle": "Argentina"
-        },
-        {
-          "type": "standard",
-          "title": "Tornado_de_Córdoba_de_2003",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Tornado de Córdoba de 2003</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q6149243",
-          "titles": {
-            "canonical": "Tornado_de_Córdoba_de_2003",
-            "normalized": "Tornado de Córdoba de 2003",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Tornado de Córdoba de 2003</span></span>"
-          },
-          "pageid": 2782836,
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "176017345",
-          "tid": "a8f39bad-d197-11f1-a2c6-be2186798e42",
-          "timestamp": "2026-10-26T23:47:53Z",
-          "description": "evento meteorológico fatal categoría F3 en 2003 en Argentina",
-          "description_source": "central",
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Tornado_de_C%C3%B3rdoba_de_2003",
-              "revisions": "https://es.wikipedia.org/wiki/Tornado_de_C%C3%B3rdoba_de_2003?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Tornado_de_C%C3%B3rdoba_de_2003?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Tornado_de_C%C3%B3rdoba_de_2003"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Tornado_de_C%C3%B3rdoba_de_2003",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Tornado_de_C%C3%B3rdoba_de_2003",
-              "edit": "https://es.wikipedia.org/wiki/Tornado_de_C%C3%B3rdoba_de_2003?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Tornado_de_C%C3%B3rdoba_de_2003"
-            }
-          },
-          "extract": "El tornado de Córdoba fue un fenómeno meteorológico ocurrido el día 26 de diciembre de 2003 en la ciudad de Córdoba, Argentina.",
-          "extract_html": "<p>El <b>tornado de Córdoba</b> fue un fenómeno meteorológico ocurrido el día 26 de diciembre de 2003 en la ciudad de Córdoba, Argentina.</p>",
-          "normalizedtitle": "Tornado de Córdoba de 2003"
-        },
-        {
-          "type": "standard",
-          "title": "Escala_Fujita-Pearson",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Escala Fujita-Pearson</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q380770",
-          "titles": {
-            "canonical": "Escala_Fujita-Pearson",
-            "normalized": "Escala Fujita-Pearson",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Escala Fujita-Pearson</span></span>"
-          },
-          "pageid": 216270,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Fujita_scale_technical-es.svg/langes-330px-Fujita_scale_technical-es.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 432
-          },
-          "originalimage": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Fujita_scale_technical-es.svg/langes-500px-Fujita_scale_technical-es.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 428,
-            "height": 560
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "174965994",
-          "tid": "bb78de81-9db8-11f1-8154-f36c9063ce79",
-          "timestamp": "2026-08-21T23:33:37Z",
-          "description": "escala de medición para clasificar la intensidad de los tornados",
-          "description_source": "central",
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Escala_Fujita-Pearson",
-              "revisions": "https://es.wikipedia.org/wiki/Escala_Fujita-Pearson?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Escala_Fujita-Pearson?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Escala_Fujita-Pearson"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Escala_Fujita-Pearson",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Escala_Fujita-Pearson",
-              "edit": "https://es.wikipedia.org/wiki/Escala_Fujita-Pearson?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Escala_Fujita-Pearson"
-            }
-          },
-          "extract": "La Escala, Fujita Pearson, también llamada Escala de Fujita, es una escala para medir y clasificar la intensidad de un tornado. Se basa en la destrucción ocasionada a las estructuras construidas por el hombre y a la vegetación. Es la más aceptada universalmente.[cita requerida] Fue elaborada en 1971 por Tetsuya Fujita y Allen Pearson de la Universidad de Chicago.",
-          "extract_html": "<p>La <b>Escala, Fujita Pearson</b>, también llamada <b>Escala de Fujita</b>, es una escala para medir y clasificar la intensidad de un tornado. Se basa en la destrucción ocasionada a las estructuras construidas por el hombre y a la vegetación. Es la más aceptada universalmente.<sup>[<i>cita requerida</i>]</sup> Fue elaborada en 1971 por Tetsuya Fujita y Allen Pearson de la Universidad de Chicago.</p>",
-          "normalizedtitle": "Escala Fujita-Pearson"
+          "extract": "El vuelo 2100 de Bek Air fue un vuelo nacional de pasajeros desde Almatý hasta Nursultán (Kazajistán), a bordo de un Fokker 100 que se estrelló el 27 de diciembre de 2019 mientras despegaba del Aeropuerto Internacional de Almatý. Doce personas murieron y 65 resultaron gravemente heridas según los informes iniciales, uno de los sobrevivientes iniciales murió en el hospital con un total de quince muertes. El número de víctimas puede aumentar. El gobierno local ha comenzado las investigaciones y hay más actuaciones pendientes.",
+          "extract_html": "<p>El <b>vuelo 2100 de Bek Air</b> fue un vuelo nacional de pasajeros desde Almatý hasta Nursultán (Kazajistán), a bordo de un Fokker 100 que se estrelló el 27 de diciembre de 2019 mientras despegaba del Aeropuerto Internacional de Almatý. Doce personas murieron y 65 resultaron gravemente heridas según los informes iniciales, uno de los sobrevivientes iniciales murió en el hospital con un total de quince muertes. El número de víctimas puede aumentar. El gobierno local ha comenzado las investigaciones y hay más actuaciones pendientes.</p>",
+          "normalizedtitle": "Vuelo 2100 de Bek Air"
         }
       ],
-      "year": 2003
+      "year": 2019
     },
     {
-      "text": "en la ciudad de Bam, Irán, se produce un terremoto de magnitud 6.7 a una profundidad de 40 km, ocasionando más de 50.000 muertes y arruinando su ciudadela.",
+      "text": "en Venezuela, un sismo de magnitud 4,9 sacudió a las 5:00 a. m. hora local, la zona central del país. El evento se registró a 12 km al noreste de Valencia, con una profundidad de 9.4 km. Usuarios de las redes sociales reportaron que sintieron el sismo en Caracas, Valencia, Maracay, entre otras ciudades.",
+      "pages": [],
+      "year": 2018
+    },
+    {
+      "text": "en Chile, finaliza la temporada 4 de la serie de televisión 31 minutos, emitiendo su actual último capítulo de la serie para televisión.",
       "pages": [
         {
           "type": "standard",
-          "title": "Bam",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Bam</span></span>",
+          "title": "31_minutos",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">31 minutos</span></span>",
           "namespace": {
             "id": 0,
             "text": ""
           },
-          "wikibase_item": "Q106636",
+          "wikibase_item": "Q2737050",
           "titles": {
-            "canonical": "Bam",
-            "normalized": "Bam",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Bam</span></span>"
+            "canonical": "31_minutos",
+            "normalized": "31 minutos",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">31 minutos</span></span>"
           },
-          "pageid": 837976,
+          "pageid": 39189,
           "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/%D8%A8%D9%85_-_panoramio_%281%29.jpg/330px-%D8%A8%D9%85_-_panoramio_%281%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/31_minutos_logo.svg/langes-330px-31_minutos_logo.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
             "width": 330,
-            "height": 216
+            "height": 270
           },
           "originalimage": {
-            "source": "https://upload.wikimedia.org/wikipedia/commons/1/1f/%D8%A8%D9%85_-_panoramio_%281%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-            "width": 1500,
-            "height": 983
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/31_minutos_logo.svg/langes-500px-31_minutos_logo.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 443,
+            "height": 363
           },
           "lang": "es",
           "dir": "ltr",
-          "revision": "174868730",
-          "tid": "bf5fbce3-98ff-11f1-ad1d-7bac55048441",
-          "timestamp": "2026-08-15T23:19:22Z",
-          "description": "ciudad de Irán",
-          "description_source": "central",
-          "coordinates": {
-            "lat": 29.10611111,
-            "lon": 58.35694444
-          },
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Bam",
-              "revisions": "https://es.wikipedia.org/wiki/Bam?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Bam?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Bam"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Bam",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Bam",
-              "edit": "https://es.wikipedia.org/wiki/Bam?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Bam"
-            }
-          },
-          "extract": "Bam es una ciudad en la provincia de Kermán, en el sudeste de Irán, que rodea a la ciudadela de Bam. Antes del terremoto de 2003 según el registro oficial estaba habitada por unas 90 000 personas. Bam es conocida por la producción de cítricos y dátiles.",
-          "extract_html": "<p><b>Bam</b> es una ciudad en la provincia de Kermán, en el sudeste de Irán, que rodea a la ciudadela de Bam. Antes del terremoto de 2003 según el registro oficial estaba habitada por unas 90 000 personas. Bam es conocida por la producción de cítricos y dátiles.</p>",
-          "normalizedtitle": "Bam"
-        },
-        {
-          "type": "standard",
-          "title": "Irán",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Irán</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q794",
-          "titles": {
-            "canonical": "Irán",
-            "normalized": "Irán",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Irán</span></span>"
-          },
-          "pageid": 10004,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Flag_of_Iran_%28official%29.svg/langes-330px-Flag_of_Iran_%28official%29.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 189
-          },
-          "originalimage": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Flag_of_Iran_%28official%29.svg/langes-1280px-Flag_of_Iran_%28official%29.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 1000,
-            "height": 572
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "176906366",
-          "tid": "6d396cad-011f-11f2-8b0f-5c22b20fb526",
-          "timestamp": "2026-12-26T11:28:09Z",
-          "description": "país de Asia del Sur",
+          "revision": "176723456",
+          "tid": "025f4fe7-f6a6-11f1-bb9f-e57e7161cf8e",
+          "timestamp": "2026-12-13T03:33:49Z",
+          "description": "serie de televisión chilena",
           "description_source": "central",
           "content_urls": {
             "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Ir%C3%A1n",
-              "revisions": "https://es.wikipedia.org/wiki/Ir%C3%A1n?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Ir%C3%A1n?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Ir%C3%A1n"
+              "page": "https://es.wikipedia.org/wiki/31_minutos",
+              "revisions": "https://es.wikipedia.org/wiki/31_minutos?action=history",
+              "edit": "https://es.wikipedia.org/wiki/31_minutos?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:31_minutos"
             },
             "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Ir%C3%A1n",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Ir%C3%A1n",
-              "edit": "https://es.wikipedia.org/wiki/Ir%C3%A1n?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Ir%C3%A1n"
+              "page": "https://es.wikipedia.org/wiki/31_minutos",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/31_minutos",
+              "edit": "https://es.wikipedia.org/wiki/31_minutos?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:31_minutos"
             }
           },
-          "extract": "Irán, oficialmente la República Islámica de Irán ; también conocida históricamente en Occidente como Persia, es un país soberano de Oriente Próximo y Asia Occidental. Es una república islámica teocrática basada en los principios religiosos del islam chií. Limita con Irak y Turquía al oeste, con Azerbaiyán y Armenia al noroeste, con el mar Caspio y Turkmenistán al norte, con Afganistán y Pakistán al este, y con el golfo de Omán y el golfo Pérsico al sur.",
-          "extract_html": "<p><b>Irán</b>, oficialmente la <b>República Islámica de Irán</b> ; también conocida históricamente en Occidente como <b>Persia</b>, es un país soberano de Oriente Próximo y Asia Occidental. Es una república islámica teocrática basada en los principios religiosos del islam chií. Limita con Irak y Turquía al oeste, con Azerbaiyán y Armenia al noroeste, con el mar Caspio y Turkmenistán al norte, con Afganistán y Pakistán al este, y con el golfo de Omán y el golfo Pérsico al sur.</p>",
-          "normalizedtitle": "Irán"
-        },
-        {
-          "type": "standard",
-          "title": "Terremoto_de_Bam_de_2003",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Terremoto de Bam de 2003</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q1990627",
-          "titles": {
-            "canonical": "Terremoto_de_Bam_de_2003",
-            "normalized": "Terremoto de Bam de 2003",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Terremoto de Bam de 2003</span></span>"
-          },
-          "pageid": 4278677,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/2003_Bam_earthquake.png/330px-2003_Bam_earthquake.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 304
-          },
-          "originalimage": {
-            "source": "https://upload.wikimedia.org/wikipedia/commons/d/d3/2003_Bam_earthquake.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-            "width": 400,
-            "height": 368
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "176724495",
-          "tid": "1dd256c7-f6b6-11f1-86b6-8c8d007d546c",
-          "timestamp": "2026-12-13T05:29:07Z",
-          "description": "movimiento sísmico violento y muy mortífero, de 6.6 Mw, con epicentro en el sur de Irán",
-          "description_source": "central",
-          "coordinates": {
-            "lat": 29,
-            "lon": 58.55
-          },
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Terremoto_de_Bam_de_2003",
-              "revisions": "https://es.wikipedia.org/wiki/Terremoto_de_Bam_de_2003?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Terremoto_de_Bam_de_2003?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Terremoto_de_Bam_de_2003"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Terremoto_de_Bam_de_2003",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Terremoto_de_Bam_de_2003",
-              "edit": "https://es.wikipedia.org/wiki/Terremoto_de_Bam_de_2003?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Terremoto_de_Bam_de_2003"
-            }
-          },
-          "extract": "El terremoto de Bam de 2003 fue un terremoto que afectó al sureste de Irán durante la madrugada del viernes 26 de diciembre de 2003 destruyendo el 70% de las estructuras de la histórica ciudad de Bam.\nAlcanzó una intensidad de X en la escala de Mercalli \n(7 Shindo)",
-          "extract_html": "<p>El <b>terremoto de Bam de 2003</b> fue un terremoto que afectó al sureste de Irán durante la madrugada del viernes 26 de diciembre de 2003 destruyendo el 70% de las estructuras de la histórica ciudad de Bam.\nAlcanzó una intensidad de X en la escala de Mercalli \n(7 Shindo)</p>",
-          "normalizedtitle": "Terremoto de Bam de 2003"
+          "extract": "31 Minutos es una serie de televisión infantil chilena creada por la productora Aplaplac —propiedad de Álvaro Díaz, Pedro Peirano y Juan Manuel Egaña— estrenada el 15 de marzo de 2003 por Televisión Nacional de Chile, tras ganar fondos en concurso del Consejo Nacional de Televisión de Chile. El programa parodia a 60 minutos, noticiero del mismo canal, que funcionó como aparato de propaganda encubierta de la dictadura, transmitido entre 1975 y 1988. El argumento es una antítesis, centrada en las aventuras de periodistas títeres, que graban al aire un noticiero disuasivo e imperfecto, al descubierto, demasiado transparente y muy poco prestigioso, en el que siempre ocurre algo inesperado, cuyo presentador es el excéntrico Tulio Triviño. Las notas del programa son educativas; algunas dejan un mensaje de manifiesto, explícito o implícito, mientras que otras son de corte filosóficas y disruptivas.",
+          "extract_html": "<p><i><b>31 Minutos</b></i> es una serie de televisión infantil chilena creada por la productora Aplaplac —propiedad de Álvaro Díaz, Pedro Peirano y Juan Manuel Egaña— estrenada el 15 de marzo de 2003 por Televisión Nacional de Chile, tras ganar fondos en concurso del Consejo Nacional de Televisión de Chile. El programa parodia a <i>60 minutos</i>, noticiero del mismo canal, que funcionó como aparato de propaganda encubierta de la dictadura, transmitido entre 1975 y 1988. El argumento es una antítesis, centrada en las aventuras de periodistas títeres, que graban al aire un noticiero disuasivo e imperfecto, al descubierto, demasiado transparente y muy poco prestigioso, en el que siempre ocurre algo inesperado, cuyo presentador es el excéntrico Tulio Triviño. Las notas del programa son educativas; algunas dejan un mensaje de manifiesto, explícito o implícito, mientras que otras son de corte filosóficas y disruptivas.</p>",
+          "normalizedtitle": "31 minutos"
         }
       ],
-      "year": 2003
+      "year": 2014
+    },
+    {
+      "text": "tras la incursión del ejército invasor israelí del 4 de noviembre en el norte de Gaza, en la que murieron seis militantes de Hamás ―ataque que interrumpió unilateralmente la tregua de seis meses mediada por Egipto―, Hamás lanzó 126 cohetes en noviembre y 98 en diciembre, que provocaron la muerte de tres civiles israelíes. En venganza, el ejército israelí inicia la operación Plomo Fundido, un bombardeo masivo sobre la Franja de Gaza, que provoca la muerte de cientos de hombres, mujeres y niños civiles palestinos (1387 palestinos muertos, de los que al menos 774 serían civiles).",
+      "pages": [
+        {
+          "type": "standard",
+          "title": "Fuerzas_de_Defensa_de_Israel",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Fuerzas de Defensa de Israel</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q58967",
+          "titles": {
+            "canonical": "Fuerzas_de_Defensa_de_Israel",
+            "normalized": "Fuerzas de Defensa de Israel",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Fuerzas de Defensa de Israel</span></span>"
+          },
+          "pageid": 227259,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Badge_of_the_Israeli_Defense_Forces_2022_version.svg/langes-330px-Badge_of_the_Israeli_Defense_Forces_2022_version.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 305
+          },
+          "originalimage": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Badge_of_the_Israeli_Defense_Forces_2022_version.svg/langes-1920px-Badge_of_the_Israeli_Defense_Forces_2022_version.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 1665,
+            "height": 1540
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "176813029",
+          "tid": "a429e345-fb5b-11f1-af22-c9e8d6b61a8e",
+          "timestamp": "2026-12-19T03:24:04Z",
+          "description": "fuerzas armadas del Estado de Israel",
+          "description_source": "central",
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Fuerzas_de_Defensa_de_Israel",
+              "revisions": "https://es.wikipedia.org/wiki/Fuerzas_de_Defensa_de_Israel?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Fuerzas_de_Defensa_de_Israel?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Fuerzas_de_Defensa_de_Israel"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Fuerzas_de_Defensa_de_Israel",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Fuerzas_de_Defensa_de_Israel",
+              "edit": "https://es.wikipedia.org/wiki/Fuerzas_de_Defensa_de_Israel?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Fuerzas_de_Defensa_de_Israel"
+            }
+          },
+          "extract": "Las Fuerzas de Defensa de Israel, nombrado con su acrónimo צה\"ל‎, Tzáhal), es el nombre genérico para las Fuerzas Armadas del Estado de Israel. La entidad se encarga de defender los intereses israelíes en temas territoriales y de defensa nacional.",
+          "extract_html": "<p>Las <b>Fuerzas de Defensa de Israel</b>, nombrado con su acrónimo צה\"ל‎, <i lang=\"he-Latn\" title=\"Romanización del idioma hebreo\">Tzáhal</i>), es el nombre genérico para las <b>Fuerzas Armadas del Estado de Israel</b>. La entidad se encarga de defender los intereses israelíes en temas territoriales y de defensa nacional.</p>",
+          "normalizedtitle": "Fuerzas de Defensa de Israel"
+        },
+        {
+          "type": "standard",
+          "title": "Guerra_de_Gaza_(2008-2009)",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Guerra de Gaza (2008-2009)</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q170682",
+          "titles": {
+            "canonical": "Guerra_de_Gaza_(2008-2009)",
+            "normalized": "Guerra de Gaza (2008-2009)",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Guerra de Gaza (2008-2009)</span></span>"
+          },
+          "pageid": 2169742,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Operation_Cast_Lead_XXI.jpg/330px-Operation_Cast_Lead_XXI.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 197
+          },
+          "originalimage": {
+            "source": "https://upload.wikimedia.org/wikipedia/commons/5/56/Operation_Cast_Lead_XXI.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "width": 800,
+            "height": 477
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "176644290",
+          "tid": "e9513b41-f26c-11f1-98c3-8b8cf539a5cf",
+          "timestamp": "2026-12-07T18:35:01Z",
+          "description": "conflicto armado en la Franja de Gaza entre diciembre de 2008 y enero de 2009",
+          "description_source": "central",
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Guerra_de_Gaza_(2008-2009)",
+              "revisions": "https://es.wikipedia.org/wiki/Guerra_de_Gaza_(2008-2009)?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Guerra_de_Gaza_(2008-2009)?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Guerra_de_Gaza_(2008-2009)"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Guerra_de_Gaza_(2008-2009)",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Guerra_de_Gaza_(2008-2009)",
+              "edit": "https://es.wikipedia.org/wiki/Guerra_de_Gaza_(2008-2009)?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Guerra_de_Gaza_(2008-2009)"
+            }
+          },
+          "extract": "La guerra de Gaza o primera guerra de Gaza. Denominado con el nombre de Operación Plomo Fundido por el ejército israelí fue una ofensiva militar desde aire, tierra y mar, precedida por una campaña de bombardeo aéreo sobre la Franja de Gaza, que comenzó el 27 de diciembre de 2008 y finalizó el 18 de enero de 2009. Fue dirigida contra objetivos de la infraestructura de la Franja de Gaza, principalmente puertos, sedes ministeriales, cuarteles de policía, depósitos de armas y los túneles subterráneos que comunicaban la Franja de Gaza con Egipto. El conflicto fue descrito como la «Masacre de Gaza» en varios países y medios de comunicación.",
+          "extract_html": "<p>La <b>guerra de Gaza</b> o <b>primera guerra de Gaza.</b> Denominado con el nombre de <b>Operación Plomo Fundido</b> por el ejército israelí fue una ofensiva militar desde aire, tierra y mar, precedida por una campaña de bombardeo aéreo sobre la Franja de Gaza, que comenzó el 27 de diciembre de 2008 y finalizó el 18 de enero de 2009. Fue dirigida contra objetivos de la infraestructura de la Franja de Gaza, principalmente puertos, sedes ministeriales, cuarteles de policía, depósitos de armas y los túneles subterráneos que comunicaban la Franja de Gaza con Egipto. El conflicto fue descrito como la «<i><b>Masacre de Gaza</b></i>» en varios países y medios de comunicación.</p>",
+          "normalizedtitle": "Guerra de Gaza (2008-2009)"
+        }
+      ],
+      "year": 2008
+    },
+    {
+      "text": "en Rawalpindi (Pakistán) Benazir Bhutto (primera ministra entre 1988 y 1990) es asesinada en un atentado suicida.",
+      "pages": [
+        {
+          "type": "standard",
+          "title": "Rawalpindi",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Rawalpindi</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q93230",
+          "titles": {
+            "canonical": "Rawalpindi",
+            "normalized": "Rawalpindi",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Rawalpindi</span></span>"
+          },
+          "pageid": 136501,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Bahria_Town_Rawalpindi.jpg/330px-Bahria_Town_Rawalpindi.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 440
+          },
+          "originalimage": {
+            "source": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Bahria_Town_Rawalpindi.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "width": 720,
+            "height": 960
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "157420600",
+          "tid": "08d1d2e0-b71c-11ee-b5b5-a12da6fcdece",
+          "timestamp": "2024-01-19T22:42:33Z",
+          "description": "ciudad de Pakistán",
+          "description_source": "central",
+          "coordinates": {
+            "lat": 33.6007,
+            "lon": 73.0679
+          },
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Rawalpindi",
+              "revisions": "https://es.wikipedia.org/wiki/Rawalpindi?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Rawalpindi?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Rawalpindi"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Rawalpindi",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Rawalpindi",
+              "edit": "https://es.wikipedia.org/wiki/Rawalpindi?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Rawalpindi"
+            }
+          },
+          "extract": "Rawalpindi o Raualpindi es una ciudad en la provincia de Punyab, en Pakistán. Es la cuarta ciudad más poblada del país. Se encuentra unos 15 kilómetros al sur de la capital, Islamabad, y las dos se conocen conjuntamente como las \"ciudades gemelas\" debido a los fuertes vínculos sociales y económicos entre las ciudades. La ciudad es uno de los principales centros industriales y militares del país. Alberga la sede del cuartel general de las Fuerzas Armadas de Pakistán y el Aeropuerto Internacional de Islamabad. Además, hay una refinería de petróleo, una planta de procesado de gas natural, una fábrica de artillería, una fábrica siderúrgica, una fábrica cervecera y una universidad.",
+          "extract_html": "<p><b>Rawalpindi</b> o <b>Raualpindi</b> es una ciudad en la provincia de Punyab, en Pakistán. Es la cuarta ciudad más poblada del país. Se encuentra unos 15 kilómetros al sur de la capital, Islamabad, y las dos se conocen conjuntamente como las \"ciudades gemelas\" debido a los fuertes vínculos sociales y económicos entre las ciudades. La ciudad es uno de los principales centros industriales y militares del país. Alberga la sede del cuartel general de las Fuerzas Armadas de Pakistán y el Aeropuerto Internacional de Islamabad. Además, hay una refinería de petróleo, una planta de procesado de gas natural, una fábrica de artillería, una fábrica siderúrgica, una fábrica cervecera y una universidad.</p>",
+          "normalizedtitle": "Rawalpindi"
+        },
+        {
+          "type": "standard",
+          "title": "Benazir_Bhutto",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Benazir Bhutto</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q34413",
+          "titles": {
+            "canonical": "Benazir_Bhutto",
+            "normalized": "Benazir Bhutto",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Benazir Bhutto</span></span>"
+          },
+          "pageid": 435511,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Oliver_Mark_-_Benazir_Bhutto%2C_Dubai_2006_%28cropped%29.jpg/330px-Oliver_Mark_-_Benazir_Bhutto%2C_Dubai_2006_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 412
+          },
+          "originalimage": {
+            "source": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Oliver_Mark_-_Benazir_Bhutto%2C_Dubai_2006_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "width": 1392,
+            "height": 1737
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "176671422",
+          "tid": "d615ab94-f3e5-11f1-bdc1-df90659cb91f",
+          "timestamp": "2026-12-09T15:33:09Z",
+          "description": "política pakistaní (1953-2007)",
+          "description_source": "central",
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Benazir_Bhutto",
+              "revisions": "https://es.wikipedia.org/wiki/Benazir_Bhutto?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Benazir_Bhutto?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Benazir_Bhutto"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Benazir_Bhutto",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Benazir_Bhutto",
+              "edit": "https://es.wikipedia.org/wiki/Benazir_Bhutto?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Benazir_Bhutto"
+            }
+          },
+          "extract": "Benazir Bhutto fue una política pakistaní socialdemócrata y laica que dirigió el Partido Popular de Pakistán o PPP, un partido político de centroizquierda afiliado a la Internacional Socialista.",
+          "extract_html": "<p><b>Benazir Bhutto</b> fue una política pakistaní socialdemócrata y laica que dirigió el Partido Popular de Pakistán o PPP, un partido político de centroizquierda afiliado a la Internacional Socialista.</p>",
+          "normalizedtitle": "Benazir Bhutto"
+        },
+        {
+          "type": "standard",
+          "title": "Asesinato_de_Benazir_Bhutto",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Asesinato de Benazir Bhutto</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q1784968",
+          "titles": {
+            "canonical": "Asesinato_de_Benazir_Bhutto",
+            "normalized": "Asesinato de Benazir Bhutto",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Asesinato de Benazir Bhutto</span></span>"
+          },
+          "pageid": 1381951,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Benazir_Bhutto.jpg/330px-Benazir_Bhutto.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 440
+          },
+          "originalimage": {
+            "source": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Benazir_Bhutto.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "width": 480,
+            "height": 640
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "174731329",
+          "tid": "f42193e3-91d8-11f1-b645-6219422d38bc",
+          "timestamp": "2026-08-06T20:54:02Z",
+          "coordinates": {
+            "lat": 33.6073,
+            "lon": 73.0633
+          },
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Asesinato_de_Benazir_Bhutto",
+              "revisions": "https://es.wikipedia.org/wiki/Asesinato_de_Benazir_Bhutto?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Asesinato_de_Benazir_Bhutto?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Asesinato_de_Benazir_Bhutto"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Asesinato_de_Benazir_Bhutto",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Asesinato_de_Benazir_Bhutto",
+              "edit": "https://es.wikipedia.org/wiki/Asesinato_de_Benazir_Bhutto?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Asesinato_de_Benazir_Bhutto"
+            }
+          },
+          "extract": "El asesinato de Benazir Bhutto, ex primera ministra de Pakistán y, en el momento de su muerte, líder del opositor Partido Popular de Pakistán (PPP), ocurrió el 27 de diciembre de 2007. Después de haber pronunciado un mitin en el parque Liaquat National Bagh de Rawalpindi, al sur de Islamabad, Bhutto recibió disparos en el cuello y en el pecho por parte de un suicida que posteriormente detonó una bomba, causando la muerte de al menos otras 38 personas y 43 heridos.[cita requerida] Bhutto estaba en campaña de cara a las elecciones de enero de 2008. Fue declarada muerta a las 18:16 hora local, de camino al Hospital General de Rawalpindi. Dos meses antes, poco después de su retorno del exilio, había sobrevivido a un atentado similar que acabó con la vida de al menos 136 personas. Este atentado es uno más de una larga lista de ataques terroristas en Pakistán,",
+          "extract_html": "<p>El <b>asesinato de Benazir Bhutto</b>, ex primera ministra de Pakistán y, en el momento de su muerte, líder del opositor Partido Popular de Pakistán (PPP), ocurrió el 27 de diciembre de 2007. Después de haber pronunciado un mitin en el parque Liaquat National Bagh de Rawalpindi, al sur de Islamabad, Bhutto recibió disparos en el cuello y en el pecho por parte de un suicida que posteriormente detonó una bomba, causando la muerte de al menos otras 38 personas y 43 heridos.<sup>[<i>cita requerida</i>]</sup> Bhutto estaba en campaña de cara a las elecciones de enero de 2008. Fue declarada muerta a las 18:16 hora local, de camino al Hospital General de Rawalpindi. Dos meses antes, poco después de su retorno del exilio, había sobrevivido a un atentado similar que acabó con la vida de al menos 136 personas. Este atentado es uno más de una larga lista de ataques terroristas en Pakistán,</p>",
+          "normalizedtitle": "Asesinato de Benazir Bhutto"
+        }
+      ],
+      "year": 2007
+    },
+    {
+      "text": "desde el cosmódromo de Baikonur (Kazajistán), la Unión Soviética lanza la misión europea Corot en busca de planetas extrasolares.",
+      "pages": [
+        {
+          "type": "standard",
+          "title": "Cosmódromo_de_Baikonur",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Cosmódromo de Baikonur</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q177477",
+          "titles": {
+            "canonical": "Cosmódromo_de_Baikonur",
+            "normalized": "Cosmódromo de Baikonur",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Cosmódromo de Baikonur</span></span>"
+          },
+          "pageid": 179665,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Soyuz_TMA-5_launch.jpg/330px-Soyuz_TMA-5_launch.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 514
+          },
+          "originalimage": {
+            "source": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Soyuz_TMA-5_launch.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "width": 1819,
+            "height": 2831
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "176540047",
+          "tid": "1c9645b3-ed12-11f1-b589-e83873f7325f",
+          "timestamp": "2026-11-30T23:02:27Z",
+          "description": "instalación de lanzamiento espacial",
+          "description_source": "central",
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Cosm%C3%B3dromo_de_Baikonur",
+              "revisions": "https://es.wikipedia.org/wiki/Cosm%C3%B3dromo_de_Baikonur?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Cosm%C3%B3dromo_de_Baikonur?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Cosm%C3%B3dromo_de_Baikonur"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Cosm%C3%B3dromo_de_Baikonur",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Cosm%C3%B3dromo_de_Baikonur",
+              "edit": "https://es.wikipedia.org/wiki/Cosm%C3%B3dromo_de_Baikonur?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Cosm%C3%B3dromo_de_Baikonur"
+            }
+          },
+          "extract": "El Cosmódromo de Baikonur, construido cerca de la localidad de Tiuratam (Kazajistán), es la más antigua y mayor base espacial del mundo. Está situada a 2500 kilómetros de Moscú y en las cercanías de la ciudad de Baikonur, donde se aloja gran parte del personal de las instalaciones.Coordenadas 45°57'53.3\"N, 63°18'18.4\"E",
+          "extract_html": "<p>El <b>Cosmódromo de Baikonur</b>, construido cerca de la localidad de Tiuratam (Kazajistán), es la más antigua y mayor base espacial del mundo. Está situada a 2500 kilómetros de Moscú y en las cercanías de la ciudad de Baikonur, donde se aloja gran parte del personal de las instalaciones.Coordenadas 45°57'53.3\"N, 63°18'18.4\"E</p>",
+          "normalizedtitle": "Cosmódromo de Baikonur"
+        },
+        {
+          "type": "standard",
+          "title": "Corot_(misión)",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Corot (misión)</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q48633",
+          "titles": {
+            "canonical": "Corot_(misión)",
+            "normalized": "Corot (misión)",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Corot (misión)</span></span>"
+          },
+          "pageid": 500572,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/COROT_integration.jpg/330px-COROT_integration.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 220
+          },
+          "originalimage": {
+            "source": "https://upload.wikimedia.org/wikipedia/commons/d/de/COROT_integration.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "width": 2653,
+            "height": 1769
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "173200084",
+          "tid": "c04aec51-430c-11f1-a35f-864fb1837ba4",
+          "timestamp": "2026-04-28T14:15:47Z",
+          "description": "observatorio espacial de la ESA",
+          "description_source": "central",
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Corot_(misi%C3%B3n)",
+              "revisions": "https://es.wikipedia.org/wiki/Corot_(misi%C3%B3n)?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Corot_(misi%C3%B3n)?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Corot_(misi%C3%B3n)"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Corot_(misi%C3%B3n)",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Corot_(misi%C3%B3n)",
+              "edit": "https://es.wikipedia.org/wiki/Corot_(misi%C3%B3n)?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Corot_(misi%C3%B3n)"
+            }
+          },
+          "extract": "COROT fue una misión espacial aprobada y liderada por la Agencia Espacial Francesa (CNES) conjuntamente con la Agencia Espacial Europea y otros patrocinadores internacionales.",
+          "extract_html": "<p><b>COROT</b> fue una misión espacial aprobada y liderada por la Agencia Espacial Francesa (CNES) conjuntamente con la Agencia Espacial Europea y otros patrocinadores internacionales.</p>",
+          "normalizedtitle": "Corot (misión)"
+        },
+        {
+          "type": "standard",
+          "title": "Planeta_extrasolar",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Planeta extrasolar</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q44559",
+          "titles": {
+            "canonical": "Planeta_extrasolar",
+            "normalized": "Planeta extrasolar",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Planeta extrasolar</span></span>"
+          },
+          "pageid": 69833,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/HR_8799_Orbiting_Exoplanets.gif/330px-HR_8799_Orbiting_Exoplanets.gif?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 330
+          },
+          "originalimage": {
+            "source": "https://upload.wikimedia.org/wikipedia/commons/a/a2/HR_8799_Orbiting_Exoplanets.gif?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "width": 850,
+            "height": 850
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "174637413",
+          "tid": "904f2246-8d19-11f1-97cb-73352511c9c1",
+          "timestamp": "2026-07-31T19:53:56Z",
+          "description": "planeta que orbita una estrella diferente al sol",
+          "description_source": "central",
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Planeta_extrasolar",
+              "revisions": "https://es.wikipedia.org/wiki/Planeta_extrasolar?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Planeta_extrasolar?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Planeta_extrasolar"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Planeta_extrasolar",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Planeta_extrasolar",
+              "edit": "https://es.wikipedia.org/wiki/Planeta_extrasolar?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Planeta_extrasolar"
+            }
+          },
+          "extract": "\nUn planeta extrasolar o exoplaneta es un planeta que orbita una estrella diferente al Sol y que, por lo tanto, no pertenece al sistema solar. Los planetas extrasolares se convirtieron en objeto de investigación científica en el siglo XX. Muchos astrónomos suponían su existencia, pero carecían de medios para identificarlos. La primera detección confirmada se hizo en 1992, con el descubrimiento de varios planetas de masa terrestre orbitando el púlsar Lich (Wolszczan). La primera detección confirmada de un planeta extrasolar orbitando alrededor de una estrella de la secuencia principal (Dimidio), se hizo en 1995 por los astrónomos Michel Mayor y Didier Queloz. Desde entonces el número de hallazgos ha crecido año tras año, aunque su búsqueda con fundamento científico data, al menos, del año 1959. El primer congreso nacional e internacional sobre planetas extrasolares en España, fue en marzo de 1997, en el Puerto de la Cruz, Tenerife, Islas Canarias, España. Organizado por el Instituto de Astrofísica de Canarias (IAC).",
+          "extract_html": "<p>\nUn <b>planeta extrasolar</b> o <b>exoplaneta</b> es un planeta que orbita una estrella diferente al Sol y que, por lo tanto, no pertenece al sistema solar. Los planetas extrasolares se convirtieron en objeto de investigación científica en el siglo <span style=\"text-transform:lowercase\">XX</span>. Muchos astrónomos suponían su existencia, pero carecían de medios para identificarlos. La primera detección confirmada se hizo en 1992, con el descubrimiento de varios planetas de masa terrestre orbitando el púlsar Lich (Wolszczan). La primera detección confirmada de un planeta extrasolar orbitando alrededor de una estrella de la secuencia principal (Dimidio), se hizo en 1995 por los astrónomos Michel Mayor y Didier Queloz. Desde entonces el número de hallazgos ha crecido año tras año, aunque su búsqueda con fundamento científico data, al menos, del año 1959. El primer congreso nacional e internacional sobre planetas extrasolares en España, fue en marzo de 1997, en el Puerto de la Cruz, Tenerife, Islas Canarias, España. Organizado por el Instituto de Astrofísica de Canarias (IAC).</p>",
+          "normalizedtitle": "Planeta extrasolar"
+        }
+      ],
+      "year": 2006
     }
   ]
 }
