@@ -31,21 +31,24 @@ const cacheAge = 3 * 24 * 60 * 60 * 1000;
 const normalize = value => value.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
 const countryTerms = {
   ES: ['espana', 'espanol', 'espanola', 'madrid', 'barcelona', 'valencia', 'sevilla', 'gobierno espanol', 'elecciones generales'],
-  US: ['estados unidos', 'eeuu', 'ee. uu.', 'usa', 'washington', 'nueva york', 'new york', 'los angeles', 'biden', 'trump'],
-  GB: ['reino unido', 'gran bretana', 'londres', 'london', 'escocia', 'gales', 'irlanda del norte', 'starmer'],
-  FR: ['francia', 'paris', 'marsella', 'macron'],
-  DE: ['alemania', 'berlin', 'munich', 'baviera', 'merz'],
-  AR: ['argentina', 'buenos aires', 'milei'],
-  BR: ['brasil', 'brasilia', 'sao paulo', 'rio de janeiro', 'lula'],
-  CN: ['china', 'pekin', 'beijing', 'shanghai', 'xi jinping'],
-  RU: ['rusia', 'moscu', 'moscow', 'putin'],
-  JP: ['japon', 'tokio', 'tokyo', 'osaka', 'nhk'],
-  IN: ['india', 'nueva delhi', 'new delhi', 'mumbai'],
-  MX: ['mexico', 'ciudad de mexico', 'mexico city'],
-  TR: ['turquia', 'ankara', 'estambul', 'istanbul', 'erdogan'],
-  ZA: ['sudafrica', 'sudafrica', 'johannesburgo', 'cape town'],
-  NG: ['nigeria', 'abuya', 'lagos'],
-  UA: ['ucrania', 'kiev', 'kyiv', 'zelenski'],
+  US: ['estados unidos', 'eeuu', 'ee. uu.', 'usa', 'americano', 'estadounidense', 'washington', 'nueva york', 'new york', 'los angeles', 'california', 'texas', 'congreso estadounidense', 'casa blanca', 'white house', 'biden', 'trump'],
+  GB: ['reino unido', 'gran bretana', 'britanico', 'britanica', 'londres', 'london', 'escocia', 'gales', 'irlanda del norte', 'westminster', 'downing street', 'starmer'],
+  FR: ['francia', 'frances', 'francesa', 'paris', 'marsella', 'lyon', 'assemblee nationale', 'eliseo', 'macron'],
+  DE: ['alemania', 'aleman', 'alemana', 'berlin', 'munich', 'baviera', 'bundestag', 'cancilleria', 'merz', 'scholz'],
+  AR: ['argentina', 'argentino', 'argentina', 'buenos aires', 'cordoba', 'milei'],
+  BR: ['brasil', 'brasileno', 'brasilena', 'brasilia', 'sao paulo', 'rio de janeiro', 'congreso nacional', 'lula'],
+  CN: ['china', 'chino', 'china', 'pekin', 'beijing', 'shanghai', 'hong kong', 'partido comunista chino', 'xi jinping'],
+  RU: ['rusia', 'ruso', 'rusa', 'moscu', 'moscow', 'san petersburgo', 'kremlin', 'putin'],
+  JP: ['japon', 'japones', 'japonesa', 'tokio', 'tokyo', 'osaka', 'nhk', 'dieta japonesa'],
+  IN: ['india', 'indio', 'india', 'nueva delhi', 'new delhi', 'mumbai', 'modi'],
+  MX: ['mexico', 'mexicano', 'mexicana', 'ciudad de mexico', 'mexico city', 'guadalajara', 'sheinbaum'],
+  TR: ['turquia', 'turco', 'turca', 'ankara', 'estambul', 'istanbul', 'erdogan'],
+  ZA: ['sudafrica', 'sudafricano', 'sudafricana', 'johannesburgo', 'cape town', 'pretoria'],
+  NG: ['nigeria', 'nigeriano', 'nigeriana', 'abuya', 'lagos', 'tinubu'],
+  UA: ['ucrania', 'ucraniano', 'ucraniana', 'kiev', 'kyiv', 'zelenski'],
+  IL: ['israel', 'jerusalen', 'tel aviv', 'tel aviv', 'netanyahu'],
+  LB: ['libano', 'beirut', 'hezbola', 'hezbollah'],
+  PS: ['palestina', 'gaza', 'cisjordania', 'ramala', 'hamas'],
   EU: ['union europea', 'bruselas', 'comision europea', 'parlamento europeo']
 };
 const countryMentioned = (title, code) => {
@@ -56,8 +59,10 @@ const hasForeignCountryMention = (title, sourceCode) => Object.entries(countryTe
   .some(([code, terms]) => code !== sourceCode && code !== 'ES' && terms.some(term => normalize(title).includes(normalize(term))));
 const isRelevantToSourceOrSpain = (title, sourceCode) => {
   if (countryMentioned(title, 'ES')) return true;
-  // A generic local headline (for example a train accident or a domestic law)
-  // remains eligible. Explicitly foreign headlines are the ones excluded.
+  // For foreign blocks, require an explicit local reference. This prevents a
+  // French, British or German source from becoming a general foreign-news
+  // feed when its headline is solely about Israel, Gaza or another country.
+  if (sourceCode && sourceCode !== 'ES' && sourceCode !== 'UN') return countryMentioned(title, sourceCode);
   return !hasForeignCountryMention(title, sourceCode);
 };
 const containsCjk = value => Array.from(value).some(char => {
