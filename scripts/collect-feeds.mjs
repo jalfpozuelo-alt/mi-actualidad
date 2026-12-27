@@ -56,10 +56,10 @@ const countryMentioned = (title, code) => {
   return (countryTerms[code] || []).some(term => text.includes(normalize(term)));
 };
 const countryAnchors = {
-  US: ['washington', 'nueva york', 'new york', 'los angeles', 'california', 'texas', 'congreso estadounidense', 'casa blanca', 'white house', 'biden', 'trump'],
-  GB: ['londres', 'london', 'escocia', 'gales', 'irlanda del norte', 'westminster', 'downing street', 'starmer'],
-  FR: ['paris', 'marsella', 'lyon', 'assemblee nationale', 'eliseo', 'macron'],
-  DE: ['berlin', 'munich', 'baviera', 'bundestag', 'cancilleria', 'merz', 'scholz'],
+  US: ['washington', 'nueva york', 'new york', 'los angeles', 'california', 'texas', 'congreso estadounidense', 'casa blanca', 'white house', 'americano', 'estadounidense', 'biden', 'trump'],
+  GB: ['londres', 'london', 'escocia', 'gales', 'irlanda del norte', 'westminster', 'downing street', 'britanico', 'britanica', 'starmer'],
+  FR: ['paris', 'marsella', 'lyon', 'assemblee nationale', 'eliseo', 'frances', 'francesa', 'macron'],
+  DE: ['berlin', 'munich', 'baviera', 'bundestag', 'cancilleria', 'aleman', 'alemana', 'merz', 'scholz'],
   AR: ['buenos aires', 'cordoba', 'milei'], BR: ['brasilia', 'sao paulo', 'rio de janeiro', 'lula'],
   CN: ['pekin', 'beijing', 'shanghai', 'hong kong', 'xi jinping'], RU: ['moscu', 'moscow', 'kremlin', 'putin'],
   JP: ['tokio', 'tokyo', 'osaka', 'nhk', 'dieta japonesa'], IN: ['nueva delhi', 'new delhi', 'mumbai', 'modi'],
@@ -78,7 +78,7 @@ const isRelevantToSourceOrSpain = (title, sourceCode) => {
     if (!countryMentioned(title, sourceCode)) return false;
     // A bare mention of the source country is not enough when the headline
     // clearly names another country as the subject.
-    return countryAnchorMentioned(title, sourceCode) || !hasForeignCountryMention(title, sourceCode);
+    return countryAnchorMentioned(title, sourceCode);
   }
   return !hasForeignCountryMention(title, sourceCode);
 };
