@@ -55,6 +55,18 @@ const countryMentioned = (title, code) => {
   const text = normalize(title);
   return (countryTerms[code] || []).some(term => text.includes(normalize(term)));
 };
+const countryAnchors = {
+  US: ['washington', 'nueva york', 'new york', 'los angeles', 'california', 'texas', 'congreso estadounidense', 'casa blanca', 'white house', 'biden', 'trump'],
+  GB: ['londres', 'london', 'escocia', 'gales', 'irlanda del norte', 'westminster', 'downing street', 'starmer'],
+  FR: ['paris', 'marsella', 'lyon', 'assemblee nationale', 'eliseo', 'macron'],
+  DE: ['berlin', 'munich', 'baviera', 'bundestag', 'cancilleria', 'merz', 'scholz'],
+  AR: ['buenos aires', 'cordoba', 'milei'], BR: ['brasilia', 'sao paulo', 'rio de janeiro', 'lula'],
+  CN: ['pekin', 'beijing', 'shanghai', 'hong kong', 'xi jinping'], RU: ['moscu', 'moscow', 'kremlin', 'putin'],
+  JP: ['tokio', 'tokyo', 'osaka', 'nhk', 'dieta japonesa'], IN: ['nueva delhi', 'new delhi', 'mumbai', 'modi'],
+  MX: ['ciudad de mexico', 'mexico city', 'guadalajara', 'sheinbaum'], TR: ['ankara', 'estambul', 'istanbul', 'erdogan'],
+  ZA: ['johannesburgo', 'cape town', 'pretoria'], NG: ['abuya', 'lagos', 'tinubu'], UA: ['kiev', 'kyiv', 'zelenski']
+};
+const countryAnchorMentioned = (title, code) => (countryAnchors[code] || []).some(term => normalize(title).includes(normalize(term)));
 const hasForeignCountryMention = (title, sourceCode) => Object.entries(countryTerms)
   .some(([code, terms]) => code !== sourceCode && code !== 'ES' && terms.some(term => normalize(title).includes(normalize(term))));
 const isRelevantToSourceOrSpain = (title, sourceCode) => {
@@ -62,7 +74,12 @@ const isRelevantToSourceOrSpain = (title, sourceCode) => {
   // For foreign blocks, require an explicit local reference. This prevents a
   // French, British or German source from becoming a general foreign-news
   // feed when its headline is solely about Israel, Gaza or another country.
-  if (sourceCode && sourceCode !== 'ES' && sourceCode !== 'UN') return countryMentioned(title, sourceCode);
+  if (sourceCode && sourceCode !== 'ES' && sourceCode !== 'UN') {
+    if (!countryMentioned(title, sourceCode)) return false;
+    // A bare mention of the source country is not enough when the headline
+    // clearly names another country as the subject.
+    return countryAnchorMentioned(title, sourceCode) || !hasForeignCountryMention(title, sourceCode);
+  }
   return !hasForeignCountryMention(title, sourceCode);
 };
 const containsCjk = value => Array.from(value).some(char => {
@@ -175,7 +192,7 @@ const topicKey = value => normalize(value).replace(/[^a-z0-9 ]/g, ' ').split(/\s
 const sourceQuality = source => /consilium|boe|who|pubmed|white house|united nations/i.test(source.name) ? 10 : /reuters|associated press|bbc|france ?24|deutsche welle|elpais|new york times|guardian/i.test(source.name) ? 8 : 4;
 const impactBoost = story => /Internacional|Política|Economía|Sociedad/.test(story.section) ? 8 : /Tecnología|Medicina/.test(story.section) ? 6 : 3;
 const storyTopic = story => { const text = `${story.section} ${story.title}`.toLowerCase(); if (/tecnolog|\bia\b|inteligencia artificial|software|hardware/.test(text)) return 'Tecnología'; if (/ciencia|salud|medicina|investigación|espacio/.test(text)) return 'Ciencia'; if (/clima|medio ambiente|calentamiento|energía|emisiones/.test(text)) return 'Clima'; if (/ciudad|vivienda|urban|municip|metro|alcald/.test(text)) return 'Ciudades'; if (/econom|mercado|empleo|empresa|finanz|inflación/.test(text)) return 'Economía'; if (/polít|gobierno|elección|parlamento|presidente|partido|diplomac/.test(text)) return 'Política'; return 'Sociedad'; };
-const technologyWords = /\b(ai|ia|inteligencia artificial|artificial intelligence|machine learning|aprendizaje automático|software|hardware|internet|app|aplicación|móvil|mobile|iphone|android|google|apple|microsoft|nvidia|tesla|chip|chips|ordenador|computer|tecnolog|technology|ciberseguridad|cybersecurity|robot|videojuego|gaming|pantalla|wifi|semiconductor|satélite|satellite|dron|drone|datos digitales|digital data|samsung|bixby|meta|openai|anthropic|chatgpt|cloud|nube|algoritmo|algorithm|modelo de lenguaje|language model|red social|social media|privacidad digital|digital privacy)\b/i;
+const technologyWords = /\b(ai|ia|inteligencia artificial|artificial intelligence|machine learning|aprendizaje automatico|software|hardware|iphone|android|google|apple|microsoft|nvidia|tesla|chip|chips|tecnologia|technology|ciberseguridad|cybersecurity|robot|robotica|videojuego|gaming|semiconductor|dron|drone|samsung|meta|openai|anthropic|chatgpt|cloud|nube|algoritmo|algorithm|modelo de lenguaje|language model|procesador|servidor|base de datos|brecha de seguridad|malware|ransomware)\b/i;
 const isTechnologyTitle = title => technologyWords.test(title);
 const genericLiveTitle = /^(?:here(?:'|’)s?\s+the\s+latest|here(?:'|’)s?\s+are\s+the\s+latest|latest\s+news|live\s+updates?|live\s+blog|breaking\s+news|aquí:?\s*las?\s+noticias\s+m[aá]s\s+recientes|noticias\s+m[aá]s\s+recientes|[uú]ltimas\s+noticias|seguimiento\s+en\s+directo|en\s+directo)$/i;
 
