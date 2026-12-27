@@ -29,6 +29,37 @@ const cachePath = 'generated/translation-cache.json';
 const cacheAge = 3 * 24 * 60 * 60 * 1000;
 
 const normalize = value => value.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+const countryTerms = {
+  ES: ['espana', 'espanol', 'espanola', 'madrid', 'barcelona', 'valencia', 'sevilla', 'gobierno espanol', 'elecciones generales'],
+  US: ['estados unidos', 'eeuu', 'ee. uu.', 'usa', 'washington', 'nueva york', 'new york', 'los angeles', 'biden', 'trump'],
+  GB: ['reino unido', 'gran bretana', 'londres', 'london', 'escocia', 'gales', 'irlanda del norte', 'starmer'],
+  FR: ['francia', 'paris', 'marsella', 'macron'],
+  DE: ['alemania', 'berlin', 'munich', 'baviera', 'merz'],
+  AR: ['argentina', 'buenos aires', 'milei'],
+  BR: ['brasil', 'brasilia', 'sao paulo', 'rio de janeiro', 'lula'],
+  CN: ['china', 'pekin', 'beijing', 'shanghai', 'xi jinping'],
+  RU: ['rusia', 'moscu', 'moscow', 'putin'],
+  JP: ['japon', 'tokio', 'tokyo', 'osaka', 'nhk'],
+  IN: ['india', 'nueva delhi', 'new delhi', 'mumbai'],
+  MX: ['mexico', 'ciudad de mexico', 'mexico city'],
+  TR: ['turquia', 'ankara', 'estambul', 'istanbul', 'erdogan'],
+  ZA: ['sudafrica', 'sudafrica', 'johannesburgo', 'cape town'],
+  NG: ['nigeria', 'abuya', 'lagos'],
+  UA: ['ucrania', 'kiev', 'kyiv', 'zelenski'],
+  EU: ['union europea', 'bruselas', 'comision europea', 'parlamento europeo']
+};
+const countryMentioned = (title, code) => {
+  const text = normalize(title);
+  return (countryTerms[code] || []).some(term => text.includes(normalize(term)));
+};
+const hasForeignCountryMention = (title, sourceCode) => Object.entries(countryTerms)
+  .some(([code, terms]) => code !== sourceCode && code !== 'ES' && terms.some(term => normalize(title).includes(normalize(term))));
+const isRelevantToSourceOrSpain = (title, sourceCode) => {
+  if (countryMentioned(title, 'ES')) return true;
+  // A generic local headline (for example a train accident or a domestic law)
+  // remains eligible. Explicitly foreign headlines are the ones excluded.
+  return !hasForeignCountryMention(title, sourceCode);
+};
 const containsCjk = value => Array.from(value).some(char => {
   const code = char.codePointAt(0) || 0;
   return (code >= 0x3400 && code <= 0x9fff) || (code >= 0x3040 && code <= 0x30ff);
@@ -183,6 +214,7 @@ for (const source of sourceQueue) {
       }
       const title = translatedTitle || originalTitle;
       if (!title || containsCjk(title)) continue;
+      if (!isRelevantToSourceOrSpain(title, source.countryCode)) continue;
       const section = source.sections.includes('Tecnología') && isTechnologyTitle(title) ? 'Tecnología' : source.sections[0];
       if (source.sections.includes('Tecnología') && source.sections.length === 1 && !isTechnologyTitle(title)) continue;
       const hours = Math.max(0, (Date.now() - new Date(publishedAt).getTime()) / 3_600_000);
