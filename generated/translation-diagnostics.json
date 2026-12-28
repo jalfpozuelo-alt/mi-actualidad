@@ -1,32 +1,32 @@
 {
-  "generatedAt": "2026-12-27T20:04:54.545Z",
+  "generatedAt": "2026-12-28T07:32:34.485Z",
   "stats": {
     "googleAttempts": 0,
     "googleSuccess": 0,
     "googleErrors": 0,
     "googleHttpErrors": 0,
     "googleInvalidResponses": 0,
-    "myMemoryAttempts": 7,
-    "myMemorySuccess": 0,
+    "myMemoryAttempts": 73,
+    "myMemorySuccess": 68,
     "myMemoryErrors": 0,
     "myMemoryHttpErrors": 0,
-    "myMemoryInvalidResponses": 14,
-    "nhkAttempts": 1,
-    "nhkSuccess": 1,
+    "myMemoryInvalidResponses": 10,
+    "nhkAttempts": 6,
+    "nhkSuccess": 6,
     "nhkErrors": 0,
     "skippedNoProvider": 0,
-    "fallbackOriginal": 7,
+    "fallbackOriginal": 5,
     "nhkRss": {
       "response": true,
       "titles": 7,
       "dates": [
-        "2026-12-27T20:02:27.000Z",
-        "2026-12-27T16:01:45.000Z",
-        "2026-12-27T16:35:56.000Z",
-        "2026-12-27T17:11:09.000Z",
-        "2026-12-27T16:15:23.000Z",
-        "2026-12-27T15:16:00.000Z",
-        "2026-12-27T12:00:26.000Z"
+        "2026-12-28T07:26:20.000Z",
+        "2026-12-28T07:21:50.000Z",
+        "2026-12-28T07:01:14.000Z",
+        "2026-12-28T06:19:14.000Z",
+        "2026-12-28T06:24:17.000Z",
+        "2026-12-28T05:55:04.000Z",
+        "2026-12-28T03:56:35.000Z"
       ]
     },
     "diagnostics": [
@@ -59,21 +59,9 @@
         "kind": "invalid",
         "status": 200,
         "message": "traducción rechazada por validación"
-      },
-      {
-        "provider": "mymemory",
-        "kind": "invalid",
-        "status": 200,
-        "message": "traducción rechazada por validación"
-      },
-      {
-        "provider": "mymemory",
-        "kind": "invalid",
-        "status": 200,
-        "message": "traducción rechazada por validación"
       }
     ]
   },
-  "publishedStories": 27,
+  "publishedStories": 26,
   "untranslated": []
 }

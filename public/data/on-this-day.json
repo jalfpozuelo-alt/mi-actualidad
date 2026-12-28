@@ -1,604 +1,716 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "source": "Wikimedia",
   "items": [
     {
-      "text": "en el Aeropuerto Internacional de Almatý (Kazajistán), el vuelo 2100 de Bek Air se estrella poco después de despegar. Fallecen 12 personas y 65 quedan heridas.",
+      "text": "El Vuelo 8501 de Indonesia AirAsia cae al Mar de Java, en la ruta de Indonesia a Singapur, con 162 personas a bordo.",
       "pages": [
         {
           "type": "standard",
-          "title": "Aeropuerto_Internacional_de_Almaty",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Aeropuerto Internacional de Almaty</span></span>",
+          "title": "Vuelo_8501_de_Indonesia_AirAsia",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Vuelo 8501 de Indonesia AirAsia</span></span>",
           "namespace": {
             "id": 0,
             "text": ""
           },
-          "wikibase_item": "Q858844",
+          "wikibase_item": "Q18683047",
           "titles": {
-            "canonical": "Aeropuerto_Internacional_de_Almaty",
-            "normalized": "Aeropuerto Internacional de Almaty",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Aeropuerto Internacional de Almaty</span></span>"
+            "canonical": "Vuelo_8501_de_Indonesia_AirAsia",
+            "normalized": "Vuelo 8501 de Indonesia AirAsia",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Vuelo 8501 de Indonesia AirAsia</span></span>"
           },
-          "pageid": 1668301,
+          "pageid": 6551855,
           "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/E8643-Almaty-Airport.jpg/330px-E8643-Almaty-Airport.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/PK-AXC.jpg/330px-PK-AXC.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 237
+          },
+          "originalimage": {
+            "source": "https://upload.wikimedia.org/wikipedia/commons/2/2a/PK-AXC.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "width": 2120,
+            "height": 1520
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "174072779",
+          "tid": "e7610f63-6ebc-11f1-97c8-1e7cbdaf0da1",
+          "timestamp": "2026-06-23T04:35:04Z",
+          "description": "vuelo entre Surabaya y Singapur accidentado el 28 de diciembre de 2014",
+          "description_source": "central",
+          "coordinates": {
+            "lat": -3.3708,
+            "lon": 109.6911
+          },
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Vuelo_8501_de_Indonesia_AirAsia",
+              "revisions": "https://es.wikipedia.org/wiki/Vuelo_8501_de_Indonesia_AirAsia?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Vuelo_8501_de_Indonesia_AirAsia?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Vuelo_8501_de_Indonesia_AirAsia"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Vuelo_8501_de_Indonesia_AirAsia",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Vuelo_8501_de_Indonesia_AirAsia",
+              "edit": "https://es.wikipedia.org/wiki/Vuelo_8501_de_Indonesia_AirAsia?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Vuelo_8501_de_Indonesia_AirAsia"
+            }
+          },
+          "extract": "El vuelo 8501 de Indonesia AirAsia (QZ8501/AWQ8501) del 28 de diciembre de 2014 fue un vuelo internacional regular de pasajeros operado por un avión Airbus A320-216. Partió del aeropuerto Internacional Juanda, en Indonesia, a las 05:24 (UTC +7) hacia el aeropuerto Internacional de Singapur con 155 pasajeros y 7 miembros de la tripulación. El contacto se perdió a las 07:24, cuando el avión sobrevolaba el mar de Java, en aguas cercanas a la isla de Belitung.",
+          "extract_html": "<p>El <b>vuelo 8501 de Indonesia AirAsia</b> (<b>QZ8501</b>/<b>AWQ8501</b>) del 28 de diciembre de 2014 fue un vuelo internacional regular de pasajeros operado por un avión Airbus A320-216. Partió del aeropuerto Internacional Juanda, en Indonesia, a las 05:24 (UTC +7) hacia el aeropuerto Internacional de Singapur con 155 pasajeros y 7 miembros de la tripulación. El contacto se perdió a las 07:24, cuando el avión sobrevolaba el mar de Java, en aguas cercanas a la isla de Belitung.</p>",
+          "normalizedtitle": "Vuelo 8501 de Indonesia AirAsia"
+        },
+        {
+          "type": "standard",
+          "title": "Mar_de_Java",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Mar de Java</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q49364",
+          "titles": {
+            "canonical": "Mar_de_Java",
+            "normalized": "Mar de Java",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Mar de Java</span></span>"
+          },
+          "pageid": 600568,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Gunung_Merapi_2006-05-14%2C_MODIS.jpg/330px-Gunung_Merapi_2006-05-14%2C_MODIS.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
             "width": 330,
             "height": 248
           },
           "originalimage": {
-            "source": "https://upload.wikimedia.org/wikipedia/commons/3/36/E8643-Almaty-Airport.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-            "width": 2048,
-            "height": 1536
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Gunung_Merapi_2006-05-14%2C_MODIS.jpg/3840px-Gunung_Merapi_2006-05-14%2C_MODIS.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 4448,
+            "height": 3336
           },
           "lang": "es",
           "dir": "ltr",
-          "revision": "167456126",
-          "tid": "0f8d4f9e-334a-11f0-b207-395f47df60bd",
-          "timestamp": "2025-05-17T18:09:23Z",
+          "revision": "171436611",
+          "tid": "33bd1277-ee78-11f0-aa4b-0f3b173d00eb",
+          "timestamp": "2026-01-10T23:00:48Z",
+          "description": "mar del océano Índico situado entre Java y Kalimatán, en Indonesia",
+          "description_source": "central",
           "coordinates": {
-            "lat": 43.35194444,
-            "lon": 77.04055556
+            "lat": -5,
+            "lon": 110
           },
           "content_urls": {
             "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Aeropuerto_Internacional_de_Almaty",
-              "revisions": "https://es.wikipedia.org/wiki/Aeropuerto_Internacional_de_Almaty?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Aeropuerto_Internacional_de_Almaty?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Aeropuerto_Internacional_de_Almaty"
+              "page": "https://es.wikipedia.org/wiki/Mar_de_Java",
+              "revisions": "https://es.wikipedia.org/wiki/Mar_de_Java?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Mar_de_Java?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Mar_de_Java"
             },
             "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Aeropuerto_Internacional_de_Almaty",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Aeropuerto_Internacional_de_Almaty",
-              "edit": "https://es.wikipedia.org/wiki/Aeropuerto_Internacional_de_Almaty?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Aeropuerto_Internacional_de_Almaty"
+              "page": "https://es.wikipedia.org/wiki/Mar_de_Java",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Mar_de_Java",
+              "edit": "https://es.wikipedia.org/wiki/Mar_de_Java?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Mar_de_Java"
             }
           },
-          "extract": "El Aeropuerto Internacional de Almatý es un aeropuerto situado a 18 km del centro de Almatý, la segunda ciudad más poblada por detrás de la capital de Kazajistán Astaná y segunda ciudad comercial de Kazajistán. Es el segundo principal aeropuerto del país, solo por detrás del aeropuerto internacional de Astaná.",
-          "extract_html": "<p>El <b>Aeropuerto Internacional de Almatý</b> es un aeropuerto situado a 18 km del centro de Almatý, la segunda ciudad más poblada por detrás de la capital de Kazajistán Astaná y segunda ciudad comercial de Kazajistán. Es el segundo principal aeropuerto del país, solo por detrás del aeropuerto internacional de Astaná.</p>",
-          "normalizedtitle": "Aeropuerto Internacional de Almaty"
+          "extract": "El mar de Java es un mar perimetral del océano Índico, localizado justo en el límite sur del océano Pacífico. Se formó a finales de la última Edad de Hielo y tiene cerca de 310.000 km². Se sitúa en medio de las islas indonesias de Borneo al norte, Java al sur, Sumatra al oeste y Célebes al este.",
+          "extract_html": "<p>El <b>mar de Java</b> es un mar perimetral del océano Índico, localizado justo en el límite sur del océano Pacífico. Se formó a finales de la última Edad de Hielo y tiene cerca de 310.000 km². Se sitúa en medio de las islas indonesias de Borneo al norte, Java al sur, Sumatra al oeste y Célebes al este.</p>",
+          "normalizedtitle": "Mar de Java"
         },
         {
           "type": "standard",
-          "title": "Vuelo_2100_de_Bek_Air",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Vuelo 2100 de Bek Air</span></span>",
+          "title": "Indonesia",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Indonesia</span></span>",
           "namespace": {
             "id": 0,
             "text": ""
           },
-          "wikibase_item": "Q7453539",
+          "wikibase_item": "Q252",
           "titles": {
-            "canonical": "Vuelo_2100_de_Bek_Air",
-            "normalized": "Vuelo 2100 de Bek Air",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Vuelo 2100 de Bek Air</span></span>"
+            "canonical": "Indonesia",
+            "normalized": "Indonesia",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Indonesia</span></span>"
           },
-          "pageid": 9228877,
+          "pageid": 2400709,
           "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/UP-F1007_Fokker_100_Kam_Air.jpg/330px-UP-F1007_Fokker_100_Kam_Air.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Flag_of_Indonesia.svg/langes-330px-Flag_of_Indonesia.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
             "width": 330,
-            "height": 168
+            "height": 220
           },
           "originalimage": {
-            "source": "https://upload.wikimedia.org/wikipedia/commons/8/8c/UP-F1007_Fokker_100_Kam_Air.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-            "width": 1512,
-            "height": 770
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Flag_of_Indonesia.svg/langes-960px-Flag_of_Indonesia.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 900,
+            "height": 600
           },
           "lang": "es",
           "dir": "ltr",
-          "revision": "161926175",
-          "tid": "d22c5e8b-5cea-11ef-aff7-1a659a5ec1e0",
-          "timestamp": "2024-08-17T22:48:29Z",
-          "description": "vuelo entre Almaty y Nursultán accidentado el 27 de diciembre de 2019",
+          "revision": "176918644",
+          "tid": "23628a05-01dc-11f2-859d-d58afd26822d",
+          "timestamp": "2026-12-27T09:59:00Z",
+          "description": "país insular de Asia Sudoriental y Oceanía",
           "description_source": "central",
           "coordinates": {
-            "lat": 43.36527778,
-            "lon": 77.07138889
+            "lat": -0.97305556,
+            "lon": 116.70888889
           },
           "content_urls": {
             "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Vuelo_2100_de_Bek_Air",
-              "revisions": "https://es.wikipedia.org/wiki/Vuelo_2100_de_Bek_Air?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Vuelo_2100_de_Bek_Air?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Vuelo_2100_de_Bek_Air"
+              "page": "https://es.wikipedia.org/wiki/Indonesia",
+              "revisions": "https://es.wikipedia.org/wiki/Indonesia?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Indonesia?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Indonesia"
             },
             "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Vuelo_2100_de_Bek_Air",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Vuelo_2100_de_Bek_Air",
-              "edit": "https://es.wikipedia.org/wiki/Vuelo_2100_de_Bek_Air?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Vuelo_2100_de_Bek_Air"
+              "page": "https://es.wikipedia.org/wiki/Indonesia",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Indonesia",
+              "edit": "https://es.wikipedia.org/wiki/Indonesia?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Indonesia"
             }
           },
-          "extract": "El vuelo 2100 de Bek Air fue un vuelo nacional de pasajeros desde Almatý hasta Nursultán (Kazajistán), a bordo de un Fokker 100 que se estrelló el 27 de diciembre de 2019 mientras despegaba del Aeropuerto Internacional de Almatý. Doce personas murieron y 65 resultaron gravemente heridas según los informes iniciales, uno de los sobrevivientes iniciales murió en el hospital con un total de quince muertes. El número de víctimas puede aumentar. El gobierno local ha comenzado las investigaciones y hay más actuaciones pendientes.",
-          "extract_html": "<p>El <b>vuelo 2100 de Bek Air</b> fue un vuelo nacional de pasajeros desde Almatý hasta Nursultán (Kazajistán), a bordo de un Fokker 100 que se estrelló el 27 de diciembre de 2019 mientras despegaba del Aeropuerto Internacional de Almatý. Doce personas murieron y 65 resultaron gravemente heridas según los informes iniciales, uno de los sobrevivientes iniciales murió en el hospital con un total de quince muertes. El número de víctimas puede aumentar. El gobierno local ha comenzado las investigaciones y hay más actuaciones pendientes.</p>",
-          "normalizedtitle": "Vuelo 2100 de Bek Air"
-        }
-      ],
-      "year": 2019
-    },
-    {
-      "text": "en Venezuela, un sismo de magnitud 4,9 sacudió a las 5:00 a. m. hora local, la zona central del país. El evento se registró a 12 km al noreste de Valencia, con una profundidad de 9.4 km. Usuarios de las redes sociales reportaron que sintieron el sismo en Caracas, Valencia, Maracay, entre otras ciudades.",
-      "pages": [],
-      "year": 2018
-    },
-    {
-      "text": "en Chile, finaliza la temporada 4 de la serie de televisión 31 minutos, emitiendo su actual último capítulo de la serie para televisión.",
-      "pages": [
+          "extract": "Indonesia, oficialmente la República de Indonesia, es un país ubicado al sudeste de Asia y al norte de Oceanía, entre los océanos Índico y Pacífico. Se compone de más de 17 000 islas, incluidas Sumatra, Java, Célebes y partes de Borneo y Nueva Guinea. Indonesia es el mayor Estado archipelágico del mundo y el decimocuarto país más extenso, con una superficie de 1 904 569 kilómetros cuadrados (735 354,8 mi²). Con más de 280 millones de habitantes, Indonesia es el cuarto país más poblado del mundo y el país con mayor población de mayoría musulmana. Java, la isla más poblada del mundo, alberga a más de la mitad de la población del país.",
+          "extract_html": "<p><b>Indonesia</b>, oficialmente la <b>República de Indonesia</b>, es un país ubicado al sudeste de Asia y al norte de Oceanía, entre los océanos Índico y Pacífico. Se compone de más de 17 000 islas, incluidas Sumatra, Java, Célebes y partes de Borneo y Nueva Guinea. Indonesia es el mayor Estado archipelágico del mundo y el decimocuarto país más extenso, con una superficie de 1 904 569 kilómetros cuadrados (735 354,8 mi²). Con más de 280 millones de habitantes, Indonesia es el cuarto país más poblado del mundo y el país con mayor población de mayoría musulmana. Java, la isla más poblada del mundo, alberga a más de la mitad de la población del país.</p>",
+          "normalizedtitle": "Indonesia"
+        },
         {
           "type": "standard",
-          "title": "31_minutos",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">31 minutos</span></span>",
+          "title": "Singapur",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Singapur</span></span>",
           "namespace": {
             "id": 0,
             "text": ""
           },
-          "wikibase_item": "Q2737050",
+          "wikibase_item": "Q334",
           "titles": {
-            "canonical": "31_minutos",
-            "normalized": "31 minutos",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">31 minutos</span></span>"
+            "canonical": "Singapur",
+            "normalized": "Singapur",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Singapur</span></span>"
           },
-          "pageid": 39189,
+          "pageid": 18263,
           "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/31_minutos_logo.svg/langes-330px-31_minutos_logo.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Flag_of_Singapore.svg/langes-330px-Flag_of_Singapore.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
             "width": 330,
-            "height": 270
+            "height": 220
           },
           "originalimage": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/31_minutos_logo.svg/langes-500px-31_minutos_logo.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 443,
-            "height": 363
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Flag_of_Singapore.svg/langes-960px-Flag_of_Singapore.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 900,
+            "height": 600
           },
           "lang": "es",
           "dir": "ltr",
-          "revision": "176723456",
-          "tid": "025f4fe7-f6a6-11f1-bb9f-e57e7161cf8e",
-          "timestamp": "2026-12-13T03:33:49Z",
-          "description": "serie de televisión chilena",
+          "revision": "176777698",
+          "tid": "64eb6f7f-f970-11f1-b7b8-f73e5c58a754",
+          "timestamp": "2026-12-16T16:47:35Z",
+          "description": "país insular de Asia Sudoriental",
           "description_source": "central",
           "content_urls": {
             "desktop": {
-              "page": "https://es.wikipedia.org/wiki/31_minutos",
-              "revisions": "https://es.wikipedia.org/wiki/31_minutos?action=history",
-              "edit": "https://es.wikipedia.org/wiki/31_minutos?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:31_minutos"
+              "page": "https://es.wikipedia.org/wiki/Singapur",
+              "revisions": "https://es.wikipedia.org/wiki/Singapur?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Singapur?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Singapur"
             },
             "mobile": {
-              "page": "https://es.wikipedia.org/wiki/31_minutos",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/31_minutos",
-              "edit": "https://es.wikipedia.org/wiki/31_minutos?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:31_minutos"
+              "page": "https://es.wikipedia.org/wiki/Singapur",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Singapur",
+              "edit": "https://es.wikipedia.org/wiki/Singapur?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Singapur"
             }
           },
-          "extract": "31 Minutos es una serie de televisión infantil chilena creada por la productora Aplaplac —propiedad de Álvaro Díaz, Pedro Peirano y Juan Manuel Egaña— estrenada el 15 de marzo de 2003 por Televisión Nacional de Chile, tras ganar fondos en concurso del Consejo Nacional de Televisión de Chile. El programa parodia a 60 minutos, noticiero del mismo canal, que funcionó como aparato de propaganda encubierta de la dictadura, transmitido entre 1975 y 1988. El argumento es una antítesis, centrada en las aventuras de periodistas títeres, que graban al aire un noticiero disuasivo e imperfecto, al descubierto, demasiado transparente y muy poco prestigioso, en el que siempre ocurre algo inesperado, cuyo presentador es el excéntrico Tulio Triviño. Las notas del programa son educativas; algunas dejan un mensaje de manifiesto, explícito o implícito, mientras que otras son de corte filosóficas y disruptivas.",
-          "extract_html": "<p><i><b>31 Minutos</b></i> es una serie de televisión infantil chilena creada por la productora Aplaplac —propiedad de Álvaro Díaz, Pedro Peirano y Juan Manuel Egaña— estrenada el 15 de marzo de 2003 por Televisión Nacional de Chile, tras ganar fondos en concurso del Consejo Nacional de Televisión de Chile. El programa parodia a <i>60 minutos</i>, noticiero del mismo canal, que funcionó como aparato de propaganda encubierta de la dictadura, transmitido entre 1975 y 1988. El argumento es una antítesis, centrada en las aventuras de periodistas títeres, que graban al aire un noticiero disuasivo e imperfecto, al descubierto, demasiado transparente y muy poco prestigioso, en el que siempre ocurre algo inesperado, cuyo presentador es el excéntrico Tulio Triviño. Las notas del programa son educativas; algunas dejan un mensaje de manifiesto, explícito o implícito, mientras que otras son de corte filosóficas y disruptivas.</p>",
-          "normalizedtitle": "31 minutos"
+          "extract": "Singapur, oficialmente conocida como República de Singapur, es una ciudad-Estado y país insular, situada en el corazón marítimo del Sudeste asiático. Enclavada entre el estrecho de Malaca, el estrecho de Singapur, el mar de la China Meridional y el estrecho de Johor, tiene una posición geográfica estratégica que ha influido significativamente en la historia de la región. El territorio del país comprende una isla principal y 63 islas e islotes satélites y una periférica. Sus proyectos de tierras ganadas al mar han aumentado la superficie combinada en aproximadamente un 25 % desde la independencia del país.",
+          "extract_html": "<p><b>Singapur</b>, oficialmente conocida como <b>República de Singapur</b>, es una ciudad-Estado y país insular, situada en el corazón marítimo del Sudeste asiático. Enclavada entre el estrecho de Malaca, el estrecho de Singapur, el mar de la China Meridional y el estrecho de Johor, tiene una posición geográfica estratégica que ha influido significativamente en la historia de la región. El territorio del país comprende una isla principal y 63 islas e islotes satélites y una periférica. Sus proyectos de tierras ganadas al mar han aumentado la superficie combinada en aproximadamente un 25 % desde la independencia del país.</p>",
+          "normalizedtitle": "Singapur"
         }
       ],
       "year": 2014
     },
     {
-      "text": "tras la incursión del ejército invasor israelí del 4 de noviembre en el norte de Gaza, en la que murieron seis militantes de Hamás ―ataque que interrumpió unilateralmente la tregua de seis meses mediada por Egipto―, Hamás lanzó 126 cohetes en noviembre y 98 en diciembre, que provocaron la muerte de tres civiles israelíes. En venganza, el ejército israelí inicia la operación Plomo Fundido, un bombardeo masivo sobre la Franja de Gaza, que provoca la muerte de cientos de hombres, mujeres y niños civiles palestinos (1387 palestinos muertos, de los que al menos 774 serían civiles).",
+      "text": "España firma un tratado de paz, amistad y reconocimiento de independencia con México.",
       "pages": [
         {
           "type": "standard",
-          "title": "Fuerzas_de_Defensa_de_Israel",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Fuerzas de Defensa de Israel</span></span>",
+          "title": "España",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">España</span></span>",
           "namespace": {
             "id": 0,
             "text": ""
           },
-          "wikibase_item": "Q58967",
+          "wikibase_item": "Q29",
           "titles": {
-            "canonical": "Fuerzas_de_Defensa_de_Israel",
-            "normalized": "Fuerzas de Defensa de Israel",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Fuerzas de Defensa de Israel</span></span>"
+            "canonical": "España",
+            "normalized": "España",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">España</span></span>"
           },
-          "pageid": 227259,
+          "pageid": 972,
           "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Badge_of_the_Israeli_Defense_Forces_2022_version.svg/langes-330px-Badge_of_the_Israeli_Defense_Forces_2022_version.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 305
-          },
-          "originalimage": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Badge_of_the_Israeli_Defense_Forces_2022_version.svg/langes-1920px-Badge_of_the_Israeli_Defense_Forces_2022_version.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 1665,
-            "height": 1540
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "176813029",
-          "tid": "a429e345-fb5b-11f1-af22-c9e8d6b61a8e",
-          "timestamp": "2026-12-19T03:24:04Z",
-          "description": "fuerzas armadas del Estado de Israel",
-          "description_source": "central",
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Fuerzas_de_Defensa_de_Israel",
-              "revisions": "https://es.wikipedia.org/wiki/Fuerzas_de_Defensa_de_Israel?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Fuerzas_de_Defensa_de_Israel?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Fuerzas_de_Defensa_de_Israel"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Fuerzas_de_Defensa_de_Israel",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Fuerzas_de_Defensa_de_Israel",
-              "edit": "https://es.wikipedia.org/wiki/Fuerzas_de_Defensa_de_Israel?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Fuerzas_de_Defensa_de_Israel"
-            }
-          },
-          "extract": "Las Fuerzas de Defensa de Israel, nombrado con su acrónimo צה\"ל‎, Tzáhal), es el nombre genérico para las Fuerzas Armadas del Estado de Israel. La entidad se encarga de defender los intereses israelíes en temas territoriales y de defensa nacional.",
-          "extract_html": "<p>Las <b>Fuerzas de Defensa de Israel</b>, nombrado con su acrónimo צה\"ל‎, <i lang=\"he-Latn\" title=\"Romanización del idioma hebreo\">Tzáhal</i>), es el nombre genérico para las <b>Fuerzas Armadas del Estado de Israel</b>. La entidad se encarga de defender los intereses israelíes en temas territoriales y de defensa nacional.</p>",
-          "normalizedtitle": "Fuerzas de Defensa de Israel"
-        },
-        {
-          "type": "standard",
-          "title": "Guerra_de_Gaza_(2008-2009)",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Guerra de Gaza (2008-2009)</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q170682",
-          "titles": {
-            "canonical": "Guerra_de_Gaza_(2008-2009)",
-            "normalized": "Guerra de Gaza (2008-2009)",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Guerra de Gaza (2008-2009)</span></span>"
-          },
-          "pageid": 2169742,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Operation_Cast_Lead_XXI.jpg/330px-Operation_Cast_Lead_XXI.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 197
-          },
-          "originalimage": {
-            "source": "https://upload.wikimedia.org/wikipedia/commons/5/56/Operation_Cast_Lead_XXI.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-            "width": 800,
-            "height": 477
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "176644290",
-          "tid": "e9513b41-f26c-11f1-98c3-8b8cf539a5cf",
-          "timestamp": "2026-12-07T18:35:01Z",
-          "description": "conflicto armado en la Franja de Gaza entre diciembre de 2008 y enero de 2009",
-          "description_source": "central",
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Guerra_de_Gaza_(2008-2009)",
-              "revisions": "https://es.wikipedia.org/wiki/Guerra_de_Gaza_(2008-2009)?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Guerra_de_Gaza_(2008-2009)?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Guerra_de_Gaza_(2008-2009)"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Guerra_de_Gaza_(2008-2009)",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Guerra_de_Gaza_(2008-2009)",
-              "edit": "https://es.wikipedia.org/wiki/Guerra_de_Gaza_(2008-2009)?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Guerra_de_Gaza_(2008-2009)"
-            }
-          },
-          "extract": "La guerra de Gaza o primera guerra de Gaza. Denominado con el nombre de Operación Plomo Fundido por el ejército israelí fue una ofensiva militar desde aire, tierra y mar, precedida por una campaña de bombardeo aéreo sobre la Franja de Gaza, que comenzó el 27 de diciembre de 2008 y finalizó el 18 de enero de 2009. Fue dirigida contra objetivos de la infraestructura de la Franja de Gaza, principalmente puertos, sedes ministeriales, cuarteles de policía, depósitos de armas y los túneles subterráneos que comunicaban la Franja de Gaza con Egipto. El conflicto fue descrito como la «Masacre de Gaza» en varios países y medios de comunicación.",
-          "extract_html": "<p>La <b>guerra de Gaza</b> o <b>primera guerra de Gaza.</b> Denominado con el nombre de <b>Operación Plomo Fundido</b> por el ejército israelí fue una ofensiva militar desde aire, tierra y mar, precedida por una campaña de bombardeo aéreo sobre la Franja de Gaza, que comenzó el 27 de diciembre de 2008 y finalizó el 18 de enero de 2009. Fue dirigida contra objetivos de la infraestructura de la Franja de Gaza, principalmente puertos, sedes ministeriales, cuarteles de policía, depósitos de armas y los túneles subterráneos que comunicaban la Franja de Gaza con Egipto. El conflicto fue descrito como la «<i><b>Masacre de Gaza</b></i>» en varios países y medios de comunicación.</p>",
-          "normalizedtitle": "Guerra de Gaza (2008-2009)"
-        }
-      ],
-      "year": 2008
-    },
-    {
-      "text": "en Rawalpindi (Pakistán) Benazir Bhutto (primera ministra entre 1988 y 1990) es asesinada en un atentado suicida.",
-      "pages": [
-        {
-          "type": "standard",
-          "title": "Rawalpindi",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Rawalpindi</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q93230",
-          "titles": {
-            "canonical": "Rawalpindi",
-            "normalized": "Rawalpindi",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Rawalpindi</span></span>"
-          },
-          "pageid": 136501,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Bahria_Town_Rawalpindi.jpg/330px-Bahria_Town_Rawalpindi.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 440
-          },
-          "originalimage": {
-            "source": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Bahria_Town_Rawalpindi.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-            "width": 720,
-            "height": 960
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "157420600",
-          "tid": "08d1d2e0-b71c-11ee-b5b5-a12da6fcdece",
-          "timestamp": "2024-01-19T22:42:33Z",
-          "description": "ciudad de Pakistán",
-          "description_source": "central",
-          "coordinates": {
-            "lat": 33.6007,
-            "lon": 73.0679
-          },
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Rawalpindi",
-              "revisions": "https://es.wikipedia.org/wiki/Rawalpindi?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Rawalpindi?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Rawalpindi"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Rawalpindi",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Rawalpindi",
-              "edit": "https://es.wikipedia.org/wiki/Rawalpindi?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Rawalpindi"
-            }
-          },
-          "extract": "Rawalpindi o Raualpindi es una ciudad en la provincia de Punyab, en Pakistán. Es la cuarta ciudad más poblada del país. Se encuentra unos 15 kilómetros al sur de la capital, Islamabad, y las dos se conocen conjuntamente como las \"ciudades gemelas\" debido a los fuertes vínculos sociales y económicos entre las ciudades. La ciudad es uno de los principales centros industriales y militares del país. Alberga la sede del cuartel general de las Fuerzas Armadas de Pakistán y el Aeropuerto Internacional de Islamabad. Además, hay una refinería de petróleo, una planta de procesado de gas natural, una fábrica de artillería, una fábrica siderúrgica, una fábrica cervecera y una universidad.",
-          "extract_html": "<p><b>Rawalpindi</b> o <b>Raualpindi</b> es una ciudad en la provincia de Punyab, en Pakistán. Es la cuarta ciudad más poblada del país. Se encuentra unos 15 kilómetros al sur de la capital, Islamabad, y las dos se conocen conjuntamente como las \"ciudades gemelas\" debido a los fuertes vínculos sociales y económicos entre las ciudades. La ciudad es uno de los principales centros industriales y militares del país. Alberga la sede del cuartel general de las Fuerzas Armadas de Pakistán y el Aeropuerto Internacional de Islamabad. Además, hay una refinería de petróleo, una planta de procesado de gas natural, una fábrica de artillería, una fábrica siderúrgica, una fábrica cervecera y una universidad.</p>",
-          "normalizedtitle": "Rawalpindi"
-        },
-        {
-          "type": "standard",
-          "title": "Benazir_Bhutto",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Benazir Bhutto</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q34413",
-          "titles": {
-            "canonical": "Benazir_Bhutto",
-            "normalized": "Benazir Bhutto",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Benazir Bhutto</span></span>"
-          },
-          "pageid": 435511,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Oliver_Mark_-_Benazir_Bhutto%2C_Dubai_2006_%28cropped%29.jpg/330px-Oliver_Mark_-_Benazir_Bhutto%2C_Dubai_2006_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 412
-          },
-          "originalimage": {
-            "source": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Oliver_Mark_-_Benazir_Bhutto%2C_Dubai_2006_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-            "width": 1392,
-            "height": 1737
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "176671422",
-          "tid": "d615ab94-f3e5-11f1-bdc1-df90659cb91f",
-          "timestamp": "2026-12-09T15:33:09Z",
-          "description": "política pakistaní (1953-2007)",
-          "description_source": "central",
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Benazir_Bhutto",
-              "revisions": "https://es.wikipedia.org/wiki/Benazir_Bhutto?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Benazir_Bhutto?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Benazir_Bhutto"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Benazir_Bhutto",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Benazir_Bhutto",
-              "edit": "https://es.wikipedia.org/wiki/Benazir_Bhutto?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Benazir_Bhutto"
-            }
-          },
-          "extract": "Benazir Bhutto fue una política pakistaní socialdemócrata y laica que dirigió el Partido Popular de Pakistán o PPP, un partido político de centroizquierda afiliado a la Internacional Socialista.",
-          "extract_html": "<p><b>Benazir Bhutto</b> fue una política pakistaní socialdemócrata y laica que dirigió el Partido Popular de Pakistán o PPP, un partido político de centroizquierda afiliado a la Internacional Socialista.</p>",
-          "normalizedtitle": "Benazir Bhutto"
-        },
-        {
-          "type": "standard",
-          "title": "Asesinato_de_Benazir_Bhutto",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Asesinato de Benazir Bhutto</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q1784968",
-          "titles": {
-            "canonical": "Asesinato_de_Benazir_Bhutto",
-            "normalized": "Asesinato de Benazir Bhutto",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Asesinato de Benazir Bhutto</span></span>"
-          },
-          "pageid": 1381951,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Benazir_Bhutto.jpg/330px-Benazir_Bhutto.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 440
-          },
-          "originalimage": {
-            "source": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Benazir_Bhutto.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-            "width": 480,
-            "height": 640
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "174731329",
-          "tid": "f42193e3-91d8-11f1-b645-6219422d38bc",
-          "timestamp": "2026-08-06T20:54:02Z",
-          "coordinates": {
-            "lat": 33.6073,
-            "lon": 73.0633
-          },
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Asesinato_de_Benazir_Bhutto",
-              "revisions": "https://es.wikipedia.org/wiki/Asesinato_de_Benazir_Bhutto?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Asesinato_de_Benazir_Bhutto?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Asesinato_de_Benazir_Bhutto"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Asesinato_de_Benazir_Bhutto",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Asesinato_de_Benazir_Bhutto",
-              "edit": "https://es.wikipedia.org/wiki/Asesinato_de_Benazir_Bhutto?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Asesinato_de_Benazir_Bhutto"
-            }
-          },
-          "extract": "El asesinato de Benazir Bhutto, ex primera ministra de Pakistán y, en el momento de su muerte, líder del opositor Partido Popular de Pakistán (PPP), ocurrió el 27 de diciembre de 2007. Después de haber pronunciado un mitin en el parque Liaquat National Bagh de Rawalpindi, al sur de Islamabad, Bhutto recibió disparos en el cuello y en el pecho por parte de un suicida que posteriormente detonó una bomba, causando la muerte de al menos otras 38 personas y 43 heridos.[cita requerida] Bhutto estaba en campaña de cara a las elecciones de enero de 2008. Fue declarada muerta a las 18:16 hora local, de camino al Hospital General de Rawalpindi. Dos meses antes, poco después de su retorno del exilio, había sobrevivido a un atentado similar que acabó con la vida de al menos 136 personas. Este atentado es uno más de una larga lista de ataques terroristas en Pakistán,",
-          "extract_html": "<p>El <b>asesinato de Benazir Bhutto</b>, ex primera ministra de Pakistán y, en el momento de su muerte, líder del opositor Partido Popular de Pakistán (PPP), ocurrió el 27 de diciembre de 2007. Después de haber pronunciado un mitin en el parque Liaquat National Bagh de Rawalpindi, al sur de Islamabad, Bhutto recibió disparos en el cuello y en el pecho por parte de un suicida que posteriormente detonó una bomba, causando la muerte de al menos otras 38 personas y 43 heridos.<sup>[<i>cita requerida</i>]</sup> Bhutto estaba en campaña de cara a las elecciones de enero de 2008. Fue declarada muerta a las 18:16 hora local, de camino al Hospital General de Rawalpindi. Dos meses antes, poco después de su retorno del exilio, había sobrevivido a un atentado similar que acabó con la vida de al menos 136 personas. Este atentado es uno más de una larga lista de ataques terroristas en Pakistán,</p>",
-          "normalizedtitle": "Asesinato de Benazir Bhutto"
-        }
-      ],
-      "year": 2007
-    },
-    {
-      "text": "desde el cosmódromo de Baikonur (Kazajistán), la Unión Soviética lanza la misión europea Corot en busca de planetas extrasolares.",
-      "pages": [
-        {
-          "type": "standard",
-          "title": "Cosmódromo_de_Baikonur",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Cosmódromo de Baikonur</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q177477",
-          "titles": {
-            "canonical": "Cosmódromo_de_Baikonur",
-            "normalized": "Cosmódromo de Baikonur",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Cosmódromo de Baikonur</span></span>"
-          },
-          "pageid": 179665,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Soyuz_TMA-5_launch.jpg/330px-Soyuz_TMA-5_launch.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 514
-          },
-          "originalimage": {
-            "source": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Soyuz_TMA-5_launch.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-            "width": 1819,
-            "height": 2831
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "176540047",
-          "tid": "1c9645b3-ed12-11f1-b589-e83873f7325f",
-          "timestamp": "2026-11-30T23:02:27Z",
-          "description": "instalación de lanzamiento espacial",
-          "description_source": "central",
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Cosm%C3%B3dromo_de_Baikonur",
-              "revisions": "https://es.wikipedia.org/wiki/Cosm%C3%B3dromo_de_Baikonur?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Cosm%C3%B3dromo_de_Baikonur?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Cosm%C3%B3dromo_de_Baikonur"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Cosm%C3%B3dromo_de_Baikonur",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Cosm%C3%B3dromo_de_Baikonur",
-              "edit": "https://es.wikipedia.org/wiki/Cosm%C3%B3dromo_de_Baikonur?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Cosm%C3%B3dromo_de_Baikonur"
-            }
-          },
-          "extract": "El Cosmódromo de Baikonur, construido cerca de la localidad de Tiuratam (Kazajistán), es la más antigua y mayor base espacial del mundo. Está situada a 2500 kilómetros de Moscú y en las cercanías de la ciudad de Baikonur, donde se aloja gran parte del personal de las instalaciones.Coordenadas 45°57'53.3\"N, 63°18'18.4\"E",
-          "extract_html": "<p>El <b>Cosmódromo de Baikonur</b>, construido cerca de la localidad de Tiuratam (Kazajistán), es la más antigua y mayor base espacial del mundo. Está situada a 2500 kilómetros de Moscú y en las cercanías de la ciudad de Baikonur, donde se aloja gran parte del personal de las instalaciones.Coordenadas 45°57'53.3\"N, 63°18'18.4\"E</p>",
-          "normalizedtitle": "Cosmódromo de Baikonur"
-        },
-        {
-          "type": "standard",
-          "title": "Corot_(misión)",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Corot (misión)</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q48633",
-          "titles": {
-            "canonical": "Corot_(misión)",
-            "normalized": "Corot (misión)",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Corot (misión)</span></span>"
-          },
-          "pageid": 500572,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/COROT_integration.jpg/330px-COROT_integration.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Flag_of_the_Kingdom_of_Spain.svg/langes-330px-Flag_of_the_Kingdom_of_Spain.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
             "width": 330,
             "height": 220
           },
           "originalimage": {
-            "source": "https://upload.wikimedia.org/wikipedia/commons/d/de/COROT_integration.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-            "width": 2653,
-            "height": 1769
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Flag_of_the_Kingdom_of_Spain.svg/langes-960px-Flag_of_the_Kingdom_of_Spain.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 750,
+            "height": 500
           },
           "lang": "es",
           "dir": "ltr",
-          "revision": "173200084",
-          "tid": "c04aec51-430c-11f1-a35f-864fb1837ba4",
-          "timestamp": "2026-04-28T14:15:47Z",
-          "description": "observatorio espacial de la ESA",
+          "revision": "176869558",
+          "tid": "8bf2f5b8-feca-11f1-a5b3-07ffdd88b3c1",
+          "timestamp": "2026-12-23T12:15:31Z",
+          "description": "país del suroeste de Europa",
           "description_source": "central",
           "content_urls": {
             "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Corot_(misi%C3%B3n)",
-              "revisions": "https://es.wikipedia.org/wiki/Corot_(misi%C3%B3n)?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Corot_(misi%C3%B3n)?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Corot_(misi%C3%B3n)"
+              "page": "https://es.wikipedia.org/wiki/Espa%C3%B1a",
+              "revisions": "https://es.wikipedia.org/wiki/Espa%C3%B1a?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Espa%C3%B1a?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Espa%C3%B1a"
             },
             "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Corot_(misi%C3%B3n)",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Corot_(misi%C3%B3n)",
-              "edit": "https://es.wikipedia.org/wiki/Corot_(misi%C3%B3n)?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Corot_(misi%C3%B3n)"
+              "page": "https://es.wikipedia.org/wiki/Espa%C3%B1a",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Espa%C3%B1a",
+              "edit": "https://es.wikipedia.org/wiki/Espa%C3%B1a?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Espa%C3%B1a"
             }
           },
-          "extract": "COROT fue una misión espacial aprobada y liderada por la Agencia Espacial Francesa (CNES) conjuntamente con la Agencia Espacial Europea y otros patrocinadores internacionales.",
-          "extract_html": "<p><b>COROT</b> fue una misión espacial aprobada y liderada por la Agencia Espacial Francesa (CNES) conjuntamente con la Agencia Espacial Europea y otros patrocinadores internacionales.</p>",
-          "normalizedtitle": "Corot (misión)"
+          "extract": "España, formalmente Reino de España, es un país soberano transcontinental situado principalmente en el suroeste de Europa, con territorios en el norte de África. Constituido en un Estado social y Estado de Derecho, su forma de gobierno es la monarquía parlamentaria. Es uno de los veintisiete Estados de la Unión Europea y su capital y ciudad más poblada es Madrid.",
+          "extract_html": "<p><b>España</b>, formalmente <b>Reino de España</b>, es un país soberano transcontinental situado principalmente en el suroeste de Europa, con territorios en el norte de África. Constituido en un Estado social y Estado de Derecho, su forma de gobierno es la monarquía parlamentaria. Es uno de los veintisiete Estados de la Unión Europea y su capital y ciudad más poblada es Madrid.</p>",
+          "normalizedtitle": "España"
         },
         {
           "type": "standard",
-          "title": "Planeta_extrasolar",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Planeta extrasolar</span></span>",
+          "title": "México",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">México</span></span>",
           "namespace": {
             "id": 0,
             "text": ""
           },
-          "wikibase_item": "Q44559",
+          "wikibase_item": "Q96",
           "titles": {
-            "canonical": "Planeta_extrasolar",
-            "normalized": "Planeta extrasolar",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Planeta extrasolar</span></span>"
+            "canonical": "México",
+            "normalized": "México",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">México</span></span>"
           },
-          "pageid": 69833,
+          "pageid": 1830,
           "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/HR_8799_Orbiting_Exoplanets.gif/330px-HR_8799_Orbiting_Exoplanets.gif?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Flag_of_Mexico.svg/langes-330px-Flag_of_Mexico.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 189
+          },
+          "originalimage": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Flag_of_Mexico.svg/langes-1280px-Flag_of_Mexico.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 980,
+            "height": 560
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "176812623",
+          "tid": "945bd016-fb56-11f1-8c90-18a43534cc77",
+          "timestamp": "2026-12-19T02:47:50Z",
+          "description": "país de América del Norte",
+          "description_source": "central",
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/M%C3%A9xico",
+              "revisions": "https://es.wikipedia.org/wiki/M%C3%A9xico?action=history",
+              "edit": "https://es.wikipedia.org/wiki/M%C3%A9xico?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:M%C3%A9xico"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/M%C3%A9xico",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/M%C3%A9xico",
+              "edit": "https://es.wikipedia.org/wiki/M%C3%A9xico?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:M%C3%A9xico"
+            }
+          },
+          "extract": "México, oficialmente Estados Unidos Mexicanos, es un país soberano ubicado en la parte meridional de América del Norte; su capital y ciudad más poblada es la Ciudad de México. De acuerdo con la constitución vigente, su forma de gobierno consiste en una república representativa, democrática, laica y federal, compuesta por 32 entidades federativas.",
+          "extract_html": "<p><b>México</b>, oficialmente <b>Estados Unidos Mexicanos</b>, es un país soberano ubicado en la parte meridional de América del Norte; su capital y ciudad más poblada es la Ciudad de México. De acuerdo con la constitución vigente, su forma de gobierno consiste en una república representativa, democrática, laica y federal, compuesta por 32 entidades federativas.</p>",
+          "normalizedtitle": "México"
+        }
+      ],
+      "year": 1836
+    },
+    {
+      "text": "en Venezuela, en un acto de salutación a la Fuerza Armada Nacional, el presidente Hugo Chávez anuncia que no renovará la concesión a la planta televisiva Radio Caracas Televisión.",
+      "pages": [
+        {
+          "type": "standard",
+          "title": "Venezuela",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Venezuela</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q717",
+          "titles": {
+            "canonical": "Venezuela",
+            "normalized": "Venezuela",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Venezuela</span></span>"
+          },
+          "pageid": 1353806,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Flag_of_Venezuela.svg/langes-330px-Flag_of_Venezuela.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 220
+          },
+          "originalimage": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Flag_of_Venezuela.svg/langes-960px-Flag_of_Venezuela.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 900,
+            "height": 600
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "176730666",
+          "tid": "d1bafc0a-f71d-11f1-84f0-bef5af8649a2",
+          "timestamp": "2026-12-13T17:51:27Z",
+          "description": "país de América del Sur y el Caribe",
+          "description_source": "central",
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Venezuela",
+              "revisions": "https://es.wikipedia.org/wiki/Venezuela?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Venezuela?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Venezuela"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Venezuela",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Venezuela",
+              "edit": "https://es.wikipedia.org/wiki/Venezuela?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Venezuela"
+            }
+          },
+          "extract": "Venezuela, oficialmente República Bolivariana de Venezuela, es un país soberano de América, ubicado en el norte de América del Sur, en la región del Caribe. Está constituido por un territorio continental y por numerosas islas, islotes, cayos y archipiélagos en el mar Caribe. Su capital y ciudad más poblada es Caracas.",
+          "extract_html": "<p><b>Venezuela</b>, oficialmente <b>República Bolivariana de Venezuela</b>, es un país soberano de América, ubicado en el norte de América del Sur, en la región del Caribe. Está constituido por un territorio continental y por numerosas islas, islotes, cayos y archipiélagos en el mar Caribe. Su capital y ciudad más poblada es Caracas.</p>",
+          "normalizedtitle": "Venezuela"
+        },
+        {
+          "type": "standard",
+          "title": "Hugo_Chávez",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Hugo Chávez</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q8440",
+          "titles": {
+            "canonical": "Hugo_Chávez",
+            "normalized": "Hugo Chávez",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Hugo Chávez</span></span>"
+          },
+          "pageid": 8548,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Hugo_Ch%C3%A1vez_official_portrait_%28cropped%29.jpg/330px-Hugo_Ch%C3%A1vez_official_portrait_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 446
+          },
+          "originalimage": {
+            "source": "https://upload.wikimedia.org/wikipedia/commons/9/95/Hugo_Ch%C3%A1vez_official_portrait_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "width": 477,
+            "height": 644
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "176904156",
+          "tid": "187dfc6b-00ef-11f2-8acc-3e6d93fd4ba0",
+          "timestamp": "2026-12-26T05:42:11Z",
+          "description": "30.º y 33.º presidente de Venezuela",
+          "description_source": "central",
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Hugo_Ch%C3%A1vez",
+              "revisions": "https://es.wikipedia.org/wiki/Hugo_Ch%C3%A1vez?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Hugo_Ch%C3%A1vez?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Hugo_Ch%C3%A1vez"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Hugo_Ch%C3%A1vez",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Hugo_Ch%C3%A1vez",
+              "edit": "https://es.wikipedia.org/wiki/Hugo_Ch%C3%A1vez?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Hugo_Ch%C3%A1vez"
+            }
+          },
+          "extract": "Hugo Rafael Chávez Frías fue un militar y político venezolano que fue presidente de su país desde 1999 hasta su fallecimiento en 2013. Es considerado por sus seguidores como un líder carismático que impulsó la Revolución bolivariana, promovió la inclusión social de los sectores populares, combatió la pobreza mediante misiones sociales y defendió la soberanía nacional frente al imperialismo. En cambio, para sus opositores fue un gobernante autoritario, demagogo y populista que debilitó las instituciones democráticas, persiguió a quienes lo criticaban y dividió a la sociedad venezolana considerablemente.",
+          "extract_html": "<p><b>Hugo Rafael Chávez Frías</b> fue un militar y político venezolano que fue presidente de su país desde 1999 hasta su fallecimiento en 2013. Es considerado por sus seguidores como un líder carismático que impulsó la Revolución bolivariana, promovió la inclusión social de los sectores populares, combatió la pobreza mediante misiones sociales y defendió la soberanía nacional frente al imperialismo. En cambio, para sus opositores fue un gobernante autoritario, demagogo y populista que debilitó las instituciones democráticas, persiguió a quienes lo criticaban y dividió a la sociedad venezolana considerablemente.</p>",
+          "normalizedtitle": "Hugo Chávez"
+        },
+        {
+          "type": "standard",
+          "title": "RCTV",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">RCTV</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q742964",
+          "titles": {
+            "canonical": "RCTV",
+            "normalized": "RCTV",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">RCTV</span></span>"
+          },
+          "pageid": 139093,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/RCTV_logo_2_000.png/330px-RCTV_logo_2_000.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
             "width": 330,
             "height": 330
           },
           "originalimage": {
-            "source": "https://upload.wikimedia.org/wikipedia/commons/a/a2/HR_8799_Orbiting_Exoplanets.gif?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-            "width": 850,
-            "height": 850
+            "source": "https://upload.wikimedia.org/wikipedia/commons/a/a6/RCTV_logo_2_000.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "width": 1152,
+            "height": 1152
           },
           "lang": "es",
           "dir": "ltr",
-          "revision": "174637413",
-          "tid": "904f2246-8d19-11f1-97cb-73352511c9c1",
-          "timestamp": "2026-07-31T19:53:56Z",
-          "description": "planeta que orbita una estrella diferente al sol",
+          "revision": "176480056",
+          "tid": "a16b1f91-e9e9-11f1-a54a-0d41ee543a5c",
+          "timestamp": "2026-11-26T22:35:07Z",
+          "description": "cadena de televisión venezolana",
           "description_source": "central",
           "content_urls": {
             "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Planeta_extrasolar",
-              "revisions": "https://es.wikipedia.org/wiki/Planeta_extrasolar?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Planeta_extrasolar?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Planeta_extrasolar"
+              "page": "https://es.wikipedia.org/wiki/RCTV",
+              "revisions": "https://es.wikipedia.org/wiki/RCTV?action=history",
+              "edit": "https://es.wikipedia.org/wiki/RCTV?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:RCTV"
             },
             "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Planeta_extrasolar",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Planeta_extrasolar",
-              "edit": "https://es.wikipedia.org/wiki/Planeta_extrasolar?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Planeta_extrasolar"
+              "page": "https://es.wikipedia.org/wiki/RCTV",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/RCTV",
+              "edit": "https://es.wikipedia.org/wiki/RCTV?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:RCTV"
             }
           },
-          "extract": "\nUn planeta extrasolar o exoplaneta es un planeta que orbita una estrella diferente al Sol y que, por lo tanto, no pertenece al sistema solar. Los planetas extrasolares se convirtieron en objeto de investigación científica en el siglo XX. Muchos astrónomos suponían su existencia, pero carecían de medios para identificarlos. La primera detección confirmada se hizo en 1992, con el descubrimiento de varios planetas de masa terrestre orbitando el púlsar Lich (Wolszczan). La primera detección confirmada de un planeta extrasolar orbitando alrededor de una estrella de la secuencia principal (Dimidio), se hizo en 1995 por los astrónomos Michel Mayor y Didier Queloz. Desde entonces el número de hallazgos ha crecido año tras año, aunque su búsqueda con fundamento científico data, al menos, del año 1959. El primer congreso nacional e internacional sobre planetas extrasolares en España, fue en marzo de 1997, en el Puerto de la Cruz, Tenerife, Islas Canarias, España. Organizado por el Instituto de Astrofísica de Canarias (IAC).",
-          "extract_html": "<p>\nUn <b>planeta extrasolar</b> o <b>exoplaneta</b> es un planeta que orbita una estrella diferente al Sol y que, por lo tanto, no pertenece al sistema solar. Los planetas extrasolares se convirtieron en objeto de investigación científica en el siglo <span style=\"text-transform:lowercase\">XX</span>. Muchos astrónomos suponían su existencia, pero carecían de medios para identificarlos. La primera detección confirmada se hizo en 1992, con el descubrimiento de varios planetas de masa terrestre orbitando el púlsar Lich (Wolszczan). La primera detección confirmada de un planeta extrasolar orbitando alrededor de una estrella de la secuencia principal (Dimidio), se hizo en 1995 por los astrónomos Michel Mayor y Didier Queloz. Desde entonces el número de hallazgos ha crecido año tras año, aunque su búsqueda con fundamento científico data, al menos, del año 1959. El primer congreso nacional e internacional sobre planetas extrasolares en España, fue en marzo de 1997, en el Puerto de la Cruz, Tenerife, Islas Canarias, España. Organizado por el Instituto de Astrofísica de Canarias (IAC).</p>",
-          "normalizedtitle": "Planeta extrasolar"
+          "extract": "RCTV es una empresa de medios audiovisuales que comenzó como un canal de televisión abierta fundado el 15 de noviembre de 1953 por el empresario y explorador William Phelps Tucker, siendo propiedad de Empresas 1BC. Sus concesiones de señal de aire no fueron renovadas por el gobierno de Hugo Chávez en 2006, finalizando así sus emisiones como canal de televisión en abierto el 27 de mayo de 2007.",
+          "extract_html": "<p><b>RCTV</b> es una empresa de medios audiovisuales que comenzó como un canal de televisión abierta fundado el 15 de noviembre de 1953 por el empresario y explorador William Phelps Tucker, siendo propiedad de Empresas 1BC. Sus concesiones de señal de aire no fueron renovadas por el gobierno de Hugo Chávez en 2006, finalizando así sus emisiones como canal de televisión en abierto el 27 de mayo de 2007.</p>",
+          "normalizedtitle": "RCTV"
         }
       ],
       "year": 2006
+    },
+    {
+      "text": "la policía francesa detiene a dos miembros de la banda terrorista ETA en un control rutinario de carreteras.",
+      "pages": [],
+      "year": 2005
+    },
+    {
+      "text": "en Las Palmas (Canarias) la policía española detiene al responsable financiero del Clan Nuvoleta, uno de los jefes más buscados de la mafia napolitana.",
+      "pages": [
+        {
+          "type": "standard",
+          "title": "Las_Palmas_de_Gran_Canaria",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Las Palmas de Gran Canaria</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q11974",
+          "titles": {
+            "canonical": "Las_Palmas_de_Gran_Canaria",
+            "normalized": "Las Palmas de Gran Canaria",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Las Palmas de Gran Canaria</span></span>"
+          },
+          "pageid": 17065,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Flag_of_Las_Palmas_de_Gran_Canaria.svg/langes-330px-Flag_of_Las_Palmas_de_Gran_Canaria.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 218
+          },
+          "originalimage": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Flag_of_Las_Palmas_de_Gran_Canaria.svg/langes-960px-Flag_of_Las_Palmas_de_Gran_Canaria.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 757,
+            "height": 500
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "176500509",
+          "tid": "839fd75c-eb1f-11f1-b982-7e0e9e28721a",
+          "timestamp": "2026-11-28T11:33:21Z",
+          "description": "municipio español, cocapital, de la Comunidad Autónoma de Canarias",
+          "description_source": "central",
+          "coordinates": {
+            "lat": 28.12722222,
+            "lon": -15.43138889
+          },
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Las_Palmas_de_Gran_Canaria",
+              "revisions": "https://es.wikipedia.org/wiki/Las_Palmas_de_Gran_Canaria?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Las_Palmas_de_Gran_Canaria?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Las_Palmas_de_Gran_Canaria"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Las_Palmas_de_Gran_Canaria",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Las_Palmas_de_Gran_Canaria",
+              "edit": "https://es.wikipedia.org/wiki/Las_Palmas_de_Gran_Canaria?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Las_Palmas_de_Gran_Canaria"
+            }
+          },
+          "extract": "Las Palmas de Gran Canaria es una ciudad y municipio español, capital de la isla de Gran Canaria, de la provincia de Las Palmas y, junto con Santa Cruz de Tenerife, capital de la comunidad autónoma de Canarias. Con una población de 384 340 habitantes, es la ciudad más poblada del archipiélago y la novena de España.",
+          "extract_html": "<p><b>Las Palmas de Gran Canaria</b> es una ciudad y municipio español, capital de la isla de Gran Canaria, de la provincia de Las Palmas y, junto con Santa Cruz de Tenerife, capital de la comunidad autónoma de Canarias. Con una población de 384 340 habitantes, es la ciudad más poblada del archipiélago y la novena de España.</p>",
+          "normalizedtitle": "Las Palmas de Gran Canaria"
+        },
+        {
+          "type": "standard",
+          "title": "Canarias",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Canarias</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q5813",
+          "titles": {
+            "canonical": "Canarias",
+            "normalized": "Canarias",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Canarias</span></span>"
+          },
+          "pageid": 487,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Islas_Canarias_%28real_location%29_in_Spain.svg/langes-330px-Islas_Canarias_%28real_location%29_in_Spain.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 299
+          },
+          "originalimage": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Islas_Canarias_%28real_location%29_in_Spain.svg/langes-3840px-Islas_Canarias_%28real_location%29_in_Spain.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 1973,
+            "height": 1788
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "176613022",
+          "tid": "65b11442-f0d5-11f1-bb04-cb2ec1ad4310",
+          "timestamp": "2026-12-05T17:57:55Z",
+          "description": "comunidad autónoma de España y archipiélago en el océano Atlántico",
+          "description_source": "central",
+          "coordinates": {
+            "lat": 28,
+            "lon": -15.75
+          },
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Canarias",
+              "revisions": "https://es.wikipedia.org/wiki/Canarias?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Canarias?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Canarias"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Canarias",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Canarias",
+              "edit": "https://es.wikipedia.org/wiki/Canarias?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Canarias"
+            }
+          },
+          "extract": "Canarias es un archipiélago español de origen volcánico situado en el océano Atlántico al noroeste de África, que constituye una comunidad autónoma con estatus de nacionalidad histórica. Es, además, la región ultraperiférica más poblada de toda la Unión Europea.",
+          "extract_html": "<p><b>Canarias</b> es un archipiélago español de origen volcánico situado en el océano Atlántico al noroeste de África, que constituye una comunidad autónoma con estatus de nacionalidad histórica. Es, además, la región ultraperiférica más poblada de toda la Unión Europea.</p>",
+          "normalizedtitle": "Canarias"
+        }
+      ],
+      "year": 2005
+    },
+    {
+      "text": "Israel impone una zona de exclusión en el norte de la franja de Gaza para impedir que los radicales palestinos lancen cohetes contra poblaciones israelíes cercanas.",
+      "pages": [
+        {
+          "type": "standard",
+          "title": "Israel",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Israel</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q801",
+          "titles": {
+            "canonical": "Israel",
+            "normalized": "Israel",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Israel</span></span>"
+          },
+          "pageid": 10005,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Flag_of_Israel.svg/langes-330px-Flag_of_Israel.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 240
+          },
+          "originalimage": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Flag_of_Israel.svg/langes-1280px-Flag_of_Israel.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 1100,
+            "height": 800
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "176849337",
+          "tid": "13cee7ec-fd85-11f1-a0c6-12b455203f1d",
+          "timestamp": "2026-12-21T21:25:43Z",
+          "description": "país de Asia Occidental",
+          "description_source": "central",
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Israel",
+              "revisions": "https://es.wikipedia.org/wiki/Israel?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Israel?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Israel"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Israel",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Israel",
+              "edit": "https://es.wikipedia.org/wiki/Israel?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Israel"
+            }
+          },
+          "extract": "Israel, oficialmente Estado de Israel, es un estado soberano de Asia occidental ubicado en la región de Oriente Próximo, en el Levante mediterráneo. Limita al norte con el Líbano, al noreste con Siria, al este con Jordania, Cisjordania (Palestina) y el mar Muerto, al oeste con la Franja de Gaza (Palestina), al suroeste con la península del Sinaí (Egipto) y al sur con el golfo de Áqaba, en el mar Rojo. Con una población de casi 10 millones de habitantes, la mayoría de los cuales son judíos, Israel es el único Estado judío del mundo. Es también el hogar de árabes musulmanes, cristianos, drusos y samaritanos, así como otros grupos religiosos y étnicos minoritarios. La capital —con reconocimiento internacional limitado—, sede del gobierno y mayor ciudad del país es Jerusalén. El principal centro económico y financiero se encuentra en la ciudad de Tel Aviv, y el mayor centro industrial se localiza en Haifa.",
+          "extract_html": "<p><b>Israel</b>, oficialmente <b>Estado de Israel</b>, es un estado soberano de Asia occidental ubicado en la región de Oriente Próximo, en el Levante mediterráneo. Limita al norte con el Líbano, al noreste con Siria, al este con Jordania, Cisjordania (Palestina) y el mar Muerto, al oeste con la Franja de Gaza (Palestina), al suroeste con la península del Sinaí (Egipto) y al sur con el golfo de Áqaba, en el mar Rojo. Con una población de casi 10 millones de habitantes, la mayoría de los cuales son judíos, Israel es el único Estado judío del mundo. Es también el hogar de árabes musulmanes, cristianos, drusos y samaritanos, así como otros grupos religiosos y étnicos minoritarios. La capital —con reconocimiento internacional limitado—, sede del gobierno y mayor ciudad del país es Jerusalén. El principal centro económico y financiero se encuentra en la ciudad de Tel Aviv, y el mayor centro industrial se localiza en Haifa.</p>",
+          "normalizedtitle": "Israel"
+        },
+        {
+          "type": "standard",
+          "title": "Franja_de_Gaza",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Franja de Gaza</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q39760",
+          "titles": {
+            "canonical": "Franja_de_Gaza",
+            "normalized": "Franja de Gaza",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Franja de Gaza</span></span>"
+          },
+          "pageid": 10413,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Flag_of_Palestine.svg/langes-330px-Flag_of_Palestine.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 165
+          },
+          "originalimage": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Flag_of_Palestine.svg/langes-1280px-Flag_of_Palestine.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 1200,
+            "height": 600
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "176443807",
+          "tid": "79c260b4-e813-11f1-87ea-6f89bc03410d",
+          "timestamp": "2026-11-24T14:29:37Z",
+          "description": "gobernación de Palestina",
+          "description_source": "central",
+          "coordinates": {
+            "lat": 31.45,
+            "lon": 34.4
+          },
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Franja_de_Gaza",
+              "revisions": "https://es.wikipedia.org/wiki/Franja_de_Gaza?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Franja_de_Gaza?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Franja_de_Gaza"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Franja_de_Gaza",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Franja_de_Gaza",
+              "edit": "https://es.wikipedia.org/wiki/Franja_de_Gaza?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Franja_de_Gaza"
+            }
+          },
+          "extract": "La Franja de Gaza, a veces referida simplemente como Gaza, es una estrecha banda de tierra densamente poblada y situada en el Oriente Próximo, de la que 51 kilómetros lindan con el suroeste de Israel y otros once lo hacen con el noreste de la península del Sinaí (Egipto), mientras que al oeste linda con el mar Mediterráneo. Es el más pequeño de los dos Territorios Palestinos que componen Palestina.",
+          "extract_html": "<p>La <b>Franja de Gaza</b>, a veces referida simplemente como <b>Gaza</b>, es una estrecha banda de tierra densamente poblada y situada en el Oriente Próximo, de la que 51 kilómetros lindan con el suroeste de Israel y otros once lo hacen con el noreste de la península del Sinaí (Egipto), mientras que al oeste linda con el mar Mediterráneo. Es el más pequeño de los dos Territorios Palestinos que componen Palestina.</p>",
+          "normalizedtitle": "Franja de Gaza"
+        }
+      ],
+      "year": 2005
     }
   ]
 }
