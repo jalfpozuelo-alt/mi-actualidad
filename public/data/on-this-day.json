@@ -1,716 +1,663 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "source": "Wikimedia",
   "items": [
     {
-      "text": "El Vuelo 8501 de Indonesia AirAsia cae al Mar de Java, en la ruta de Indonesia a Singapur, con 162 personas a bordo.",
+      "text": "el Sol produce varias erupciones. Dos años más tarde (2 de febrero de 2026) sucederán 17 erupciones solares en un solo día, lo que se considera el récord en la historia humana.",
       "pages": [
         {
           "type": "standard",
-          "title": "Vuelo_8501_de_Indonesia_AirAsia",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Vuelo 8501 de Indonesia AirAsia</span></span>",
+          "title": "Erupción_solar",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Erupción solar</span></span>",
           "namespace": {
             "id": 0,
             "text": ""
           },
-          "wikibase_item": "Q18683047",
+          "wikibase_item": "Q119830",
           "titles": {
-            "canonical": "Vuelo_8501_de_Indonesia_AirAsia",
-            "normalized": "Vuelo 8501 de Indonesia AirAsia",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Vuelo 8501 de Indonesia AirAsia</span></span>"
+            "canonical": "Erupción_solar",
+            "normalized": "Erupción solar",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Erupción solar</span></span>"
           },
-          "pageid": 6551855,
+          "pageid": 524587,
           "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/PK-AXC.jpg/330px-PK-AXC.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 237
-          },
-          "originalimage": {
-            "source": "https://upload.wikimedia.org/wikipedia/commons/2/2a/PK-AXC.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-            "width": 2120,
-            "height": 1520
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "174072779",
-          "tid": "e7610f63-6ebc-11f1-97c8-1e7cbdaf0da1",
-          "timestamp": "2026-06-23T04:35:04Z",
-          "description": "vuelo entre Surabaya y Singapur accidentado el 28 de diciembre de 2014",
-          "description_source": "central",
-          "coordinates": {
-            "lat": -3.3708,
-            "lon": 109.6911
-          },
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Vuelo_8501_de_Indonesia_AirAsia",
-              "revisions": "https://es.wikipedia.org/wiki/Vuelo_8501_de_Indonesia_AirAsia?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Vuelo_8501_de_Indonesia_AirAsia?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Vuelo_8501_de_Indonesia_AirAsia"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Vuelo_8501_de_Indonesia_AirAsia",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Vuelo_8501_de_Indonesia_AirAsia",
-              "edit": "https://es.wikipedia.org/wiki/Vuelo_8501_de_Indonesia_AirAsia?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Vuelo_8501_de_Indonesia_AirAsia"
-            }
-          },
-          "extract": "El vuelo 8501 de Indonesia AirAsia (QZ8501/AWQ8501) del 28 de diciembre de 2014 fue un vuelo internacional regular de pasajeros operado por un avión Airbus A320-216. Partió del aeropuerto Internacional Juanda, en Indonesia, a las 05:24 (UTC +7) hacia el aeropuerto Internacional de Singapur con 155 pasajeros y 7 miembros de la tripulación. El contacto se perdió a las 07:24, cuando el avión sobrevolaba el mar de Java, en aguas cercanas a la isla de Belitung.",
-          "extract_html": "<p>El <b>vuelo 8501 de Indonesia AirAsia</b> (<b>QZ8501</b>/<b>AWQ8501</b>) del 28 de diciembre de 2014 fue un vuelo internacional regular de pasajeros operado por un avión Airbus A320-216. Partió del aeropuerto Internacional Juanda, en Indonesia, a las 05:24 (UTC +7) hacia el aeropuerto Internacional de Singapur con 155 pasajeros y 7 miembros de la tripulación. El contacto se perdió a las 07:24, cuando el avión sobrevolaba el mar de Java, en aguas cercanas a la isla de Belitung.</p>",
-          "normalizedtitle": "Vuelo 8501 de Indonesia AirAsia"
-        },
-        {
-          "type": "standard",
-          "title": "Mar_de_Java",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Mar de Java</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q49364",
-          "titles": {
-            "canonical": "Mar_de_Java",
-            "normalized": "Mar de Java",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Mar de Java</span></span>"
-          },
-          "pageid": 600568,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Gunung_Merapi_2006-05-14%2C_MODIS.jpg/330px-Gunung_Merapi_2006-05-14%2C_MODIS.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 248
-          },
-          "originalimage": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Gunung_Merapi_2006-05-14%2C_MODIS.jpg/3840px-Gunung_Merapi_2006-05-14%2C_MODIS.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 4448,
-            "height": 3336
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "171436611",
-          "tid": "33bd1277-ee78-11f0-aa4b-0f3b173d00eb",
-          "timestamp": "2026-01-10T23:00:48Z",
-          "description": "mar del océano Índico situado entre Java y Kalimatán, en Indonesia",
-          "description_source": "central",
-          "coordinates": {
-            "lat": -5,
-            "lon": 110
-          },
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Mar_de_Java",
-              "revisions": "https://es.wikipedia.org/wiki/Mar_de_Java?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Mar_de_Java?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Mar_de_Java"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Mar_de_Java",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Mar_de_Java",
-              "edit": "https://es.wikipedia.org/wiki/Mar_de_Java?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Mar_de_Java"
-            }
-          },
-          "extract": "El mar de Java es un mar perimetral del océano Índico, localizado justo en el límite sur del océano Pacífico. Se formó a finales de la última Edad de Hielo y tiene cerca de 310.000 km². Se sitúa en medio de las islas indonesias de Borneo al norte, Java al sur, Sumatra al oeste y Célebes al este.",
-          "extract_html": "<p>El <b>mar de Java</b> es un mar perimetral del océano Índico, localizado justo en el límite sur del océano Pacífico. Se formó a finales de la última Edad de Hielo y tiene cerca de 310.000 km². Se sitúa en medio de las islas indonesias de Borneo al norte, Java al sur, Sumatra al oeste y Célebes al este.</p>",
-          "normalizedtitle": "Mar de Java"
-        },
-        {
-          "type": "standard",
-          "title": "Indonesia",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Indonesia</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q252",
-          "titles": {
-            "canonical": "Indonesia",
-            "normalized": "Indonesia",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Indonesia</span></span>"
-          },
-          "pageid": 2400709,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Flag_of_Indonesia.svg/langes-330px-Flag_of_Indonesia.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 220
-          },
-          "originalimage": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Flag_of_Indonesia.svg/langes-960px-Flag_of_Indonesia.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 900,
-            "height": 600
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "176918644",
-          "tid": "23628a05-01dc-11f2-859d-d58afd26822d",
-          "timestamp": "2026-12-27T09:59:00Z",
-          "description": "país insular de Asia Sudoriental y Oceanía",
-          "description_source": "central",
-          "coordinates": {
-            "lat": -0.97305556,
-            "lon": 116.70888889
-          },
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Indonesia",
-              "revisions": "https://es.wikipedia.org/wiki/Indonesia?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Indonesia?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Indonesia"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Indonesia",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Indonesia",
-              "edit": "https://es.wikipedia.org/wiki/Indonesia?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Indonesia"
-            }
-          },
-          "extract": "Indonesia, oficialmente la República de Indonesia, es un país ubicado al sudeste de Asia y al norte de Oceanía, entre los océanos Índico y Pacífico. Se compone de más de 17 000 islas, incluidas Sumatra, Java, Célebes y partes de Borneo y Nueva Guinea. Indonesia es el mayor Estado archipelágico del mundo y el decimocuarto país más extenso, con una superficie de 1 904 569 kilómetros cuadrados (735 354,8 mi²). Con más de 280 millones de habitantes, Indonesia es el cuarto país más poblado del mundo y el país con mayor población de mayoría musulmana. Java, la isla más poblada del mundo, alberga a más de la mitad de la población del país.",
-          "extract_html": "<p><b>Indonesia</b>, oficialmente la <b>República de Indonesia</b>, es un país ubicado al sudeste de Asia y al norte de Oceanía, entre los océanos Índico y Pacífico. Se compone de más de 17 000 islas, incluidas Sumatra, Java, Célebes y partes de Borneo y Nueva Guinea. Indonesia es el mayor Estado archipelágico del mundo y el decimocuarto país más extenso, con una superficie de 1 904 569 kilómetros cuadrados (735 354,8 mi²). Con más de 280 millones de habitantes, Indonesia es el cuarto país más poblado del mundo y el país con mayor población de mayoría musulmana. Java, la isla más poblada del mundo, alberga a más de la mitad de la población del país.</p>",
-          "normalizedtitle": "Indonesia"
-        },
-        {
-          "type": "standard",
-          "title": "Singapur",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Singapur</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q334",
-          "titles": {
-            "canonical": "Singapur",
-            "normalized": "Singapur",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Singapur</span></span>"
-          },
-          "pageid": 18263,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Flag_of_Singapore.svg/langes-330px-Flag_of_Singapore.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 220
-          },
-          "originalimage": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Flag_of_Singapore.svg/langes-960px-Flag_of_Singapore.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 900,
-            "height": 600
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "176777698",
-          "tid": "64eb6f7f-f970-11f1-b7b8-f73e5c58a754",
-          "timestamp": "2026-12-16T16:47:35Z",
-          "description": "país insular de Asia Sudoriental",
-          "description_source": "central",
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Singapur",
-              "revisions": "https://es.wikipedia.org/wiki/Singapur?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Singapur?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Singapur"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Singapur",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Singapur",
-              "edit": "https://es.wikipedia.org/wiki/Singapur?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Singapur"
-            }
-          },
-          "extract": "Singapur, oficialmente conocida como República de Singapur, es una ciudad-Estado y país insular, situada en el corazón marítimo del Sudeste asiático. Enclavada entre el estrecho de Malaca, el estrecho de Singapur, el mar de la China Meridional y el estrecho de Johor, tiene una posición geográfica estratégica que ha influido significativamente en la historia de la región. El territorio del país comprende una isla principal y 63 islas e islotes satélites y una periférica. Sus proyectos de tierras ganadas al mar han aumentado la superficie combinada en aproximadamente un 25 % desde la independencia del país.",
-          "extract_html": "<p><b>Singapur</b>, oficialmente conocida como <b>República de Singapur</b>, es una ciudad-Estado y país insular, situada en el corazón marítimo del Sudeste asiático. Enclavada entre el estrecho de Malaca, el estrecho de Singapur, el mar de la China Meridional y el estrecho de Johor, tiene una posición geográfica estratégica que ha influido significativamente en la historia de la región. El territorio del país comprende una isla principal y 63 islas e islotes satélites y una periférica. Sus proyectos de tierras ganadas al mar han aumentado la superficie combinada en aproximadamente un 25 % desde la independencia del país.</p>",
-          "normalizedtitle": "Singapur"
-        }
-      ],
-      "year": 2014
-    },
-    {
-      "text": "España firma un tratado de paz, amistad y reconocimiento de independencia con México.",
-      "pages": [
-        {
-          "type": "standard",
-          "title": "España",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">España</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q29",
-          "titles": {
-            "canonical": "España",
-            "normalized": "España",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">España</span></span>"
-          },
-          "pageid": 972,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Flag_of_the_Kingdom_of_Spain.svg/langes-330px-Flag_of_the_Kingdom_of_Spain.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 220
-          },
-          "originalimage": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Flag_of_the_Kingdom_of_Spain.svg/langes-960px-Flag_of_the_Kingdom_of_Spain.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 750,
-            "height": 500
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "176869558",
-          "tid": "8bf2f634-feca-11f1-8377-ce07be6a9fea",
-          "timestamp": "2026-12-23T12:15:31Z",
-          "description": "país del suroeste de Europa",
-          "description_source": "central",
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Espa%C3%B1a",
-              "revisions": "https://es.wikipedia.org/wiki/Espa%C3%B1a?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Espa%C3%B1a?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Espa%C3%B1a"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Espa%C3%B1a",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Espa%C3%B1a",
-              "edit": "https://es.wikipedia.org/wiki/Espa%C3%B1a?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Espa%C3%B1a"
-            }
-          },
-          "extract": "España, formalmente Reino de España, es un país soberano transcontinental situado principalmente en el suroeste de Europa, con territorios en el norte de África. Constituido en un Estado social y Estado de Derecho, su forma de gobierno es la monarquía parlamentaria. Es uno de los veintisiete Estados de la Unión Europea y su capital y ciudad más poblada es Madrid.",
-          "extract_html": "<p><b>España</b>, formalmente <b>Reino de España</b>, es un país soberano transcontinental situado principalmente en el suroeste de Europa, con territorios en el norte de África. Constituido en un Estado social y Estado de Derecho, su forma de gobierno es la monarquía parlamentaria. Es uno de los veintisiete Estados de la Unión Europea y su capital y ciudad más poblada es Madrid.</p>",
-          "normalizedtitle": "España"
-        },
-        {
-          "type": "standard",
-          "title": "México",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">México</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q96",
-          "titles": {
-            "canonical": "México",
-            "normalized": "México",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">México</span></span>"
-          },
-          "pageid": 1830,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Flag_of_Mexico.svg/langes-330px-Flag_of_Mexico.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 189
-          },
-          "originalimage": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Flag_of_Mexico.svg/langes-1280px-Flag_of_Mexico.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 980,
-            "height": 560
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "176812623",
-          "tid": "945bd016-fb56-11f1-8c90-18a43534cc77",
-          "timestamp": "2026-12-19T02:47:50Z",
-          "description": "país de América del Norte",
-          "description_source": "central",
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/M%C3%A9xico",
-              "revisions": "https://es.wikipedia.org/wiki/M%C3%A9xico?action=history",
-              "edit": "https://es.wikipedia.org/wiki/M%C3%A9xico?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:M%C3%A9xico"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/M%C3%A9xico",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/M%C3%A9xico",
-              "edit": "https://es.wikipedia.org/wiki/M%C3%A9xico?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:M%C3%A9xico"
-            }
-          },
-          "extract": "México, oficialmente Estados Unidos Mexicanos, es un país soberano ubicado en la parte meridional de América del Norte; su capital y ciudad más poblada es la Ciudad de México. De acuerdo con la constitución vigente, su forma de gobierno consiste en una república representativa, democrática, laica y federal, compuesta por 32 entidades federativas.",
-          "extract_html": "<p><b>México</b>, oficialmente <b>Estados Unidos Mexicanos</b>, es un país soberano ubicado en la parte meridional de América del Norte; su capital y ciudad más poblada es la Ciudad de México. De acuerdo con la constitución vigente, su forma de gobierno consiste en una república representativa, democrática, laica y federal, compuesta por 32 entidades federativas.</p>",
-          "normalizedtitle": "México"
-        }
-      ],
-      "year": 1836
-    },
-    {
-      "text": "en Venezuela, en un acto de salutación a la Fuerza Armada Nacional, el presidente Hugo Chávez anuncia que no renovará la concesión a la planta televisiva Radio Caracas Televisión.",
-      "pages": [
-        {
-          "type": "standard",
-          "title": "Venezuela",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Venezuela</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q717",
-          "titles": {
-            "canonical": "Venezuela",
-            "normalized": "Venezuela",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Venezuela</span></span>"
-          },
-          "pageid": 1353806,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Flag_of_Venezuela.svg/langes-330px-Flag_of_Venezuela.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 220
-          },
-          "originalimage": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Flag_of_Venezuela.svg/langes-960px-Flag_of_Venezuela.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 900,
-            "height": 600
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "176730666",
-          "tid": "d1bafc0a-f71d-11f1-84f0-bef5af8649a2",
-          "timestamp": "2026-12-13T17:51:27Z",
-          "description": "país de América del Sur y el Caribe",
-          "description_source": "central",
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Venezuela",
-              "revisions": "https://es.wikipedia.org/wiki/Venezuela?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Venezuela?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Venezuela"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Venezuela",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Venezuela",
-              "edit": "https://es.wikipedia.org/wiki/Venezuela?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Venezuela"
-            }
-          },
-          "extract": "Venezuela, oficialmente República Bolivariana de Venezuela, es un país soberano de América, ubicado en el norte de América del Sur, en la región del Caribe. Está constituido por un territorio continental y por numerosas islas, islotes, cayos y archipiélagos en el mar Caribe. Su capital y ciudad más poblada es Caracas.",
-          "extract_html": "<p><b>Venezuela</b>, oficialmente <b>República Bolivariana de Venezuela</b>, es un país soberano de América, ubicado en el norte de América del Sur, en la región del Caribe. Está constituido por un territorio continental y por numerosas islas, islotes, cayos y archipiélagos en el mar Caribe. Su capital y ciudad más poblada es Caracas.</p>",
-          "normalizedtitle": "Venezuela"
-        },
-        {
-          "type": "standard",
-          "title": "Hugo_Chávez",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Hugo Chávez</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q8440",
-          "titles": {
-            "canonical": "Hugo_Chávez",
-            "normalized": "Hugo Chávez",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Hugo Chávez</span></span>"
-          },
-          "pageid": 8548,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Hugo_Ch%C3%A1vez_official_portrait_%28cropped%29.jpg/330px-Hugo_Ch%C3%A1vez_official_portrait_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 446
-          },
-          "originalimage": {
-            "source": "https://upload.wikimedia.org/wikipedia/commons/9/95/Hugo_Ch%C3%A1vez_official_portrait_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-            "width": 477,
-            "height": 644
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "176904156",
-          "tid": "187dfc6b-00ef-11f2-8acc-3e6d93fd4ba0",
-          "timestamp": "2026-12-26T05:42:11Z",
-          "description": "30.º y 33.º presidente de Venezuela",
-          "description_source": "central",
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Hugo_Ch%C3%A1vez",
-              "revisions": "https://es.wikipedia.org/wiki/Hugo_Ch%C3%A1vez?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Hugo_Ch%C3%A1vez?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Hugo_Ch%C3%A1vez"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Hugo_Ch%C3%A1vez",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Hugo_Ch%C3%A1vez",
-              "edit": "https://es.wikipedia.org/wiki/Hugo_Ch%C3%A1vez?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Hugo_Ch%C3%A1vez"
-            }
-          },
-          "extract": "Hugo Rafael Chávez Frías fue un militar y político venezolano que fue presidente de su país desde 1999 hasta su fallecimiento en 2013. Es considerado por sus seguidores como un líder carismático que impulsó la Revolución bolivariana, promovió la inclusión social de los sectores populares, combatió la pobreza mediante misiones sociales y defendió la soberanía nacional frente al imperialismo. En cambio, para sus opositores fue un gobernante autoritario, demagogo y populista que debilitó las instituciones democráticas, persiguió a quienes lo criticaban y dividió a la sociedad venezolana considerablemente.",
-          "extract_html": "<p><b>Hugo Rafael Chávez Frías</b> fue un militar y político venezolano que fue presidente de su país desde 1999 hasta su fallecimiento en 2013. Es considerado por sus seguidores como un líder carismático que impulsó la Revolución bolivariana, promovió la inclusión social de los sectores populares, combatió la pobreza mediante misiones sociales y defendió la soberanía nacional frente al imperialismo. En cambio, para sus opositores fue un gobernante autoritario, demagogo y populista que debilitó las instituciones democráticas, persiguió a quienes lo criticaban y dividió a la sociedad venezolana considerablemente.</p>",
-          "normalizedtitle": "Hugo Chávez"
-        },
-        {
-          "type": "standard",
-          "title": "RCTV",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">RCTV</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q742964",
-          "titles": {
-            "canonical": "RCTV",
-            "normalized": "RCTV",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">RCTV</span></span>"
-          },
-          "pageid": 139093,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/RCTV_logo_2_000.png/330px-RCTV_logo_2_000.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Solarflare_hinode.png/330px-Solarflare_hinode.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
             "width": 330,
             "height": 330
           },
           "originalimage": {
-            "source": "https://upload.wikimedia.org/wikipedia/commons/a/a6/RCTV_logo_2_000.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-            "width": 1152,
-            "height": 1152
+            "source": "https://upload.wikimedia.org/wikipedia/commons/2/24/Solarflare_hinode.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "width": 1024,
+            "height": 1024
           },
           "lang": "es",
           "dir": "ltr",
-          "revision": "176480056",
-          "tid": "a16b1f91-e9e9-11f1-a54a-0d41ee543a5c",
-          "timestamp": "2026-11-26T22:35:07Z",
-          "description": "cadena de televisión venezolana",
+          "revision": "167921408",
+          "tid": "b22fc457-476c-11f0-931d-d485c80f2484",
+          "timestamp": "2025-06-12T09:07:42Z",
+          "description": "liberación de fulguración solar repentina",
           "description_source": "central",
           "content_urls": {
             "desktop": {
-              "page": "https://es.wikipedia.org/wiki/RCTV",
-              "revisions": "https://es.wikipedia.org/wiki/RCTV?action=history",
-              "edit": "https://es.wikipedia.org/wiki/RCTV?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:RCTV"
+              "page": "https://es.wikipedia.org/wiki/Erupci%C3%B3n_solar",
+              "revisions": "https://es.wikipedia.org/wiki/Erupci%C3%B3n_solar?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Erupci%C3%B3n_solar?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Erupci%C3%B3n_solar"
             },
             "mobile": {
-              "page": "https://es.wikipedia.org/wiki/RCTV",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/RCTV",
-              "edit": "https://es.wikipedia.org/wiki/RCTV?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:RCTV"
+              "page": "https://es.wikipedia.org/wiki/Erupci%C3%B3n_solar",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Erupci%C3%B3n_solar",
+              "edit": "https://es.wikipedia.org/wiki/Erupci%C3%B3n_solar?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Erupci%C3%B3n_solar"
             }
           },
-          "extract": "RCTV es una empresa de medios audiovisuales que comenzó como un canal de televisión abierta fundado el 15 de noviembre de 1953 por el empresario y explorador William Phelps Tucker, siendo propiedad de Empresas 1BC. Sus concesiones de señal de aire no fueron renovadas por el gobierno de Hugo Chávez en 2006, finalizando así sus emisiones como canal de televisión en abierto el 27 de mayo de 2007.",
-          "extract_html": "<p><b>RCTV</b> es una empresa de medios audiovisuales que comenzó como un canal de televisión abierta fundado el 15 de noviembre de 1953 por el empresario y explorador William Phelps Tucker, siendo propiedad de Empresas 1BC. Sus concesiones de señal de aire no fueron renovadas por el gobierno de Hugo Chávez en 2006, finalizando así sus emisiones como canal de televisión en abierto el 27 de mayo de 2007.</p>",
-          "normalizedtitle": "RCTV"
+          "extract": "Una erupción solar, también conocida como fulguración solar o llamarada solar, es una liberación súbita e intensa de radiación electromagnética en la Cromosfera del Sol, con una energía equivalente a las bombas de hidrógeno, de hasta 6 × 1025 julios, las cuales aceleran partículas a velocidades cercanas a la de la luz y están asociadas como precursoras de las eyecciones de masa coronal. Las erupciones solares tienen lugar en la cromosfera solar, calentando plasma a decenas de millones de kelvin y acelerando los electrones, protones e iones más pesados resultantes a velocidades cercanas a la de la luz. Producen radiación electromagnética en todas las longitudes de onda del espectro electromagnético, desde largas ondas de radio a los más cortos rayos gamma. La mayoría de las erupciones suceden en las regiones activas asociadas a manchas solares, lazos y filamentos solares, donde emergen intensos campos magnéticos de la superficie del Sol hacia la corona. Las erupciones solares tienen duraciones de minutos",
+          "extract_html": "<p>Una <b>erupción solar</b>, también conocida como <b>fulguración solar</b> o <b>llamarada solar</b>, es una liberación súbita e intensa de radiación electromagnética en la Cromosfera del Sol, con una energía equivalente a las bombas de hidrógeno, de hasta 6 × 10<sup>25</sup> julios, las cuales aceleran partículas a velocidades cercanas a la de la luz y están asociadas como precursoras de las eyecciones de masa coronal. Las erupciones solares tienen lugar en la cromosfera solar, calentando plasma a decenas de millones de kelvin y acelerando los electrones, protones e iones más pesados resultantes a velocidades cercanas a la de la luz. Producen radiación electromagnética en todas las longitudes de onda del espectro electromagnético, desde largas ondas de radio a los más cortos rayos gamma. La mayoría de las erupciones suceden en las regiones activas asociadas a manchas solares, lazos y filamentos solares, donde emergen intensos campos magnéticos de la superficie del Sol hacia la corona. Las erupciones solares tienen duraciones de minutos</p>",
+          "normalizedtitle": "Erupción solar"
         }
       ],
-      "year": 2006
+      "year": 2024
     },
     {
-      "text": "la policía francesa detiene a dos miembros de la banda terrorista ETA en un control rutinario de carreteras.",
-      "pages": [],
-      "year": 2005
-    },
-    {
-      "text": "en Las Palmas (Canarias) la policía española detiene al responsable financiero del Clan Nuvoleta, uno de los jefes más buscados de la mafia napolitana.",
+      "text": "en el Aeropuerto Internacional de Muan, en Corea del Sur, se estrella el vuelo 2216 de Jeju Air al intentar aterrizar. Fallecen 175 personas y se registran únicamente 2 sobrevivientes.",
       "pages": [
         {
           "type": "standard",
-          "title": "Las_Palmas_de_Gran_Canaria",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Las Palmas de Gran Canaria</span></span>",
+          "title": "Aeropuerto_Internacional_de_Muan",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Aeropuerto Internacional de Muan</span></span>",
           "namespace": {
             "id": 0,
             "text": ""
           },
-          "wikibase_item": "Q11974",
+          "wikibase_item": "Q484060",
           "titles": {
-            "canonical": "Las_Palmas_de_Gran_Canaria",
-            "normalized": "Las Palmas de Gran Canaria",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Las Palmas de Gran Canaria</span></span>"
+            "canonical": "Aeropuerto_Internacional_de_Muan",
+            "normalized": "Aeropuerto Internacional de Muan",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Aeropuerto Internacional de Muan</span></span>"
           },
-          "pageid": 17065,
+          "pageid": 2793250,
           "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Flag_of_Las_Palmas_de_Gran_Canaria.svg/langes-330px-Flag_of_Las_Palmas_de_Gran_Canaria.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/South_Korea_adm_location_map.svg/langes-330px-South_Korea_adm_location_map.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
             "width": 330,
-            "height": 218
+            "height": 311
           },
           "originalimage": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Flag_of_Las_Palmas_de_Gran_Canaria.svg/langes-960px-Flag_of_Las_Palmas_de_Gran_Canaria.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 757,
-            "height": 500
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/South_Korea_adm_location_map.svg/langes-1920px-South_Korea_adm_location_map.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 1772,
+            "height": 1672
           },
           "lang": "es",
           "dir": "ltr",
-          "revision": "176500509",
-          "tid": "839fd75c-eb1f-11f1-b982-7e0e9e28721a",
-          "timestamp": "2026-11-28T11:33:21Z",
-          "description": "municipio español, cocapital, de la Comunidad Autónoma de Canarias",
+          "revision": "164379918",
+          "tid": "5d1354bd-c613-11ef-a1b4-824711041ca7",
+          "timestamp": "2024-12-29T18:33:14Z",
+          "description": "aeropuerto en Corea del Sur",
           "description_source": "central",
           "coordinates": {
-            "lat": 28.12722222,
-            "lon": -15.43138889
+            "lat": 34.99138889,
+            "lon": 126.38277778
           },
           "content_urls": {
             "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Las_Palmas_de_Gran_Canaria",
-              "revisions": "https://es.wikipedia.org/wiki/Las_Palmas_de_Gran_Canaria?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Las_Palmas_de_Gran_Canaria?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Las_Palmas_de_Gran_Canaria"
+              "page": "https://es.wikipedia.org/wiki/Aeropuerto_Internacional_de_Muan",
+              "revisions": "https://es.wikipedia.org/wiki/Aeropuerto_Internacional_de_Muan?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Aeropuerto_Internacional_de_Muan?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Aeropuerto_Internacional_de_Muan"
             },
             "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Las_Palmas_de_Gran_Canaria",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Las_Palmas_de_Gran_Canaria",
-              "edit": "https://es.wikipedia.org/wiki/Las_Palmas_de_Gran_Canaria?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Las_Palmas_de_Gran_Canaria"
+              "page": "https://es.wikipedia.org/wiki/Aeropuerto_Internacional_de_Muan",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Aeropuerto_Internacional_de_Muan",
+              "edit": "https://es.wikipedia.org/wiki/Aeropuerto_Internacional_de_Muan?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Aeropuerto_Internacional_de_Muan"
             }
           },
-          "extract": "Las Palmas de Gran Canaria es una ciudad y municipio español, capital de la isla de Gran Canaria, de la provincia de Las Palmas y, junto con Santa Cruz de Tenerife, capital de la comunidad autónoma de Canarias. Con una población de 384 340 habitantes, es la ciudad más poblada del archipiélago y la novena de España.",
-          "extract_html": "<p><b>Las Palmas de Gran Canaria</b> es una ciudad y municipio español, capital de la isla de Gran Canaria, de la provincia de Las Palmas y, junto con Santa Cruz de Tenerife, capital de la comunidad autónoma de Canarias. Con una población de 384 340 habitantes, es la ciudad más poblada del archipiélago y la novena de España.</p>",
-          "normalizedtitle": "Las Palmas de Gran Canaria"
+          "extract": "El Aeropuerto Internacional de Muan Muan Gukje Gonghang, McCune-Reischauer; Muan Kukche Konghang) es un aeropuerto en Muan, Jeollanam-do. La construcción del aeropuerto comenzó en 1997 y el aeropuerto fue inaugurado el 9 de noviembre de 2007. El aeropuerto sirve como aeropuerto de Gwangju y Mokpo. Reemplazó al Aeropuerto de Mokpo y se planea que reemplazase al Aeropuerto de Gwangju en un futuro cercano también. El aeropuerto está gestionado por Korea Airports Corporation.",
+          "extract_html": "<p>El <b>Aeropuerto Internacional de Muan</b> <b>Muan Gukje Gonghang</b>, McCune-Reischauer; <b>Muan Kukche Konghang</b>) es un aeropuerto en Muan, Jeollanam-do. La construcción del aeropuerto comenzó en 1997 y el aeropuerto fue inaugurado el 9 de noviembre de 2007. El aeropuerto sirve como aeropuerto de Gwangju y Mokpo. Reemplazó al Aeropuerto de Mokpo y se planea que reemplazase al Aeropuerto de Gwangju en un futuro cercano también. El aeropuerto está gestionado por Korea Airports Corporation.</p>",
+          "normalizedtitle": "Aeropuerto Internacional de Muan"
         },
         {
           "type": "standard",
-          "title": "Canarias",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Canarias</span></span>",
+          "title": "Vuelo_2216_de_Jeju_Air",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Vuelo 2216 de Jeju Air</span></span>",
           "namespace": {
             "id": 0,
             "text": ""
           },
-          "wikibase_item": "Q5813",
+          "wikibase_item": "Q131581945",
           "titles": {
-            "canonical": "Canarias",
-            "normalized": "Canarias",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Canarias</span></span>"
+            "canonical": "Vuelo_2216_de_Jeju_Air",
+            "normalized": "Vuelo 2216 de Jeju Air",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Vuelo 2216 de Jeju Air</span></span>"
           },
-          "pageid": 487,
+          "pageid": 11079752,
           "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Islas_Canarias_%28real_location%29_in_Spain.svg/langes-330px-Islas_Canarias_%28real_location%29_in_Spain.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Jeju_Air_flight_2216%2C_Muan_Int%27l_Airport%2C_29_December_2024_16.png/330px-Jeju_Air_flight_2216%2C_Muan_Int%27l_Airport%2C_29_December_2024_16.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
             "width": 330,
-            "height": 299
+            "height": 159
           },
           "originalimage": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Islas_Canarias_%28real_location%29_in_Spain.svg/langes-3840px-Islas_Canarias_%28real_location%29_in_Spain.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 1973,
-            "height": 1788
+            "source": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Jeju_Air_flight_2216%2C_Muan_Int%27l_Airport%2C_29_December_2024_16.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "width": 3840,
+            "height": 1854
           },
           "lang": "es",
           "dir": "ltr",
-          "revision": "176613022",
-          "tid": "65b11442-f0d5-11f1-bb04-cb2ec1ad4310",
-          "timestamp": "2026-12-05T17:57:55Z",
-          "description": "comunidad autónoma de España y archipiélago en el océano Atlántico",
+          "revision": "176554804",
+          "tid": "bc1910a8-edce-11f1-b771-a0acaced3914",
+          "timestamp": "2026-12-01T21:32:40Z",
+          "description": "accidente aéreo en Corea del Sur en 2024",
           "description_source": "central",
           "coordinates": {
-            "lat": 28,
-            "lon": -15.75
+            "lat": 34.97638889,
+            "lon": 126.38277778
           },
           "content_urls": {
             "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Canarias",
-              "revisions": "https://es.wikipedia.org/wiki/Canarias?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Canarias?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Canarias"
+              "page": "https://es.wikipedia.org/wiki/Vuelo_2216_de_Jeju_Air",
+              "revisions": "https://es.wikipedia.org/wiki/Vuelo_2216_de_Jeju_Air?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Vuelo_2216_de_Jeju_Air?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Vuelo_2216_de_Jeju_Air"
             },
             "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Canarias",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Canarias",
-              "edit": "https://es.wikipedia.org/wiki/Canarias?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Canarias"
+              "page": "https://es.wikipedia.org/wiki/Vuelo_2216_de_Jeju_Air",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Vuelo_2216_de_Jeju_Air",
+              "edit": "https://es.wikipedia.org/wiki/Vuelo_2216_de_Jeju_Air?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Vuelo_2216_de_Jeju_Air"
             }
           },
-          "extract": "Canarias es un archipiélago español de origen volcánico situado en el océano Atlántico al noroeste de África, que constituye una comunidad autónoma con estatus de nacionalidad histórica. Es, además, la región ultraperiférica más poblada de toda la Unión Europea.",
-          "extract_html": "<p><b>Canarias</b> es un archipiélago español de origen volcánico situado en el océano Atlántico al noroeste de África, que constituye una comunidad autónoma con estatus de nacionalidad histórica. Es, además, la región ultraperiférica más poblada de toda la Unión Europea.</p>",
-          "normalizedtitle": "Canarias"
+          "extract": "El vuelo 2216 de Jeju Air era un vuelo internacional de pasajeros programado operado por Jeju Air desde el Aeropuerto Internacional Suvarnabhumi, cerca de Bangkok, Tailandia, hasta el Aeropuerto Internacional de Muan, en el Condado de Muan, Corea del Sur. El 29 de diciembre de 2024, cuando el Boeing 737-800 que operaba el vuelo se aproximaba a Muan, se produjo una colisión con aves. Ambos motores sufrieron ingesta de aves, lo que provocó una aparente pérdida de empuje en el motor derecho. Los pilotos emitieron una alerta de mayday, realizaron una maniobra de motor y al aire y, en el segundo intento de aterrizaje, el tren de aterrizaje no se desplegó y el avión aterrizó de panza mucho más allá de la zona de aterrizaje normal. Se salió de la pista a gran velocidad, colisionó con el sistema de luces de aproximación y se estrelló contra una berma que rodeaba una estructura de hormigón que sostenía una antena para el sistema de aterrizaje instrumental (ILS). La colisión provocó el fallecimiento de los 175 pasajeros y 4 de los 6 miembros de la tripulación. Los dos tripulantes de cabina supervivientes se encontraban sentados en la parte trasera del avión, que se desprendió del fuselaje, y fueron rescatados con heridas.",
+          "extract_html": "<p>El <b>vuelo 2216 de Jeju Air</b> era un vuelo internacional de pasajeros programado operado por Jeju Air desde el Aeropuerto Internacional Suvarnabhumi, cerca de Bangkok, Tailandia, hasta el Aeropuerto Internacional de Muan, en el Condado de Muan, Corea del Sur. El 29 de diciembre de 2024, cuando el Boeing 737-800 que operaba el vuelo se aproximaba a Muan, se produjo una colisión con aves. Ambos motores sufrieron ingesta de aves, lo que provocó una aparente pérdida de empuje en el motor derecho. Los pilotos emitieron una alerta de mayday, realizaron una maniobra de motor y al aire y, en el segundo intento de aterrizaje, el tren de aterrizaje no se desplegó y el avión aterrizó de panza mucho más allá de la zona de aterrizaje normal. Se salió de la pista a gran velocidad, colisionó con el sistema de luces de aproximación y se estrelló contra una berma que rodeaba una estructura de hormigón que sostenía una antena para el sistema de aterrizaje instrumental (ILS). La colisión provocó el fallecimiento de los 175 pasajeros y 4 de los 6 miembros de la tripulación. Los dos tripulantes de cabina supervivientes se encontraban sentados en la parte trasera del avión, que se desprendió del fuselaje, y fueron rescatados con heridas.</p>",
+          "normalizedtitle": "Vuelo 2216 de Jeju Air"
         }
       ],
-      "year": 2005
+      "year": 2024
     },
     {
-      "text": "Israel impone una zona de exclusión en el norte de la franja de Gaza para impedir que los radicales palestinos lancen cohetes contra poblaciones israelíes cercanas.",
+      "text": "Pelé, futbolista y entrenador de fútbol brasileño (n. 1940).",
       "pages": [
         {
           "type": "standard",
-          "title": "Israel",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Israel</span></span>",
+          "title": "Pelé",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Pelé</span></span>",
           "namespace": {
             "id": 0,
             "text": ""
           },
-          "wikibase_item": "Q801",
+          "wikibase_item": "Q12897",
           "titles": {
-            "canonical": "Israel",
-            "normalized": "Israel",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Israel</span></span>"
+            "canonical": "Pelé",
+            "normalized": "Pelé",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Pelé</span></span>"
           },
-          "pageid": 10005,
+          "pageid": 18648,
           "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Flag_of_Israel.svg/langes-330px-Flag_of_Israel.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Pele_con_brasil_%28cropped%29.jpg/330px-Pele_con_brasil_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
             "width": 330,
-            "height": 240
+            "height": 447
           },
           "originalimage": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Flag_of_Israel.svg/langes-1280px-Flag_of_Israel.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 1100,
-            "height": 800
+            "source": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Pele_con_brasil_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "width": 388,
+            "height": 526
           },
           "lang": "es",
           "dir": "ltr",
-          "revision": "176849337",
-          "tid": "13cee7ec-fd85-11f1-a0c6-12b455203f1d",
-          "timestamp": "2026-12-21T21:25:43Z",
-          "description": "país de Asia Occidental",
+          "revision": "176836098",
+          "tid": "5f1cc34a-fcbb-11f1-bb8c-a139349a962f",
+          "timestamp": "2026-12-20T21:21:51Z",
+          "description": "futbolista brasileño",
           "description_source": "central",
           "content_urls": {
             "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Israel",
-              "revisions": "https://es.wikipedia.org/wiki/Israel?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Israel?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Israel"
+              "page": "https://es.wikipedia.org/wiki/Pel%C3%A9",
+              "revisions": "https://es.wikipedia.org/wiki/Pel%C3%A9?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Pel%C3%A9?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Pel%C3%A9"
             },
             "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Israel",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Israel",
-              "edit": "https://es.wikipedia.org/wiki/Israel?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Israel"
+              "page": "https://es.wikipedia.org/wiki/Pel%C3%A9",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Pel%C3%A9",
+              "edit": "https://es.wikipedia.org/wiki/Pel%C3%A9?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Pel%C3%A9"
             }
           },
-          "extract": "Israel, oficialmente Estado de Israel, es un estado soberano de Asia occidental ubicado en la región de Oriente Próximo, en el Levante mediterráneo. Limita al norte con el Líbano, al noreste con Siria, al este con Jordania, Cisjordania (Palestina) y el mar Muerto, al oeste con la Franja de Gaza (Palestina), al suroeste con la península del Sinaí (Egipto) y al sur con el golfo de Áqaba, en el mar Rojo. Con una población de casi 10 millones de habitantes, la mayoría de los cuales son judíos, Israel es el único Estado judío del mundo. Es también el hogar de árabes musulmanes, cristianos, drusos y samaritanos, así como otros grupos religiosos y étnicos minoritarios. La capital —con reconocimiento internacional limitado—, sede del gobierno y mayor ciudad del país es Jerusalén. El principal centro económico y financiero se encuentra en la ciudad de Tel Aviv, y el mayor centro industrial se localiza en Haifa.",
-          "extract_html": "<p><b>Israel</b>, oficialmente <b>Estado de Israel</b>, es un estado soberano de Asia occidental ubicado en la región de Oriente Próximo, en el Levante mediterráneo. Limita al norte con el Líbano, al noreste con Siria, al este con Jordania, Cisjordania (Palestina) y el mar Muerto, al oeste con la Franja de Gaza (Palestina), al suroeste con la península del Sinaí (Egipto) y al sur con el golfo de Áqaba, en el mar Rojo. Con una población de casi 10 millones de habitantes, la mayoría de los cuales son judíos, Israel es el único Estado judío del mundo. Es también el hogar de árabes musulmanes, cristianos, drusos y samaritanos, así como otros grupos religiosos y étnicos minoritarios. La capital —con reconocimiento internacional limitado—, sede del gobierno y mayor ciudad del país es Jerusalén. El principal centro económico y financiero se encuentra en la ciudad de Tel Aviv, y el mayor centro industrial se localiza en Haifa.</p>",
-          "normalizedtitle": "Israel"
+          "extract": "Edson Arantes do Nascimento, más conocido como Pelé, fue un futbolista brasileño que jugó como delantero, siendo el primer jugador más joven en debutar para la Copa Mundial de 1958 en Suecia con 17 años. Reconocido por haber ganado tres copas del mundo y está reconocido por muchos especialistas, exfutbolistas y aficionados como uno de los mejores futbolistas de todos los tiempos,descrito por la FIFA como «el mejor de todos». En 1999 la Revista Olympic, órgano del Movimiento Olímpico, lo distinguió como uno de los cinco «mejores atletas del siglo XX», el único futbolista en alcanzar dicho reconocimiento. En 2000 fue elegido como el «mejor futbolista del siglo XX» con el 73 % en una votación realizada por la Comisión de Fútbol de la FIFA y los suscriptores de la Revista FIFA, luego de que el organismo abriera la votación al público, que optó por Diego Maradona. Fue reconocido con ese galardón por la Federación Internacional de Historia y Estadística de Fútbol, así como en una encuesta respondida por los ganadores del Balón de Oro. En 2014 recibió el FIFA Balón de Oro Honorífico. En 2016 el Comité Olímpico Internacional, en ocasión de los Juegos Olímpicos de Río de Janeiro, le otorgó la Orden Olímpica.",
+          "extract_html": "<p><b>Edson Arantes do Nascimento</b>, más conocido como <b>Pelé</b>, fue un futbolista brasileño que jugó como delantero, siendo el primer jugador más joven en debutar para la Copa Mundial de 1958 en Suecia con 17 años. <i>Reconocido por haber ganado tres copas del mundo y</i> está reconocido por muchos especialistas, exfutbolistas y aficionados como uno de los mejores futbolistas de todos los tiempos,descrito por la FIFA como «el mejor de todos». En 1999 la <i>Revista Olympic</i>, órgano del Movimiento Olímpico, lo distinguió como uno de los cinco «mejores atletas del siglo <span style=\"text-transform:lowercase\">XX</span>», el único futbolista en alcanzar dicho reconocimiento. En 2000 fue elegido como el «<span>mejor futbolista del siglo <span style=\"text-transform:lowercase\">XX</span></span>» con el 73 % en una votación realizada por la Comisión de Fútbol de la FIFA y los suscriptores de la <i>Revista FIFA</i>, luego de que el organismo abriera la votación al público, que optó por Diego Maradona. Fue reconocido con ese galardón por la Federación Internacional de Historia y Estadística de Fútbol, así como en una encuesta respondida por los ganadores del Balón de Oro. En 2014 recibió el FIFA Balón de Oro Honorífico. En 2016 el Comité Olímpico Internacional, en ocasión de los Juegos Olímpicos de Río de Janeiro, le otorgó la Orden Olímpica.</p>",
+          "normalizedtitle": "Pelé"
+        }
+      ],
+      "year": 2022
+    },
+    {
+      "text": "en Lima (Perú) se produce un megaincendio causado por juegos pirotécnicos que destruye gran parte de la zona comercial conocida como Mesa Redonda, causando cerca de 480 muertos y varios cientos de heridos.",
+      "pages": [
+        {
+          "type": "standard",
+          "title": "Lima",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Lima</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q2868",
+          "titles": {
+            "canonical": "Lima",
+            "normalized": "Lima",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Lima</span></span>"
+          },
+          "pageid": 1640,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Bas%C3%ADlica_Catedral_Metropolitana_de_Lima_%28cropped%29.jpg/330px-Bas%C3%ADlica_Catedral_Metropolitana_de_Lima_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 223
+          },
+          "originalimage": {
+            "source": "https://upload.wikimedia.org/wikipedia/commons/6/69/Bas%C3%ADlica_Catedral_Metropolitana_de_Lima_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "width": 3439,
+            "height": 2323
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "176875827",
+          "tid": "14e64bc3-ff1c-11f1-9d42-ac94dbfc45c0",
+          "timestamp": "2026-12-23T21:59:10Z",
+          "description": "capital de Perú",
+          "description_source": "central",
+          "coordinates": {
+            "lat": -12.06,
+            "lon": -77.0375
+          },
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Lima",
+              "revisions": "https://es.wikipedia.org/wiki/Lima?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Lima?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Lima"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Lima",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Lima",
+              "edit": "https://es.wikipedia.org/wiki/Lima?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Lima"
+            }
+          },
+          "extract": "Lima es la capital y ciudad más poblada del Perú. Está situada en los valles de los ríos Chillón, Rímac y Lurín, en la zona desértica de la costa central del país, frente al océano Pacífico. La ciudad es considerada el centro político, cultural, económico, financiero, comercial y gastronómico del Perú. Por su importancia geoestratégica, ha sido definida como una ciudad global de «clase beta+».Jurisdiccionalmente, se extiende principalmente dentro de la provincia de Lima y en una porción menor, al oeste, dentro de la provincia constitucional del Callao, donde se ubican el puerto marítimo y el Aeropuerto Internacional Jorge Chávez. Ambas provincias cuentan con autonomía regional desde el año 2002.",
+          "extract_html": "<p><b>Lima</b> es la capital y ciudad más poblada del Perú. Está situada en los valles de los ríos Chillón, Rímac y Lurín, en la zona desértica de la costa central del país, frente al océano Pacífico. La ciudad es considerada el centro político, cultural, económico, financiero, comercial y gastronómico del Perú. Por su importancia geoestratégica, ha sido definida como una ciudad global de «clase beta+».Jurisdiccionalmente, se extiende principalmente dentro de la provincia de Lima y en una porción menor, al oeste, dentro de la provincia constitucional del Callao, donde se ubican el puerto marítimo y el Aeropuerto Internacional Jorge Chávez. Ambas provincias cuentan con autonomía regional desde el año 2002.</p>",
+          "normalizedtitle": "Lima"
         },
         {
           "type": "standard",
-          "title": "Franja_de_Gaza",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Franja de Gaza</span></span>",
+          "title": "Incendio_de_Mesa_Redonda_de_2001",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Incendio de Mesa Redonda de 2001</span></span>",
           "namespace": {
             "id": 0,
             "text": ""
           },
-          "wikibase_item": "Q39760",
+          "wikibase_item": "Q5914888",
           "titles": {
-            "canonical": "Franja_de_Gaza",
-            "normalized": "Franja de Gaza",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Franja de Gaza</span></span>"
+            "canonical": "Incendio_de_Mesa_Redonda_de_2001",
+            "normalized": "Incendio de Mesa Redonda de 2001",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Incendio de Mesa Redonda de 2001</span></span>"
           },
-          "pageid": 10413,
+          "pageid": 3129809,
           "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Flag_of_Palestine.svg/langes-330px-Flag_of_Palestine.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Incendio_Mesa_Redonda.webm/330px-Incendio_Mesa_Redonda.webm.jpg",
             "width": 330,
-            "height": 165
+            "height": 248
           },
           "originalimage": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Flag_of_Palestine.svg/langes-1280px-Flag_of_Palestine.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 1200,
-            "height": 600
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Incendio_Mesa_Redonda.webm/1280px-Incendio_Mesa_Redonda.webm.jpg",
+            "width": 1440,
+            "height": 1080
           },
           "lang": "es",
           "dir": "ltr",
-          "revision": "176443807",
-          "tid": "79c260b4-e813-11f1-87ea-6f89bc03410d",
-          "timestamp": "2026-11-24T14:29:37Z",
-          "description": "gobernación de Palestina",
+          "revision": "176939672",
+          "tid": "a0852167-02fc-11f2-a85f-b4b0bef95517",
+          "timestamp": "2026-12-28T20:24:05Z",
+          "description": "incendio en Perú",
+          "description_source": "central",
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Incendio_de_Mesa_Redonda_de_2001",
+              "revisions": "https://es.wikipedia.org/wiki/Incendio_de_Mesa_Redonda_de_2001?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Incendio_de_Mesa_Redonda_de_2001?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Incendio_de_Mesa_Redonda_de_2001"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Incendio_de_Mesa_Redonda_de_2001",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Incendio_de_Mesa_Redonda_de_2001",
+              "edit": "https://es.wikipedia.org/wiki/Incendio_de_Mesa_Redonda_de_2001?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Incendio_de_Mesa_Redonda_de_2001"
+            }
+          },
+          "extract": "El incendio de Mesa Redonda de 2001 fue un siniestro acontecimiento ocurrido en la zona comercial homónima, en el distrito de Lima, ciudad homónima, capital del Perú. Ocurrió a las 7:15 p. m. del sábado 29 de diciembre de 2001. Fue el peor incendio relacionado con fuegos artificiales de la historia en términos de muertes. Según cifras oficiales, el incendio causó la muerte de más de 400 personas,y 180 desaparecidos., si bien se estimó en 2021 que la cifra de fallecidos alcanzó las 400 personas, producto de los heridos por quemaduras y al no considerarse centenares de desaparecidos, y restos humanos no identificados. Es la segunda peor tragedia ocurrida a lo largo de la historia del Perú, solo superada por la Tragedia del Estadio Nacional del Perú.",
+          "extract_html": "<p>El <b>incendio de Mesa Redonda de 2001</b> fue un siniestro acontecimiento ocurrido en la zona comercial homónima, en el distrito de Lima, ciudad homónima, capital del Perú. Ocurrió a las 7:15 p. m. del sábado 29 de diciembre de 2001. Fue el peor incendio relacionado con fuegos artificiales de la historia en términos de muertes. Según cifras oficiales, el incendio causó la muerte de más de 400 personas,y 180 desaparecidos., si bien se estimó en 2021 que la cifra de fallecidos alcanzó las 400 personas, producto de los heridos por quemaduras y al no considerarse centenares de desaparecidos, y restos humanos no identificados. Es la segunda peor tragedia ocurrida a lo largo de la historia del Perú, solo superada por la Tragedia del Estadio Nacional del Perú.</p>",
+          "normalizedtitle": "Incendio de Mesa Redonda de 2001"
+        }
+      ],
+      "year": 2001
+    },
+    {
+      "text": "en Bonn (Alemania), la fiscalía decide investigar al excanciller Helmut Kohl por financiación ilegal de su partido, la Unión Demócrata Cristiana de Alemania.",
+      "pages": [
+        {
+          "type": "standard",
+          "title": "Bonn",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Bonn</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q586",
+          "titles": {
+            "canonical": "Bonn",
+            "normalized": "Bonn",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Bonn</span></span>"
+          },
+          "pageid": 55454,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/General_view_over_bonn_%28cropped%29.jpg/330px-General_view_over_bonn_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 248
+          },
+          "originalimage": {
+            "source": "https://upload.wikimedia.org/wikipedia/commons/9/99/General_view_over_bonn_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "width": 3341,
+            "height": 2506
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "176542232",
+          "tid": "d69aab7e-ed2c-11f1-8d80-d007d96de8d6",
+          "timestamp": "2026-12-01T02:13:46Z",
+          "description": "ciudad de Alemania",
           "description_source": "central",
           "coordinates": {
-            "lat": 31.45,
-            "lon": 34.4
+            "lat": 50.73527778,
+            "lon": 7.10222222
           },
           "content_urls": {
             "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Franja_de_Gaza",
-              "revisions": "https://es.wikipedia.org/wiki/Franja_de_Gaza?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Franja_de_Gaza?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Franja_de_Gaza"
+              "page": "https://es.wikipedia.org/wiki/Bonn",
+              "revisions": "https://es.wikipedia.org/wiki/Bonn?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Bonn?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Bonn"
             },
             "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Franja_de_Gaza",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Franja_de_Gaza",
-              "edit": "https://es.wikipedia.org/wiki/Franja_de_Gaza?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Franja_de_Gaza"
+              "page": "https://es.wikipedia.org/wiki/Bonn",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Bonn",
+              "edit": "https://es.wikipedia.org/wiki/Bonn?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Bonn"
             }
           },
-          "extract": "La Franja de Gaza, a veces referida simplemente como Gaza, es una estrecha banda de tierra densamente poblada y situada en el Oriente Próximo, de la que 51 kilómetros lindan con el suroeste de Israel y otros once lo hacen con el noreste de la península del Sinaí (Egipto), mientras que al oeste linda con el mar Mediterráneo. Es el más pequeño de los dos Territorios Palestinos que componen Palestina.",
-          "extract_html": "<p>La <b>Franja de Gaza</b>, a veces referida simplemente como <b>Gaza</b>, es una estrecha banda de tierra densamente poblada y situada en el Oriente Próximo, de la que 51 kilómetros lindan con el suroeste de Israel y otros once lo hacen con el noreste de la península del Sinaí (Egipto), mientras que al oeste linda con el mar Mediterráneo. Es el más pequeño de los dos Territorios Palestinos que componen Palestina.</p>",
-          "normalizedtitle": "Franja de Gaza"
+          "extract": "Bonn es una ciudad alemana del estado federado de Renania del Norte-Westfalia. Fue la capital de la República Federal de Alemania hasta la reunificación del país en 1990, y sede del gobierno hasta 1999. Forma parte de la macrorregión metropolitana del Rin-Ruhr.",
+          "extract_html": "<p><b>Bonn</b> es una ciudad alemana del estado federado de Renania del Norte-Westfalia. Fue la capital de la República Federal de Alemania hasta la reunificación del país en 1990, y sede del gobierno hasta 1999. Forma parte de la macrorregión metropolitana del Rin-Ruhr.</p>",
+          "normalizedtitle": "Bonn"
+        },
+        {
+          "type": "standard",
+          "title": "Helmut_Kohl",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Helmut Kohl</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q2518",
+          "titles": {
+            "canonical": "Helmut_Kohl",
+            "normalized": "Helmut Kohl",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Helmut Kohl</span></span>"
+          },
+          "pageid": 51786,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Helmut_Kohl_%281996%29.jpg/330px-Helmut_Kohl_%281996%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 455
+          },
+          "originalimage": {
+            "source": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Helmut_Kohl_%281996%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "width": 2433,
+            "height": 3356
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "175357486",
+          "tid": "9ad03e8c-b07b-11f1-8c07-de064bfefe67",
+          "timestamp": "2026-09-14T20:33:55Z",
+          "description": "político, estadista alemán y 6.º canciller de la República Federal de Alemania (1982–1998)",
+          "description_source": "central",
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Helmut_Kohl",
+              "revisions": "https://es.wikipedia.org/wiki/Helmut_Kohl?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Helmut_Kohl?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Helmut_Kohl"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Helmut_Kohl",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Helmut_Kohl",
+              "edit": "https://es.wikipedia.org/wiki/Helmut_Kohl?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Helmut_Kohl"
+            }
+          },
+          "extract": "Helmut Joseph Michael Kohl fue un político y estadista alemán. Desempeñó el cargo de canciller de Alemania entre el 1 de octubre de 1982 y el 26 de octubre de 1998. Hasta el 3 de octubre de 1990, fecha de la reunificación de Alemania, fue canciller únicamente de la Alemania Occidental y, a partir de ese momento, se convirtió en el primero de la República Federal de Alemania unificada. También dirigió el partido Unión Demócrata Cristiana (CDU) entre 1973 y 1998.",
+          "extract_html": "<p><b>Helmut Joseph Michael Kohl</b> fue un político y estadista alemán. Desempeñó el cargo de canciller de Alemania entre el 1 de octubre de 1982 y el 26 de octubre de 1998. Hasta el 3 de octubre de 1990, fecha de la reunificación de Alemania, fue canciller únicamente de la Alemania Occidental y, a partir de ese momento, se convirtió en el primero de la República Federal de Alemania unificada. También dirigió el partido Unión Demócrata Cristiana (CDU) entre 1973 y 1998.</p>",
+          "normalizedtitle": "Helmut Kohl"
+        },
+        {
+          "type": "standard",
+          "title": "Unión_Demócrata_Cristiana_de_Alemania",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Unión Demócrata Cristiana de Alemania</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q49762",
+          "titles": {
+            "canonical": "Unión_Demócrata_Cristiana_de_Alemania",
+            "normalized": "Unión Demócrata Cristiana de Alemania",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Unión Demócrata Cristiana de Alemania</span></span>"
+          },
+          "pageid": 57284,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Flag_of_CDU_2023.svg/langes-330px-Flag_of_CDU_2023.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 198
+          },
+          "originalimage": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Flag_of_CDU_2023.svg/langes-500px-Flag_of_CDU_2023.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 500,
+            "height": 300
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "176931473",
+          "tid": "73465e58-027f-11f2-8948-85dad82fa782",
+          "timestamp": "2026-12-28T05:28:02Z",
+          "description": "Partido político de centroderecha a derecha en Alemania",
+          "description_source": "central",
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Uni%C3%B3n_Dem%C3%B3crata_Cristiana_de_Alemania",
+              "revisions": "https://es.wikipedia.org/wiki/Uni%C3%B3n_Dem%C3%B3crata_Cristiana_de_Alemania?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Uni%C3%B3n_Dem%C3%B3crata_Cristiana_de_Alemania?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Uni%C3%B3n_Dem%C3%B3crata_Cristiana_de_Alemania"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Uni%C3%B3n_Dem%C3%B3crata_Cristiana_de_Alemania",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Uni%C3%B3n_Dem%C3%B3crata_Cristiana_de_Alemania",
+              "edit": "https://es.wikipedia.org/wiki/Uni%C3%B3n_Dem%C3%B3crata_Cristiana_de_Alemania?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Uni%C3%B3n_Dem%C3%B3crata_Cristiana_de_Alemania"
+            }
+          },
+          "extract": "La Unión Demócrata Cristiana de Alemania es un partido político alemán de ideología conservadora y europeísta. Se define a sí misma como un «partido de centro, demócrata cristiano, liberal y conservador». A escala europea, es miembro del Partido Popular Europeo. Se fundó en 1945 después de la Segunda Guerra Mundial como alianza de los líderes de orientación cristiana. Después de la partición de Alemania, en la parte oriental siguió existiendo la Unión Demócrata Cristiana de la RDA, integrada en el Frente Nacional de la República Democrática Alemana dominado por el Partido Socialista Unificado. Con la caída del Muro de Berlín, la CDU de la RDA se volvió a integrar en la CDU occidental.",
+          "extract_html": "<p>La <b>Unión Demócrata Cristiana de Alemania</b> es un partido político alemán de ideología conservadora y europeísta. Se define a sí misma como un «partido de centro, demócrata cristiano, liberal y conservador». A escala europea, es miembro del Partido Popular Europeo. Se fundó en 1945 después de la Segunda Guerra Mundial como alianza de los líderes de orientación cristiana. Después de la partición de Alemania, en la parte oriental siguió existiendo la Unión Demócrata Cristiana de la RDA, integrada en el Frente Nacional de la República Democrática Alemana dominado por el Partido Socialista Unificado. Con la caída del Muro de Berlín, la CDU de la RDA se volvió a integrar en la CDU occidental.</p>",
+          "normalizedtitle": "Unión Demócrata Cristiana de Alemania"
         }
       ],
-      "year": 2005
+      "year": 1999
+    },
+    {
+      "text": "en Hong Kong (China), el Gobierno local ordena matar todos los pollos para prevenir la gripe aviaria.",
+      "pages": [
+        {
+          "type": "standard",
+          "title": "Hong_Kong",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Hong Kong</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q8646",
+          "titles": {
+            "canonical": "Hong_Kong",
+            "normalized": "Hong Kong",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Hong Kong</span></span>"
+          },
+          "pageid": 11770,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/HongKongCollage1.jpg/330px-HongKongCollage1.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 519
+          },
+          "originalimage": {
+            "source": "https://upload.wikimedia.org/wikipedia/commons/8/87/HongKongCollage1.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "width": 560,
+            "height": 881
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "176779113",
+          "tid": "514704ca-f97e-11f1-a9e1-366d04f5726d",
+          "timestamp": "2026-12-16T18:27:15Z",
+          "description": "región administrativa especial de la República Popular China",
+          "description_source": "central",
+          "coordinates": {
+            "lat": 22.27833333,
+            "lon": 114.15861111
+          },
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Hong_Kong",
+              "revisions": "https://es.wikipedia.org/wiki/Hong_Kong?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Hong_Kong?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Hong_Kong"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Hong_Kong",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Hong_Kong",
+              "edit": "https://es.wikipedia.org/wiki/Hong_Kong?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Hong_Kong"
+            }
+          },
+          "extract": "Hong Kong, oficialmente Región Administrativa Especial de Hong Kong de la República Popular China, es una de las dos regiones administrativas especiales que existen en la República Popular China, junto con Macao. Ubicado en Asia Oriental, el territorio está rodeado por el mar de la China Meridional en el sur y por China continental en el norte, y limita al oeste con Macao, en la orilla opuesta del delta del río de las Perlas. Posee una superficie total de 1104.4 km² divididos entre la isla de Hong Kong, Kowloon y los Nuevos Territorios.",
+          "extract_html": "<p><b>Hong Kong</b>, oficialmente <b>Región Administrativa Especial de Hong Kong de la República Popular China</b>, es una de las dos regiones administrativas especiales que existen en la República Popular China, junto con Macao. Ubicado en Asia Oriental, el territorio está rodeado por el mar de la China Meridional en el sur y por China continental en el norte, y limita al oeste con Macao, en la orilla opuesta del delta del río de las Perlas. Posee una superficie total de 1104.4 km² divididos entre la isla de Hong Kong, Kowloon y los Nuevos Territorios.</p>",
+          "normalizedtitle": "Hong Kong"
+        },
+        {
+          "type": "standard",
+          "title": "Gallus_gallus_domesticus",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Gallus gallus domesticus</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q780",
+          "titles": {
+            "canonical": "Gallus_gallus_domesticus",
+            "normalized": "Gallus gallus domesticus",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Gallus gallus domesticus</span></span>"
+          },
+          "pageid": 1409670,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Male_and_female_chicken_sitting_together.jpg/330px-Male_and_female_chicken_sitting_together.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 440
+          },
+          "originalimage": {
+            "source": "https://upload.wikimedia.org/wikipedia/commons/8/84/Male_and_female_chicken_sitting_together.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "width": 959,
+            "height": 1280
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "176890036",
+          "tid": "43365ccb-fff2-11f1-9703-c5a6d38a6f3c",
+          "timestamp": "2026-12-24T23:32:20Z",
+          "description": "subespecie de aves",
+          "description_source": "central",
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Gallus_gallus_domesticus",
+              "revisions": "https://es.wikipedia.org/wiki/Gallus_gallus_domesticus?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Gallus_gallus_domesticus?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Gallus_gallus_domesticus"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Gallus_gallus_domesticus",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Gallus_gallus_domesticus",
+              "edit": "https://es.wikipedia.org/wiki/Gallus_gallus_domesticus?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Gallus_gallus_domesticus"
+            }
+          },
+          "extract": "El gallo y la gallina son la subespecie doméstica de la especie Gallus gallus, una especie de ave galliforme de la familia Phasianidae procedente del sudeste asiático. Los nombres comunes son: gallo, para el macho; gallina, para la hembra; pollo, para los subadultos y pollito, para las crías recién nacidas. Es el ave más numerosa del planeta, pues se calcula que el número de ejemplares supera los dieciséis mil millones.",
+          "extract_html": "<p>El <b>gallo</b> y la <b>gallina</b> son la subespecie doméstica de la especie <i>Gallus gallus</i>, una especie de ave galliforme de la familia Phasianidae procedente del sudeste asiático. Los nombres comunes son: <b>gallo</b>, para el macho; <b>gallina</b>, para la hembra; <b>pollo</b>, para los subadultos y <b>pollito</b>, para las crías recién nacidas. Es el ave más numerosa del planeta, pues se calcula que el número de ejemplares supera los dieciséis mil millones.</p>",
+          "normalizedtitle": "Gallus gallus domesticus"
+        },
+        {
+          "type": "standard",
+          "title": "Gripe_aviaria",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Gripe aviaria</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q43987",
+          "titles": {
+            "canonical": "Gripe_aviaria",
+            "normalized": "Gripe aviaria",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Gripe aviaria</span></span>"
+          },
+          "pageid": 48566,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Influenza_A_-_late_passage.jpg/330px-Influenza_A_-_late_passage.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 258
+          },
+          "originalimage": {
+            "source": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Influenza_A_-_late_passage.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "width": 2650,
+            "height": 2069
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "176625703",
+          "tid": "3f937f2d-f17e-11f1-b32b-e1eed912bb50",
+          "timestamp": "2026-12-06T14:06:36Z",
+          "description": "enfermedad infecciosa vírica que afecta a las aves",
+          "description_source": "central",
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Gripe_aviaria",
+              "revisions": "https://es.wikipedia.org/wiki/Gripe_aviaria?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Gripe_aviaria?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Gripe_aviaria"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Gripe_aviaria",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Gripe_aviaria",
+              "edit": "https://es.wikipedia.org/wiki/Gripe_aviaria?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Gripe_aviaria"
+            }
+          },
+          "extract": "La gripe aviaria o gripe aviar, también denominada como influenza aviar, gripe del pollo o gripe de los pájaros, designa a una enfermedad infecciosa vírica que afecta a las aves, aunque tiene suficiente potencial como para infectar a distintas especies de mamíferos, incluidos el ser humano, el cerdo y el gato doméstico. Fue identificada por primera vez en Italia a finales del siglo XIX y hasta la fecha se ha manifestado en diversas partes del mundo.",
+          "extract_html": "<p>La <b>gripe aviaria</b> o <b>gripe aviar</b>, también denominada como <b>influenza aviar</b>, <b>gripe del pollo</b> o <b>gripe de los pájaros</b>, designa a una enfermedad infecciosa vírica que afecta a las aves, aunque tiene suficiente potencial como para infectar a distintas especies de mamíferos, incluidos el ser humano, el cerdo y el gato doméstico. Fue identificada por primera vez en Italia a finales del siglo <span style=\"text-transform:lowercase\">XIX</span> y hasta la fecha se ha manifestado en diversas partes del mundo.</p>",
+          "normalizedtitle": "Gripe aviaria"
+        }
+      ],
+      "year": 1997
     }
   ]
 }
