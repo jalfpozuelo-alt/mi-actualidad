@@ -1,663 +1,881 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "source": "Wikimedia",
   "items": [
     {
-      "text": "el Sol produce varias erupciones. Dos años más tarde (2 de febrero de 2026) sucederán 17 erupciones solares en un solo día, lo que se considera el récord en la historia humana.",
+      "text": "en Argentina, Adolfo Rodríguez Saá renuncia a la Presidencia de la Nación Argentina, por la ley de acéfalia, el presidente de la cámara de Diputados, Eduardo Camaño asume la presidencia de manera interina hasta que la Asamblea Legislativa designe a un nuevo Presidente para la Argentina.",
       "pages": [
         {
           "type": "standard",
-          "title": "Erupción_solar",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Erupción solar</span></span>",
+          "title": "Argentina",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Argentina</span></span>",
           "namespace": {
             "id": 0,
             "text": ""
           },
-          "wikibase_item": "Q119830",
+          "wikibase_item": "Q414",
           "titles": {
-            "canonical": "Erupción_solar",
-            "normalized": "Erupción solar",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Erupción solar</span></span>"
+            "canonical": "Argentina",
+            "normalized": "Argentina",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Argentina</span></span>"
           },
-          "pageid": 524587,
+          "pageid": 10,
           "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Solarflare_hinode.png/330px-Solarflare_hinode.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Flag_of_Argentina.svg/langes-330px-Flag_of_Argentina.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
             "width": 330,
-            "height": 330
+            "height": 206
           },
           "originalimage": {
-            "source": "https://upload.wikimedia.org/wikipedia/commons/2/24/Solarflare_hinode.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-            "width": 1024,
-            "height": 1024
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Flag_of_Argentina.svg/langes-960px-Flag_of_Argentina.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 800,
+            "height": 500
           },
           "lang": "es",
           "dir": "ltr",
-          "revision": "167921408",
-          "tid": "b22fc457-476c-11f0-931d-d485c80f2484",
-          "timestamp": "2025-06-12T09:07:42Z",
-          "description": "liberación de fulguración solar repentina",
+          "revision": "176720455",
+          "tid": "6ff78424-f67e-11f1-866e-63fb986a313f",
+          "timestamp": "2026-12-12T22:50:33Z",
+          "description": "país de América del Sur",
           "description_source": "central",
           "content_urls": {
             "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Erupci%C3%B3n_solar",
-              "revisions": "https://es.wikipedia.org/wiki/Erupci%C3%B3n_solar?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Erupci%C3%B3n_solar?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Erupci%C3%B3n_solar"
+              "page": "https://es.wikipedia.org/wiki/Argentina",
+              "revisions": "https://es.wikipedia.org/wiki/Argentina?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Argentina?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Argentina"
             },
             "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Erupci%C3%B3n_solar",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Erupci%C3%B3n_solar",
-              "edit": "https://es.wikipedia.org/wiki/Erupci%C3%B3n_solar?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Erupci%C3%B3n_solar"
+              "page": "https://es.wikipedia.org/wiki/Argentina",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Argentina",
+              "edit": "https://es.wikipedia.org/wiki/Argentina?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Argentina"
             }
           },
-          "extract": "Una erupción solar, también conocida como fulguración solar o llamarada solar, es una liberación súbita e intensa de radiación electromagnética en la Cromosfera del Sol, con una energía equivalente a las bombas de hidrógeno, de hasta 6 × 1025 julios, las cuales aceleran partículas a velocidades cercanas a la de la luz y están asociadas como precursoras de las eyecciones de masa coronal. Las erupciones solares tienen lugar en la cromosfera solar, calentando plasma a decenas de millones de kelvin y acelerando los electrones, protones e iones más pesados resultantes a velocidades cercanas a la de la luz. Producen radiación electromagnética en todas las longitudes de onda del espectro electromagnético, desde largas ondas de radio a los más cortos rayos gamma. La mayoría de las erupciones suceden en las regiones activas asociadas a manchas solares, lazos y filamentos solares, donde emergen intensos campos magnéticos de la superficie del Sol hacia la corona. Las erupciones solares tienen duraciones de minutos",
-          "extract_html": "<p>Una <b>erupción solar</b>, también conocida como <b>fulguración solar</b> o <b>llamarada solar</b>, es una liberación súbita e intensa de radiación electromagnética en la Cromosfera del Sol, con una energía equivalente a las bombas de hidrógeno, de hasta 6 × 10<sup>25</sup> julios, las cuales aceleran partículas a velocidades cercanas a la de la luz y están asociadas como precursoras de las eyecciones de masa coronal. Las erupciones solares tienen lugar en la cromosfera solar, calentando plasma a decenas de millones de kelvin y acelerando los electrones, protones e iones más pesados resultantes a velocidades cercanas a la de la luz. Producen radiación electromagnética en todas las longitudes de onda del espectro electromagnético, desde largas ondas de radio a los más cortos rayos gamma. La mayoría de las erupciones suceden en las regiones activas asociadas a manchas solares, lazos y filamentos solares, donde emergen intensos campos magnéticos de la superficie del Sol hacia la corona. Las erupciones solares tienen duraciones de minutos</p>",
-          "normalizedtitle": "Erupción solar"
-        }
-      ],
-      "year": 2024
-    },
-    {
-      "text": "en el Aeropuerto Internacional de Muan, en Corea del Sur, se estrella el vuelo 2216 de Jeju Air al intentar aterrizar. Fallecen 175 personas y se registran únicamente 2 sobrevivientes.",
-      "pages": [
-        {
-          "type": "standard",
-          "title": "Aeropuerto_Internacional_de_Muan",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Aeropuerto Internacional de Muan</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q484060",
-          "titles": {
-            "canonical": "Aeropuerto_Internacional_de_Muan",
-            "normalized": "Aeropuerto Internacional de Muan",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Aeropuerto Internacional de Muan</span></span>"
-          },
-          "pageid": 2793250,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/South_Korea_adm_location_map.svg/langes-330px-South_Korea_adm_location_map.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 311
-          },
-          "originalimage": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/South_Korea_adm_location_map.svg/langes-1920px-South_Korea_adm_location_map.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 1772,
-            "height": 1672
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "164379918",
-          "tid": "5d1354bd-c613-11ef-a1b4-824711041ca7",
-          "timestamp": "2024-12-29T18:33:14Z",
-          "description": "aeropuerto en Corea del Sur",
-          "description_source": "central",
-          "coordinates": {
-            "lat": 34.99138889,
-            "lon": 126.38277778
-          },
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Aeropuerto_Internacional_de_Muan",
-              "revisions": "https://es.wikipedia.org/wiki/Aeropuerto_Internacional_de_Muan?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Aeropuerto_Internacional_de_Muan?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Aeropuerto_Internacional_de_Muan"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Aeropuerto_Internacional_de_Muan",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Aeropuerto_Internacional_de_Muan",
-              "edit": "https://es.wikipedia.org/wiki/Aeropuerto_Internacional_de_Muan?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Aeropuerto_Internacional_de_Muan"
-            }
-          },
-          "extract": "El Aeropuerto Internacional de Muan Muan Gukje Gonghang, McCune-Reischauer; Muan Kukche Konghang) es un aeropuerto en Muan, Jeollanam-do. La construcción del aeropuerto comenzó en 1997 y el aeropuerto fue inaugurado el 9 de noviembre de 2007. El aeropuerto sirve como aeropuerto de Gwangju y Mokpo. Reemplazó al Aeropuerto de Mokpo y se planea que reemplazase al Aeropuerto de Gwangju en un futuro cercano también. El aeropuerto está gestionado por Korea Airports Corporation.",
-          "extract_html": "<p>El <b>Aeropuerto Internacional de Muan</b> <b>Muan Gukje Gonghang</b>, McCune-Reischauer; <b>Muan Kukche Konghang</b>) es un aeropuerto en Muan, Jeollanam-do. La construcción del aeropuerto comenzó en 1997 y el aeropuerto fue inaugurado el 9 de noviembre de 2007. El aeropuerto sirve como aeropuerto de Gwangju y Mokpo. Reemplazó al Aeropuerto de Mokpo y se planea que reemplazase al Aeropuerto de Gwangju en un futuro cercano también. El aeropuerto está gestionado por Korea Airports Corporation.</p>",
-          "normalizedtitle": "Aeropuerto Internacional de Muan"
+          "extract": "Argentina, oficialmente República Argentina, es un país soberano ubicado en el extremo sur y sudeste de América del Sur. Adopta la forma de gobierno democrática, federal, representativa y republicana. Se constituye como un país federal descentralizado, compuesto por veintitrés provincias más la Ciudad Autónoma de Buenos Aires, designada como capital federal.",
+          "extract_html": "<p><b>Argentina</b>, oficialmente <b>República Argentina</b>, es un país soberano ubicado en el extremo sur y sudeste de América del Sur. Adopta la forma de gobierno democrática, federal, representativa y republicana. Se constituye como un país federal descentralizado, compuesto por veintitrés provincias más la Ciudad Autónoma de Buenos Aires, designada como capital federal.</p>",
+          "normalizedtitle": "Argentina"
         },
         {
           "type": "standard",
-          "title": "Vuelo_2216_de_Jeju_Air",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Vuelo 2216 de Jeju Air</span></span>",
+          "title": "Adolfo_Rodríguez_Saá",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Adolfo Rodríguez Saá</span></span>",
           "namespace": {
             "id": 0,
             "text": ""
           },
-          "wikibase_item": "Q131581945",
+          "wikibase_item": "Q312358",
           "titles": {
-            "canonical": "Vuelo_2216_de_Jeju_Air",
-            "normalized": "Vuelo 2216 de Jeju Air",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Vuelo 2216 de Jeju Air</span></span>"
+            "canonical": "Adolfo_Rodríguez_Saá",
+            "normalized": "Adolfo Rodríguez Saá",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Adolfo Rodríguez Saá</span></span>"
           },
-          "pageid": 11079752,
+          "pageid": 14717,
           "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Jeju_Air_flight_2216%2C_Muan_Int%27l_Airport%2C_29_December_2024_16.png/330px-Jeju_Air_flight_2216%2C_Muan_Int%27l_Airport%2C_29_December_2024_16.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 159
+            "source": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Asunci%C3%B3n_Rodr%C3%ADguez_Sa%C3%A1.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "width": 224,
+            "height": 300
           },
           "originalimage": {
-            "source": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Jeju_Air_flight_2216%2C_Muan_Int%27l_Airport%2C_29_December_2024_16.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-            "width": 3840,
-            "height": 1854
+            "source": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Asunci%C3%B3n_Rodr%C3%ADguez_Sa%C3%A1.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "width": 224,
+            "height": 300
           },
           "lang": "es",
           "dir": "ltr",
-          "revision": "176554804",
-          "tid": "bc1910a8-edce-11f1-b771-a0acaced3914",
-          "timestamp": "2026-12-01T21:32:40Z",
-          "description": "accidente aéreo en Corea del Sur en 2024",
-          "description_source": "central",
-          "coordinates": {
-            "lat": 34.97638889,
-            "lon": 126.38277778
-          },
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Vuelo_2216_de_Jeju_Air",
-              "revisions": "https://es.wikipedia.org/wiki/Vuelo_2216_de_Jeju_Air?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Vuelo_2216_de_Jeju_Air?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Vuelo_2216_de_Jeju_Air"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Vuelo_2216_de_Jeju_Air",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Vuelo_2216_de_Jeju_Air",
-              "edit": "https://es.wikipedia.org/wiki/Vuelo_2216_de_Jeju_Air?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Vuelo_2216_de_Jeju_Air"
-            }
-          },
-          "extract": "El vuelo 2216 de Jeju Air era un vuelo internacional de pasajeros programado operado por Jeju Air desde el Aeropuerto Internacional Suvarnabhumi, cerca de Bangkok, Tailandia, hasta el Aeropuerto Internacional de Muan, en el Condado de Muan, Corea del Sur. El 29 de diciembre de 2024, cuando el Boeing 737-800 que operaba el vuelo se aproximaba a Muan, se produjo una colisión con aves. Ambos motores sufrieron ingesta de aves, lo que provocó una aparente pérdida de empuje en el motor derecho. Los pilotos emitieron una alerta de mayday, realizaron una maniobra de motor y al aire y, en el segundo intento de aterrizaje, el tren de aterrizaje no se desplegó y el avión aterrizó de panza mucho más allá de la zona de aterrizaje normal. Se salió de la pista a gran velocidad, colisionó con el sistema de luces de aproximación y se estrelló contra una berma que rodeaba una estructura de hormigón que sostenía una antena para el sistema de aterrizaje instrumental (ILS). La colisión provocó el fallecimiento de los 175 pasajeros y 4 de los 6 miembros de la tripulación. Los dos tripulantes de cabina supervivientes se encontraban sentados en la parte trasera del avión, que se desprendió del fuselaje, y fueron rescatados con heridas.",
-          "extract_html": "<p>El <b>vuelo 2216 de Jeju Air</b> era un vuelo internacional de pasajeros programado operado por Jeju Air desde el Aeropuerto Internacional Suvarnabhumi, cerca de Bangkok, Tailandia, hasta el Aeropuerto Internacional de Muan, en el Condado de Muan, Corea del Sur. El 29 de diciembre de 2024, cuando el Boeing 737-800 que operaba el vuelo se aproximaba a Muan, se produjo una colisión con aves. Ambos motores sufrieron ingesta de aves, lo que provocó una aparente pérdida de empuje en el motor derecho. Los pilotos emitieron una alerta de mayday, realizaron una maniobra de motor y al aire y, en el segundo intento de aterrizaje, el tren de aterrizaje no se desplegó y el avión aterrizó de panza mucho más allá de la zona de aterrizaje normal. Se salió de la pista a gran velocidad, colisionó con el sistema de luces de aproximación y se estrelló contra una berma que rodeaba una estructura de hormigón que sostenía una antena para el sistema de aterrizaje instrumental (ILS). La colisión provocó el fallecimiento de los 175 pasajeros y 4 de los 6 miembros de la tripulación. Los dos tripulantes de cabina supervivientes se encontraban sentados en la parte trasera del avión, que se desprendió del fuselaje, y fueron rescatados con heridas.</p>",
-          "normalizedtitle": "Vuelo 2216 de Jeju Air"
-        }
-      ],
-      "year": 2024
-    },
-    {
-      "text": "Pelé, futbolista y entrenador de fútbol brasileño (n. 1940).",
-      "pages": [
-        {
-          "type": "standard",
-          "title": "Pelé",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Pelé</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q12897",
-          "titles": {
-            "canonical": "Pelé",
-            "normalized": "Pelé",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Pelé</span></span>"
-          },
-          "pageid": 18648,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Pele_con_brasil_%28cropped%29.jpg/330px-Pele_con_brasil_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 447
-          },
-          "originalimage": {
-            "source": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Pele_con_brasil_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-            "width": 388,
-            "height": 526
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "176836098",
-          "tid": "5f1cc34a-fcbb-11f1-bb8c-a139349a962f",
-          "timestamp": "2026-12-20T21:21:51Z",
-          "description": "futbolista brasileño",
+          "revision": "176639856",
+          "tid": "f7d22f3b-f239-11f1-b450-921fc50aeb80",
+          "timestamp": "2026-12-07T12:30:21Z",
+          "description": "presidente de Argentina en 2001",
           "description_source": "central",
           "content_urls": {
             "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Pel%C3%A9",
-              "revisions": "https://es.wikipedia.org/wiki/Pel%C3%A9?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Pel%C3%A9?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Pel%C3%A9"
+              "page": "https://es.wikipedia.org/wiki/Adolfo_Rodr%C3%ADguez_Sa%C3%A1",
+              "revisions": "https://es.wikipedia.org/wiki/Adolfo_Rodr%C3%ADguez_Sa%C3%A1?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Adolfo_Rodr%C3%ADguez_Sa%C3%A1?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Adolfo_Rodr%C3%ADguez_Sa%C3%A1"
             },
             "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Pel%C3%A9",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Pel%C3%A9",
-              "edit": "https://es.wikipedia.org/wiki/Pel%C3%A9?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Pel%C3%A9"
+              "page": "https://es.wikipedia.org/wiki/Adolfo_Rodr%C3%ADguez_Sa%C3%A1",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Adolfo_Rodr%C3%ADguez_Sa%C3%A1",
+              "edit": "https://es.wikipedia.org/wiki/Adolfo_Rodr%C3%ADguez_Sa%C3%A1?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Adolfo_Rodr%C3%ADguez_Sa%C3%A1"
             }
           },
-          "extract": "Edson Arantes do Nascimento, más conocido como Pelé, fue un futbolista brasileño que jugó como delantero, siendo el primer jugador más joven en debutar para la Copa Mundial de 1958 en Suecia con 17 años. Reconocido por haber ganado tres copas del mundo y está reconocido por muchos especialistas, exfutbolistas y aficionados como uno de los mejores futbolistas de todos los tiempos,descrito por la FIFA como «el mejor de todos». En 1999 la Revista Olympic, órgano del Movimiento Olímpico, lo distinguió como uno de los cinco «mejores atletas del siglo XX», el único futbolista en alcanzar dicho reconocimiento. En 2000 fue elegido como el «mejor futbolista del siglo XX» con el 73 % en una votación realizada por la Comisión de Fútbol de la FIFA y los suscriptores de la Revista FIFA, luego de que el organismo abriera la votación al público, que optó por Diego Maradona. Fue reconocido con ese galardón por la Federación Internacional de Historia y Estadística de Fútbol, así como en una encuesta respondida por los ganadores del Balón de Oro. En 2014 recibió el FIFA Balón de Oro Honorífico. En 2016 el Comité Olímpico Internacional, en ocasión de los Juegos Olímpicos de Río de Janeiro, le otorgó la Orden Olímpica.",
-          "extract_html": "<p><b>Edson Arantes do Nascimento</b>, más conocido como <b>Pelé</b>, fue un futbolista brasileño que jugó como delantero, siendo el primer jugador más joven en debutar para la Copa Mundial de 1958 en Suecia con 17 años. <i>Reconocido por haber ganado tres copas del mundo y</i> está reconocido por muchos especialistas, exfutbolistas y aficionados como uno de los mejores futbolistas de todos los tiempos,descrito por la FIFA como «el mejor de todos». En 1999 la <i>Revista Olympic</i>, órgano del Movimiento Olímpico, lo distinguió como uno de los cinco «mejores atletas del siglo <span style=\"text-transform:lowercase\">XX</span>», el único futbolista en alcanzar dicho reconocimiento. En 2000 fue elegido como el «<span>mejor futbolista del siglo <span style=\"text-transform:lowercase\">XX</span></span>» con el 73 % en una votación realizada por la Comisión de Fútbol de la FIFA y los suscriptores de la <i>Revista FIFA</i>, luego de que el organismo abriera la votación al público, que optó por Diego Maradona. Fue reconocido con ese galardón por la Federación Internacional de Historia y Estadística de Fútbol, así como en una encuesta respondida por los ganadores del Balón de Oro. En 2014 recibió el FIFA Balón de Oro Honorífico. En 2016 el Comité Olímpico Internacional, en ocasión de los Juegos Olímpicos de Río de Janeiro, le otorgó la Orden Olímpica.</p>",
-          "normalizedtitle": "Pelé"
-        }
-      ],
-      "year": 2022
-    },
-    {
-      "text": "en Lima (Perú) se produce un megaincendio causado por juegos pirotécnicos que destruye gran parte de la zona comercial conocida como Mesa Redonda, causando cerca de 480 muertos y varios cientos de heridos.",
-      "pages": [
-        {
-          "type": "standard",
-          "title": "Lima",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Lima</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q2868",
-          "titles": {
-            "canonical": "Lima",
-            "normalized": "Lima",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Lima</span></span>"
-          },
-          "pageid": 1640,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Bas%C3%ADlica_Catedral_Metropolitana_de_Lima_%28cropped%29.jpg/330px-Bas%C3%ADlica_Catedral_Metropolitana_de_Lima_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 223
-          },
-          "originalimage": {
-            "source": "https://upload.wikimedia.org/wikipedia/commons/6/69/Bas%C3%ADlica_Catedral_Metropolitana_de_Lima_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-            "width": 3439,
-            "height": 2323
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "176875827",
-          "tid": "14e64bc3-ff1c-11f1-9d42-ac94dbfc45c0",
-          "timestamp": "2026-12-23T21:59:10Z",
-          "description": "capital de Perú",
-          "description_source": "central",
-          "coordinates": {
-            "lat": -12.06,
-            "lon": -77.0375
-          },
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Lima",
-              "revisions": "https://es.wikipedia.org/wiki/Lima?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Lima?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Lima"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Lima",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Lima",
-              "edit": "https://es.wikipedia.org/wiki/Lima?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Lima"
-            }
-          },
-          "extract": "Lima es la capital y ciudad más poblada del Perú. Está situada en los valles de los ríos Chillón, Rímac y Lurín, en la zona desértica de la costa central del país, frente al océano Pacífico. La ciudad es considerada el centro político, cultural, económico, financiero, comercial y gastronómico del Perú. Por su importancia geoestratégica, ha sido definida como una ciudad global de «clase beta+».Jurisdiccionalmente, se extiende principalmente dentro de la provincia de Lima y en una porción menor, al oeste, dentro de la provincia constitucional del Callao, donde se ubican el puerto marítimo y el Aeropuerto Internacional Jorge Chávez. Ambas provincias cuentan con autonomía regional desde el año 2002.",
-          "extract_html": "<p><b>Lima</b> es la capital y ciudad más poblada del Perú. Está situada en los valles de los ríos Chillón, Rímac y Lurín, en la zona desértica de la costa central del país, frente al océano Pacífico. La ciudad es considerada el centro político, cultural, económico, financiero, comercial y gastronómico del Perú. Por su importancia geoestratégica, ha sido definida como una ciudad global de «clase beta+».Jurisdiccionalmente, se extiende principalmente dentro de la provincia de Lima y en una porción menor, al oeste, dentro de la provincia constitucional del Callao, donde se ubican el puerto marítimo y el Aeropuerto Internacional Jorge Chávez. Ambas provincias cuentan con autonomía regional desde el año 2002.</p>",
-          "normalizedtitle": "Lima"
+          "extract": "Adolfo Rodríguez Saá es un abogado y político argentino perteneciente al peronismo. Fue gobernador de la provincia de San Luis desde 1983 reelecto en cinco mandatos consecutivos hasta 2001.",
+          "extract_html": "<p><b>Adolfo Rodríguez Saá</b> es un abogado y político argentino perteneciente al peronismo. Fue gobernador de la provincia de San Luis desde 1983 reelecto en cinco mandatos consecutivos hasta 2001.</p>",
+          "normalizedtitle": "Adolfo Rodríguez Saá"
         },
         {
           "type": "standard",
-          "title": "Incendio_de_Mesa_Redonda_de_2001",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Incendio de Mesa Redonda de 2001</span></span>",
+          "title": "Presidencia_de_la_Nación_Argentina",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Presidencia de la Nación Argentina</span></span>",
           "namespace": {
             "id": 0,
             "text": ""
           },
-          "wikibase_item": "Q5914888",
+          "wikibase_item": "Q85876547",
           "titles": {
-            "canonical": "Incendio_de_Mesa_Redonda_de_2001",
-            "normalized": "Incendio de Mesa Redonda de 2001",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Incendio de Mesa Redonda de 2001</span></span>"
+            "canonical": "Presidencia_de_la_Nación_Argentina",
+            "normalized": "Presidencia de la Nación Argentina",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Presidencia de la Nación Argentina</span></span>"
           },
-          "pageid": 3129809,
+          "pageid": 303053,
           "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Incendio_Mesa_Redonda.webm/330px-Incendio_Mesa_Redonda.webm.jpg",
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Casa_de_Gobierno_002.jpg/330px-Casa_de_Gobierno_002.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
             "width": 330,
-            "height": 248
+            "height": 166
           },
           "originalimage": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Incendio_Mesa_Redonda.webm/1280px-Incendio_Mesa_Redonda.webm.jpg",
-            "width": 1440,
-            "height": 1080
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Casa_de_Gobierno_002.jpg/3840px-Casa_de_Gobierno_002.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 4911,
+            "height": 2471
           },
           "lang": "es",
           "dir": "ltr",
-          "revision": "176939672",
-          "tid": "a0852167-02fc-11f2-a85f-b4b0bef95517",
-          "timestamp": "2026-12-28T20:24:05Z",
-          "description": "incendio en Perú",
+          "revision": "172413972",
+          "tid": "17d5a5da-1b7b-11f1-b36b-e45fe41ca166",
+          "timestamp": "2026-03-09T05:44:52Z",
+          "description": "organismo de Argentina",
           "description_source": "central",
           "content_urls": {
             "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Incendio_de_Mesa_Redonda_de_2001",
-              "revisions": "https://es.wikipedia.org/wiki/Incendio_de_Mesa_Redonda_de_2001?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Incendio_de_Mesa_Redonda_de_2001?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Incendio_de_Mesa_Redonda_de_2001"
+              "page": "https://es.wikipedia.org/wiki/Presidencia_de_la_Naci%C3%B3n_Argentina",
+              "revisions": "https://es.wikipedia.org/wiki/Presidencia_de_la_Naci%C3%B3n_Argentina?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Presidencia_de_la_Naci%C3%B3n_Argentina?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Presidencia_de_la_Naci%C3%B3n_Argentina"
             },
             "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Incendio_de_Mesa_Redonda_de_2001",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Incendio_de_Mesa_Redonda_de_2001",
-              "edit": "https://es.wikipedia.org/wiki/Incendio_de_Mesa_Redonda_de_2001?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Incendio_de_Mesa_Redonda_de_2001"
+              "page": "https://es.wikipedia.org/wiki/Presidencia_de_la_Naci%C3%B3n_Argentina",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Presidencia_de_la_Naci%C3%B3n_Argentina",
+              "edit": "https://es.wikipedia.org/wiki/Presidencia_de_la_Naci%C3%B3n_Argentina?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Presidencia_de_la_Naci%C3%B3n_Argentina"
             }
           },
-          "extract": "El incendio de Mesa Redonda de 2001 fue un siniestro acontecimiento ocurrido en la zona comercial homónima, en el distrito de Lima, ciudad homónima, capital del Perú. Ocurrió a las 7:15 p. m. del sábado 29 de diciembre de 2001. Fue el peor incendio relacionado con fuegos artificiales de la historia en términos de muertes. Según cifras oficiales, el incendio causó la muerte de más de 400 personas,y 180 desaparecidos., si bien se estimó en 2021 que la cifra de fallecidos alcanzó las 400 personas, producto de los heridos por quemaduras y al no considerarse centenares de desaparecidos, y restos humanos no identificados. Es la segunda peor tragedia ocurrida a lo largo de la historia del Perú, solo superada por la Tragedia del Estadio Nacional del Perú.",
-          "extract_html": "<p>El <b>incendio de Mesa Redonda de 2001</b> fue un siniestro acontecimiento ocurrido en la zona comercial homónima, en el distrito de Lima, ciudad homónima, capital del Perú. Ocurrió a las 7:15 p. m. del sábado 29 de diciembre de 2001. Fue el peor incendio relacionado con fuegos artificiales de la historia en términos de muertes. Según cifras oficiales, el incendio causó la muerte de más de 400 personas,y 180 desaparecidos., si bien se estimó en 2021 que la cifra de fallecidos alcanzó las 400 personas, producto de los heridos por quemaduras y al no considerarse centenares de desaparecidos, y restos humanos no identificados. Es la segunda peor tragedia ocurrida a lo largo de la historia del Perú, solo superada por la Tragedia del Estadio Nacional del Perú.</p>",
-          "normalizedtitle": "Incendio de Mesa Redonda de 2001"
+          "extract": "En Argentina, la Presidencia de la Nación está integrada por el presidente de la Nación y los organismos y personal más cercanos.",
+          "extract_html": "<p>En Argentina, la <b>Presidencia de la Nación</b> está integrada por el presidente de la Nación y los organismos y personal más cercanos.</p>",
+          "normalizedtitle": "Presidencia de la Nación Argentina"
+        },
+        {
+          "type": "standard",
+          "title": "Eduardo_Camaño",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Eduardo Camaño</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q336226",
+          "titles": {
+            "canonical": "Eduardo_Camaño",
+            "normalized": "Eduardo Camaño",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Eduardo Camaño</span></span>"
+          },
+          "pageid": 12358,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Eduardo_Cama%C3%B1o_Presidente_Interino_de_Argentina.jpg/330px-Eduardo_Cama%C3%B1o_Presidente_Interino_de_Argentina.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 413
+          },
+          "originalimage": {
+            "source": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Eduardo_Cama%C3%B1o_Presidente_Interino_de_Argentina.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "width": 400,
+            "height": 500
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "175072085",
+          "tid": "8a0c83a5-a298-11f1-a1bd-91219ab268d6",
+          "timestamp": "2026-08-28T04:25:46Z",
+          "description": "presidente interino de Argentina",
+          "description_source": "central",
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Eduardo_Cama%C3%B1o",
+              "revisions": "https://es.wikipedia.org/wiki/Eduardo_Cama%C3%B1o?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Eduardo_Cama%C3%B1o?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Eduardo_Cama%C3%B1o"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Eduardo_Cama%C3%B1o",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Eduardo_Cama%C3%B1o",
+              "edit": "https://es.wikipedia.org/wiki/Eduardo_Cama%C3%B1o?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Eduardo_Cama%C3%B1o"
+            }
+          },
+          "extract": "Eduardo Oscar Camaño es un político argentino, del Partido Justicialista (peronismo), que estuvo a cargo del Poder Ejecutivo Nacional entre el 30 de diciembre de 2001 y el 2 de enero de 2002, luego de que su antecesor —Adolfo Rodríguez Saá— renunciara a su cargo de Presidente interno.",
+          "extract_html": "<p><b>Eduardo Oscar Camaño</b> es un político argentino, del Partido Justicialista (peronismo), que estuvo a cargo del Poder Ejecutivo Nacional entre el 30 de diciembre de 2001 y el 2 de enero de 2002, luego de que su antecesor —Adolfo Rodríguez Saá— renunciara a su cargo de Presidente interno.</p>",
+          "normalizedtitle": "Eduardo Camaño"
         }
       ],
       "year": 2001
     },
     {
-      "text": "en Bonn (Alemania), la fiscalía decide investigar al excanciller Helmut Kohl por financiación ilegal de su partido, la Unión Demócrata Cristiana de Alemania.",
+      "text": "en Buenos Aires (Argentina), el Gobierno constitucional de Juan Domingo Perón legaliza la prostitución ―que estaba «prohibida» desde la Década Infame― y crea el Sindicato de Meretrices.",
       "pages": [
         {
           "type": "standard",
-          "title": "Bonn",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Bonn</span></span>",
+          "title": "Buenos_Aires",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Buenos Aires</span></span>",
           "namespace": {
             "id": 0,
             "text": ""
           },
-          "wikibase_item": "Q586",
+          "wikibase_item": "Q1486",
           "titles": {
-            "canonical": "Bonn",
-            "normalized": "Bonn",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Bonn</span></span>"
+            "canonical": "Buenos_Aires",
+            "normalized": "Buenos Aires",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Buenos Aires</span></span>"
           },
-          "pageid": 55454,
+          "pageid": 8739,
           "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/General_view_over_bonn_%28cropped%29.jpg/330px-General_view_over_bonn_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/CABA_-_Avenida_9_de_Julio.jpg/330px-CABA_-_Avenida_9_de_Julio.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
             "width": 330,
-            "height": 248
+            "height": 186
           },
           "originalimage": {
-            "source": "https://upload.wikimedia.org/wikipedia/commons/9/99/General_view_over_bonn_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-            "width": 3341,
-            "height": 2506
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/CABA_-_Avenida_9_de_Julio.jpg/3840px-CABA_-_Avenida_9_de_Julio.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 4608,
+            "height": 2592
           },
           "lang": "es",
           "dir": "ltr",
-          "revision": "176542232",
-          "tid": "d69aab7e-ed2c-11f1-8d80-d007d96de8d6",
-          "timestamp": "2026-12-01T02:13:46Z",
-          "description": "ciudad de Alemania",
+          "revision": "176956193",
+          "tid": "5f663d95-03e0-11f2-83e4-ddb88217d5d5",
+          "timestamp": "2026-12-29T23:34:21Z",
+          "description": "capital y ciudad más poblada de Argentina",
           "description_source": "central",
           "coordinates": {
-            "lat": 50.73527778,
-            "lon": 7.10222222
+            "lat": -34.59972222,
+            "lon": -58.38194444
           },
           "content_urls": {
             "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Bonn",
-              "revisions": "https://es.wikipedia.org/wiki/Bonn?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Bonn?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Bonn"
+              "page": "https://es.wikipedia.org/wiki/Buenos_Aires",
+              "revisions": "https://es.wikipedia.org/wiki/Buenos_Aires?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Buenos_Aires?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Buenos_Aires"
             },
             "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Bonn",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Bonn",
-              "edit": "https://es.wikipedia.org/wiki/Bonn?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Bonn"
+              "page": "https://es.wikipedia.org/wiki/Buenos_Aires",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Buenos_Aires",
+              "edit": "https://es.wikipedia.org/wiki/Buenos_Aires?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Buenos_Aires"
             }
           },
-          "extract": "Bonn es una ciudad alemana del estado federado de Renania del Norte-Westfalia. Fue la capital de la República Federal de Alemania hasta la reunificación del país en 1990, y sede del gobierno hasta 1999. Forma parte de la macrorregión metropolitana del Rin-Ruhr.",
-          "extract_html": "<p><b>Bonn</b> es una ciudad alemana del estado federado de Renania del Norte-Westfalia. Fue la capital de la República Federal de Alemania hasta la reunificación del país en 1990, y sede del gobierno hasta 1999. Forma parte de la macrorregión metropolitana del Rin-Ruhr.</p>",
-          "normalizedtitle": "Bonn"
+          "extract": "Buenos Aires, históricamente llamada Santa María del Buen Aire, es la capital y ciudad más poblada de Argentina. Sus nombres oficiales son Ciudad de Buenos Aires y Ciudad Autónoma de Buenos Aires (CABA). Su denominación previa fue Capital Federal año en que se federalizó; es decir, se decretó sede del Gobierno nacional y se separaró de la Provincia de Buenos Aires en 1880. Está situada en la región centro-este del país, sobre la orilla sur del Río de la Plata, en la región pampeana. Es uno de los 24 distritos, o «jurisdicciones de primer orden», que conforman el país.",
+          "extract_html": "<p><b>Buenos Aires</b>, históricamente llamada <b>Santa María del Buen Aire</b>, es la capital y ciudad más poblada de Argentina. Sus nombres oficiales son <b>Ciudad de Buenos Aires</b> y <b>Ciudad Autónoma de Buenos Aires</b> (<b>CABA</b>). Su denominación previa fue <b>Capital Federal</b> año en que se federalizó; es decir, se decretó sede del Gobierno nacional y se separaró de la Provincia de Buenos Aires en 1880. Está situada en la región centro-este del país, sobre la orilla sur del Río de la Plata, en la región pampeana. Es uno de los 24 distritos, o «jurisdicciones de primer orden», que conforman el país.</p>",
+          "normalizedtitle": "Buenos Aires"
         },
         {
           "type": "standard",
-          "title": "Helmut_Kohl",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Helmut Kohl</span></span>",
+          "title": "Juan_Domingo_Perón",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Juan Domingo Perón</span></span>",
           "namespace": {
             "id": 0,
             "text": ""
           },
-          "wikibase_item": "Q2518",
+          "wikibase_item": "Q93330",
           "titles": {
-            "canonical": "Helmut_Kohl",
-            "normalized": "Helmut Kohl",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Helmut Kohl</span></span>"
+            "canonical": "Juan_Domingo_Perón",
+            "normalized": "Juan Domingo Perón",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Juan Domingo Perón</span></span>"
           },
-          "pageid": 51786,
+          "pageid": 82308,
           "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Helmut_Kohl_%281996%29.jpg/330px-Helmut_Kohl_%281996%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Juan_Per%C3%B3n_%28cropped%29.jpg/330px-Juan_Per%C3%B3n_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
             "width": 330,
-            "height": 455
+            "height": 458
           },
           "originalimage": {
-            "source": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Helmut_Kohl_%281996%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-            "width": 2433,
-            "height": 3356
+            "source": "https://upload.wikimedia.org/wikipedia/commons/0/07/Juan_Per%C3%B3n_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "width": 705,
+            "height": 978
           },
           "lang": "es",
           "dir": "ltr",
-          "revision": "175357486",
-          "tid": "9ad03e8c-b07b-11f1-8c07-de064bfefe67",
-          "timestamp": "2026-09-14T20:33:55Z",
-          "description": "político, estadista alemán y 6.º canciller de la República Federal de Alemania (1982–1998)",
+          "revision": "176346021",
+          "tid": "5e68c868-e2d6-11f1-bc13-ccd020d3f33c",
+          "timestamp": "2026-11-17T22:29:36Z",
+          "description": "presidente de Argentina de 1946 a 1955 y de 1973 a 1974",
           "description_source": "central",
           "content_urls": {
             "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Helmut_Kohl",
-              "revisions": "https://es.wikipedia.org/wiki/Helmut_Kohl?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Helmut_Kohl?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Helmut_Kohl"
+              "page": "https://es.wikipedia.org/wiki/Juan_Domingo_Per%C3%B3n",
+              "revisions": "https://es.wikipedia.org/wiki/Juan_Domingo_Per%C3%B3n?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Juan_Domingo_Per%C3%B3n?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Juan_Domingo_Per%C3%B3n"
             },
             "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Helmut_Kohl",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Helmut_Kohl",
-              "edit": "https://es.wikipedia.org/wiki/Helmut_Kohl?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Helmut_Kohl"
+              "page": "https://es.wikipedia.org/wiki/Juan_Domingo_Per%C3%B3n",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Juan_Domingo_Per%C3%B3n",
+              "edit": "https://es.wikipedia.org/wiki/Juan_Domingo_Per%C3%B3n?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Juan_Domingo_Per%C3%B3n"
             }
           },
-          "extract": "Helmut Joseph Michael Kohl fue un político y estadista alemán. Desempeñó el cargo de canciller de Alemania entre el 1 de octubre de 1982 y el 26 de octubre de 1998. Hasta el 3 de octubre de 1990, fecha de la reunificación de Alemania, fue canciller únicamente de la Alemania Occidental y, a partir de ese momento, se convirtió en el primero de la República Federal de Alemania unificada. También dirigió el partido Unión Demócrata Cristiana (CDU) entre 1973 y 1998.",
-          "extract_html": "<p><b>Helmut Joseph Michael Kohl</b> fue un político y estadista alemán. Desempeñó el cargo de canciller de Alemania entre el 1 de octubre de 1982 y el 26 de octubre de 1998. Hasta el 3 de octubre de 1990, fecha de la reunificación de Alemania, fue canciller únicamente de la Alemania Occidental y, a partir de ese momento, se convirtió en el primero de la República Federal de Alemania unificada. También dirigió el partido Unión Demócrata Cristiana (CDU) entre 1973 y 1998.</p>",
-          "normalizedtitle": "Helmut Kohl"
+          "extract": "Juan Domingo Perón fue un político, militar y ensayista argentino, tres veces presidente de la Nación. Es el fundador del peronismo o justicialismo, la única persona en ser elegida tres veces presidente de Argentina y la primera en ser electa por sufragio universal masculino y femenino.",
+          "extract_html": "<p><b>Juan Domingo Perón</b> fue un político, militar y ensayista argentino, tres veces presidente de la Nación. Es el fundador del peronismo o justicialismo, la única persona en ser elegida tres veces presidente de Argentina y la primera en ser electa por sufragio universal masculino y femenino.</p>",
+          "normalizedtitle": "Juan Domingo Perón"
         },
         {
           "type": "standard",
-          "title": "Unión_Demócrata_Cristiana_de_Alemania",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Unión Demócrata Cristiana de Alemania</span></span>",
+          "title": "Prostitución",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Prostitución</span></span>",
           "namespace": {
             "id": 0,
             "text": ""
           },
-          "wikibase_item": "Q49762",
+          "wikibase_item": "Q36633",
           "titles": {
-            "canonical": "Unión_Demócrata_Cristiana_de_Alemania",
-            "normalized": "Unión Demócrata Cristiana de Alemania",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Unión Demócrata Cristiana de Alemania</span></span>"
+            "canonical": "Prostitución",
+            "normalized": "Prostitución",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Prostitución</span></span>"
           },
-          "pageid": 57284,
+          "pageid": 4897,
           "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Flag_of_CDU_2023.svg/langes-330px-Flag_of_CDU_2023.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 198
-          },
-          "originalimage": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Flag_of_CDU_2023.svg/langes-500px-Flag_of_CDU_2023.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 500,
-            "height": 300
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "176931473",
-          "tid": "73465e58-027f-11f2-8948-85dad82fa782",
-          "timestamp": "2026-12-28T05:28:02Z",
-          "description": "Partido político de centroderecha a derecha en Alemania",
-          "description_source": "central",
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Uni%C3%B3n_Dem%C3%B3crata_Cristiana_de_Alemania",
-              "revisions": "https://es.wikipedia.org/wiki/Uni%C3%B3n_Dem%C3%B3crata_Cristiana_de_Alemania?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Uni%C3%B3n_Dem%C3%B3crata_Cristiana_de_Alemania?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Uni%C3%B3n_Dem%C3%B3crata_Cristiana_de_Alemania"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Uni%C3%B3n_Dem%C3%B3crata_Cristiana_de_Alemania",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Uni%C3%B3n_Dem%C3%B3crata_Cristiana_de_Alemania",
-              "edit": "https://es.wikipedia.org/wiki/Uni%C3%B3n_Dem%C3%B3crata_Cristiana_de_Alemania?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Uni%C3%B3n_Dem%C3%B3crata_Cristiana_de_Alemania"
-            }
-          },
-          "extract": "La Unión Demócrata Cristiana de Alemania es un partido político alemán de ideología conservadora y europeísta. Se define a sí misma como un «partido de centro, demócrata cristiano, liberal y conservador». A escala europea, es miembro del Partido Popular Europeo. Se fundó en 1945 después de la Segunda Guerra Mundial como alianza de los líderes de orientación cristiana. Después de la partición de Alemania, en la parte oriental siguió existiendo la Unión Demócrata Cristiana de la RDA, integrada en el Frente Nacional de la República Democrática Alemana dominado por el Partido Socialista Unificado. Con la caída del Muro de Berlín, la CDU de la RDA se volvió a integrar en la CDU occidental.",
-          "extract_html": "<p>La <b>Unión Demócrata Cristiana de Alemania</b> es un partido político alemán de ideología conservadora y europeísta. Se define a sí misma como un «partido de centro, demócrata cristiano, liberal y conservador». A escala europea, es miembro del Partido Popular Europeo. Se fundó en 1945 después de la Segunda Guerra Mundial como alianza de los líderes de orientación cristiana. Después de la partición de Alemania, en la parte oriental siguió existiendo la Unión Demócrata Cristiana de la RDA, integrada en el Frente Nacional de la República Democrática Alemana dominado por el Partido Socialista Unificado. Con la caída del Muro de Berlín, la CDU de la RDA se volvió a integrar en la CDU occidental.</p>",
-          "normalizedtitle": "Unión Demócrata Cristiana de Alemania"
-        }
-      ],
-      "year": 1999
-    },
-    {
-      "text": "en Hong Kong (China), el Gobierno local ordena matar todos los pollos para prevenir la gripe aviaria.",
-      "pages": [
-        {
-          "type": "standard",
-          "title": "Hong_Kong",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Hong Kong</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q8646",
-          "titles": {
-            "canonical": "Hong_Kong",
-            "normalized": "Hong Kong",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Hong Kong</span></span>"
-          },
-          "pageid": 11770,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/HongKongCollage1.jpg/330px-HongKongCollage1.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 519
-          },
-          "originalimage": {
-            "source": "https://upload.wikimedia.org/wikipedia/commons/8/87/HongKongCollage1.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-            "width": 560,
-            "height": 881
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "176779113",
-          "tid": "514704ca-f97e-11f1-a9e1-366d04f5726d",
-          "timestamp": "2026-12-16T18:27:15Z",
-          "description": "región administrativa especial de la República Popular China",
-          "description_source": "central",
-          "coordinates": {
-            "lat": 22.27833333,
-            "lon": 114.15861111
-          },
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Hong_Kong",
-              "revisions": "https://es.wikipedia.org/wiki/Hong_Kong?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Hong_Kong?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Hong_Kong"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Hong_Kong",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Hong_Kong",
-              "edit": "https://es.wikipedia.org/wiki/Hong_Kong?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Hong_Kong"
-            }
-          },
-          "extract": "Hong Kong, oficialmente Región Administrativa Especial de Hong Kong de la República Popular China, es una de las dos regiones administrativas especiales que existen en la República Popular China, junto con Macao. Ubicado en Asia Oriental, el territorio está rodeado por el mar de la China Meridional en el sur y por China continental en el norte, y limita al oeste con Macao, en la orilla opuesta del delta del río de las Perlas. Posee una superficie total de 1104.4 km² divididos entre la isla de Hong Kong, Kowloon y los Nuevos Territorios.",
-          "extract_html": "<p><b>Hong Kong</b>, oficialmente <b>Región Administrativa Especial de Hong Kong de la República Popular China</b>, es una de las dos regiones administrativas especiales que existen en la República Popular China, junto con Macao. Ubicado en Asia Oriental, el territorio está rodeado por el mar de la China Meridional en el sur y por China continental en el norte, y limita al oeste con Macao, en la orilla opuesta del delta del río de las Perlas. Posee una superficie total de 1104.4 km² divididos entre la isla de Hong Kong, Kowloon y los Nuevos Territorios.</p>",
-          "normalizedtitle": "Hong Kong"
-        },
-        {
-          "type": "standard",
-          "title": "Gallus_gallus_domesticus",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Gallus gallus domesticus</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q780",
-          "titles": {
-            "canonical": "Gallus_gallus_domesticus",
-            "normalized": "Gallus gallus domesticus",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Gallus gallus domesticus</span></span>"
-          },
-          "pageid": 1409670,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Male_and_female_chicken_sitting_together.jpg/330px-Male_and_female_chicken_sitting_together.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/No._9_Girls_Kusakabe_Kimbei.jpg/330px-No._9_Girls_Kusakabe_Kimbei.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
             "width": 330,
             "height": 440
           },
           "originalimage": {
-            "source": "https://upload.wikimedia.org/wikipedia/commons/8/84/Male_and_female_chicken_sitting_together.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-            "width": 959,
-            "height": 1280
+            "source": "https://upload.wikimedia.org/wikipedia/commons/8/80/No._9_Girls_Kusakabe_Kimbei.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "width": 864,
+            "height": 1152
           },
           "lang": "es",
           "dir": "ltr",
-          "revision": "176890036",
-          "tid": "43365ccb-fff2-11f1-9703-c5a6d38a6f3c",
-          "timestamp": "2026-12-24T23:32:20Z",
-          "description": "subespecie de aves",
+          "revision": "176771305",
+          "tid": "941dc3bf-f90f-11f1-b47f-e3eda250b406",
+          "timestamp": "2026-12-16T05:14:33Z",
+          "description": "tener relaciones sexuales a cambio de un pago",
           "description_source": "central",
           "content_urls": {
             "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Gallus_gallus_domesticus",
-              "revisions": "https://es.wikipedia.org/wiki/Gallus_gallus_domesticus?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Gallus_gallus_domesticus?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Gallus_gallus_domesticus"
+              "page": "https://es.wikipedia.org/wiki/Prostituci%C3%B3n",
+              "revisions": "https://es.wikipedia.org/wiki/Prostituci%C3%B3n?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Prostituci%C3%B3n?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Prostituci%C3%B3n"
             },
             "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Gallus_gallus_domesticus",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Gallus_gallus_domesticus",
-              "edit": "https://es.wikipedia.org/wiki/Gallus_gallus_domesticus?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Gallus_gallus_domesticus"
+              "page": "https://es.wikipedia.org/wiki/Prostituci%C3%B3n",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Prostituci%C3%B3n",
+              "edit": "https://es.wikipedia.org/wiki/Prostituci%C3%B3n?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Prostituci%C3%B3n"
             }
           },
-          "extract": "El gallo y la gallina son la subespecie doméstica de la especie Gallus gallus, una especie de ave galliforme de la familia Phasianidae procedente del sudeste asiático. Los nombres comunes son: gallo, para el macho; gallina, para la hembra; pollo, para los subadultos y pollito, para las crías recién nacidas. Es el ave más numerosa del planeta, pues se calcula que el número de ejemplares supera los dieciséis mil millones.",
-          "extract_html": "<p>El <b>gallo</b> y la <b>gallina</b> son la subespecie doméstica de la especie <i>Gallus gallus</i>, una especie de ave galliforme de la familia Phasianidae procedente del sudeste asiático. Los nombres comunes son: <b>gallo</b>, para el macho; <b>gallina</b>, para la hembra; <b>pollo</b>, para los subadultos y <b>pollito</b>, para las crías recién nacidas. Es el ave más numerosa del planeta, pues se calcula que el número de ejemplares supera los dieciséis mil millones.</p>",
-          "normalizedtitle": "Gallus gallus domesticus"
+          "extract": "La prostitución es la práctica o negocio de mantener actividades sexuales con otras personas a cambio de dinero u otros beneficios económicos. La definición de «actividad sexual» varía, y es a menudo definida como una actividad que requiere contacto físico con el o la cliente. El requisito de que haya contacto físico crea también el riesgo de transmisión de infecciones o enfermedades. La prostitución es a veces descrita con los nombres de servicios sexuales, sexo por negocio o sexo por dinero. A veces es llamado de manera eufemística «la profesión más antigua del mundo». La prostitución es ejercida mayoritariamente por mujeres y niñas, mientras que los clientes son mayoritariamente hombres. También existe, en menor medida, la prostitución masculina, donde los clientes también son generalmente varones.",
+          "extract_html": "<p>La <b>prostitución</b> es la práctica o negocio de mantener actividades sexuales con otras personas a cambio de dinero u otros beneficios económicos. La definición de «actividad sexual» varía, y es a menudo definida como una actividad que requiere contacto físico con el o la cliente. El requisito de que haya contacto físico crea también el riesgo de transmisión de infecciones o enfermedades. La prostitución es a veces descrita con los nombres de servicios sexuales, sexo por negocio o sexo por dinero. A veces es llamado de manera eufemística «la profesión más antigua del mundo». La prostitución es ejercida mayoritariamente por mujeres y niñas, mientras que los clientes son mayoritariamente hombres. También existe, en menor medida, la prostitución masculina, donde los clientes también son generalmente varones.</p>",
+          "normalizedtitle": "Prostitución"
         },
         {
           "type": "standard",
-          "title": "Gripe_aviaria",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Gripe aviaria</span></span>",
+          "title": "Década_Infame",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Década Infame</span></span>",
           "namespace": {
             "id": 0,
             "text": ""
           },
-          "wikibase_item": "Q43987",
+          "wikibase_item": "Q3295615",
           "titles": {
-            "canonical": "Gripe_aviaria",
-            "normalized": "Gripe aviaria",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Gripe aviaria</span></span>"
+            "canonical": "Década_Infame",
+            "normalized": "Década Infame",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Década Infame</span></span>"
           },
-          "pageid": 48566,
+          "pageid": 48470,
           "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Influenza_A_-_late_passage.jpg/330px-Influenza_A_-_late_passage.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/PresidenttesDeLaDecadaInfame.png/330px-PresidenttesDeLaDecadaInfame.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
             "width": 330,
-            "height": 258
+            "height": 440
           },
           "originalimage": {
-            "source": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Influenza_A_-_late_passage.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-            "width": 2650,
-            "height": 2069
+            "source": "https://upload.wikimedia.org/wikipedia/commons/7/71/PresidenttesDeLaDecadaInfame.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "width": 1080,
+            "height": 1440
           },
           "lang": "es",
           "dir": "ltr",
-          "revision": "176625703",
-          "tid": "3f937f2d-f17e-11f1-b32b-e1eed912bb50",
-          "timestamp": "2026-12-06T14:06:36Z",
-          "description": "enfermedad infecciosa vírica que afecta a las aves",
+          "revision": "176283286",
+          "tid": "1e2ce125-df88-11f1-8fb3-308eed68b862",
+          "timestamp": "2026-11-13T17:31:54Z",
+          "description": "período de la historia argentina que comienza el 6 de septiembre de 1930 y finaliza el 4 de junio de 1943",
           "description_source": "central",
           "content_urls": {
             "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Gripe_aviaria",
-              "revisions": "https://es.wikipedia.org/wiki/Gripe_aviaria?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Gripe_aviaria?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Gripe_aviaria"
+              "page": "https://es.wikipedia.org/wiki/D%C3%A9cada_Infame",
+              "revisions": "https://es.wikipedia.org/wiki/D%C3%A9cada_Infame?action=history",
+              "edit": "https://es.wikipedia.org/wiki/D%C3%A9cada_Infame?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:D%C3%A9cada_Infame"
             },
             "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Gripe_aviaria",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Gripe_aviaria",
-              "edit": "https://es.wikipedia.org/wiki/Gripe_aviaria?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Gripe_aviaria"
+              "page": "https://es.wikipedia.org/wiki/D%C3%A9cada_Infame",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/D%C3%A9cada_Infame",
+              "edit": "https://es.wikipedia.org/wiki/D%C3%A9cada_Infame?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:D%C3%A9cada_Infame"
             }
           },
-          "extract": "La gripe aviaria o gripe aviar, también denominada como influenza aviar, gripe del pollo o gripe de los pájaros, designa a una enfermedad infecciosa vírica que afecta a las aves, aunque tiene suficiente potencial como para infectar a distintas especies de mamíferos, incluidos el ser humano, el cerdo y el gato doméstico. Fue identificada por primera vez en Italia a finales del siglo XIX y hasta la fecha se ha manifestado en diversas partes del mundo.",
-          "extract_html": "<p>La <b>gripe aviaria</b> o <b>gripe aviar</b>, también denominada como <b>influenza aviar</b>, <b>gripe del pollo</b> o <b>gripe de los pájaros</b>, designa a una enfermedad infecciosa vírica que afecta a las aves, aunque tiene suficiente potencial como para infectar a distintas especies de mamíferos, incluidos el ser humano, el cerdo y el gato doméstico. Fue identificada por primera vez en Italia a finales del siglo <span style=\"text-transform:lowercase\">XIX</span> y hasta la fecha se ha manifestado en diversas partes del mundo.</p>",
-          "normalizedtitle": "Gripe aviaria"
+          "extract": "La Década Infame fue un período de la historia de la Argentina que comenzó el 6 de septiembre de 1930 con el golpe de Estado cívico-militar que derrocó al presidente radical Hipólito Yrigoyen, y finalizó el 4 de junio de 1943 con el golpe de Estado militar que derrocó al presidente conservador Ramón S. Castillo.",
+          "extract_html": "<p>La <b>Década Infame</b> fue un período de la historia de la Argentina que comenzó el 6 de septiembre de 1930 con el golpe de Estado cívico-militar que derrocó al presidente radical Hipólito Yrigoyen, y finalizó el 4 de junio de 1943 con el golpe de Estado militar que derrocó al presidente conservador Ramón S. Castillo.</p>",
+          "normalizedtitle": "Década Infame"
         }
       ],
-      "year": 1997
+      "year": 1954
+    },
+    {
+      "text": "Becky Hammon se convirtió en la primera mujer entrenadora en la historia de la NBA, tras hacerse cargo de su equipo San Antonio Spurs por la expulsión del entrenador Gregg Popovich en un partido contra los Lakers.",
+      "pages": [
+        {
+          "type": "standard",
+          "title": "Becky_Hammon",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Becky Hammon</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q240690",
+          "titles": {
+            "canonical": "Becky_Hammon",
+            "normalized": "Becky Hammon",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Becky Hammon</span></span>"
+          },
+          "pageid": 3378078,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Becky_Hammon_%28bolshoisport%29_4.JPG/330px-Becky_Hammon_%28bolshoisport%29_4.JPG?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 495
+          },
+          "originalimage": {
+            "source": "https://upload.wikimedia.org/wikipedia/commons/9/98/Becky_Hammon_%28bolshoisport%29_4.JPG?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "width": 1664,
+            "height": 2496
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "174564679",
+          "tid": "3398e697-8976-11f1-8c22-0051363f803e",
+          "timestamp": "2026-07-27T04:46:59Z",
+          "description": "baloncestista de Estados Unidos",
+          "description_source": "central",
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Becky_Hammon",
+              "revisions": "https://es.wikipedia.org/wiki/Becky_Hammon?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Becky_Hammon?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Becky_Hammon"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Becky_Hammon",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Becky_Hammon",
+              "edit": "https://es.wikipedia.org/wiki/Becky_Hammon?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Becky_Hammon"
+            }
+          },
+          "extract": "Rebecca Lynn «Becky» Hammon es una entrenadora y exjugadora profesional de baloncesto estadounidense nacionalizada rusa, que actualmente entrena a Las Vegas Aces de la WNBA. Con 1,68 metros de altura, pasó la mayor parte de su carrera en la posición de base, destacando por su habilidad para las asistencias y su porcentaje en la línea de tiros libres.",
+          "extract_html": "<p><b>Rebecca Lynn «Becky» Hammon</b> es una entrenadora y exjugadora profesional de baloncesto estadounidense nacionalizada rusa, que actualmente entrena a Las Vegas Aces de la WNBA. Con 1,68 metros de altura, pasó la mayor parte de su carrera en la posición de base, destacando por su habilidad para las asistencias y su porcentaje en la línea de tiros libres.</p>",
+          "normalizedtitle": "Becky Hammon"
+        },
+        {
+          "type": "standard",
+          "title": "National_Basketball_Association",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">National Basketball Association</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q155223",
+          "titles": {
+            "canonical": "National_Basketball_Association",
+            "normalized": "National Basketball Association",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">National Basketball Association</span></span>"
+          },
+          "pageid": 75919,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/National_Basketball_Association_logo_2017-present.svg/langes-330px-National_Basketball_Association_logo_2017-present.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 750
+          },
+          "originalimage": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/National_Basketball_Association_logo_2017-present.svg/langes-960px-National_Basketball_Association_logo_2017-present.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 915,
+            "height": 2079
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "176867296",
+          "tid": "3358332a-fe9b-11f1-ad80-996b7ef9162d",
+          "timestamp": "2026-12-23T06:36:36Z",
+          "description": "liga principal de baloncesto profesional en los Estados Unidos y Canadá",
+          "description_source": "central",
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/National_Basketball_Association",
+              "revisions": "https://es.wikipedia.org/wiki/National_Basketball_Association?action=history",
+              "edit": "https://es.wikipedia.org/wiki/National_Basketball_Association?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:National_Basketball_Association"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/National_Basketball_Association",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/National_Basketball_Association",
+              "edit": "https://es.wikipedia.org/wiki/National_Basketball_Association?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:National_Basketball_Association"
+            }
+          },
+          "extract": "La National Basketball Association más conocida simplemente por sus siglas (NBA) es una liga privada de baloncesto profesional que se disputa en Estados Unidos desde 1949, cuando se fusionaron las ligas profesionales National Basketball League y la Basketball Association of America. Al ser una entidad privada, no depende oficialmente de la Federación estadounidense de baloncesto. Los jugadores de la NBA están autorizados a competir internacionalmente tras un acuerdo especial a tres bandas firmado en 1989 entre la Federación Internacional de Baloncesto (FIBA) —máximo organismo a nivel mundial—, la propia NBA y la Federación estadounidense.",
+          "extract_html": "<p>La <b>National Basketball Association</b> más conocida simplemente por sus siglas (<b>NBA</b>) es una liga privada de baloncesto profesional que se disputa en Estados Unidos desde 1949, cuando se fusionaron las ligas profesionales National Basketball League y la Basketball Association of America. Al ser una entidad privada, no depende oficialmente de la Federación estadounidense de baloncesto. Los jugadores de la NBA están autorizados a competir internacionalmente tras un acuerdo especial a tres bandas firmado en 1989 entre la Federación Internacional de Baloncesto (FIBA) —máximo organismo a nivel mundial—, la propia NBA y la Federación estadounidense.</p>",
+          "normalizedtitle": "National Basketball Association"
+        },
+        {
+          "type": "standard",
+          "title": "San_Antonio_Spurs",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">San Antonio Spurs</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q159729",
+          "titles": {
+            "canonical": "San_Antonio_Spurs",
+            "normalized": "San Antonio Spurs",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">San Antonio Spurs</span></span>"
+          },
+          "pageid": 77085,
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "176928010",
+          "tid": "74fa2d9b-0253-11f2-8094-2438e50f03c5",
+          "timestamp": "2026-12-28T00:13:07Z",
+          "description": "equipo profesional de baloncesto estadounidense de la NBA",
+          "description_source": "central",
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/San_Antonio_Spurs",
+              "revisions": "https://es.wikipedia.org/wiki/San_Antonio_Spurs?action=history",
+              "edit": "https://es.wikipedia.org/wiki/San_Antonio_Spurs?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:San_Antonio_Spurs"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/San_Antonio_Spurs",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/San_Antonio_Spurs",
+              "edit": "https://es.wikipedia.org/wiki/San_Antonio_Spurs?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:San_Antonio_Spurs"
+            }
+          },
+          "extract": "Los San Antonio Spurs son un equipo profesional de baloncesto de los Estados Unidos con sede en San Antonio, Texas. Compiten en la División Suroeste de la Conferencia Oeste de la National Basketball Association (NBA) y disputan sus partidos como locales en el Frost Bank Center.",
+          "extract_html": "<p>Los <b>San Antonio Spurs</b> son un equipo profesional de baloncesto de los Estados Unidos con sede en San Antonio, Texas. Compiten en la División Suroeste de la Conferencia Oeste de la National Basketball Association (NBA) y disputan sus partidos como locales en el Frost Bank Center.</p>",
+          "normalizedtitle": "San Antonio Spurs"
+        },
+        {
+          "type": "standard",
+          "title": "Gregg_Popovich",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Gregg Popovich</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q456730",
+          "titles": {
+            "canonical": "Gregg_Popovich",
+            "normalized": "Gregg Popovich",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Gregg Popovich</span></span>"
+          },
+          "pageid": 781359,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Gregg_Popovich_speaks_at_the_White_House_2015-01-12_%28cropped%29.jpg/330px-Gregg_Popovich_speaks_at_the_White_House_2015-01-12_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 461
+          },
+          "originalimage": {
+            "source": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Gregg_Popovich_speaks_at_the_White_House_2015-01-12_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "width": 1027,
+            "height": 1434
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "175513855",
+          "tid": "5eab90a2-b85c-11f1-9143-63c98813f29c",
+          "timestamp": "2026-09-24T21:10:29Z",
+          "description": "baloncestista de Estados Unidos",
+          "description_source": "central",
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Gregg_Popovich",
+              "revisions": "https://es.wikipedia.org/wiki/Gregg_Popovich?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Gregg_Popovich?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Gregg_Popovich"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Gregg_Popovich",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Gregg_Popovich",
+              "edit": "https://es.wikipedia.org/wiki/Gregg_Popovich?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Gregg_Popovich"
+            }
+          },
+          "extract": "Gregg Charles Popovich es un exentrenador de baloncesto y dirigente deportivo estadounidense. Ha sido el entrenador principal de los San Antonio Spurs de la NBA desde 1996 hasta la finalización de la temporada 2024-25. Con los Spurs ha conseguido cinco campeonatos y con la selección de baloncesto de Estados Unidos una medalla de oro olímpica en Tokio 2020. Además, desde marzo de 2022, es el entrenador con más victorias en la historia de la NBA. Tras dejar los banquillos, ejerce como presidente de operaciones de baloncesto del equipo.",
+          "extract_html": "<p><b>Gregg Charles Popovich</b> es un exentrenador de baloncesto y dirigente deportivo estadounidense. Ha sido el entrenador principal de los San Antonio Spurs de la NBA desde 1996 hasta la finalización de la temporada 2024-25. Con los <i>Spurs</i> ha conseguido cinco campeonatos y con la selección de baloncesto de Estados Unidos una medalla de oro olímpica en Tokio 2020. Además, desde marzo de 2022, es el entrenador con más victorias en la historia de la NBA. Tras dejar los banquillos, ejerce como presidente de operaciones de baloncesto del equipo.</p>",
+          "normalizedtitle": "Gregg Popovich"
+        },
+        {
+          "type": "standard",
+          "title": "Los_Angeles_Lakers",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Los Angeles Lakers</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q121783",
+          "titles": {
+            "canonical": "Los_Angeles_Lakers",
+            "normalized": "Los Angeles Lakers",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Los Angeles Lakers</span></span>"
+          },
+          "pageid": 76908,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Los_Angeles_Lakers_logo.svg/langes-330px-Los_Angeles_Lakers_logo.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 204
+          },
+          "originalimage": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Los_Angeles_Lakers_logo.svg/langes-330px-Los_Angeles_Lakers_logo.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 291,
+            "height": 180
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "176930771",
+          "tid": "7c7cfe11-0272-11f2-852d-07b12b1026fb",
+          "timestamp": "2026-12-28T03:55:14Z",
+          "description": "equipo profesional de baloncesto estadounidense de la NBA",
+          "description_source": "central",
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Los_Angeles_Lakers",
+              "revisions": "https://es.wikipedia.org/wiki/Los_Angeles_Lakers?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Los_Angeles_Lakers?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Los_Angeles_Lakers"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Los_Angeles_Lakers",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Los_Angeles_Lakers",
+              "edit": "https://es.wikipedia.org/wiki/Los_Angeles_Lakers?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Los_Angeles_Lakers"
+            }
+          },
+          "extract": "Los Angeles Lakers son un equipo profesional de baloncesto de los Estados Unidos con sede en Los Ángeles, California. Compiten en la División Pacífico de la Conferencia Oeste de la National Basketball Association (NBA) y disputan sus partidos como locales en el Crypto.com Arena, ubicado en el downtown de la ciudad.",
+          "extract_html": "<p><b>Los Angeles Lakers</b> son un equipo profesional de baloncesto de los Estados Unidos con sede en Los Ángeles, California. Compiten en la División Pacífico de la Conferencia Oeste de la National Basketball Association (NBA) y disputan sus partidos como locales en el Crypto.com Arena, ubicado en el downtown de la ciudad.</p>",
+          "normalizedtitle": "Los Angeles Lakers"
+        }
+      ],
+      "year": 2020
+    },
+    {
+      "text": "el Comité de Salud Municipal de la ciudad de Wuhan emitió un \"aviso urgente por tratamiento de neumonía de causa desconocida\".",
+      "pages": [
+        {
+          "type": "standard",
+          "title": "Wuhan",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Wuhan</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q11746",
+          "titles": {
+            "canonical": "Wuhan",
+            "normalized": "Wuhan",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Wuhan</span></span>"
+          },
+          "pageid": 125930,
+          "thumbnail": {
+            "source": "https://upload.wikimedia.org/wikipedia/commons/5/56/Wuhan_montage.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "width": 280,
+            "height": 382
+          },
+          "originalimage": {
+            "source": "https://upload.wikimedia.org/wikipedia/commons/5/56/Wuhan_montage.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "width": 280,
+            "height": 382
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "174549989",
+          "tid": "692ec6c6-88bf-11f1-937b-be52a3fa63e4",
+          "timestamp": "2026-07-26T06:58:31Z",
+          "description": "ciudad en China, capital de Hubei",
+          "description_source": "central",
+          "coordinates": {
+            "lat": 30.595,
+            "lon": 114.2975
+          },
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Wuhan",
+              "revisions": "https://es.wikipedia.org/wiki/Wuhan?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Wuhan?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Wuhan"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Wuhan",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Wuhan",
+              "edit": "https://es.wikipedia.org/wiki/Wuhan?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Wuhan"
+            }
+          },
+          "extract": "Wuhan es la capital de la provincia de Hubei y la ciudad más poblada en la zona central de la República Popular China. Está localizada en la confluencia de los ríos Yangtsé y Han. Tiene una población aproximada de 11 millones de habitantes en un área de 8467 km² cuando se incluye el área metropolitana.",
+          "extract_html": "<p><b>Wuhan</b> es la capital de la provincia de Hubei y la ciudad más poblada en la zona central de la República Popular China. Está localizada en la confluencia de los ríos Yangtsé y Han. Tiene una población aproximada de <span>11 millones</span> de habitantes en un área de <span>8467 km²</span> cuando se incluye el área metropolitana.</p>",
+          "normalizedtitle": "Wuhan"
+        }
+      ],
+      "year": 2019
+    },
+    {
+      "text": "Samoa suprime el día del calendario, de manera que pueda adelantar 24 husos horarios, pasando de UTC-11 a UTC+13.",
+      "pages": [
+        {
+          "type": "standard",
+          "title": "Samoa",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Samoa</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q683",
+          "titles": {
+            "canonical": "Samoa",
+            "normalized": "Samoa",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Samoa</span></span>"
+          },
+          "pageid": 28452,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Flag_of_Samoa.svg/langes-330px-Flag_of_Samoa.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 165
+          },
+          "originalimage": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Flag_of_Samoa.svg/langes-1280px-Flag_of_Samoa.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 1200,
+            "height": 600
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "176573280",
+          "tid": "27d5a7f6-eeb5-11f1-94ea-5cb061468774",
+          "timestamp": "2026-12-03T01:02:05Z",
+          "description": "país insular de Oceanía",
+          "description_source": "central",
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Samoa",
+              "revisions": "https://es.wikipedia.org/wiki/Samoa?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Samoa?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Samoa"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Samoa",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Samoa",
+              "edit": "https://es.wikipedia.org/wiki/Samoa?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Samoa"
+            }
+          },
+          "extract": "Samoa, oficialmente Estado Independiente de Samoa, es un país soberano insular de Oceanía integrado dentro de la Polinesia. Su capital y ciudad más poblada es Apia, en la isla de Upolu.",
+          "extract_html": "<p><b>Samoa</b>, oficialmente <b>Estado Independiente de Samoa</b>, es un país soberano insular de Oceanía integrado dentro de la Polinesia. Su capital y ciudad más poblada es Apia, en la isla de Upolu.</p>",
+          "normalizedtitle": "Samoa"
+        },
+        {
+          "type": "standard",
+          "title": "Huso_horario",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Huso horario</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q12143",
+          "titles": {
+            "canonical": "Huso_horario",
+            "normalized": "Huso horario",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Huso horario</span></span>"
+          },
+          "pageid": 618462,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/World_Time_Zones_Map.svg/langes-330px-World_Time_Zones_Map.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 179
+          },
+          "originalimage": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/World_Time_Zones_Map.svg/langes-1920px-World_Time_Zones_Map.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 1789,
+            "height": 970
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "176813407",
+          "tid": "45686aa9-fb63-11f1-9290-991b7f1ed9c8",
+          "timestamp": "2026-12-19T04:18:41Z",
+          "description": "cada una de las áreas en que se divide la Tierra y en las que suele regir un mismo horario",
+          "description_source": "central",
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Huso_horario",
+              "revisions": "https://es.wikipedia.org/wiki/Huso_horario?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Huso_horario?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Huso_horario"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Huso_horario",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Huso_horario",
+              "edit": "https://es.wikipedia.org/wiki/Huso_horario?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Huso_horario"
+            }
+          },
+          "extract": "Un huso horario es cada una de las franjas geográficas virtuales, orientadas de norte a sur, limitadas por meridianos igualmente espaciados, en las que se divide un planeta y en las que suele regir una misma hora oficial. Esta hora se construye sumando o restando un número entero de horas respecto a un estándar de tiempo. En la Tierra, hay 24 husos con una amplitud de 15 grados medidos en el sentido de la longitud, que es el ángulo que la Tierra rota en una hora. La hora se calcula a partir del Tiempo Universal Coordinado (UTC).",
+          "extract_html": "<p>Un <b>huso horario</b> es cada una de las franjas geográficas virtuales, orientadas de norte a sur, limitadas por meridianos igualmente espaciados, en las que se divide un planeta y en las que suele regir una misma hora oficial. Esta hora se construye sumando o restando un número entero de horas respecto a un estándar de tiempo. En la Tierra, hay 24 husos con una amplitud de 15 grados medidos en el sentido de la longitud, que es el ángulo que la Tierra rota en una hora. La hora se calcula a partir del Tiempo Universal Coordinado (UTC).</p>",
+          "normalizedtitle": "Huso horario"
+        }
+      ],
+      "year": 2011
+    },
+    {
+      "text": "en Irán el pueblo toma las calles del país para repudiar los actos violentos protagonizados por grupos el 27 de diciembre y manifestar su apoyo a la República Islámica y al Líder de la Revolución Islámica, el ayatolá Seyed Ali Jamenei.",
+      "pages": [
+        {
+          "type": "standard",
+          "title": "27_de_diciembre",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">27 de diciembre</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q2800",
+          "titles": {
+            "canonical": "27_de_diciembre",
+            "normalized": "27 de diciembre",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">27 de diciembre</span></span>"
+          },
+          "pageid": 4381,
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "176932178",
+          "tid": "d17d3c9d-0293-11f2-8b0c-11131a02a744",
+          "timestamp": "2026-12-28T07:53:50Z",
+          "description": "fecha",
+          "description_source": "central",
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/27_de_diciembre",
+              "revisions": "https://es.wikipedia.org/wiki/27_de_diciembre?action=history",
+              "edit": "https://es.wikipedia.org/wiki/27_de_diciembre?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:27_de_diciembre"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/27_de_diciembre",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/27_de_diciembre",
+              "edit": "https://es.wikipedia.org/wiki/27_de_diciembre?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:27_de_diciembre"
+            }
+          },
+          "extract": "El 27 de diciembre es el 361.º día del año en el calendario gregoriano y el 362.º en los años bisiestos. Quedan 4 días para finalizar el año.",
+          "extract_html": "<p>El <b>27 de diciembre</b> es el 361.º día del año en el calendario gregoriano y el 362.º en los años bisiestos. Quedan 4 días para finalizar el año.</p>",
+          "normalizedtitle": "27 de diciembre"
+        }
+      ],
+      "year": 2009
     }
   ]
 }
