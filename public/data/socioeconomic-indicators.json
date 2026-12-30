@@ -1,5 +1,5 @@
 {
-  "snapshotDate": "2026-12-29",
+  "snapshotDate": "2026-12-30",
   "referenceLabel": "Fotografía inicial · 30 de noviembre de 2026",
   "indicators": [
     {
@@ -3950,7 +3950,7 @@
         "scheduleNote": "Publicación mensual del SEPE"
       },
       "period": "Noviembre de 2026",
-      "publishedAt": "2026-12-29",
+      "publishedAt": "2026-12-30",
       "observations": [
         {
           "period": "Agosto de 2026",
@@ -6955,7 +6955,7 @@
         "scheduleNote": "Avances y revisiones trimestrales"
       },
       "period": "2026 T1–T3 acumulado",
-      "publishedAt": "2026-12-29",
+      "publishedAt": "2026-12-30",
       "observations": [
         {
           "period": "2000",
@@ -7946,7 +7946,7 @@
       "name": "IPC general · Inflación",
       "unit": "% interanual",
       "frequency": "Mensual",
-      "value": 4,
+      "value": 3.5,
       "previousValue": null,
       "status": "verificado",
       "sourceName": "INE · IPC",
@@ -7963,8 +7963,8 @@
         "nextWindow": "Indicador adelantado a finales de diciembre; definitivo en enero de 2027",
         "scheduleNote": "Publicación mensual del IPC"
       },
-      "period": "noviembre de 2026",
-      "publishedAt": "2026-10-31",
+      "period": "diciembre de 2026",
+      "publishedAt": "2026-12-01",
       "latestMonthly": {
         "period": "Noviembre de 2026",
         "value": -0.6,
@@ -8559,6 +8559,16 @@
           "ingestedAt": "2026-12-24T10:53:10.217Z",
           "revised": false,
           "statisticalChangeAt": "2026-10-31"
+        },
+        {
+          "period": "diciembre de 2026",
+          "value": 3.5,
+          "publishedAt": "2026-12-01",
+          "officialPublishedAt": "2026-12-01",
+          "provisional": false,
+          "ingestedAt": "2026-12-30T14:24:58.092Z",
+          "revised": false,
+          "statisticalChangeAt": "2026-12-01"
         }
       ],
       "description": "Mide la evolución media de los precios que pagan los hogares por una cesta de bienes y servicios.",
@@ -9537,13 +9547,13 @@
       "name": "Personas pensionistas",
       "unit": "personas",
       "frequency": "Mensual",
-      "value": 9555064,
+      "value": 9577317,
       "previousValue": null,
       "status": "verificado",
       "sourceName": "Seguridad Social",
       "sourceUrl": "https://www.seg-social.es/wps/wcm/connect/wss/a59fc4a1-faa7-48dd-9a0e-a20302891ae3/PTAS202610.pdf",
-      "period": "Pensionistas en alta a 1 de noviembre de 2026",
-      "publishedAt": "2026-11-30",
+      "period": "Pensionistas en alta a 1 de diciembre de 2026",
+      "publishedAt": "2026-12-30",
       "observations": [
         {
           "period": "Pensionistas en alta a 1 de noviembre de 2026",
@@ -9552,6 +9562,17 @@
           "provisional": false,
           "ingestedAt": "2026-11-30",
           "officialPublishedAt": "2026-11-30"
+        },
+        {
+          "period": "Pensionistas en alta a 1 de diciembre de 2026",
+          "value": 9577317,
+          "publishedAt": "2026-12-30",
+          "officialPublishedAt": "2026-12-30",
+          "provisional": false,
+          "sourceUrl": "https://www.seg-social.es/wps/wcm/connect/wss/a59fc4a1-faa7-48dd-9a0e-a20302891ae3/PTAS202612.pdf?MOD=AJPERES&CONVERT_TO=linktext&CACHEID=ROOTWORKSPACE.Z18_81D21J401P5L40QTIT61G41000-a59fc4a1-faa7-48dd-9a0e-a20302891ae3-qb5ydxJ",
+          "ingestedAt": "2026-12-30T14:24:58.093Z",
+          "revised": false,
+          "statisticalChangeAt": "2026-12-30"
         }
       ],
       "query": {
