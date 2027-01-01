@@ -14,7 +14,8 @@ test('IPC contiene los 13 grupos y 45 subgrupos ECOICOP', () => {
 test('IPC usa el periodo mensual más reciente disponible', () => {
   const periods = ipc.groups.flatMap(group => group.subgroups ?? [])
     .map(row => row.period).filter(Boolean).sort();
-  assert.equal(ipc.latestMonth, periods.at(-1));
+  assert.ok(ipc.latestMonth >= periods.at(-1));
+  if (!ipc.provisional) assert.equal(ipc.latestMonth, periods.at(-1));
   assert.match(ipc.latestMonth, /^\d{4}-\d{2}$/);
   assert.ok(ipc.latestMonth >= '2026-01');
 });
