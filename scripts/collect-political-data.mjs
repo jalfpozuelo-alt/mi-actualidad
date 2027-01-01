@@ -11,6 +11,18 @@ const writeStatus=(stage,label,progress,extra={})=>fs.writeFile(S,JSON.stringify
 const norm=value=>String(value||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/\([^)]*\)/g,'').replace(/\b(mr|ms|mrs)\b/gi,'').replace(/[^a-z]/gi,'').toLowerCase();
 const personName=value=>String(value).replace(/\([^)]*\)/g,'').replace(/^(Mr|Ms|Mrs)\s+/i,'').replace(/\s+/g,' ').trim().split(' ').map(word=>word ? word[0].toUpperCase()+word.slice(1).toLowerCase() : word).join(' ');
 const value=(x,...keys)=>keys.map(k=>x?.[k]).find(v=>typeof v==='string'&&v.trim());
+const fetchWithRetry=async(url,options={},attempts=3)=>{
+  let last;
+  for(let attempt=1;attempt<=attempts;attempt++){
+    try{
+      const response=await fetch(url,{...options,signal:AbortSignal.timeout(20000)});
+      if(response.ok) return response;
+      last=new Error(`HTTP ${response.status}`);
+    }catch(error){last=error;}
+    if(attempt<attempts) await new Promise(resolve=>setTimeout(resolve,attempt*2000));
+  }
+  throw last;
+};
 
 async function extractGovernments(){
   const response=await fetch(GOV,{signal:AbortSignal.timeout(30000),headers:{accept:'application/pdf','user-agent':'mi-actualidad-political-collector/1.0'}});
@@ -63,8 +75,17 @@ governments.verifiedAt=now;
 governments.updateStatus={stage:'completed',label:changed?`${changed} cambios detectados; pendientes de clasificar`:'Los 27 gobiernos coinciden con el directorio oficial',progress:100,pending:governments.governments.filter(g=>g.status!=='validated').length,checkedAt:now,changed,source:GOV};
 
 await writeStatus('parliament','Actualizando Parlamento Europeo: descargando eurodiputados actuales…',55,{governmentsChanged:changed});
-const response=await fetch(EP,{signal:AbortSignal.timeout(20000),headers:{accept:'application/ld+json,application/json','user-agent':'mi-actualidad-political-collector/1.0'}});
-if(!response.ok) throw Error(`API del Parlamento HTTP ${response.status}`);
+let response;
+try {
+  response=await fetchWithRetry(EP,{headers:{accept:'application/ld+json,application/json','user-agent':'mi-actualidad-political-collector/1.0'}});
+} catch(error) {
+  const reason=error instanceof Error?error.message:String(error);
+  governments.updateStatus={stage:'partial',label:'Gobiernos actualizados; Parlamento temporalmente no disponible',progress:100,pending:governments.governments.filter(g=>g.status!=='validated').length,checkedAt:now,changed,source:GOV,parliamentStatus:'unavailable',parliamentError:reason};
+  await fs.writeFile(G,JSON.stringify(governments,null,2)+'\n');
+  await writeStatus('completed','Gobiernos actualizados; se conserva el último Parlamento válido',100,{governmentsChanged:changed,parliamentStatus:'unavailable',reason});
+  console.warn(JSON.stringify({governments:27,governmentsChanged:changed,parliamentStatus:'unavailable',reason}));
+  process.exit(0);
+}
 const payload=await response.json();
 const meps=Array.isArray(payload)?payload:(payload.data||payload['@graph']||payload.member||payload.items||[]);
 if(!meps.length) throw Error('La API del Parlamento no devolvió eurodiputados');
