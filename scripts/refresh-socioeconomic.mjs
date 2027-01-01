@@ -695,6 +695,18 @@ for (const id of ["pib-real", "pib-tasa-interanual"]) {
     item.publishedAt = accumulated.publishedAt;
   }
 }
+const ipc = merged.indicators.find((indicator) => indicator.id === "ipc-general");
+if (ipc) {
+  const annual = (ipc.observations || []).filter((row) => /^\d{4}$/.test(String(row.period)));
+  if (annual.length) {
+    ipc.historicalCoverage = {
+      ...(ipc.historicalCoverage || {}),
+      first: String(annual[0].period),
+      last: String(annual.at(-1).period),
+      observations: annual.length,
+    };
+  }
+}
 await fs.writeFile(DATA, JSON.stringify(merged, null, 2) + "\n");
 if (errors.length) console.warn(JSON.stringify({ checked, errors }, null, 2));
 console.log(
