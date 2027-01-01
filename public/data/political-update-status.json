@@ -1,8 +1,9 @@
 {
   "stage": "completed",
-  "label": "Actualización política completada",
+  "label": "Gobiernos actualizados; se conserva el último Parlamento válido",
   "progress": 100,
-  "updatedAt": "2026-12-27T12:10:38.620Z",
+  "updatedAt": "2027-01-01T18:28:07.251Z",
   "governmentsChanged": 0,
-  "meps": 717
+  "parliamentStatus": "unavailable",
+  "reason": "HTTP 503"
 }
