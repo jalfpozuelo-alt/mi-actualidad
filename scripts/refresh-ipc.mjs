@@ -58,7 +58,9 @@ async function pressSummaryLatest(){
       const core=num(/inflaci[oó]n subyacente[^%]{0,180}?([+-]?\d+(?:[,.]\d+)?)\s*%/i);
       if(yearly!==null||monthly!==null){
         const dateMatch=html.match(/(?:publicado|fecha de publicación|published)[^0-9]{0,40}(\d{1,2})[\/-](\d{1,2})[\/-](\d{4})/i);
-        const publishedAt=dateMatch?`${dateMatch[3]}-${String(dateMatch[2]).padStart(2,'0')}-${String(dateMatch[1]).padStart(2,'0')}`:null;
+        const textualDate=html.match(/(\d{1,2})\s+de\s+(enero|febrero|marzo|abril|mayo|junio|julio|agosto|septiembre|octubre|noviembre|diciembre)\s+de\s+(\d{4})/i);
+        const monthNames=['enero','febrero','marzo','abril','mayo','junio','julio','agosto','septiembre','octubre','noviembre','diciembre'];
+        const publishedAt=dateMatch?`${dateMatch[3]}-${String(dateMatch[2]).padStart(2,'0')}-${String(dateMatch[1]).padStart(2,'0')}`:textualDate?`${textualDate[3]}-${String(monthNames.indexOf(textualDate[2].toLowerCase())+1).padStart(2,'0')}-${String(textualDate[1]).padStart(2,'0')}`:null;
         return {month:`${d.getUTCFullYear()}-${mm}`,yearly,monthly,core,publishedAt,provisional:prefix==='adIPC'};
       }
     }
