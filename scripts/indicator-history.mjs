@@ -39,7 +39,17 @@ export function mergeIndicatorObservations(indicator, incoming) {
   });
   if (observations.length < existing.length) throw new Error(`La actualización reduciría el histórico de ${indicator.id}`);
   const latest = observations.at(-1);
-  return latest ? { ...indicator, value: latest.value, period: latest.period, publishedAt: latest.publishedAt, observations } : { ...indicator, observations };
+  const updated = latest ? { ...indicator, value: latest.value, period: latest.period, publishedAt: latest.publishedAt, observations } : { ...indicator, observations };
+  if (observations.length) {
+    const periods = observations.map(item => String(item.period));
+    updated.historicalCoverage = {
+      ...(indicator.historicalCoverage || {}),
+      first: periods[0],
+      last: periods.at(-1),
+      observations: periods.length,
+    };
+  }
+  return updated;
 }
 
 export function mergeIndicatorDataset(dataset, incomingById) {
