@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-12-31T13:31:07.198Z",
+  "generatedAt": "2027-01-01T08:18:23.394Z",
   "stats": {
     "googleAttempts": 0,
     "googleSuccess": 0,
     "googleErrors": 0,
     "googleHttpErrors": 0,
     "googleInvalidResponses": 0,
-    "myMemoryAttempts": 87,
-    "myMemorySuccess": 82,
+    "myMemoryAttempts": 79,
+    "myMemorySuccess": 74,
     "myMemoryErrors": 0,
     "myMemoryHttpErrors": 0,
-    "myMemoryInvalidResponses": 11,
+    "myMemoryInvalidResponses": 10,
     "nhkAttempts": 6,
     "nhkSuccess": 6,
     "nhkErrors": 0,
@@ -20,13 +20,13 @@
       "response": true,
       "titles": 7,
       "dates": [
-        "2026-12-31T11:11:09.000Z",
-        "2026-12-31T07:28:38.000Z",
-        "2026-12-31T13:20:29.000Z",
-        "2026-12-31T10:01:54.000Z",
-        "2026-12-31T08:54:00.000Z",
-        "2026-12-31T05:44:00.000Z",
-        "2026-12-31T12:04:50.000Z"
+        "2027-01-01T07:46:52.000Z",
+        "2027-01-01T07:31:00.000Z",
+        "2027-01-01T04:10:16.000Z",
+        "2027-01-01T07:13:15.000Z",
+        "2027-01-01T06:13:22.000Z",
+        "2027-01-01T06:56:31.000Z",
+        "2027-01-01T06:01:14.000Z"
       ]
     },
     "diagnostics": [
@@ -62,6 +62,6 @@
       }
     ]
   },
-  "publishedStories": 29,
+  "publishedStories": 31,
   "untranslated": []
 }

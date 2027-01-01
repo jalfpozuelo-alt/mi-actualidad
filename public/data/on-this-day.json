@@ -1,547 +1,187 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "source": "Wikimedia",
   "items": [
     {
-      "text": "Pius Ncube, arzobispo zimbabuense.",
-      "pages": [
-        {
-          "type": "standard",
-          "title": "Zimbabue",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Zimbabue</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q954",
-          "titles": {
-            "canonical": "Zimbabue",
-            "normalized": "Zimbabue",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Zimbabue</span></span>"
-          },
-          "pageid": 889179,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Flag_of_Zimbabwe.svg/langes-330px-Flag_of_Zimbabwe.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 165
-          },
-          "originalimage": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Flag_of_Zimbabwe.svg/langes-1280px-Flag_of_Zimbabwe.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 1200,
-            "height": 600
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "176757791",
-          "tid": "1fdf15a3-f86e-11f1-b2df-c27151b02ea4",
-          "timestamp": "2026-12-15T09:58:49Z",
-          "description": "país de África Oriental",
-          "description_source": "central",
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Zimbabue",
-              "revisions": "https://es.wikipedia.org/wiki/Zimbabue?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Zimbabue?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Zimbabue"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Zimbabue",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Zimbabue",
-              "edit": "https://es.wikipedia.org/wiki/Zimbabue?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Zimbabue"
-            }
-          },
-          "extract": "Zimbabue, oficialmente República de Zimbabue ,\nes un país sin litoral situado en el sudeste de África, entre el río Zambeze, las cataratas Victoria y el río Limpopo. Limita al oeste con Botsuana, al norte con Zambia, al sur con Sudáfrica y al este con Mozambique.",
-          "extract_html": "<p><b>Zimbabue</b>, oficialmente <b>República de Zimbabue</b> ,\nes un país sin litoral situado en el sudeste de África, entre el río Zambeze, las cataratas Victoria y el río Limpopo. Limita al oeste con Botsuana, al norte con Zambia, al sur con Sudáfrica y al este con Mozambique.</p>",
-          "normalizedtitle": "Zimbabue"
-        }
-      ],
-      "year": 1946
+      "text": "Bulgaria adopta oficialmente el euro, convirtiéndose en el 21.er país de la eurozona.",
+      "pages": [],
+      "year": 2026
     },
     {
-      "text": "en Seúl (Corea del Sur) el Tribunal del Distrito Oeste de Seúl emite una orden de arresto contra el presidente suspendido Suk‑yeol YOON por haber declarado la ley marcial.",
+      "text": "en Crans-Montana (Suiza) un incendio en un bar durante las celebraciones de Nochevieja mata a 41 personas y hiere a otras 116.",
       "pages": [
         {
           "type": "standard",
-          "title": "Yoon_Suk-yeol",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Yoon Suk-yeol</span></span>",
+          "title": "Crans-Montana",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Crans-Montana</span></span>",
           "namespace": {
             "id": 0,
             "text": ""
           },
-          "wikibase_item": "Q16090635",
+          "wikibase_item": "Q688557",
           "titles": {
-            "canonical": "Yoon_Suk-yeol",
-            "normalized": "Yoon Suk-yeol",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Yoon Suk-yeol</span></span>"
+            "canonical": "Crans-Montana",
+            "normalized": "Crans-Montana",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Crans-Montana</span></span>"
           },
-          "pageid": 10031424,
+          "pageid": 5547903,
           "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/South_Korea_President_Yoon_Suk_Yeol_portrait.jpg/330px-South_Korea_President_Yoon_Suk_Yeol_portrait.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Crans_Montana.jpg/330px-Crans_Montana.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
             "width": 330,
-            "height": 412
+            "height": 224
           },
           "originalimage": {
-            "source": "https://upload.wikimedia.org/wikipedia/commons/6/6a/South_Korea_President_Yoon_Suk_Yeol_portrait.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-            "width": 3070,
-            "height": 3837
+            "source": "https://upload.wikimedia.org/wikipedia/commons/3/30/Crans_Montana.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "width": 1781,
+            "height": 1207
           },
           "lang": "es",
           "dir": "ltr",
-          "revision": "175373015",
-          "tid": "48068ea9-b134-11f1-a3fc-a627200f648e",
-          "timestamp": "2026-09-15T18:35:53Z",
-          "description": "político y abogado surcoreano; 13.º presidente de Corea del Sur",
-          "description_source": "central",
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Yoon_Suk-yeol",
-              "revisions": "https://es.wikipedia.org/wiki/Yoon_Suk-yeol?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Yoon_Suk-yeol?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Yoon_Suk-yeol"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Yoon_Suk-yeol",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Yoon_Suk-yeol",
-              "edit": "https://es.wikipedia.org/wiki/Yoon_Suk-yeol?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Yoon_Suk-yeol"
-            }
-          },
-          "extract": "Yoon Suk-yeol es un abogado y político surcoreano que ejerció como Presidente de Corea del Sur desde el 10 de mayo de 2022 hasta su destitución el 4 de abril de 2025. Anteriormente se desempeñó como fiscal general de Corea del Sur de 2019 a 2021.",
-          "extract_html": "<p><b>Yoon Suk-yeol</b> es un abogado y político surcoreano que ejerció como Presidente de Corea del Sur desde el 10 de mayo de 2022 hasta su destitución el 4 de abril de 2025. Anteriormente se desempeñó como fiscal general de Corea del Sur de 2019 a 2021.</p>",
-          "normalizedtitle": "Yoon Suk-yeol"
-        }
-      ],
-      "year": 2024
-    },
-    {
-      "text": "En la ciudad de Nagasaki (Japón), durante el festejo de la Nochevieja se lanza el fuego artificial más grande del mundo como manera de recibir el año siguiente.",
-      "pages": [
-        {
-          "type": "standard",
-          "title": "Nagasaki",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Nagasaki</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q38234",
-          "titles": {
-            "canonical": "Nagasaki",
-            "normalized": "Nagasaki",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Nagasaki</span></span>"
-          },
-          "pageid": 18428,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Nagasaki_City_View_from_Glover_Garden%2C_Nagasaki_2014.jpg/330px-Nagasaki_City_View_from_Glover_Garden%2C_Nagasaki_2014.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 220
-          },
-          "originalimage": {
-            "source": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Nagasaki_City_View_from_Glover_Garden%2C_Nagasaki_2014.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-            "width": 1500,
-            "height": 1000
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "174042789",
-          "tid": "3e3edad9-6d3b-11f1-859f-f6d99faf6cf4",
-          "timestamp": "2026-06-21T06:34:24Z",
-          "description": "ciudad-núcleo del Japón",
+          "revision": "176901699",
+          "tid": "4d26915f-00c0-11f2-94ad-0261b29eb60b",
+          "timestamp": "2026-12-26T00:07:13Z",
+          "description": "comuna de Suiza",
           "description_source": "central",
           "coordinates": {
-            "lat": 32.74952778,
-            "lon": 129.87963889
+            "lat": 46.31194444,
+            "lon": 7.4825
           },
           "content_urls": {
             "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Nagasaki",
-              "revisions": "https://es.wikipedia.org/wiki/Nagasaki?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Nagasaki?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Nagasaki"
+              "page": "https://es.wikipedia.org/wiki/Crans-Montana",
+              "revisions": "https://es.wikipedia.org/wiki/Crans-Montana?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Crans-Montana?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Crans-Montana"
             },
             "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Nagasaki",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Nagasaki",
-              "edit": "https://es.wikipedia.org/wiki/Nagasaki?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Nagasaki"
+              "page": "https://es.wikipedia.org/wiki/Crans-Montana",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Crans-Montana",
+              "edit": "https://es.wikipedia.org/wiki/Crans-Montana?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Crans-Montana"
             }
           },
-          "extract": "Nagasaki  es una ciudad japonesa, capital de la prefectura de Nagasaki, ubicada sobre la costa sudoeste de la isla de Kyūshū. Tenía una población estimada, en septiembre de 2021, de 401 515 habitantes. Su nombre significa \"cabo largo\".",
-          "extract_html": "<p><b>Nagasaki</b><span style=\"font-weight:normal\"> </span> es una ciudad japonesa, capital de la prefectura de Nagasaki, ubicada sobre la costa sudoeste de la isla de Kyūshū. Tenía una población estimada, en septiembre de 2021, de 401 515 habitantes. Su nombre significa \"cabo largo\".</p>",
-          "normalizedtitle": "Nagasaki"
+          "extract": "Crans-Montana es una estación de esquí del cantón suizo del Valais.",
+          "extract_html": "<p><b>Crans-Montana</b> es una estación de esquí del cantón suizo del Valais.</p>",
+          "normalizedtitle": "Crans-Montana"
         },
         {
           "type": "standard",
-          "title": "Nochevieja",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Nochevieja</span></span>",
+          "title": "Incendio_de_Crans-Montana_de_2026",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Incendio de Crans-Montana de 2026</span></span>",
           "namespace": {
             "id": 0,
             "text": ""
           },
-          "wikibase_item": "Q11269",
+          "wikibase_item": "Q137652531",
           "titles": {
-            "canonical": "Nochevieja",
-            "normalized": "Nochevieja",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Nochevieja</span></span>"
+            "canonical": "Incendio_de_Crans-Montana_de_2026",
+            "normalized": "Incendio de Crans-Montana de 2026",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Incendio de Crans-Montana de 2026</span></span>"
           },
-          "pageid": 649114,
+          "pageid": 11395069,
           "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/DinnerSavoy.jpg/330px-DinnerSavoy.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 208
-          },
-          "originalimage": {
-            "source": "https://upload.wikimedia.org/wikipedia/commons/8/82/DinnerSavoy.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-            "width": 556,
-            "height": 350
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "176957663",
-          "tid": "3cdd23bc-03f2-11f2-b37d-ab0d6a0d8958",
-          "timestamp": "2026-12-30T01:42:14Z",
-          "description": "último día del año en el calendario gregoriano; 31 de diciembre",
-          "description_source": "central",
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Nochevieja",
-              "revisions": "https://es.wikipedia.org/wiki/Nochevieja?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Nochevieja?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Nochevieja"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Nochevieja",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Nochevieja",
-              "edit": "https://es.wikipedia.org/wiki/Nochevieja?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Nochevieja"
-            }
-          },
-          "extract": "La Nochevieja, víspera de Año Nuevo o fin de año la última noche del año en el calendario gregoriano; comprende aproximadamente, por tanto, desde las 22:00 del 31 de diciembre hasta las 6:00 del 1 de enero. Se suele celebrar desde que se cambió al calendario gregoriano en el año 1582, aunque se ha ido modificando al pasar los años y cada año se celebra conforme a la cultura de la familia o el país.",
-          "extract_html": "<p><b>La</b> <b>Nochevieja</b>, <b>víspera de Año Nuevo</b> o <b>fin de año</b> la última noche del año en el calendario gregoriano; comprende aproximadamente, por tanto, desde las 22:00 del 31 de diciembre hasta las 6:00 del 1 de enero. Se suele celebrar desde que se cambió al calendario gregoriano en el año 1582, aunque se ha ido modificando al pasar los años y cada año se celebra conforme a la cultura de la familia o el país.</p>",
-          "normalizedtitle": "Nochevieja"
-        },
-        {
-          "type": "standard",
-          "title": "Pirotecnia",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Pirotecnia</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q474100",
-          "titles": {
-            "canonical": "Pirotecnia",
-            "normalized": "Pirotecnia",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Pirotecnia</span></span>"
-          },
-          "pageid": 26746,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/RoyalFireworks.jpg/330px-RoyalFireworks.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 250
-          },
-          "originalimage": {
-            "source": "https://upload.wikimedia.org/wikipedia/commons/3/34/RoyalFireworks.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-            "width": 700,
-            "height": 531
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "174893112",
-          "tid": "75c9b92f-9a3e-11f1-8a47-1dbfe693016a",
-          "timestamp": "2026-08-17T13:20:48Z",
-          "description": "ciencia y arte de utilizar reacciones químicas exotérmicas para crear calor, luz, gas, humo y/o sonido",
-          "description_source": "central",
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Pirotecnia",
-              "revisions": "https://es.wikipedia.org/wiki/Pirotecnia?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Pirotecnia?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Pirotecnia"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Pirotecnia",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Pirotecnia",
-              "edit": "https://es.wikipedia.org/wiki/Pirotecnia?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Pirotecnia"
-            }
-          },
-          "extract": "La pirotecnia indica una tecnología relacionada con la combustión, en su mayoría explosiva.",
-          "extract_html": "<p>La <b>pirotecnia</b> indica una tecnología relacionada con la combustión, en su mayoría explosiva.</p>",
-          "normalizedtitle": "Pirotecnia"
-        },
-        {
-          "type": "standard",
-          "title": "2025",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">2025</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q49616",
-          "titles": {
-            "canonical": "2025",
-            "normalized": "2025",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">2025</span></span>"
-          },
-          "pageid": 21627,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/2025_events_collage.jpg/330px-2025_events_collage.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 298
-          },
-          "originalimage": {
-            "source": "https://upload.wikimedia.org/wikipedia/commons/d/dd/2025_events_collage.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-            "width": 3720,
-            "height": 3360
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "176911945",
-          "tid": "4c9a028b-0171-11f2-ba6c-42d68d2334d1",
-          "timestamp": "2026-12-26T21:14:13Z",
-          "description": "año",
-          "description_source": "central",
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/2025",
-              "revisions": "https://es.wikipedia.org/wiki/2025?action=history",
-              "edit": "https://es.wikipedia.org/wiki/2025?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:2025"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/2025",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/2025",
-              "edit": "https://es.wikipedia.org/wiki/2025?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:2025"
-            }
-          },
-          "extract": "2025 fue un año común que comenzó en miércoles en el calendario gregoriano. Fue también el número 2025 Anno Domini o de la designación de era cristiana, además del vigésimo quinto año del siglo XXI y del tercer milenio. Fue el quinto año de la tercera década del siglo XXI y el sexto del decenio de los años 2020.",
-          "extract_html": "<p><b>2025</b> fue un año común que comenzó en miércoles en el calendario gregoriano. Fue también el número 2025 Anno Domini o de la designación de era cristiana, además del vigésimo quinto año del <span>siglo <span style=\"text-transform:lowercase\">XXI</span></span> y del tercer milenio. Fue el quinto año de la tercera década del <span>siglo <span style=\"text-transform:lowercase\">XXI</span></span> y el sexto del decenio de los años 2020.</p>",
-          "normalizedtitle": "2025"
-        }
-      ],
-      "year": 2024
-    },
-    {
-      "text": "en África, Malí se retira de la MINUSMA (Misión Multidimensional Integrada de Estabilización de las Naciones Unidas en Malí) de la ONU.",
-      "pages": [
-        {
-          "type": "standard",
-          "title": "Mali",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Mali</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q912",
-          "titles": {
-            "canonical": "Mali",
-            "normalized": "Mali",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Mali</span></span>"
-          },
-          "pageid": 11782,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Flag_of_Mali.svg/langes-330px-Flag_of_Mali.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 220
-          },
-          "originalimage": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Flag_of_Mali.svg/langes-960px-Flag_of_Mali.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 900,
-            "height": 600
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "176774276",
-          "tid": "ef69a987-f943-11f1-836d-d31c7f54f331",
-          "timestamp": "2026-12-16T11:29:20Z",
-          "description": "país de África Occidental",
-          "description_source": "central",
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Mali",
-              "revisions": "https://es.wikipedia.org/wiki/Mali?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Mali?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Mali"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Mali",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Mali",
-              "edit": "https://es.wikipedia.org/wiki/Mali?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Mali"
-            }
-          },
-          "extract": "Mali o Malí, cuyo nombre oficial es República de Mali o República de Malí, es un Estado sin litoral situado en África Occidental. Su capitaly ciudad mas poblada es Bamako.",
-          "extract_html": "<p><b>Mali</b> o <b>Malí</b>, cuyo nombre oficial es <b>República de Mali</b> o <b>República de Malí</b>, es un Estado sin litoral situado en África Occidental. Su capitaly ciudad mas poblada es Bamako.</p>",
-          "normalizedtitle": "Mali"
-        },
-        {
-          "type": "standard",
-          "title": "MINUSMA",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">MINUSMA</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q12525579",
-          "titles": {
-            "canonical": "MINUSMA",
-            "normalized": "MINUSMA",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">MINUSMA</span></span>"
-          },
-          "pageid": 7709375,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Emblem_of_the_United_Nations.svg/langes-330px-Emblem_of_the_United_Nations.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 281
-          },
-          "originalimage": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Emblem_of_the_United_Nations.svg/langes-960px-Emblem_of_the_United_Nations.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 512,
-            "height": 436
-          },
-          "lang": "es",
-          "dir": "ltr",
-          "revision": "165579313",
-          "tid": "5a653463-f07b-11ef-ad4d-4cb89b996675",
-          "timestamp": "2025-02-21T17:43:26Z",
-          "description": "Misión Multidimensional Integrada de Estabilización de las Naciones Unidas en Malí",
-          "description_source": "central",
-          "content_urls": {
-            "desktop": {
-              "page": "https://es.wikipedia.org/wiki/MINUSMA",
-              "revisions": "https://es.wikipedia.org/wiki/MINUSMA?action=history",
-              "edit": "https://es.wikipedia.org/wiki/MINUSMA?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:MINUSMA"
-            },
-            "mobile": {
-              "page": "https://es.wikipedia.org/wiki/MINUSMA",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/MINUSMA",
-              "edit": "https://es.wikipedia.org/wiki/MINUSMA?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:MINUSMA"
-            }
-          },
-          "extract": "La Misión Multidimensional Integrada de Estabilización de las Naciones Unidas en Malí (MINUSMA) es una misión de paz establecida por el Consejo de Seguridad en su resolución 2100 del 25 de abril en 2013 para estabilizar el país tras la rebelión tuareg de 2012.",
-          "extract_html": "<p><b>La Misión Multidimensional Integrada de Estabilización de las Naciones Unidas en Malí</b> (MINUSMA) es una misión de paz establecida por el Consejo de Seguridad en su resolución 2100 del <i>25 de abril en 2013</i> para estabilizar el país tras la rebelión tuareg de 2012.</p>",
-          "normalizedtitle": "MINUSMA"
-        }
-      ],
-      "year": 2023
-    },
-    {
-      "text": "en Dinamarca, la reina Margarita II anuncia que ―después de 52 años en el trono― abdicará al trono danés. Eso recién ocurrirá el 14 de enero de 2024.",
-      "pages": [
-        {
-          "type": "standard",
-          "title": "Abdicación_de_Margarita_II_de_Dinamarca",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Abdicación de Margarita II de Dinamarca</span></span>",
-          "namespace": {
-            "id": 0,
-            "text": ""
-          },
-          "wikibase_item": "Q124058909",
-          "titles": {
-            "canonical": "Abdicación_de_Margarita_II_de_Dinamarca",
-            "normalized": "Abdicación de Margarita II de Dinamarca",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Abdicación de Margarita II de Dinamarca</span></span>"
-          },
-          "pageid": 10759385,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/The_Danish_Royal_Family_at_Amalienborg_04.jpg/330px-The_Danish_Royal_Family_at_Amalienborg_04.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Crans-Montana_%28Mapillary_167899455252675%29.jpg/330px-Crans-Montana_%28Mapillary_167899455252675%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
             "width": 330,
             "height": 248
           },
           "originalimage": {
-            "source": "https://upload.wikimedia.org/wikipedia/commons/2/2a/The_Danish_Royal_Family_at_Amalienborg_04.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-            "width": 1289,
-            "height": 967
+            "source": "https://upload.wikimedia.org/wikipedia/commons/8/85/Crans-Montana_%28Mapillary_167899455252675%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "width": 2048,
+            "height": 1536
           },
           "lang": "es",
           "dir": "ltr",
-          "revision": "176067295",
-          "tid": "f5fd99c9-d447-11f1-9b83-d8e196e8ff32",
-          "timestamp": "2026-10-30T09:54:56Z",
-          "description": "renuncia al trono danés",
+          "revision": "175084371",
+          "tid": "8544dff0-a32b-11f1-8a8b-df915cdc83e2",
+          "timestamp": "2026-08-28T21:57:54Z",
+          "description": "incendio y explosión en Suiza",
           "description_source": "central",
+          "coordinates": {
+            "lat": 46.30791667,
+            "lon": 7.46855556
+          },
           "content_urls": {
             "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Abdicaci%C3%B3n_de_Margarita_II_de_Dinamarca",
-              "revisions": "https://es.wikipedia.org/wiki/Abdicaci%C3%B3n_de_Margarita_II_de_Dinamarca?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Abdicaci%C3%B3n_de_Margarita_II_de_Dinamarca?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Abdicaci%C3%B3n_de_Margarita_II_de_Dinamarca"
+              "page": "https://es.wikipedia.org/wiki/Incendio_de_Crans-Montana_de_2026",
+              "revisions": "https://es.wikipedia.org/wiki/Incendio_de_Crans-Montana_de_2026?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Incendio_de_Crans-Montana_de_2026?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Incendio_de_Crans-Montana_de_2026"
             },
             "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Abdicaci%C3%B3n_de_Margarita_II_de_Dinamarca",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Abdicaci%C3%B3n_de_Margarita_II_de_Dinamarca",
-              "edit": "https://es.wikipedia.org/wiki/Abdicaci%C3%B3n_de_Margarita_II_de_Dinamarca?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Abdicaci%C3%B3n_de_Margarita_II_de_Dinamarca"
+              "page": "https://es.wikipedia.org/wiki/Incendio_de_Crans-Montana_de_2026",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Incendio_de_Crans-Montana_de_2026",
+              "edit": "https://es.wikipedia.org/wiki/Incendio_de_Crans-Montana_de_2026?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Incendio_de_Crans-Montana_de_2026"
             }
           },
-          "extract": "La abdicación de la reina Margarita II de Dinamarca fue un hecho acontecido el 14 de enero de 2024, coincidiendo con el 52.º aniversario de su ascenso al trono y dos años después que tuviera lugar su jubileo de oro. Su hijo mayor, el príncipe heredero Federico de Dinamarca, la sucedió como rey Federico X de Dinamarca. Es la primera abdicación de un monarca danés desde la abdicación de Eric III en 1146.",
-          "extract_html": "<p>La <b>abdicación de la reina Margarita II de Dinamarca</b> fue un hecho acontecido el 14 de enero de 2024, coincidiendo con el 52.º aniversario de su ascenso al trono y dos años después que tuviera lugar su jubileo de oro. Su hijo mayor, el príncipe heredero Federico de Dinamarca, la sucedió como <b>rey Federico X de Dinamarca</b>. Es la primera abdicación de un monarca danés desde la abdicación de Eric III en 1146.</p>",
-          "normalizedtitle": "Abdicación de Margarita II de Dinamarca"
+          "extract": "El 1 de enero de 2026 se produjo un incendio, seguido de una explosión, en el bar Le Constellation, ubicado en la estación de esquí de Crans-Montana, en Valais, Suiza. El incidente mató a 41 personas e hirió a otras 119, muchas de ellas de gravedad.",
+          "extract_html": "<p>El 1 de enero de 2026 se produjo un <b>incendio, seguido de una explosión</b>, en el bar Le Constellation, ubicado en la estación de esquí de Crans-Montana, en Valais, Suiza. El incidente mató a 41 personas e hirió a otras 119, muchas de ellas de gravedad.</p>",
+          "normalizedtitle": "Incendio de Crans-Montana de 2026"
         }
       ],
-      "year": 2023
+      "year": 2026
     },
     {
-      "text": "en órbita alrededor de la Tierra se completa la construcción de la estación espacial china.",
+      "text": "en Viena (Austria), el concierto de Año Nuevo de 2026 se transmite en directo por televisión, radio e internet en más de 90 países.",
+      "pages": [],
+      "year": 2026
+    },
+    {
+      "text": "en los Países Bajos, los precios del transporte público vuelven a subir. El aumento medio de precios de alrededor del 6,5 % en Nederlandse Spoorwegen es un ejemplo de ello.",
+      "pages": [],
+      "year": 2026
+    },
+    {
+      "text": "comienzan los nacimientos de los seres humanos categorizados en la generación Beta.",
       "pages": [
         {
           "type": "standard",
-          "title": "Estación_espacial_Tiangong",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Estación espacial Tiangong</span></span>",
+          "title": "Generación_Beta",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Generación Beta</span></span>",
           "namespace": {
             "id": 0,
             "text": ""
           },
-          "wikibase_item": "Q5100935",
+          "wikibase_item": "Q111917558",
           "titles": {
-            "canonical": "Estación_espacial_Tiangong",
-            "normalized": "Estación espacial Tiangong",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Estación espacial Tiangong</span></span>"
+            "canonical": "Generación_Beta",
+            "normalized": "Generación Beta",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Generación Beta</span></span>"
           },
-          "pageid": 8743867,
-          "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Chinese_Tiangong_Space_Station.jpg/330px-Chinese_Tiangong_Space_Station.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-            "width": 330,
-            "height": 330
-          },
-          "originalimage": {
-            "source": "https://upload.wikimedia.org/wikipedia/commons/2/25/Chinese_Tiangong_Space_Station.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-            "width": 2160,
-            "height": 2160
-          },
+          "pageid": 11081907,
           "lang": "es",
           "dir": "ltr",
-          "revision": "176239935",
-          "tid": "0d356513-dd2f-11f1-b43e-cb69f7b4a267",
-          "timestamp": "2026-11-10T17:49:18Z",
-          "description": "estación espacial multimodular china en la órbita baja terrestre",
+          "revision": "176537105",
+          "tid": "72a8bebd-ecf5-11f1-a974-7097846ff2cf",
+          "timestamp": "2026-11-30T19:37:16Z",
+          "description": "cohorte que sucede a la Generación Alfa",
           "description_source": "central",
           "content_urls": {
             "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Estaci%C3%B3n_espacial_Tiangong",
-              "revisions": "https://es.wikipedia.org/wiki/Estaci%C3%B3n_espacial_Tiangong?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Estaci%C3%B3n_espacial_Tiangong?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Estaci%C3%B3n_espacial_Tiangong"
+              "page": "https://es.wikipedia.org/wiki/Generaci%C3%B3n_Beta",
+              "revisions": "https://es.wikipedia.org/wiki/Generaci%C3%B3n_Beta?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Generaci%C3%B3n_Beta?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Generaci%C3%B3n_Beta"
             },
             "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Estaci%C3%B3n_espacial_Tiangong",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Estaci%C3%B3n_espacial_Tiangong",
-              "edit": "https://es.wikipedia.org/wiki/Estaci%C3%B3n_espacial_Tiangong?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Estaci%C3%B3n_espacial_Tiangong"
+              "page": "https://es.wikipedia.org/wiki/Generaci%C3%B3n_Beta",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Generaci%C3%B3n_Beta",
+              "edit": "https://es.wikipedia.org/wiki/Generaci%C3%B3n_Beta?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Generaci%C3%B3n_Beta"
             }
           },
-          "extract": "Tiangong, oficialmente la Estación Espacial Tiangong, o también conocida como CSS por sus siglas en inglés, es la tercera estación espacial de la Administración Espacial Nacional China (CNSA) en la órbita baja de la Tierra entre 340 y 450 km sobre la superficie. Se trata de la primera estación espacial multimodular de larga duración de China y constituye el objetivo del \"Tercer Paso\" del Programa Espacial Tripulado de China. La Estación Espacial Tiangong tiene una masa de unas 100 toneladas, similar a la ya clausurada estación espacial soviética Mir y aproximadamente una quinta parte de la Estación Espacial Internacional.",
-          "extract_html": "<p><b>Tiangong</b>, oficialmente la <b>Estación Espacial Tiangong</b>, o también conocida como CSS por sus siglas en inglés, es la tercera estación espacial de la Administración Espacial Nacional China (CNSA) en la órbita baja de la Tierra entre 340 y 450 km sobre la superficie. Se trata de la primera estación espacial multimodular de larga duración de China y constituye el objetivo del \"Tercer Paso\" del Programa Espacial Tripulado de China. La Estación Espacial Tiangong tiene una masa de unas 100 toneladas, similar a la ya clausurada estación espacial soviética Mir y aproximadamente una quinta parte de la Estación Espacial Internacional.</p>",
-          "normalizedtitle": "Estación espacial Tiangong"
+          "extract": "La generación Beta es la cohorte demográfica que sucede a la generación Alfa. Hay muy poca información al respecto de esta nueva generación, pero el demógrafo Mark McCrindle establece que la generación naciente desde mediados de la década de 2020 hasta finales de los 2030 pertenecerá a la misma. La mayoría de los miembros de esta generación serán hijos de zoomers, llamada así por la segunda letra del alfabeto griego.",
+          "extract_html": "<p>La <b>generación Beta</b> es la cohorte demográfica que sucede a la generación Alfa. Hay muy poca información al respecto de esta nueva generación, pero el demógrafo Mark McCrindle establece que la generación naciente desde mediados de la década de 2020 hasta finales de los 2030 pertenecerá a la misma. La mayoría de los miembros de esta generación serán hijos de <i>zoomers</i>, llamada así por la segunda letra del alfabeto griego.</p>",
+          "normalizedtitle": "Generación Beta"
         }
       ],
-      "year": 2022
+      "year": 2025
+    },
+    {
+      "text": "a las 6:00 a. m., Ucrania interrumpe el tránsito de gas natural de Rusia hacia Europa. El acuerdo de tránsito, que no se renovó debido a la disputa gasística ruso-ucraniana, finaliza en ese momento.",
+      "pages": [],
+      "year": 2025
     }
   ]
 }
