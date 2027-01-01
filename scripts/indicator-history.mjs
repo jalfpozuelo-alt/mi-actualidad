@@ -22,16 +22,32 @@ function periodKey(period) {
     .trim();
 }
 
+function publicationMatchesPeriod(period, publishedAt) {
+  if (!publishedAt || !/^\d{4}-\d{2}-\d{2}$/.test(String(publishedAt))) return null;
+  const text = String(period).toLowerCase();
+  const date = String(publishedAt);
+  const year = Number(text.match(/\b(20\d{2})\b/)?.[1] || 0);
+  const monthName = [...MONTHS].find(([name]) => text.includes(name));
+  if (monthName) return date >= `${year}-${String(monthName[1]).padStart(2, '0')}-01` ? date : null;
+  const quarter = Number(text.match(/(?:t|q)([1-4])/i)?.[1] || 0);
+  if (quarter) return date >= `${year}-${String(quarter * 3).padStart(2, '0')}-01` ? date : null;
+  if (/^20\d{2}$/.test(text)) return date >= `${year}-01-01` ? date : null;
+  return date;
+}
+
 export function mergeIndicatorObservations(indicator, incoming) {
   const existing = Array.isArray(indicator.observations) ? indicator.observations : [];
   const byPeriod = new Map(existing.map(item => [periodKey(item.period), item]));
   for (const item of incoming || []) {
     if (!item || !item.period || typeof item.value !== 'number') continue;
     const key = periodKey(item.period);
+    const officialPublishedAt = publicationMatchesPeriod(item.period, item.officialPublishedAt || item.publishedAt);
+    const normalizedItem = { ...item, publishedAt: officialPublishedAt };
+    if (Object.prototype.hasOwnProperty.call(item, 'officialPublishedAt')) normalizedItem.officialPublishedAt = officialPublishedAt;
     const previous = byPeriod.get(key);
     byPeriod.set(key, previous && previous.value === item.value
       ? previous
-      : { ...previous, ...item, ingestedAt: item.ingestedAt || new Date().toISOString(), revised: Boolean(previous && previous.value !== item.value), statisticalChangeAt: item.ingestedAt || item.publishedAt || new Date().toISOString().slice(0, 10) });
+      : { ...previous, ...normalizedItem, ingestedAt: item.ingestedAt || new Date().toISOString(), revised: Boolean(previous && previous.value !== item.value), statisticalChangeAt: item.ingestedAt || officialPublishedAt || new Date().toISOString().slice(0, 10) });
   }
   const observations = [...byPeriod.values()].sort((a, b) => {
     const rankDifference = periodRank(a.period) - periodRank(b.period);
