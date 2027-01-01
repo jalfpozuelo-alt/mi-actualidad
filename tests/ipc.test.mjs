@@ -25,17 +25,20 @@ test('ponderaciones de subgrupos suman cada grupo dentro del redondeo', () => {
   }
 });
 
-test('el histórico anual procede del IPC general nacional del INE y cubre 1962-2025 sin huecos', () => {
+test('el histórico anual procede del IPC general nacional del INE y cubre todos los años cerrados sin huecos', () => {
   const data = JSON.parse(fs.readFileSync('public/data/socioeconomic-indicators.json', 'utf8'));
   const indicator = data.indicators.find(item => item.id === 'ipc-general');
   assert.match(indicator.sourceUrl, /servicios\.ine\.es\/wstempus\/js\/ES\/DATOS_TABLA\/76134/);
   const annual = indicator.observations.filter(row => /^\d{4}$/.test(row.period));
-  assert.equal(annual.length, 64);
-  assert.deepEqual(annual.map(row => Number(row.period)), Array.from({length: 64}, (_, i) => 1962 + i));
+  const years = annual.map(row => Number(row.period));
+  const firstYear = years[0];
+  const lastYear = years.at(-1);
+  assert.ok(lastYear >= 2025);
+  assert.deepEqual(years, Array.from({length: lastYear - firstYear + 1}, (_, i) => firstYear + i));
   assert.equal(new Set(annual.map(row => row.period)).size, annual.length);
   assert.ok(annual.every(row => Number.isFinite(row.value)));
   assert.equal(indicator.historicalCoverage.first, '1962');
-  assert.equal(indicator.historicalCoverage.last, '2025');
+  assert.equal(indicator.historicalCoverage.last, String(lastYear));
   assert.ok(annual.every(row => row.sourceUrl === 'https://servicios.ine.es/wstempus/js/ES/DATOS_TABLA/76134'));
   assert.ok(annual.every(row => row.officialPublishedAt === null || /^\d{4}-12-\d{2}$/.test(row.officialPublishedAt)));
   assert.equal(annual.find(row => row.period === '1978').value, 16.5);
