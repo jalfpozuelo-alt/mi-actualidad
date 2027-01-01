@@ -49,7 +49,7 @@ const officialTable=await fetch(SUBVAR).then(r=>r.json());
 const officialGeneralAnnual=latestData(officialTable.find(x=>/^Nacional\. Índice general\. Variación anual/i.test(x.Nombre||'')));
 const officialGeneralMonthly=latestData(officialTable.find(x=>/^Nacional\. Índice general\. Variación mensual/i.test(x.Nombre||'')));
 const groupRowsWithSubs=groupRows.map((g,i)=>({...g,subgroups:subs.filter(s=>s.code.startsWith(String(i+1).padStart(2,'0')+'.'))}));
-const latestSubPeriod=subs.map(s=>s.period).filter(Boolean).sort().at(-1)||null;
+const latestSubPeriod=groupRowsWithSubs.flatMap(group=>group.subgroups??[]).map(row=>row.period).filter(Boolean).sort().at(-1)||null;
 const result={updatedAt:new Date().toISOString().slice(0,10),latestMonth:latestSubPeriod||officialGeneralAnnual?.Fecha?.slice(0,7)||null,general:{yearly:officialGeneralAnnual?.Valor??null,monthly:officialGeneralMonthly?.Valor??null,ytd:null},core:(await latest(core))?.value??null,groups:groupRowsWithSubs,sourceName:'INE · Índice de precios de consumo',sourceUrl,available:Boolean(officialGeneralAnnual||officialGeneralMonthly),note:'Subgrupos, ponderaciones y general descargados de las tablas vigentes 76157 y 76126 del INE.'};
 await fs.writeFile(OUT,JSON.stringify(result,null,2)+'\n');
 console.log(JSON.stringify({catalog:national.length,available:result.available,groups:groupRows.filter(x=>x.yearly!==null).length,latestMonth:result.latestMonth},null,2));
