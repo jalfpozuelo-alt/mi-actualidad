@@ -1,5 +1,5 @@
 {
-  "snapshotDate": "2026-12-31",
+  "snapshotDate": "2027-01-01",
   "referenceLabel": "Fotografía inicial · 30 de noviembre de 2026",
   "indicators": [
     {
@@ -3472,9 +3472,9 @@
       ],
       "historicalSourceUrl": "https://www.seg-social.es/wps/wcm/connect/wss/5ccf558a-868f-48b3-b832-04fe9f524960/19_Serie+afiliaci%C3%B3n+media+por+reg%C3%ADmenes+%28Total+Sistema%29.xlsx?MOD=AJPERES",
       "historicalCoverage": {
-        "first": "Enero 2001",
-        "last": "Noviembre 2026",
-        "observations": 311,
+        "first": "noviembre de 2026",
+        "last": "noviembre de 2026",
+        "observations": 1,
         "series": "Afiliación media original · TOTAL SISTEMA · Hoja1 columna N"
       },
       "qualityStatus": "pending",
@@ -3905,8 +3905,8 @@
       "interpretation": "La autonomía financiera se calcula excluyendo las transferencias del Estado. Una mayor dependencia no implica necesariamente menor eficiencia: también puede responder a cambios legales y a obligaciones que se financian mediante impuestos.",
       "historicalCoverage": {
         "first": "2000",
-        "last": "2024",
-        "observations": 25,
+        "last": "Enero–octubre 2026",
+        "observations": 27,
         "source": "Seguridad Social · C4.1-C4.4/C10.1-C10.4"
       },
       "qualityStatus": "pending",
@@ -3950,7 +3950,7 @@
         "scheduleNote": "Publicación mensual del SEPE"
       },
       "period": "Noviembre de 2026",
-      "publishedAt": "2026-12-31",
+      "publishedAt": "2027-01-01",
       "observations": [
         {
           "period": "Agosto de 2026",
@@ -3996,6 +3996,11 @@
         "state": "pending",
         "reason": "La fuente responde, pero este verificador aún no puede demostrar automáticamente que el periodo sea el último publicado.",
         "sourceResponded": true
+      },
+      "historicalCoverage": {
+        "first": "Agosto de 2026",
+        "last": "Noviembre de 2026",
+        "observations": 2
       }
     },
     {
@@ -5048,6 +5053,11 @@
         "state": "pending",
         "reason": "La fuente responde, pero este verificador aún no puede demostrar automáticamente que el periodo sea el último publicado.",
         "sourceResponded": true
+      },
+      "historicalCoverage": {
+        "first": "2002",
+        "last": "2026 T3",
+        "observations": 125
       }
     },
     {
@@ -6929,6 +6939,11 @@
         "state": "pending",
         "reason": "La fuente responde, pero este verificador aún no puede demostrar automáticamente que el periodo sea el último publicado.",
         "sourceResponded": true
+      },
+      "historicalCoverage": {
+        "first": "2000",
+        "last": "2026 T3",
+        "observations": 241
       }
     },
     {
@@ -6955,7 +6970,7 @@
         "scheduleNote": "Avances y revisiones trimestrales"
       },
       "period": "2026 T1–T3 acumulado",
-      "publishedAt": "2026-12-31",
+      "publishedAt": "2026-12-23",
       "observations": [
         {
           "period": "2000",
@@ -7938,6 +7953,11 @@
         "state": "pending",
         "reason": "La fuente responde, pero este verificador aún no puede demostrar automáticamente que el periodo sea el último publicado.",
         "sourceResponded": true
+      },
+      "historicalCoverage": {
+        "first": "2000",
+        "last": "2026 T1–T3 acumulado",
+        "observations": 135
       }
     },
     {
@@ -8551,6 +8571,17 @@
           "sourceUrl": "https://servicios.ine.es/wstempus/js/ES/DATOS_TABLA/76134"
         },
         {
+          "period": "2026",
+          "value": 3.5,
+          "publishedAt": "2026-12-01",
+          "officialPublishedAt": "2026-12-01",
+          "provisional": false,
+          "sourceUrl": "https://servicios.ine.es/wstempus/js/ES/DATOS_TABLA/76134",
+          "ingestedAt": "2027-01-01T18:46:23.050Z",
+          "revised": false,
+          "statisticalChangeAt": "2026-12-01"
+        },
+        {
           "period": "noviembre de 2026",
           "value": 4,
           "publishedAt": "2026-10-31",
@@ -8580,8 +8611,8 @@
       "publicationEvidenceUrl": "https://www.ine.es/dyngs/Prensa/IPC1026.htm",
       "historicalCoverage": {
         "first": "1962",
-        "last": "2025",
-        "observations": 64,
+        "last": "2026",
+        "observations": 65,
         "source": "INE · tabla 76134 · diciembre de cada año"
       },
       "qualityStatus": "pending",
@@ -8660,6 +8691,11 @@
         "state": "pending",
         "reason": "La fuente responde, pero este verificador aún no puede demostrar automáticamente que el periodo sea el último publicado.",
         "sourceResponded": true
+      },
+      "historicalCoverage": {
+        "first": "2026 T2",
+        "last": "2026 T2",
+        "observations": 1
       }
     },
     {
@@ -8720,6 +8756,11 @@
         "state": "pending",
         "reason": "La fuente responde, pero este verificador aún no puede demostrar automáticamente que el periodo sea el último publicado.",
         "sourceResponded": true
+      },
+      "historicalCoverage": {
+        "first": "Septiembre de 2026",
+        "last": "Septiembre de 2026",
+        "observations": 1
       }
     },
     {
@@ -8780,6 +8821,11 @@
         "state": "pending",
         "reason": "La fuente responde, pero este verificador aún no puede demostrar automáticamente que el periodo sea el último publicado.",
         "sourceResponded": true
+      },
+      "historicalCoverage": {
+        "first": "Noviembre de 2026",
+        "last": "Noviembre de 2026",
+        "observations": 1
       }
     },
     {
@@ -8840,6 +8886,11 @@
         "state": "pending",
         "reason": "La fuente responde, pero este verificador aún no puede demostrar automáticamente que el periodo sea el último publicado.",
         "sourceResponded": true
+      },
+      "historicalCoverage": {
+        "first": "Noviembre de 2026",
+        "last": "Noviembre de 2026",
+        "observations": 1
       }
     },
     {
@@ -8902,6 +8953,11 @@
         "state": "pending",
         "reason": "La fuente responde, pero este verificador aún no puede demostrar automáticamente que el periodo sea el último publicado.",
         "sourceResponded": true
+      },
+      "historicalCoverage": {
+        "first": "2026",
+        "last": "2026",
+        "observations": 1
       }
     },
     {
@@ -9034,6 +9090,11 @@
         "state": "pending",
         "reason": "La fuente responde, pero este verificador aún no puede demostrar automáticamente que el periodo sea el último publicado.",
         "sourceResponded": true
+      },
+      "historicalCoverage": {
+        "first": "2015",
+        "last": "2025",
+        "observations": 11
       }
     },
     {
@@ -9270,6 +9331,11 @@
         "state": "pending",
         "reason": "La fuente responde, pero este verificador aún no puede demostrar automáticamente que el periodo sea el último publicado.",
         "sourceResponded": true
+      },
+      "historicalCoverage": {
+        "first": "2000",
+        "last": "2025",
+        "observations": 26
       }
     },
     {
@@ -9330,6 +9396,11 @@
         "state": "pending",
         "reason": "La fuente responde, pero este verificador aún no puede demostrar automáticamente que el periodo sea el último publicado.",
         "sourceResponded": true
+      },
+      "historicalCoverage": {
+        "first": "2025",
+        "last": "2025",
+        "observations": 1
       }
     },
     {
@@ -9539,6 +9610,11 @@
         "state": "pending",
         "reason": "La fuente responde, pero este verificador aún no puede demostrar automáticamente que el periodo sea el último publicado.",
         "sourceResponded": true
+      },
+      "historicalCoverage": {
+        "first": "2004",
+        "last": "2025",
+        "observations": 22
       }
     },
     {
@@ -9610,6 +9686,11 @@
         "state": "unavailable",
         "reason": "La fuente respondió HTTP 404.",
         "sourceResponded": false
+      },
+      "historicalCoverage": {
+        "first": "Pensionistas en alta a 1 de noviembre de 2026",
+        "last": "Pensionistas en alta a 1 de diciembre de 2026",
+        "observations": 2
       }
     },
     {
@@ -9668,6 +9749,11 @@
         "state": "pending",
         "reason": "La fuente responde, pero este verificador aún no puede demostrar automáticamente que el periodo sea el último publicado.",
         "sourceResponded": true
+      },
+      "historicalCoverage": {
+        "first": "Noviembre de 2026",
+        "last": "Noviembre de 2026",
+        "observations": 1
       }
     },
     {
@@ -10327,6 +10413,11 @@
         "state": "pending",
         "reason": "La fuente responde, pero este verificador aún no puede demostrar automáticamente que el periodo sea el último publicado.",
         "sourceResponded": true
+      },
+      "historicalCoverage": {
+        "first": "2009",
+        "last": "2026-Q3",
+        "observations": 88
       }
     },
     {
@@ -10986,6 +11077,11 @@
         "state": "pending",
         "reason": "La fuente responde, pero este verificador aún no puede demostrar automáticamente que el periodo sea el último publicado.",
         "sourceResponded": true
+      },
+      "historicalCoverage": {
+        "first": "2009",
+        "last": "2026-Q3",
+        "observations": 88
       }
     },
     {
@@ -11208,6 +11304,11 @@
         "state": "pending",
         "reason": "La fuente responde, pero este verificador aún no puede demostrar automáticamente que el periodo sea el último publicado.",
         "sourceResponded": true
+      },
+      "historicalCoverage": {
+        "first": "2000",
+        "last": "2025",
+        "observations": 26
       }
     },
     {
@@ -11492,6 +11593,11 @@
         "state": "pending",
         "reason": "La fuente responde, pero este verificador aún no puede demostrar automáticamente que el periodo sea el último publicado.",
         "sourceResponded": true
+      },
+      "historicalCoverage": {
+        "first": "2001",
+        "last": "2025",
+        "observations": 25
       }
     }
   ],
