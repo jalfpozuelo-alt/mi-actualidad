@@ -498,14 +498,22 @@ async function fetchIpcAnnual(indicator) {
   if (annualSeries?.Data?.length) {
     const months = ["", "enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre", "octubre", "noviembre", "diciembre"];
     const dateOf = (item) => { if (item.Fecha == null && item.fecha == null) return null; const date = new Date(item.Fecha || item.fecha); return Number.isNaN(date.getTime()) ? null : new Date(date.getTime() + 86400000).toISOString().slice(0, 10); };
+    const publicationDateFor = (item) => {
+      const date = dateOf(item);
+      if (!date) return null;
+      const periodMonth = Number(item.FK_Periodo);
+      const publicationMonth = Number(date.slice(5, 7));
+      const publicationYear = Number(date.slice(0, 4));
+      return publicationYear > Number(item.Anyo) || (publicationYear === Number(item.Anyo) && publicationMonth >= periodMonth) ? date : null;
+    };
     const lastCompleteYear = new Date().getUTCFullYear() - 1;
     const rows = annualSeries.Data
       .filter((item) => Number(item.FK_Periodo) === 12)
-      .map((item) => ({ period: String(item.Anyo), value: Number(item.Valor), publishedAt: dateOf(item), officialPublishedAt: dateOf(item), provisional: false, sourceUrl: "https://servicios.ine.es/wstempus/js/ES/DATOS_TABLA/76134" }))
+      .map((item) => ({ period: String(item.Anyo), value: Number(item.Valor), publishedAt: publicationDateFor(item), officialPublishedAt: publicationDateFor(item), provisional: false, sourceUrl: "https://servicios.ine.es/wstempus/js/ES/DATOS_TABLA/76134" }))
       .filter((row) => /^\d{4}$/.test(row.period) && Number(row.period) <= lastCompleteYear && Number.isFinite(row.value))
       .sort((a, b) => Number(a.period) - Number(b.period));
-    const latest = annualSeries.Data[0];
-    if (latest) rows.push({ period: `${months[latest.FK_Periodo] || "mes"} de ${latest.Anyo}`, value: Number(latest.Valor), publishedAt: dateOf(latest), officialPublishedAt: dateOf(latest), provisional: false });
+    const latest = [...annualSeries.Data].sort((a, b) => Number(a.Anyo) - Number(b.Anyo) || Number(a.FK_Periodo) - Number(b.FK_Periodo)).at(-1);
+    if (latest) rows.push({ period: `${months[latest.FK_Periodo] || "mes"} de ${latest.Anyo}`, value: Number(latest.Valor), publishedAt: publicationDateFor(latest), officialPublishedAt: publicationDateFor(latest), provisional: false, sourceUrl: "https://servicios.ine.es/wstempus/js/ES/DATOS_TABLA/76134" });
     return rows;
   }
   // Discover the latest definitive INE release instead of relying on a fixed month.
