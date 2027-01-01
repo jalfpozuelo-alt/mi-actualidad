@@ -5,6 +5,7 @@ type Observation = {
   value: number;
   publishedAt?: string;
   officialPublishedAt?: string;
+  provisional?: boolean;
   ingestedAt?: string;
   provisional?: boolean;
   monthlyChange?: number | null;
@@ -68,8 +69,12 @@ function formatDate(value: string) {
   return value;
 }
 function publicationLabel(i: Indicator) {
-  return i.officialPublishedAt
-    ? `Publicado: ${formatDate(i.officialPublishedAt)}`
+  const periodMatch = String(i.period || '').match(/(enero|febrero|marzo|abril|mayo|junio|julio|agosto|septiembre|octubre|noviembre|diciembre) de (\d{4})/i);
+  const months = ['enero','febrero','marzo','abril','mayo','junio','julio','agosto','septiembre','octubre','noviembre','diciembre'];
+  const periodKey = periodMatch ? `${periodMatch[2]}-${String(months.indexOf(periodMatch[1].toLowerCase()) + 1).padStart(2, '0')}` : null;
+  const validPublication = i.officialPublishedAt && (!periodKey || i.officialPublishedAt.slice(0, 7) >= periodKey);
+  return validPublication
+    ? `${i.provisional ? 'Publicado como indicador adelantado: ' : 'Publicado: '}${formatDate(i.officialPublishedAt)}`
     : "Fecha oficial de publicación no disponible";
 }
 function financialLatest(i: Indicator) {

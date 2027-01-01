@@ -41,7 +41,31 @@ const core=pick(/general sin alimentos no elaborados ni productos energeticos.*v
 const gvRaw={yearly:await latest(general.yearly),monthly:await latest(general.monthly),ytd:await latest(general.ytd)};
 const gv=Object.fromEntries(Object.entries(gvRaw).map(([key,row])=>[key,row&&row.year>=2025?row:null]));
 async function pressSummary(){for(let back=0;back<4;back++){const d=new Date();d.setMonth(d.getMonth()-back);const mm=String(d.getMonth()+1).padStart(2,'0'),yy=String(d.getFullYear()).slice(-2);const r=await fetch(`https://www.ine.es/dyngs/Prensa/IPC${mm}${yy}.htm`);if(!r.ok)continue;const html=await r.text();const num=(re)=>{const m=html.match(re);return m?Number(m[1].replace(',','.')):null};const yearly=num(/tasa anual del Índice de Precios de Consumo \(IPC\) general[^%]{0,180}?([+-]?\d+(?:[,.]\d+)?)\s*%/i),monthly=num(/variaci[oó]n mensual del índice general[^%]{0,120}?([+-]?\d+(?:[,.]\d+)?)\s*%/i),core=num(/inflaci[oó]n subyacente[^%]{0,180}?([+-]?\d+(?:[,.]\d+)?)\s*%/i);if(yearly!==null||monthly!==null)return {month:`${d.getFullYear()}-${mm}`,yearly,monthly,core}}return null}
-const press=null;
+async function pressSummaryLatest(){
+  const now=new Date();
+  for(let back=0;back<4;back++){
+    const d=new Date(Date.UTC(now.getUTCFullYear(),now.getUTCMonth()-back,1));
+    const mm=String(d.getUTCMonth()+1).padStart(2,'0');
+    const yy=String(d.getUTCFullYear()).slice(-2);
+    for(const prefix of ['adIPC','IPC']){
+      const url=`https://www.ine.es/dyngs/Prensa/${prefix}${mm}${yy}.htm`;
+      const response=await fetch(url);
+      if(!response.ok) continue;
+      const html=await response.text();
+      const num=(re)=>{const m=html.match(re);return m?Number(m[1].replace(',','.')):null};
+      const yearly=num(/(?:inflación anual estimada|tasa anual del Índice de Precios de Consumo \(IPC\) general)[^%]{0,220}?([+-]?\d+(?:[,.]\d+)?)\s*%/i);
+      const monthly=num(/variaci[oó]n mensual[^%]{0,180}?([+-]?\d+(?:[,.]\d+)?)\s*%/i);
+      const core=num(/inflaci[oó]n subyacente[^%]{0,180}?([+-]?\d+(?:[,.]\d+)?)\s*%/i);
+      if(yearly!==null||monthly!==null){
+        const dateMatch=html.match(/(?:publicado|fecha de publicación|published)[^0-9]{0,40}(\d{1,2})[\/-](\d{1,2})[\/-](\d{4})/i);
+        const publishedAt=dateMatch?`${dateMatch[3]}-${String(dateMatch[2]).padStart(2,'0')}-${String(dateMatch[1]).padStart(2,'0')}`:null;
+        return {month:`${d.getUTCFullYear()}-${mm}`,yearly,monthly,core,publishedAt,provisional:prefix==='adIPC'};
+      }
+    }
+  }
+  return null;
+}
+const press=await pressSummaryLatest();
 const groupRows=[];
 for(const [name,needle] of groups){const e=needle.replace(/[.*+?^${}()|[\]\\]/g,'\\$&');const annual=pick(new RegExp(`${e}.*variacion anual`));const monthly=pick(new RegExp(`${e}.*variacion mensual`));const ytdSeries=pick(new RegExp(`${e}.*variacion en lo que va de ano`));const y=(await latest(ytdSeries))?.value??null;groupRows.push({name,weight:weights[groupRows.length],monthly:(await latest(monthly))?.value??null,yearly:(await latest(annual))?.value??null,ytd:y,contribution:y===null?null:Number((y*weights[groupRows.length]/100).toFixed(2))})}
 const subs=await subgroupRows();
@@ -50,6 +74,6 @@ const officialGeneralAnnual=latestData(officialTable.find(x=>/^Nacional\. Índic
 const officialGeneralMonthly=latestData(officialTable.find(x=>/^Nacional\. Índice general\. Variación mensual/i.test(x.Nombre||'')));
 const groupRowsWithSubs=groupRows.map((g,i)=>({...g,subgroups:subs.filter(s=>s.code.startsWith(String(i+1).padStart(2,'0')+'.'))}));
 const latestSubPeriod=groupRowsWithSubs.flatMap(group=>group.subgroups??[]).map(row=>row.period).filter(Boolean).sort().at(-1)||null;
-const result={updatedAt:new Date().toISOString().slice(0,10),latestMonth:latestSubPeriod||officialGeneralAnnual?.Fecha?.slice(0,7)||null,general:{yearly:officialGeneralAnnual?.Valor??null,monthly:officialGeneralMonthly?.Valor??null,ytd:null},core:(await latest(core))?.value??null,groups:groupRowsWithSubs,sourceName:'INE · Índice de precios de consumo',sourceUrl,available:Boolean(officialGeneralAnnual||officialGeneralMonthly),note:'Subgrupos, ponderaciones y general descargados de las tablas vigentes 76157 y 76126 del INE.'};
+const result={updatedAt:new Date().toISOString().slice(0,10),latestMonth:press?.month||latestSubPeriod||officialGeneralAnnual?.Fecha?.slice(0,7)||null,general:{yearly:press?.yearly??officialGeneralAnnual?.Valor??null,monthly:press?.monthly??officialGeneralMonthly?.Valor??null,ytd:null},core:press?.core??(await latest(core))?.value??null,groups:groupRowsWithSubs,sourceName:'INE · Índice de precios de consumo',sourceUrl,available:Boolean(press||officialGeneralAnnual||officialGeneralMonthly),provisional:Boolean(press?.provisional),officialPublishedAt:press?.publishedAt??null,note:press?.provisional?'Indicador adelantado del INE; los desgloses detallados permanecen en la última tabla definitiva disponible.':'Subgrupos, ponderaciones y general descargados de las tablas vigentes 76157 y 76126 del INE.'};
 await fs.writeFile(OUT,JSON.stringify(result,null,2)+'\n');
 console.log(JSON.stringify({catalog:national.length,available:result.available,groups:groupRows.filter(x=>x.yearly!==null).length,latestMonth:result.latestMonth},null,2));
