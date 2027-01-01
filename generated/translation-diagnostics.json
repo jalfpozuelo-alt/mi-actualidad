@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2027-01-01T18:30:42.264Z",
+  "generatedAt": "2027-01-01T18:46:21.780Z",
   "stats": {
     "googleAttempts": 0,
     "googleSuccess": 0,
     "googleErrors": 0,
     "googleHttpErrors": 0,
     "googleInvalidResponses": 0,
-    "myMemoryAttempts": 3,
-    "myMemorySuccess": 0,
+    "myMemoryAttempts": 9,
+    "myMemorySuccess": 6,
     "myMemoryErrors": 0,
     "myMemoryHttpErrors": 0,
     "myMemoryInvalidResponses": 6,
@@ -50,6 +50,6 @@
       }
     ]
   },
-  "publishedStories": 29,
+  "publishedStories": 28,
   "untranslated": []
 }
