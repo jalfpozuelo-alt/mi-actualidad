@@ -8,7 +8,7 @@ Guía única para que otra persona o agente pueda mantener el proyecto sin depen
 
 - Nombre: Mi Actualidad.
 - Repositorio: jalfpozuelo-alt/mi-actualidad.
-- Publicación: GitHub Pages; Vercel solo expone endpoints protegidos de administración.
+- Publicación oficial: Vercel (`https://mi-actualidad.vercel.app/`), a partir de `main`. GitHub conserva el código, los datos y las automatizaciones. El despliegue de Pages queda reservado para redirigir la URL histórica una vez aprobada la migración.
 - src/main.tsx: navegación, cabecera, modo día/noche, noticias y montaje de pestañas.
 - src/SeguimientoGobierno.tsx: seguimiento del programa electoral y administración.
 - src/IndicadoresSocioeconomicos.tsx: fichas, históricos, foto inicial y evolución de color.
@@ -37,7 +37,7 @@ Requiere Node.js 22.
     npm run check
     npm run dev
 
-npm run check ejecuta pruebas y compilación Vite. El workflow de Pages publica dist; hay que esperar a que finalice y, en iPhone/PWA, cerrar y abrir para evitar caché.
+npm run check ejecuta pruebas y compilación Vite. Vercel publica `dist` al recibir la versión nueva de `main`; las ramas de pruebas generan vistas previas de solo lectura. En iPhone/PWA, cerrar y abrir si se conserva una edición anterior.
 
 ## Noticias y traducción
 
@@ -53,7 +53,7 @@ Google Cloud está desactivado temporalmente porque devolvió HTTP 403. El tradu
 
 ## Indicadores socioeconómicos
 
-Datos: public/data/socioeconomic-indicators.json. Workflow: .github/workflows/indicators.yml, día 1 de cada mes a las 06:15 (Europe/Madrid) y ejecución manual.
+Datos: public/data/socioeconomic-indicators.json. Workflows activos: `.github/workflows/indicators-daily.yml`, `indicators-manual.yml` y `socioeconomic-history.yml`. El archivo `indicators.yml` es legado.
 
 Cada indicador conserva initialValue, initialPeriod e initialPublishedAt; las observaciones nuevas se añaden sin duplicar. “Publicado” es la fecha oficial de la fuente. La fecha general de actualización solo cambia cuando entra un dato nuevo válido. El color es negro sin comparación, verde si mejora y rojo si empeora.
 
@@ -103,7 +103,7 @@ Antes de cambiar algo, leer este documento y localizar el workflow/adaptador afe
 
     npm run check
 
-Después, revisar diff, workflow y despliegue de Pages. Actualizar este README si cambian rutas, fuentes, frecuencias, variables o reglas de conservación.
+Después, revisar diff, workflow y despliegue de Vercel. Actualizar este README si cambian rutas, fuentes, frecuencias, variables o reglas de conservación.
 
 ## Protocolo para continuar el proyecto
 
@@ -112,7 +112,7 @@ Después, revisar diff, workflow y despliegue de Pages. Actualizar este README s
 3. Revisar el workflow y el JSON que alimentan la funcionalidad concreta.
 4. Mantener los cambios acotados y no sobrescribir históricos ni secretos.
 5. Ejecutar `npm run check` y revisar el diff.
-6. Publicar mediante GitHub Actions y comprobar el resultado en Pages.
+6. Publicar mediante GitHub Actions (datos) y Vercel (web) y comprobar el resultado en la URL oficial.
 7. Actualizar este README cuando cambien arquitectura, fuentes, horarios, límites o comportamiento visible.
 
 La copia local de trabajo está en `C:\Users\jalfp\Documents\ChatGPT\Web Noticias`. Si la copia local y GitHub difieren, debe compararse el historial y tomar como referencia el último commit publicado, no asumir que la carpeta local es más reciente.

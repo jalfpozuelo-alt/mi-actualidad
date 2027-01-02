@@ -1,21 +1,23 @@
-name: Despliegue GitHub Pages
-# Deploy after normal pushes and manual runs
+name: Redirección histórica a Vercel (solo manual)
+# No publica la aplicación. Ejecutar en main únicamente tras aprobar la migración.
 on:
-  push: {branches: [main]}
   workflow_dispatch:
 permissions: {contents: read, actions: read, pages: write, id-token: write}
 concurrency: {group: pages, cancel-in-progress: false}
 jobs:
   deploy:
+    if: github.ref == 'refs/heads/main'
     environment:
       name: github-pages
       url: "${{ steps.deployment.outputs.page_url }}"
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v5
-      - uses: actions/setup-node@v5
-        with: {node-version: 22, cache: npm}
-      - run: npm ci && npm run build
+      - name: Preparar redirección histórica
+        run: |
+          mkdir -p dist
+          cp scripts/pages-redirect.html dist/index.html
+          cp scripts/pages-redirect.html dist/404.html
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:

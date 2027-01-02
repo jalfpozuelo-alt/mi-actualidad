@@ -1,3 +1,3 @@
-import {json,options,validSession} from './_lib.ts';
+import {json,options,validSession,productionDeployment} from './_lib.ts';
 export function OPTIONS(req:Request){return options(req)}
-export async function GET(req:Request){return json(req,{authorized:await validSession(req)})}
+export async function GET(req:Request){return json(req,{authorized:productionDeployment() && await validSession(req)})}

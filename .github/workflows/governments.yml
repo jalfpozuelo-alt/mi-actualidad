@@ -7,7 +7,7 @@ on:
   push:
     branches: [main]
     paths: [scripts/collect-political-data.mjs, config/**, public/data/eu-parliament.json, .github/workflows/governments.yml]
-permissions: {contents: write, actions: write}
+permissions: {contents: write}
 concurrency: {group: governments-update, cancel-in-progress: false}
 jobs:
   governments:
@@ -42,8 +42,3 @@ jobs:
             echo "No se pudo publicar tras tres intentos" >&2
             exit 1
           fi
-      - name: Publicar gráficos en GitHub Pages
-        if: steps.publish.outputs.published == 'true'
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: gh workflow run deploy.yml --ref main

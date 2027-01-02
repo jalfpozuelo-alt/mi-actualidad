@@ -21,7 +21,7 @@ on:
   push:
     branches: [main]
     paths: [config/**, scripts/**, .github/workflows/generate.yml]
-permissions: {contents: write, actions: write}
+permissions: {contents: write}
 concurrency: {group: editorial-generation, cancel-in-progress: false}
 jobs:
   editorial:
@@ -74,8 +74,3 @@ jobs:
             echo "No se pudo publicar tras tres intentos" >&2
             exit 1
           fi
-      - name: Publicar la edición en GitHub Pages
-        if: steps.publish.outputs.published == 'true'
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: gh workflow run deploy.yml --ref main

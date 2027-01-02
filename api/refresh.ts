@@ -1,3 +1,4 @@
+import {productionDeployment} from "./auth/_lib.ts";
 import {validSession} from './auth/_lib.ts';
 const ALLOWED_ORIGINS = ["https://jalfpozuelo-alt.github.io","https://mi-actualidad.vercel.app"];
 const REPO = "jalfpozuelo-alt/mi-actualidad";
@@ -8,6 +9,7 @@ async function authorized(req){return await validSession(req)||(Boolean(process.
 async function github(path,options={}){return fetch(API+path,{...options,headers:{"Accept":"application/vnd.github+json","Authorization":`Bearer ${process.env.GITHUB_TOKEN}`,"X-GitHub-Api-Version":"2022-11-28",...(options.headers||{})}})}
 export function OPTIONS(req){return new Response(null,{headers:headers(req)})}
 export async function POST(req){
+ if(!productionDeployment())return json(req,{ok:false,message:"Vista previa de solo lectura"},403);
  if(!(await authorized(req)))return json(req,{ok:false,message:"Sesión de propietario no válida. Vuelve a iniciar sesión con Google."},401);
  let inputs={}; try { const body=await req.json(); inputs={countries:JSON.stringify(body.countries||[]),topics:JSON.stringify(body.topics||[]),profiles:JSON.stringify(body.profiles||[])}; } catch {}
  const r=await github(`/repos/${REPO}/actions/workflows/generate.yml/dispatches`,{method:"POST",body:JSON.stringify({ref:"main",inputs})});

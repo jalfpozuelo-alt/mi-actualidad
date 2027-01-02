@@ -1,3 +1,4 @@
+import {productionDeployment} from "./auth/_lib.ts";
 import {validSession} from './auth/_lib.ts';
 const ALLOWED_ORIGINS=["https://jalfpozuelo-alt.github.io","https://mi-actualidad.vercel.app"];
 const REPO="jalfpozuelo-alt/mi-actualidad";
@@ -10,6 +11,7 @@ async function github(path,options={}){
 }
 export function OPTIONS(req){return new Response(null,{headers:headers(req)})}
 export async function POST(req){
+ if(!productionDeployment())return json(req,{ok:false,message:"Vista previa de solo lectura"},403);
   try{
     if(!(await authorized(req)))return json(req,{ok:false,message:"Contraseña incorrecta"},401);
     if(!process.env.GITHUB_TOKEN)return json(req,{ok:false,message:"Falta la configuración del servicio"},500);
