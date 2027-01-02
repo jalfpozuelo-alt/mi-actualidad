@@ -1,187 +1,555 @@
 {
   "schemaVersion": 1,
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "source": "Wikimedia",
   "items": [
     {
-      "text": "Bulgaria adopta oficialmente el euro, convirtiéndose en el 21.er país de la eurozona.",
-      "pages": [],
-      "year": 2026
-    },
-    {
-      "text": "en Crans-Montana (Suiza) un incendio en un bar durante las celebraciones de Nochevieja mata a 41 personas y hiere a otras 116.",
+      "text": "en el estado de Guerrero (México) ocurre un sismo de magnitud 6.5 un día después de Año Nuevo, que deja un saldo de dos muertos, siendo el sismo más fuerte en México desde el terremoto de Michoacán del 19 de septiembre de 2022.",
       "pages": [
         {
           "type": "standard",
-          "title": "Crans-Montana",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Crans-Montana</span></span>",
+          "title": "Terremoto_de_Guerrero_de_2026",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Terremoto de Guerrero de 2026</span></span>",
           "namespace": {
             "id": 0,
             "text": ""
           },
-          "wikibase_item": "Q688557",
+          "wikibase_item": "Q137663507",
           "titles": {
-            "canonical": "Crans-Montana",
-            "normalized": "Crans-Montana",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Crans-Montana</span></span>"
+            "canonical": "Terremoto_de_Guerrero_de_2026",
+            "normalized": "Terremoto de Guerrero de 2026",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Terremoto de Guerrero de 2026</span></span>"
           },
-          "pageid": 5547903,
+          "pageid": 11395700,
           "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Crans_Montana.jpg/330px-Crans_Montana.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/2026-01-02_Rancho_Viejo%2C_Mexico_M6.5_earthquake_shakemap_%28USGS%29.jpg/330px-2026-01-02_Rancho_Viejo%2C_Mexico_M6.5_earthquake_shakemap_%28USGS%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
             "width": 330,
-            "height": 224
+            "height": 416
           },
           "originalimage": {
-            "source": "https://upload.wikimedia.org/wikipedia/commons/3/30/Crans_Montana.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-            "width": 1781,
-            "height": 1207
+            "source": "https://upload.wikimedia.org/wikipedia/commons/d/d5/2026-01-02_Rancho_Viejo%2C_Mexico_M6.5_earthquake_shakemap_%28USGS%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "width": 789,
+            "height": 995
           },
           "lang": "es",
           "dir": "ltr",
-          "revision": "176901699",
-          "tid": "4d26915f-00c0-11f2-94ad-0261b29eb60b",
-          "timestamp": "2026-12-26T00:07:13Z",
-          "description": "comuna de Suiza",
+          "revision": "175669216",
+          "tid": "dd89a340-c08a-11f1-a3cf-27cca58437bc",
+          "timestamp": "2026-10-05T07:03:28Z",
+          "description": "terremoto de escala 6.5 con epicentro en San Marcos, Guerrero, México",
           "description_source": "central",
           "coordinates": {
-            "lat": 46.31194444,
-            "lon": 7.4825
+            "lat": 16.902,
+            "lon": -99.303
           },
           "content_urls": {
             "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Crans-Montana",
-              "revisions": "https://es.wikipedia.org/wiki/Crans-Montana?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Crans-Montana?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Crans-Montana"
+              "page": "https://es.wikipedia.org/wiki/Terremoto_de_Guerrero_de_2026",
+              "revisions": "https://es.wikipedia.org/wiki/Terremoto_de_Guerrero_de_2026?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Terremoto_de_Guerrero_de_2026?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Terremoto_de_Guerrero_de_2026"
             },
             "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Crans-Montana",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Crans-Montana",
-              "edit": "https://es.wikipedia.org/wiki/Crans-Montana?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Crans-Montana"
+              "page": "https://es.wikipedia.org/wiki/Terremoto_de_Guerrero_de_2026",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Terremoto_de_Guerrero_de_2026",
+              "edit": "https://es.wikipedia.org/wiki/Terremoto_de_Guerrero_de_2026?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Terremoto_de_Guerrero_de_2026"
             }
           },
-          "extract": "Crans-Montana es una estación de esquí del cantón suizo del Valais.",
-          "extract_html": "<p><b>Crans-Montana</b> es una estación de esquí del cantón suizo del Valais.</p>",
-          "normalizedtitle": "Crans-Montana"
+          "extract": "El terremoto de Guerrero de 2026 sucedió a las 07:58 del viernes 2 de enero y tuvo una magnitud aproximada de 6.5 el cual activo la alerta sísmica. Su epicentro fue a 15 kilómetros al suroeste de la comunidad de San Marcos, México, en la brecha sísmica de Guerrero. Es el terremoto más fuerte, grande y de mayor magnitud registrado en México desde el terremoto de magnitud 7.7 ocurrido el 19 de septiembre de 2022, y también es el terremoto más fuerte, grande y de mayor magnitud registrado en Guerrero desde el terremoto de Guerrero de 2021. El terremoto provocó la muerte de dos personas.",
+          "extract_html": "<p><b>El terremoto de Guerrero de 2026</b> sucedió a las 07:58 del viernes 2 de enero y tuvo una magnitud aproximada de 6.5 el cual activo la alerta sísmica. Su epicentro fue a 15 kilómetros al suroeste de la comunidad de San Marcos, México, en la brecha sísmica de Guerrero. Es el terremoto más fuerte, grande y de mayor magnitud registrado en México desde el terremoto de magnitud 7.7 ocurrido el 19 de septiembre de 2022, y también es el terremoto más fuerte, grande y de mayor magnitud registrado en Guerrero desde el terremoto de Guerrero de 2021. El terremoto provocó la muerte de dos personas.</p>",
+          "normalizedtitle": "Terremoto de Guerrero de 2026"
         },
         {
           "type": "standard",
-          "title": "Incendio_de_Crans-Montana_de_2026",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Incendio de Crans-Montana de 2026</span></span>",
+          "title": "Año_Nuevo",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Año Nuevo</span></span>",
           "namespace": {
             "id": 0,
             "text": ""
           },
-          "wikibase_item": "Q137652531",
+          "wikibase_item": "Q34812",
           "titles": {
-            "canonical": "Incendio_de_Crans-Montana_de_2026",
-            "normalized": "Incendio de Crans-Montana de 2026",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Incendio de Crans-Montana de 2026</span></span>"
+            "canonical": "Año_Nuevo",
+            "normalized": "Año Nuevo",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Año Nuevo</span></span>"
           },
-          "pageid": 11395069,
+          "pageid": 237318,
           "thumbnail": {
-            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Crans-Montana_%28Mapillary_167899455252675%29.jpg/330px-Crans-Montana_%28Mapillary_167899455252675%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Fuochi_d%27artificio.gif/330px-Fuochi_d%27artificio.gif?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 270
+          },
+          "originalimage": {
+            "source": "https://upload.wikimedia.org/wikipedia/commons/9/93/Fuochi_d%27artificio.gif?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "width": 352,
+            "height": 288
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "176997107",
+          "tid": "baa0654a-0654-11f2-8812-cefbadb28ba3",
+          "timestamp": "2027-01-02T02:32:18Z",
+          "description": "festividad que se realiza el primer día en el calendario gregoriano",
+          "description_source": "central",
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/A%C3%B1o_Nuevo",
+              "revisions": "https://es.wikipedia.org/wiki/A%C3%B1o_Nuevo?action=history",
+              "edit": "https://es.wikipedia.org/wiki/A%C3%B1o_Nuevo?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:A%C3%B1o_Nuevo"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/A%C3%B1o_Nuevo",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/A%C3%B1o_Nuevo",
+              "edit": "https://es.wikipedia.org/wiki/A%C3%B1o_Nuevo?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:A%C3%B1o_Nuevo"
+            }
+          },
+          "extract": "Año Nuevo es el día en el que comienza un nuevo año calendario y el recuento de años del calendario aumenta en uno. Muchas culturas celebran el evento de alguna manera. En el calendario gregoriano, el sistema de calendario más utilizado en la actualidad, el año nuevo ocurre el 1 de enero. Este fue también el primer día del año en el calendario juliano original y en el calendario romano.",
+          "extract_html": "<p><b>Año Nuevo</b> es el día en el que comienza un nuevo año calendario y el recuento de años del calendario aumenta en uno. Muchas culturas celebran el evento de alguna manera. En el calendario gregoriano, el sistema de calendario más utilizado en la actualidad, el año nuevo ocurre el 1 de enero. Este fue también el primer día del año en el calendario juliano original y en el calendario romano.</p>",
+          "normalizedtitle": "Año Nuevo"
+        },
+        {
+          "type": "standard",
+          "title": "Terremoto_de_Michoacán_de_2022",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Terremoto de Michoacán de 2022</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q114052430",
+          "titles": {
+            "canonical": "Terremoto_de_Michoacán_de_2022",
+            "normalized": "Terremoto de Michoacán de 2022",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Terremoto de Michoacán de 2022</span></span>"
+          },
+          "pageid": 10337914,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/ShakeMap_7.6_Michoacan%2C_Mexico.jpg/330px-ShakeMap_7.6_Michoacan%2C_Mexico.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 417
+          },
+          "originalimage": {
+            "source": "https://upload.wikimedia.org/wikipedia/commons/1/1f/ShakeMap_7.6_Michoacan%2C_Mexico.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "width": 2466,
+            "height": 3116
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "176523440",
+          "tid": "6d3e6b8c-ec42-11f1-83d2-5205f4495c7a",
+          "timestamp": "2026-11-29T22:15:47Z",
+          "description": "sismo tsunamigénico severo, de 7.7 Mw, con epicentro en la costa suroeste de México el 19 de septiembre",
+          "description_source": "central",
+          "coordinates": {
+            "lat": 18.367,
+            "lon": -103.252
+          },
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Terremoto_de_Michoac%C3%A1n_de_2022",
+              "revisions": "https://es.wikipedia.org/wiki/Terremoto_de_Michoac%C3%A1n_de_2022?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Terremoto_de_Michoac%C3%A1n_de_2022?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Terremoto_de_Michoac%C3%A1n_de_2022"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Terremoto_de_Michoac%C3%A1n_de_2022",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Terremoto_de_Michoac%C3%A1n_de_2022",
+              "edit": "https://es.wikipedia.org/wiki/Terremoto_de_Michoac%C3%A1n_de_2022?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Terremoto_de_Michoac%C3%A1n_de_2022"
+            }
+          },
+          "extract": "El terremoto de Michoacán de 2022 ocurrió a las 13:05:07, hora local (UTC-5) del lunes, 19 de septiembre de 2022, localizado en la Brecha sísmica de Michoacán con epicentro a 67 km al sur de Coalcomán de Vázquez Pallares y una magnitud de momento de 7,6 (USGS); 7,7 (SSN), e intensidad máxima de Mercalli de VIII (severo) e IX (Violento)",
+          "extract_html": "<p>El <b>terremoto de Michoacán de 2022</b> ocurrió a las 13:05:07, hora local (UTC-5) del lunes, 19 de septiembre de 2022, localizado en la Brecha sísmica de Michoacán con epicentro a 67 km al sur de Coalcomán de Vázquez Pallares y una magnitud de momento de 7,6 (USGS); 7,7 (SSN), e intensidad máxima de Mercalli de VIII (severo) e IX (Violento)</p>",
+          "normalizedtitle": "Terremoto de Michoacán de 2022"
+        }
+      ],
+      "year": 2026
+    },
+    {
+      "text": "paleontólogos de la Universidad de Oxford (Reino Unido) anuncian el descubrimiento del yacimiento de huellas de dinosaurios más grande del país, la Ardley Dinosaur Highway (‘autopista de dinosaurios de Ardley’) a 21 km al noroeste de la Universidad de Oxford. Allí se hallaron cientos de huellas de dinosaurios del Jurásico Medio, con rastros que alcanzan más de 150 metros.",
+      "pages": [],
+      "year": 2025
+    },
+    {
+      "text": "en el Aeropuerto Internacional de Tokio-Haneda (Japón) se produce la colisión entre el vuelo 516 de Japan Airlines y un avión de la guardia costera de Japón, dejando 5 muertos y 12 heridos.",
+      "pages": [
+        {
+          "type": "standard",
+          "title": "Aeropuerto_Internacional_de_Haneda",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Aeropuerto Internacional de Haneda</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q204853",
+          "titles": {
+            "canonical": "Aeropuerto_Internacional_de_Haneda",
+            "normalized": "Aeropuerto Internacional de Haneda",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Aeropuerto Internacional de Haneda</span></span>"
+          },
+          "pageid": 336453,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/All_haneda.jpg/330px-All_haneda.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
             "width": 330,
             "height": 248
           },
           "originalimage": {
-            "source": "https://upload.wikimedia.org/wikipedia/commons/8/85/Crans-Montana_%28Mapillary_167899455252675%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-            "width": 2048,
-            "height": 1536
+            "source": "https://upload.wikimedia.org/wikipedia/commons/7/7d/All_haneda.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "width": 3648,
+            "height": 2736
           },
           "lang": "es",
           "dir": "ltr",
-          "revision": "175084371",
-          "tid": "8544dff0-a32b-11f1-8a8b-df915cdc83e2",
-          "timestamp": "2026-08-28T21:57:54Z",
-          "description": "incendio y explosión en Suiza",
+          "revision": "175200203",
+          "tid": "0b7c9bf3-a8c3-11f1-9b92-3abe6ff98bc4",
+          "timestamp": "2026-09-05T00:45:09Z",
+          "description": "Aeropuerto en Tokio de Japón",
           "description_source": "central",
           "coordinates": {
-            "lat": 46.30791667,
-            "lon": 7.46855556
+            "lat": 35.55333333,
+            "lon": 139.78111111
           },
           "content_urls": {
             "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Incendio_de_Crans-Montana_de_2026",
-              "revisions": "https://es.wikipedia.org/wiki/Incendio_de_Crans-Montana_de_2026?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Incendio_de_Crans-Montana_de_2026?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Incendio_de_Crans-Montana_de_2026"
+              "page": "https://es.wikipedia.org/wiki/Aeropuerto_Internacional_de_Haneda",
+              "revisions": "https://es.wikipedia.org/wiki/Aeropuerto_Internacional_de_Haneda?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Aeropuerto_Internacional_de_Haneda?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Aeropuerto_Internacional_de_Haneda"
             },
             "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Incendio_de_Crans-Montana_de_2026",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Incendio_de_Crans-Montana_de_2026",
-              "edit": "https://es.wikipedia.org/wiki/Incendio_de_Crans-Montana_de_2026?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Incendio_de_Crans-Montana_de_2026"
+              "page": "https://es.wikipedia.org/wiki/Aeropuerto_Internacional_de_Haneda",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Aeropuerto_Internacional_de_Haneda",
+              "edit": "https://es.wikipedia.org/wiki/Aeropuerto_Internacional_de_Haneda?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Aeropuerto_Internacional_de_Haneda"
             }
           },
-          "extract": "El 1 de enero de 2026 se produjo un incendio, seguido de una explosión, en el bar Le Constellation, ubicado en la estación de esquí de Crans-Montana, en Valais, Suiza. El incidente mató a 41 personas e hirió a otras 119, muchas de ellas de gravedad.",
-          "extract_html": "<p>El 1 de enero de 2026 se produjo un <b>incendio, seguido de una explosión</b>, en el bar Le Constellation, ubicado en la estación de esquí de Crans-Montana, en Valais, Suiza. El incidente mató a 41 personas e hirió a otras 119, muchas de ellas de gravedad.</p>",
-          "normalizedtitle": "Incendio de Crans-Montana de 2026"
-        }
-      ],
-      "year": 2026
-    },
-    {
-      "text": "en Viena (Austria), el concierto de Año Nuevo de 2026 se transmite en directo por televisión, radio e internet en más de 90 países.",
-      "pages": [],
-      "year": 2026
-    },
-    {
-      "text": "en los Países Bajos, los precios del transporte público vuelven a subir. El aumento medio de precios de alrededor del 6,5 % en Nederlandse Spoorwegen es un ejemplo de ello.",
-      "pages": [],
-      "year": 2026
-    },
-    {
-      "text": "comienzan los nacimientos de los seres humanos categorizados en la generación Beta.",
-      "pages": [
+          "extract": "El Aeropuerto Internacional de Haneda , también conocido como Aeropuerto Internacional de Tokio-Haneda, es uno de los dos aeropuertos internacionales que sirve al Área del Gran Tokio en Japón. Se encuentra 20 kilómetros al sur de la estación de Tokio. Se ubica en Ōta, Tokio, Japón, a 80 kilómetros al suroeste del otro aeropuerto del Área del Gran Tokio, el Aeropuerto Internacional de Narita.",
+          "extract_html": "<p>El <b>Aeropuerto Internacional de Haneda<span style=\"font-weight:normal\"> </span></b>, también conocido como <b>Aeropuerto Internacional de Tokio-Haneda</b>, es uno de los dos aeropuertos internacionales que sirve al Área del Gran Tokio en Japón. Se encuentra 20 kilómetros al sur de la estación de Tokio. Se ubica en Ōta, Tokio, Japón, a 80 kilómetros al suroeste del otro aeropuerto del Área del Gran Tokio, el Aeropuerto Internacional de Narita.</p>",
+          "normalizedtitle": "Aeropuerto Internacional de Haneda"
+        },
         {
           "type": "standard",
-          "title": "Generación_Beta",
-          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Generación Beta</span></span>",
+          "title": "Colisión_en_la_pista_del_aeropuerto_de_Haneda_de_2024",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Colisión en la pista del aeropuerto de Haneda de 2024</span></span>",
           "namespace": {
             "id": 0,
             "text": ""
           },
-          "wikibase_item": "Q111917558",
+          "wikibase_item": "Q124078312",
           "titles": {
-            "canonical": "Generación_Beta",
-            "normalized": "Generación Beta",
-            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Generación Beta</span></span>"
+            "canonical": "Colisión_en_la_pista_del_aeropuerto_de_Haneda_de_2024",
+            "normalized": "Colisión en la pista del aeropuerto de Haneda de 2024",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Colisión en la pista del aeropuerto de Haneda de 2024</span></span>"
           },
-          "pageid": 11081907,
+          "pageid": 10760791,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Japan_Airlines_JA13XJ_A350-941_RJFF.jpg/330px-Japan_Airlines_JA13XJ_A350-941_RJFF.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 198
+          },
+          "originalimage": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Japan_Airlines_JA13XJ_A350-941_RJFF.jpg/3840px-Japan_Airlines_JA13XJ_A350-941_RJFF.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 4096,
+            "height": 2462
+          },
           "lang": "es",
           "dir": "ltr",
-          "revision": "176991519",
-          "tid": "19dd871f-0613-11f2-b991-23d312d1a707",
-          "timestamp": "2027-01-01T18:42:31Z",
-          "description": "cohorte que sucede a la Generación Alfa",
+          "revision": "171087477",
+          "tid": "932f8331-dde8-11f0-b1e9-769a1f06af0a",
+          "timestamp": "2025-12-20T21:12:22Z",
+          "description": "colisión en pista de dos aeronaves en Tokio el 2 de enero de 2024",
+          "description_source": "central",
+          "coordinates": {
+            "lat": 35.54166667,
+            "lon": 139.80361111
+          },
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Colisi%C3%B3n_en_la_pista_del_aeropuerto_de_Haneda_de_2024",
+              "revisions": "https://es.wikipedia.org/wiki/Colisi%C3%B3n_en_la_pista_del_aeropuerto_de_Haneda_de_2024?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Colisi%C3%B3n_en_la_pista_del_aeropuerto_de_Haneda_de_2024?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Colisi%C3%B3n_en_la_pista_del_aeropuerto_de_Haneda_de_2024"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Colisi%C3%B3n_en_la_pista_del_aeropuerto_de_Haneda_de_2024",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Colisi%C3%B3n_en_la_pista_del_aeropuerto_de_Haneda_de_2024",
+              "edit": "https://es.wikipedia.org/wiki/Colisi%C3%B3n_en_la_pista_del_aeropuerto_de_Haneda_de_2024?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Colisi%C3%B3n_en_la_pista_del_aeropuerto_de_Haneda_de_2024"
+            }
+          },
+          "extract": "El vuelo 516 de Japan Airlines fue un vuelo regular de pasajeros con un Airbus A350 de Japan Airlines desde Sapporo al aeropuerto de Haneda en Tokio. El 2 de enero de 2024, el A350 colisionó en tierra con un avión Dash 8 de la Guardia Costera de Japón, y se incendió durante el aterrizaje. Según la Guardia Costera de Japón, en el Dash 8 habría seis ocupantes; solo el capitán de la aeronave logró salir, gravemente herido, mientras que los otros pasajeros fallecieron en el acto.",
+          "extract_html": "<p>El <b>vuelo 516 de Japan Airlines</b> fue un vuelo regular de pasajeros con un Airbus A350 de Japan Airlines desde Sapporo al aeropuerto de Haneda en Tokio. El 2 de enero de 2024, el A350 colisionó en tierra con un avión Dash 8 de la Guardia Costera de Japón, y se incendió durante el aterrizaje. Según la Guardia Costera de Japón, en el Dash 8 habría seis ocupantes; solo el capitán de la aeronave logró salir, gravemente herido, mientras que los otros pasajeros fallecieron en el acto.</p>",
+          "normalizedtitle": "Colisión en la pista del aeropuerto de Haneda de 2024"
+        }
+      ],
+      "year": 2024
+    },
+    {
+      "text": "las Fuerzas Armadas rusas lanzan un ataque masivo con misiles contra infraestructura militar y energética de la región de Kiev y de Járkov (Ucrania), causando la muerte de 5 personas y dejando 130 heridos.",
+      "pages": [],
+      "year": 2024
+    },
+    {
+      "text": "en Kazajistán, tras la eliminación del subsidio al gas licuado de petróleo ―del cual el 85 % se destina a combustible para vehículos― por parte del primer ministro Askar Mamin el día anterior, se desatan protestas en todo el país. La represión policial deja 238 personas asesinadas y miles de heridos hasta el 11 de enero. La crisis provoca la dimisión del gobierno de Mamin el 5 de enero, siendo sustituido de forma interina por Aliján Smailov, quien el 11 de enero será ratificado como nuevo primer ministro.",
+      "pages": [
+        {
+          "type": "standard",
+          "title": "Kazajistán",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Kazajistán</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q232",
+          "titles": {
+            "canonical": "Kazajistán",
+            "normalized": "Kazajistán",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Kazajistán</span></span>"
+          },
+          "pageid": 10234,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Flag_of_Kazakhstan.svg/langes-330px-Flag_of_Kazakhstan.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 165
+          },
+          "originalimage": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Flag_of_Kazakhstan.svg/langes-1280px-Flag_of_Kazakhstan.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 1000,
+            "height": 500
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "176573932",
+          "tid": "7d14b4af-eebb-11f1-ab9b-f7bbae431fc2",
+          "timestamp": "2026-12-03T01:47:25Z",
+          "description": "país de Asia Central y Europa Oriental",
           "description_source": "central",
           "content_urls": {
             "desktop": {
-              "page": "https://es.wikipedia.org/wiki/Generaci%C3%B3n_Beta",
-              "revisions": "https://es.wikipedia.org/wiki/Generaci%C3%B3n_Beta?action=history",
-              "edit": "https://es.wikipedia.org/wiki/Generaci%C3%B3n_Beta?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Generaci%C3%B3n_Beta"
+              "page": "https://es.wikipedia.org/wiki/Kazajist%C3%A1n",
+              "revisions": "https://es.wikipedia.org/wiki/Kazajist%C3%A1n?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Kazajist%C3%A1n?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Kazajist%C3%A1n"
             },
             "mobile": {
-              "page": "https://es.wikipedia.org/wiki/Generaci%C3%B3n_Beta",
-              "revisions": "https://es.wikipedia.org/wiki/Special:History/Generaci%C3%B3n_Beta",
-              "edit": "https://es.wikipedia.org/wiki/Generaci%C3%B3n_Beta?action=edit",
-              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Generaci%C3%B3n_Beta"
+              "page": "https://es.wikipedia.org/wiki/Kazajist%C3%A1n",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Kazajist%C3%A1n",
+              "edit": "https://es.wikipedia.org/wiki/Kazajist%C3%A1n?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Kazajist%C3%A1n"
             }
           },
-          "extract": "La generación Beta es la cohorte demográfica que sucede a la generación Alfa. Hay muy poca información al respecto de esta nueva generación, pero el demógrafo Mark McCrindle establece que la generación naciente desde mediados de la década de 2020 hasta finales de los 2030 pertenecerá a la misma. La mayoría de los miembros de esta generación serán hijos de zoomers, llamada así por la segunda letra del alfabeto griego.",
-          "extract_html": "<p>La <b>generación Beta</b> es la cohorte demográfica que sucede a la generación Alfa. Hay muy poca información al respecto de esta nueva generación, pero el demógrafo Mark McCrindle establece que la generación naciente desde mediados de la década de 2020 hasta finales de los 2030 pertenecerá a la misma. La mayoría de los miembros de esta generación serán hijos de <i>zoomers</i>, llamada así por la segunda letra del alfabeto griego.</p>",
-          "normalizedtitle": "Generación Beta"
+          "extract": "Kazajistán oficialmente República de Kazajstán, es un país transcontinental, con la mayor parte de su territorio situado en Asia Central y una menor parte su territorio, al oeste del río Ural, en Europa Oriental. Con una superficie de 2 724 900 km², es el noveno país más grande del mundo, así como el Estado sin litoral marítimo más extenso del mundo. Kazajistán es uno de los seis Estados túrquicos independientes junto a Azerbaiyán, Turquía, Kirguistán, Turkmenistán y Uzbekistán; comparte fronteras con los tres últimos y con Rusia y China, a la vez que posee costas en el mar Caspio y el mar de Aral. La capital fue trasladada en 1997 de Almaty, la ciudad más poblada del país, a Astaná. Kazajistán pertenece a la región natural denominada Asia Central, formada además, junto con Tayikistán, por tres de los países ya citados, Kirguistán, Uzbekistán y Turkmenistán.",
+          "extract_html": "<p><b>Kazajistán</b> oficialmente <b>República de Kazajstán</b>, es un país transcontinental, con la mayor parte de su territorio situado en Asia Central y una menor parte su territorio, al oeste del río Ural, en Europa Oriental. Con una superficie de <span>2 724 900 km²</span>, es el noveno país más grande del mundo, así como el Estado sin litoral marítimo más extenso del mundo. Kazajistán es uno de los seis Estados túrquicos independientes junto a Azerbaiyán, Turquía, Kirguistán, Turkmenistán y Uzbekistán; comparte fronteras con los tres últimos y con Rusia y China, a la vez que posee costas en el mar Caspio y el mar de Aral. La capital fue trasladada en 1997 de Almaty, la ciudad más poblada del país, a Astaná. Kazajistán pertenece a la región natural denominada Asia Central, formada además, junto con Tayikistán, por tres de los países ya citados, Kirguistán, Uzbekistán y Turkmenistán.</p>",
+          "normalizedtitle": "Kazajistán"
+        },
+        {
+          "type": "standard",
+          "title": "Gas_licuado_del_petróleo",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Gas licuado del petróleo</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q351609",
+          "titles": {
+            "canonical": "Gas_licuado_del_petróleo",
+            "normalized": "Gas licuado del petróleo",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Gas licuado del petróleo</span></span>"
+          },
+          "pageid": 26600,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/LPG_cylinders.JPG/330px-LPG_cylinders.JPG?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 440
+          },
+          "originalimage": {
+            "source": "https://upload.wikimedia.org/wikipedia/commons/4/4a/LPG_cylinders.JPG?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "width": 1200,
+            "height": 1600
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "176512394",
+          "tid": "86e2a4a8-ebaf-11f1-972f-67dfb5b19080",
+          "timestamp": "2026-11-29T04:44:14Z",
+          "description": "combustible derivado del petróleo",
+          "description_source": "central",
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Gas_licuado_del_petr%C3%B3leo",
+              "revisions": "https://es.wikipedia.org/wiki/Gas_licuado_del_petr%C3%B3leo?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Gas_licuado_del_petr%C3%B3leo?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Gas_licuado_del_petr%C3%B3leo"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Gas_licuado_del_petr%C3%B3leo",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Gas_licuado_del_petr%C3%B3leo",
+              "edit": "https://es.wikipedia.org/wiki/Gas_licuado_del_petr%C3%B3leo?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Gas_licuado_del_petr%C3%B3leo"
+            }
+          },
+          "extract": "El gas licuado del petróleo (GLP) es la mezcla de gases licuados presentes en el gas natural o disueltos en el petróleo. Lleva consigo procesos físicos y químicos, por ejemplo el uso de metano. Los componentes del GLP, aunque a temperatura y presión ambientales son gases, son fáciles de licuar; de ahí su nombre. En la práctica, se puede decir que el GLP es una mezcla de propano y butano.",
+          "extract_html": "<p>El <b>gas licuado del petróleo</b> (<b>GLP</b>) es la mezcla de gases licuados presentes en el gas natural o disueltos en el petróleo. Lleva consigo procesos físicos y químicos, por ejemplo el uso de metano. Los componentes del GLP, aunque a temperatura y presión ambientales son gases, son fáciles de licuar; de ahí su nombre. En la práctica, se puede decir que el GLP es una mezcla de propano y butano.</p>",
+          "normalizedtitle": "Gas licuado del petróleo"
+        },
+        {
+          "type": "standard",
+          "title": "Protestas_en_Kazajistán_de_2022",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Protestas en Kazajistán de 2022</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q110413718",
+          "titles": {
+            "canonical": "Protestas_en_Kazajistán_de_2022",
+            "normalized": "Protestas en Kazajistán de 2022",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Protestas en Kazajistán de 2022</span></span>"
+          },
+          "pageid": 10121504,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/%D0%97%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5_%D0%B0%D0%BA%D0%B8%D0%BC%D0%B0%D1%82%D0%B0_%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B.jpg/330px-%D0%97%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5_%D0%B0%D0%BA%D0%B8%D0%BC%D0%B0%D1%82%D0%B0_%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 248
+          },
+          "originalimage": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/%D0%97%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5_%D0%B0%D0%BA%D0%B8%D0%BC%D0%B0%D1%82%D0%B0_%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B.jpg/3840px-%D0%97%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5_%D0%B0%D0%BA%D0%B8%D0%BC%D0%B0%D1%82%D0%B0_%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 4320,
+            "height": 3240
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "173308368",
+          "tid": "2e247632-482f-11f1-ad41-06059730c720",
+          "timestamp": "2026-05-05T03:04:50Z",
+          "description": "masivas manifestaciones ciudadanas contra el alza en el precio del gas licuado de petróleo",
+          "description_source": "central",
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Protestas_en_Kazajist%C3%A1n_de_2022",
+              "revisions": "https://es.wikipedia.org/wiki/Protestas_en_Kazajist%C3%A1n_de_2022?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Protestas_en_Kazajist%C3%A1n_de_2022?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Protestas_en_Kazajist%C3%A1n_de_2022"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Protestas_en_Kazajist%C3%A1n_de_2022",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Protestas_en_Kazajist%C3%A1n_de_2022",
+              "edit": "https://es.wikipedia.org/wiki/Protestas_en_Kazajist%C3%A1n_de_2022?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Protestas_en_Kazajist%C3%A1n_de_2022"
+            }
+          },
+          "extract": "Las protestas en Kazajistán de 2022 estallaron el 2 de enero después de un repentino aumento de los precios del gas que, según el gobierno kazajo, se debió a la alta demanda y la fijación de precios. Las protestas comenzaron en la ciudad petrolera de Janaozen, pero se extendieron rápidamente a otras ciudades, incluida la ciudad más grande, Almaty.",
+          "extract_html": "<p>Las <b>protestas en Kazajistán de 2022</b> estallaron el 2 de enero después de un repentino aumento de los precios del gas que, según el gobierno kazajo, se debió a la alta demanda y la fijación de precios. Las protestas comenzaron en la ciudad petrolera de Janaozen, pero se extendieron rápidamente a otras ciudades, incluida la ciudad más grande, Almaty.</p>",
+          "normalizedtitle": "Protestas en Kazajistán de 2022"
+        },
+        {
+          "type": "standard",
+          "title": "Alihan_Smaiylov",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Alihan Smaiylov</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q56825894",
+          "titles": {
+            "canonical": "Alihan_Smaiylov",
+            "normalized": "Alihan Smaiylov",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Alihan Smaiylov</span></span>"
+          },
+          "pageid": 10122346,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/%C3%84liyhan_Smay%C4%B1lov_%282023-06-20%29.jpg/330px-%C3%84liyhan_Smay%C4%B1lov_%282023-06-20%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 440
+          },
+          "originalimage": {
+            "source": "https://upload.wikimedia.org/wikipedia/commons/e/e8/%C3%84liyhan_Smay%C4%B1lov_%282023-06-20%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "width": 1251,
+            "height": 1669
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "174428442",
+          "tid": "c5c52dde-8294-11f1-b9b3-6367a1d1b202",
+          "timestamp": "2026-07-18T10:38:11Z",
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Alihan_Smaiylov",
+              "revisions": "https://es.wikipedia.org/wiki/Alihan_Smaiylov?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Alihan_Smaiylov?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Alihan_Smaiylov"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Alihan_Smaiylov",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Alihan_Smaiylov",
+              "edit": "https://es.wikipedia.org/wiki/Alihan_Smaiylov?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Alihan_Smaiylov"
+            }
+          },
+          "extract": "Alihan Ashanuly Smaiylov es un político kazajo que ostentó el cargo de primer ministro de Kazajistán entre 2022 y 2024. Anteriormente, ejerció el cargo de vice primer ministro de Kazajistán bajo Askar Mamin. Al mismo tiempo, se desempeñó como ministro de Finanzas desde septiembre de 2018 hasta mayo de 2020.",
+          "extract_html": "<p><b>Alihan Ashanuly Smaiylov</b> es un político kazajo que ostentó el cargo de primer ministro de Kazajistán entre 2022 y 2024. Anteriormente, ejerció el cargo de vice primer ministro de Kazajistán bajo Askar Mamin. Al mismo tiempo, se desempeñó como ministro de Finanzas desde septiembre de 2018 hasta mayo de 2020.</p>",
+          "normalizedtitle": "Alihan Smaiylov"
         }
       ],
-      "year": 2025
+      "year": 2022
     },
     {
-      "text": "a las 6:00 a. m., Ucrania interrumpe el tránsito de gas natural de Rusia hacia Europa. El acuerdo de tránsito, que no se renovó debido a la disputa gasística ruso-ucraniana, finaliza en ese momento.",
-      "pages": [],
-      "year": 2025
+      "text": "en Jartum (capital de Sudán) el primer ministro Abdalla Hamdok ―opositor a la junta militar que tomó el poder en el golpe de Estado del 25 de octubre de 2021―, presenta su dimisión mediante un discurso televisado.",
+      "pages": [
+        {
+          "type": "standard",
+          "title": "Abdalla_Hamdok",
+          "displaytitle": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Abdalla Hamdok</span></span>",
+          "namespace": {
+            "id": 0,
+            "text": ""
+          },
+          "wikibase_item": "Q27654948",
+          "titles": {
+            "canonical": "Abdalla_Hamdok",
+            "normalized": "Abdalla Hamdok",
+            "display": "<span lang=\"es\" dir=\"ltr\"><span class=\"mw-page-title-main\">Abdalla Hamdok</span></span>"
+          },
+          "pageid": 9085415,
+          "thumbnail": {
+            "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Mark_Green_and_Abdalla_Hamdok_at_USAID_HQ_%282%29_%28cropped%29.jpg/330px-Mark_Green_and_Abdalla_Hamdok_at_USAID_HQ_%282%29_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+            "width": 330,
+            "height": 468
+          },
+          "originalimage": {
+            "source": "https://upload.wikimedia.org/wikipedia/commons/7/72/Mark_Green_and_Abdalla_Hamdok_at_USAID_HQ_%282%29_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+            "width": 1113,
+            "height": 1579
+          },
+          "lang": "es",
+          "dir": "ltr",
+          "revision": "169030763",
+          "tid": "84636347-7b93-11f0-ad70-81ffb9f40ed4",
+          "timestamp": "2025-08-17T17:56:36Z",
+          "description": "economista y político de Sudán",
+          "description_source": "central",
+          "content_urls": {
+            "desktop": {
+              "page": "https://es.wikipedia.org/wiki/Abdalla_Hamdok",
+              "revisions": "https://es.wikipedia.org/wiki/Abdalla_Hamdok?action=history",
+              "edit": "https://es.wikipedia.org/wiki/Abdalla_Hamdok?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Abdalla_Hamdok"
+            },
+            "mobile": {
+              "page": "https://es.wikipedia.org/wiki/Abdalla_Hamdok",
+              "revisions": "https://es.wikipedia.org/wiki/Special:History/Abdalla_Hamdok",
+              "edit": "https://es.wikipedia.org/wiki/Abdalla_Hamdok?action=edit",
+              "talk": "https://es.wikipedia.org/wiki/Discusi%C3%B3n:Abdalla_Hamdok"
+            }
+          },
+          "extract": "Abdalla Hamdok es un funcionario público y político sudanés. Ocupó el cargo de primer ministro de Sudán en dos ocasiones, de 2019 a 2021 y de 2021 a 2022. Antes de su nombramiento, Hamdok desempeñó numerosos cargos administrativos nacionales e internacionales.",
+          "extract_html": "<p><b>Abdalla Hamdok</b> es un funcionario público y político sudanés. Ocupó el cargo de primer ministro de Sudán en dos ocasiones, de 2019 a 2021 y de 2021 a 2022. Antes de su nombramiento, Hamdok desempeñó numerosos cargos administrativos nacionales e internacionales.</p>",
+          "normalizedtitle": "Abdalla Hamdok"
+        }
+      ],
+      "year": 2022
     }
   ]
 }
